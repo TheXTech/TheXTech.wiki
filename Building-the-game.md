@@ -7,7 +7,7 @@ To build it, you need to have the next things:
 - Optionally: system-wide installed dependencies: SDL2, libFreeImageLite (a modded implementation of the FreeImage), MixerX sound library, AudioCodecs collection of libraries. Having them be installed in a system gives a major build speed up. However, it's possible to build all these dependencies in place here with a cost of extra build time being added.
 
 ## A complete guide for each platform
-* [[Building on Linux/xBSD]]
+* [[Building on Linux or xBSD]]
 * [[Building on Windows]]
 * [[Building on macOS]]
 * [[Building on Haiku]]
