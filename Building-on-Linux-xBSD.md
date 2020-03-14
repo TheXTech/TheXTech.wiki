@@ -42,7 +42,7 @@ ninja
 ```
 
 
-### Running and debugging a build
+## Running and debugging a build
 The built game will not work until you will prepare the game root. Please prepare the game root until you will be able to run a game. The game root by default is located at your home directory and you can have multiple builds with different configurations and modes, all will use the same game root directory at your home directory.
 
 - Make a folder in your home directory:
