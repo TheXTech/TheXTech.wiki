@@ -1,0 +1,52 @@
+The game should work with a default GCC compiler, included with Haiku Beta 1 and higher.
+
+This build is very similar to Linux/xBSD build, however, it has some differences where you need to pay attention:
+- A build-in-place of SDL2 gives a not working properly build, therefore, you need to use an SDL2 from the system. Install it via Haiku Depot or via `pkgman` tool from a command line.
+
+- **Clone repository:**
+```bash
+git clone https://github.com/Wohlstand/TheXTech.git
+```
+
+- **Make sure all submodules where pulled, otherwise, it won't build:**
+```bash
+cd TheXTech
+git submodule init
+git submodule update
+```
+
+- **Make the building directory:**
+```bash
+mkdir build
+cd build
+```
+
+- **Run a CMake configuring:**
+```bash
+# when you want to use the regular GNU Make
+cmake -DUSE_SYSTEM_SDL2=ON -DUSE_SYSTEM_LIBS=OFF -DCMAKE_BUILD_TYPE=Debug ..
+```
+
+**A note:** if you going to deploy a release build, the "MinSizeRel" configuration suggested.
+
+- **Run the build itself:**
+```bash
+# Run regular GNU Make build with 4 parallel tasks (suggested on 4-core CPU, if you have more cores, use a different number than 4)
+make -j 4
+```
+
+
+## Running and debugging a build
+The built game will not work until you will prepare the game root. Please prepare the game root until you will be able to run a game. The game root by default is located at your home directory and you can have multiple builds with different configurations and modes, all will use the same game root directory at your home directory.
+
+- Make a folder in your home directory:
+```bash
+mkdir -p ~/.PGE_Project/thextech/
+```
+
+- Download one of two archives with compatible assets:
+  * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-smbx13-assets.7z)
+  * [A2XT-PTTS assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-a2xt-ptts-assets.7z)
+- Unpack content of archive into your `~/.PGE_Project/thextech/` directory
+- Make in the `~/.PGE_Project/thextech/` directory the "worlds" folder and put any compatible episodes you have (all episodes made for an original SMBX 1.3 and earlier will work here). Optionally you can make the "battle" folder and put a bunch of level fils which will be used for battle arena purposes.
+- Once your game root directory is ready, feel free to run the `output/bin/thextech` binary to start a game.
