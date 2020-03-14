@@ -16,6 +16,7 @@ git submodule update
 
 - **Make the building directory:**
 ```bash
+mkdir build
 cd build
 ```
 
