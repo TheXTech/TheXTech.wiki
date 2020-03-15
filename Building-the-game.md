@@ -11,3 +11,4 @@ To build it, you need to have the next things:
 * [[Building on Windows]]
 * [[Building on macOS]]
 * [[Building on Haiku]]
+* [[Building on Emscripten]] (to run game in a browser)
