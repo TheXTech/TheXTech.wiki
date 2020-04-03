@@ -9,7 +9,7 @@ The IPC protocol is fully compatible with PGE Engine. To begin the IPC session, 
 * Write a result into pipe.
 
 ### Receive message
-* While pipe input reading, collect all input data into the buffer until receivign a new line character '\n' which shouldn't be written into the buffer.
+* While pipe input reading, collect all input data into the buffer until receiving a new line character `\n` which shouldn't be written into the buffer.
 * Decode string from BASE64.
 * Do command the parse of a command string.
 
