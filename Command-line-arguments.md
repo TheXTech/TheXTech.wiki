@@ -35,4 +35,4 @@ thextech  [-i] [-k] [-x] [-m] [-a] [-g] [-b] [-p] [-s] [-f]
 * `-2 <setup>, --player2 <setup>` - Setup of playable character for player 2 with a given setup string (same as for player1).
 
 ## Special
-* `-i,  --interprocessing` - Run level testing in the interprocessing mode. After using this option, game starts in a level test mode and will start the waiting for a raw level file data to run it.
+* `-i,  --interprocessing` - Run level testing in the interprocessing mode. After using this option, game starts in a level test mode and will start the waiting for a raw level file data to run it. A PGE Engine compatible [[IPC protocol]] is used to communicate.
