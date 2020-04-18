@@ -36,4 +36,5 @@ BLOCK_END\n
 ```
 * `PLACEITEM: BGO_PLACE\nBGO_PLACE_END\n\n<PGE-X BGO data>` - (Magic Hand mode only) - Turn the placing mode of background object (BGO) with given propertoes, or alter properties of a holding BGO entry. BGO data should be in a same format as in LVLX file.
 * `PLACEITEM: NPC_PLACE\nNPC_PLACE_END\n\n<PGE-X NPC data>` - (Magic Hand mode only) - Turn the placing mode of non-playable character (NPC) with given propertoes, or alter properties of a holding NPC entry. NPC data should be in a same format as in LVLX file.
-* `SET_LAYER: <any text>` - Change a destination layer of currently placing object. (Added in [April 19, 2020](https://github.com/Wohlstand/TheXTech/commit/3a1fd7722a4e89fc78a8488977095bfcfb14bf05))
+* `SET_LAYER: <name of layer>` - Change a destination layer of currently placing object. 
+(Added in [April 19, 2020](https://github.com/Wohlstand/TheXTech/commit/3a1fd7722a4e89fc78a8488977095bfcfb14bf05))
