@@ -15,6 +15,7 @@ cd TheXTech
 git submodule init
 git submodule update
 ```
+Keep a note that these commands usually printing nothing.
 
 ## Building with MinGW from the command line
 - **Make the building directory:**
