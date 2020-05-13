@@ -21,7 +21,7 @@ thextech  [-i] [-k] [-x] [-m] [-a] [-g] [-b] [-p] [-s] [-f]
   * `vsync` - Hardware with vsync
 
 ## Level testing
-* `-l <file path>, --leveltest <file path>` - Start a level test of a given level file. OBSOLETE OPTION: now you able to specify the file path without -l or --leveltest argument.
+* <s>`-l <file path>, --leveltest <file path>` - Start a level test of a given level file.</s> OBSOLETE OPTION: now you able to specify the file path without -l or --leveltest argument.
 * `-a,  --grab-all` - Enable ability to grab everything while level testing.
 * `-g,  --god-mode` - Enable god mode in level testing.
 * `-k,  --magic-hand` - Enable magic hand functionality while level test running (allows you to pick-up, place and remove elements from a scene while playing a level test).
