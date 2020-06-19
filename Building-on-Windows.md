@@ -55,7 +55,7 @@ If you have to use Qt Creator IDE, you can simply open the CMakeLists.txt as a p
 
 
 ## Building in Visual Studio 2017/2019
-Since Visual Studio since 2017 supports a direct building of CMake projects, you can open the directory of TheXTech's episode root as a project!
+Visual Studio since 2017 supports a direct building of CMake projects, you can open the directory of TheXTech's episode root as a project!
 
 Once you will open it, make a small tune of `CMakeSettings.json`: change `buildRoot` and `installRoot` with some shorter paths (for example `C:\Repos\xtech-32` or `C:\Repos\xtech-64`, or `E:\my\xt-32`) to avoid the "path too long" error while unpacking sources of SDL2 dependency.
 
