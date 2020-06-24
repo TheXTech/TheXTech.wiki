@@ -59,5 +59,5 @@ mkdir -p ~/Library/Application Support/PGE Project/thextech
   * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-smbx13-assets.7z)
   * [A2XT-PTTS assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-a2xt-ptts-assets.7z)
 - Unpack content of archive into your `~/Library/Application Support/PGE Project/thextech` directory
-- Make in the `~/Library/Application Support/PGE Project/thextech` directory the "worlds" folder and put any compatible episodes you have (all episodes made for an original SMBX 1.3 and earlier will work here). Optionally you can make the "battle" folder and put a bunch of level fils which will be used for battle arena purposes.
+- Make in the `~/Library/Application Support/PGE Project/thextech` directory the "worlds" folder and put any compatible episodes you have (all episodes made for an original SMBX 1.3 and earlier will work here). Optionally you can make the "battle" folder and put a bunch of level files which will be used for battle arena purposes.
 - Once your game root directory is ready, feel free to run the `output/bin/thextech` binary to start a game.
