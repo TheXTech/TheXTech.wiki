@@ -3,7 +3,7 @@ The game should work with a default GCC compiler, included with Haiku Beta 1 and
 This build is very similar to Linux/xBSD build, however, it has some differences where you need to pay attention:
 - A build-in-place of SDL2 gives a not working properly build, therefore, you need to use an SDL2 from the system. Install it via Haiku Depot or via `pkgman` tool from a command line:
 ```bash
-pkgman install libsdl2 cmake ninja
+pkgman install libsdl2 libsdl2_devel cmake ninja
 ```
 
 - **Clone repository:**
