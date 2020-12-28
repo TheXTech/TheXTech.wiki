@@ -30,6 +30,7 @@ cmake -DCMAKE_BUILD_TYPE=Debug ..
 cmake -G Ninja -DCMAKE_BUILD_TYPE=Debug ..
 ```
 **A note:** if you going to deploy a release build, the "MinSizeRel" configuration suggested.
+**A note for ppc64xx builds:** Please add the `-DUSE_FREEIMAGE_SYSTEM_LIBS=ON` flag to use PNG and JPEG libraries from the system if project gets unbuildable.
 
 - **Run the build itself:**
 ```bash
