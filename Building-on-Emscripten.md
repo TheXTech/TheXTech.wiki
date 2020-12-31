@@ -6,8 +6,8 @@ Before beginning work, install of Emscripten toolchain is required (this manual 
 To make your game working, you need to prepare an assets folder which will be embedded in your final build.
 - First off, create a directory in any convenient place.
 - Download one of two archives with compatible assets:
-  * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-smbx13-assets.7z)
-  * [A2XT-PTTS assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-a2xt-ptts-assets.7z)
+  * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-smbx13-assets-full.7z)
+  * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-adventure-of-demo-assets-full.7z)
 - After unpacking an archive, make "worlds" and "battle" folders and put your episode(s) and battle levels you want to include with your build of a game. Modify the content of stuff you would customize, etc.
 - Be sure no junk and old game saves left in your episodes. Examples of junk files where "Thumbs.db" and siblings, "Desktop.ini", ".DS_Store" on macOS, etc.
 
