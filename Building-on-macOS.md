@@ -2,6 +2,8 @@ You need to install the [Xcode](https://developer.apple.com/xcode/) and CMake (i
 
 Optionally, you can install a ninja-build to improve the project building performance!
 
+If you want to make the build for Apple Silicon (ARM64) architecture, you will need to have the Xcode 12 and higher. Also you need to use the CMake 3.18 and newer.
+
 - **Clone repository:**
 ```bash
 git clone https://github.com/Wohlstand/TheXTech.git
@@ -31,6 +33,8 @@ cmake -G Ninja -DCMAKE_BUILD_TYPE=Debug ..
 ```
 **A note:** if you going to deploy a release build, the "MinSizeRel" configuration suggested.
 
+**Second note:** if you going to build for Apple Silicon (ARM64), please add the `-DCMAKE_OSX_ARCHITECTURES="arm64"` argument. Technically it's possible to produce the universal build, however, the build gets broken on attempt. Please make different builds for different architectures yet. However, when you run the build on Apple Silicon machine directly and you want to produce the Intel-compatible build, please specify the `-DCMAKE_OSX_ARCHITECTURES="x86_64"` configure argument.
+
 - **Run the build itself:**
 ```bash
 # Run regular GNU Make build with 4 parallel tasks (suggested on 4-core CPU, if you have more cores, use a different number than 4)
@@ -56,8 +60,8 @@ mkdir -p ~/Library/Application Support/PGE Project/thextech
 ```
 
 - Download one of two archives with compatible assets:
-  * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-smbx13-assets.7z)
-  * [A2XT-PTTS assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-a2xt-ptts-assets.7z)
+  * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-smbx13-assets-full.7z)
+  * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-adventure-of-demo-assets-full.7z)
 - Unpack content of archive into your `~/Library/Application Support/PGE Project/thextech` directory
 - Make in the `~/Library/Application Support/PGE Project/thextech` directory the "worlds" folder and put any compatible episodes you have (all episodes made for an original SMBX 1.3 and earlier will work here). Optionally you can make the "battle" folder and put a bunch of level files which will be used for battle arena purposes.
 - Once your game root directory is ready, feel free to run the `output/bin/thextech` binary to start a game.
