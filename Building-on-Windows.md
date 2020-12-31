@@ -1,4 +1,4 @@
-The game should work with MinGW-w64 (both 32 and 64 bit), Clang, or with MSVC at least 2017 on your choice. A compiler must support the C++11 standard.
+The game should work with MinGW-w64 (both 32 and 64 bit), Clang, or with MSVC at least 2017 on your choice. A compiler must support the C++11 standard. With the MSVC 2019 and CMake, you also can produce the ARM64 build.
 
 **If you going to use Qt Creator for a development process, [please read this manual](https://wohlsoft.ru/pgewiki/Installing_Qt_on_Windows) to properly install Qt toolchain on Windows.**
 
@@ -63,7 +63,19 @@ Then, start a build.
 
 After the build will be complete, you can run the game. Before that, you need to prepare a game root directory at your user directory.
 
-**CAUTION**: If you want to use CMake to generate the Visual Studio project, keep a note that MSBuild doesn't properly handle external projects, therefore a build will fail on an attempt to use headers of SDL2. Probably this can be escaped with a manual building or downloading a ready for use builds, and manual installing of them into your Visual C++ libraries directory. Ninja build system suggested.
+~~**CAUTION**: If you want to use CMake to generate the Visual Studio project, keep a note that MSBuild doesn't properly handle external projects, therefore a build will fail on an attempt to use headers of SDL2. Probably this can be escaped with a manual building or downloading a ready for use builds, and manual installing of them into your Visual C++ libraries directory. Ninja build system suggested.~~ Seems works fine on MSVC 2019.
+
+## Building for ARM64 with the Virual Studio 2019 and CMake
+To produce the assembly for ARM64 architecture, you need to run the next from your MSVC 2019 command line:
+```cmd
+md build
+cd build
+cmake -G "Visual Studio 16 2019" -A ARM64 -DCMAKE_BUILD_TYPE=Debug ..
+```
+And then, run a build itself:
+```
+cmake --build . --config Debug --parallel 3
+```
 
 
 ## Running and debugging a build
