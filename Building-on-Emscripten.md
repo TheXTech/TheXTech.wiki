@@ -1,15 +1,15 @@
-Emscripten building in most similar to build on Linux, with one note: you must prepare a separate folder with game assets, include one or more episodes.
+Emscripten building is most similar to build on Linux, with one note: you should prepare a separate folder with game assets, include one or more episodes.
 
-Before beginning work, install of Emscripten toolchain is required (this manual suggested: https://emscripten.org/docs/getting_started/downloads.html).
+Before beginning work, install of the Emscripten toolchain is required (this manual suggested: https://emscripten.org/docs/getting_started/downloads.html).
 
 ## Prepare assets folder which will be packed
-To make your game working, you need to prepare an assets folder which will be embedded in your final build.
+To make your game working, you need to prepare an assets folder that will be embedded in your final build.
 - First off, create a directory in any convenient place.
 - Download one of two archives with compatible assets:
   * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-smbx13-assets-full.7z)
   * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-adventure-of-demo-assets-full.7z)
 - After unpacking an archive, make "worlds" and "battle" folders and put your episode(s) and battle levels you want to include with your build of a game. Modify the content of stuff you would customize, etc.
-- Be sure no junk and old game saves left in your episodes. Examples of junk files where "Thumbs.db" and siblings, "Desktop.ini", ".DS_Store" on macOS, etc.
+- Be sure no junk and old game saves left in your episodes (save*.sav files). Examples of junk files were `Thumbs.db` and siblings, "Desktop.ini", ".DS_Store" on macOS, etc.
 
 ## Building the stuff
 The build of this on Linux or macOS suggested. Windows didn't test but should be possible.
@@ -35,13 +35,20 @@ emcmake cmake \
     -DTHEXTECH_CREDITS_TITLE="Super Mario Bros. X" \
     -DPGE_PRELOAD_ENVIRONMENT="/path/to/your/assets/directory"
 ```
+* Where `-DPGE_PRELOAD_ENVIRONMENT=` - the full path to the directory that contains all game assets (In simple words, the directory of SMBX game content: graphics, music, sounds, episodes, battle levels, intro/outro levels, and no executables and DLLs).
+* Where `-DENABLE_ANTICHEAT_TRAP=` - enables the mechanism that will punish the player for an attempt to use the well-known "redigitiscool" cheat code in a form of a complete game save removal. It's the reference to the Heretic game where if you will use cheats from the Doom game, you'll get the opposite effect: `iddqd` kills the player, and `idkfa` removes all weapons and ammo.
+* Where `-DENABLE_LOGGING=OFF` - disables any sort of logging completely, suggested for the Emscripten builds with no debug consoles added into the page with the game.
+* Where `-DTHEXTECH_GAME_NAME_TITLE=` - the title of the game.
+* Where `-DTHEXTECH_CREDITS_URL=` - the homepage URL that will be shown at the credits screen.
+* Where `-DTHEXTECH_CREDITS_TITLE=` - the game title that appears at the credits screen.
+
 
 - Run building
 ```bash
 emmake cmake --build "/path/to/build-thextech-emscripten" --target all
 ```
 
-- Once build will complete, in your build directory you will find the built project in the `output/bin` folder:
+- Once the build will complete, in your build directory you will find the built project in the `output/bin` folder:
   - thextech.html - a working template of a page with a playable game.
   - thextech.data - a pack of assets.
   - thextech.js - a built game.
