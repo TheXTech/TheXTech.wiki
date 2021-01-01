@@ -1,4 +1,15 @@
-The game should work with MinGW-w64 (both 32 and 64 bit), Clang, or with MSVC at least 2017 on your choice. A compiler must support the C++11 standard. With the MSVC 2019 and CMake, you also can produce the ARM64 build.
+**Content**
+- [Intro](#intro)
+- [Building with MinGW from the command line](#building-with-mingw-from-the-command-line) (Suggested for MinGW/MinGW-w64)
+- [Building with MinGW from Qt Creator](#building-with-mingw-from-qt-creator)
+- [Building in Visual Studio 2017/2019 by direct open of the CMake project](#building-in-visual-studio-20172019-by-direct-open-of-the-cmake-project)
+- [Building in Visual Studio 2015/2017/2019 and CMake](#building-in-visual-studio-201520172019-and-cmake) (Suggested for MSVC)
+- [Building for ARM64 with the Visual Studio 2019 and CMake](#building-for-arm64-with-the-visual-studio-2019-and-cmake)
+- [Running and debugging a build](#running-and-debugging-a-build)
+
+## Intro
+
+The game should work with MinGW-w64 (both 32 and 64 bit), Clang, or with MSVC at least 2015 on your choice. A compiler must support the C++11 standard. With the MSVC 2019 and CMake, you also can produce the ARM64 build.
 
 **If you going to use Qt Creator for a development process, [please read this manual](https://wohlsoft.ru/pgewiki/Installing_Qt_on_Windows) to properly install Qt toolchain on Windows.**
 
@@ -51,10 +62,10 @@ After the build will be complete, you can run the game at `output\bin\thextech.e
 
 
 ## Building with MinGW from Qt Creator
-If you have to use Qt Creator IDE, you can simply open the CMakeLists.txt as a project, it will be automatically configured with toolchains you will choose for that. Make only sure that build directories where short, otherwise build will fail with a "too long path" error in a process of unpacking a source code of SDL2 dependency.
+If you have to use Qt Creator IDE, you can simply open the CMakeLists.txt as a project, it will be automatically configured with toolchains you will choose for that. Make only sure that build directories were short, otherwise, the build would fail with a "too long path" error in a process of unpacking a source code of SDL2 dependency.
 
 
-## Building in Visual Studio 2017/2019
+## Building in Visual Studio 2017/2019 by direct open of the CMake project
 Visual Studio since 2017 supports a direct building of CMake projects, you can open the directory of TheXTech's episode root as a project!
 
 Once you will open it, make a small tune of `CMakeSettings.json`: change `buildRoot` and `installRoot` with some shorter paths (for example `C:\Repos\xtech-32` or `C:\Repos\xtech-64`, or `E:\my\xt-32`) to avoid the "path too long" error while unpacking sources of SDL2 dependency.
@@ -63,20 +74,62 @@ Then, start a build.
 
 After the build will be complete, you can run the game. Before that, you need to prepare a game root directory at your user directory.
 
-~~**CAUTION**: If you want to use CMake to generate the Visual Studio project, keep a note that MSBuild doesn't properly handle external projects, therefore a build will fail on an attempt to use headers of SDL2. Probably this can be escaped with a manual building or downloading a ready for use builds, and manual installing of them into your Visual C++ libraries directory. Ninja build system suggested.~~ Seems works fine on MSVC 2019.
 
-## Building for ARM64 with the Virual Studio 2019 and CMake
-To produce the assembly for ARM64 architecture, you need to run the next from your MSVC 2019 command line:
+## Building in Visual Studio 2015/2017/2019 and CMake
+You can use CMake to generate projects for Visual Studio IDE.
+
+At first, you need to open the console of development tools for Visual Studio and change the directory into the root of the repository.
+
+### How to generate the build:
+
+**At the first, make the building directory:**
 ```cmd
 md build
 cd build
-cmake -G "Visual Studio 16 2019" -A ARM64 -DCMAKE_BUILD_TYPE=Debug ..
+```
+
+Now, you need to generate the project:
+
+* for Visual Studio 2015:
+```cmd
+md build
+cd build
+cmake -G "Visual Studio 14 2015" -A Win64 ..
+```
+* for Visual Studio 2017:
+```cmd
+md build
+cd build
+cmake -G "Visual Studio 15 2017" -A Win64 ..
+```
+* for Visual Studio 2019:
+```cmd
+md build
+cd build
+cmake -G "Visual Studio 16 2019" -A Win64 ..
+```
+
+**Note:** where `-A Win64` is a type of a target platform for the build. You can specify the `-A Win32` to generate the 32-bit build of the game, or `-A ARM64` to build the game for mobile ARM-based devices (some tablets run Windows 10 with the ARM processor. Visual Studio 2019 and ARM SDK libraries required).
+
+And then:
+- run a build from the console:
+```cmd
+cmake --build . --config Debug --parallel 4
+```
+**A note:** Where `--config Debug` is a type of the build. Debug means the assembly with debug symbols and has disabled optimizations. If you going to deploy a release build, the "MinSizeRel" configuration suggested. It will enable the rest of the optimizations and will strip all debug symbols from target binaries. Where `--parallel 4` means run 4 parallel build processes that speeds-up the whole build. You can specify the different number of parallel builds by looking at the number of cores on your CPU.
+- Or open the .sln file you can find in the `build` directory after the project generating in the Visual Studio IDE directly.
+
+## Building for ARM64 with the Visual Studio 2019 and CMake
+To produce the assembly for ARM64 architecture, you need to run the next from your MSVC 2019 command line (Your MSVC toolchain should contain ARM libraries set being installed):
+```cmd
+md build
+cd build
+cmake -G "Visual Studio 16 2019" -A ARM64 ..
 ```
 And then, run a build itself:
 ```
 cmake --build . --config Debug --parallel 3
 ```
-
 
 ## Running and debugging a build
 The built game will not work until you will prepare the game root. Please prepare the game root until you will be able to run a game. The game root by default is located at your home directory and you can have multiple builds with different configurations and modes, all will use the same game root directory at your home directory.
