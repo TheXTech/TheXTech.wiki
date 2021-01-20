@@ -31,7 +31,7 @@ Boolean, default `true`. This option enables the fix of the glitch caused an une
 Boolean, default `true`. This option allows players to move together with a climbable BGO at the moving layer as vine NPC does.
 
 ## fix-player-clip-wall-at-npc
-Boolean, Default `true`. This option allows players to jump at standing on NPC and being pushed into the wall and get not be clipped into it. Resolves the old conveyor bug (also affecting by other NPCs too) that causes players to clip into the wall.
+Boolean, default `true`. This option allows players to jump at standing on NPC and being pushed into the wall and get not be clipped into it. Resolves the old conveyor bug (also affecting by other NPCs too) that causes players to clip into the wall.
 
 
 # Example of the file:
@@ -46,4 +46,5 @@ fix-npc55-kick-ice-blocks = false
 fix-climb-invisible-fences = true
 fix-climb-bgo-speed-adding = true
 enable-climb-bgo-layer-move = true
+fix-player-clip-wall-at-npc = true
 ```
