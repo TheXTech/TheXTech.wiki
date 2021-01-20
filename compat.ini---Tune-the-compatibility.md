@@ -35,7 +35,7 @@ Boolean, Default `true`. This option allows player to move together with a climb
 ```ini
 [compatibility]
 fix-platform-acceleration = true
-fix-pokey-collapse" = true
+fix-pokey-collapse = true
 fix-player-filter-bounce = true 
 fix-player-downward-clip = true
 fix-npc-downward-clip = true
