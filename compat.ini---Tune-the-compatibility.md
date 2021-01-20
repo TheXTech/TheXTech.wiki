@@ -10,7 +10,7 @@ Boolean, Default `true`. This option enables the fix the glitch that makes free-
 Boolean, Default `true`. This option enables the fix of the case when Pokey collapses while passing slopes.
 
 ## fix-player-filter-bounce
-Boolean, Default `true`. This option enables the fix of the case when player gets pushed down through the floor after they stomped an NPC while contacted any player filter blocks.
+Boolean, Default `true`. This option enables the fix of the case when player gets clip/die when bouncing off an NPC while overlapping a player filter block.
 
 ## fix-player-downward-clip
 Boolean, Default `true`. This option enables the fix of the case when playable character gets "burried" into the floor while standing on the moving layer blocks that goes through another group of blocks.
