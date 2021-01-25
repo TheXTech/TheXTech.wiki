@@ -33,6 +33,11 @@ Boolean, default `true`. This option allows players to move together with a clim
 ## fix-player-clip-wall-at-npc
 Boolean, default `true`. This option allows players to jump at standing on NPC and being pushed into the wall and get not be clipped into it. Resolves the old conveyor bug (also affecting by other NPCs too) that causes players to clip into the wall.
 
+## fix-skull-raft
+Boolean, default `true`. This option makes a skull raft being not squished during the work, and also, makes it to don't work like a conveyor.
+
+## fix-peach-escape-shell-surf
+Boolean, default `true`. This option allows Peach to escape the running shell-surf by the alt-jump key. Without this fix, Peach can only escape the shell-surf with a tanooki suit power-up by turning into the statue.
 
 # Example of the file:
 ```ini
@@ -47,4 +52,6 @@ fix-climb-invisible-fences = true
 fix-climb-bgo-speed-adding = true
 enable-climb-bgo-layer-move = true
 fix-player-clip-wall-at-npc = true
+fix-skull-raft = true
+fix-peach-escape-shell-surf = true
 ```
