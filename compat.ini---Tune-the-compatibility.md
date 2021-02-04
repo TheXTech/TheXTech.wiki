@@ -3,6 +3,9 @@
 # `[compatibility]` section
 Each file should contain the `[compatibility]` section. There are the next parameters supported:
 
+## enable-last-warp-hub-resume
+Boolean, default `true`. Allows the player to resume the last entered level warp when loading the saved game of the HUB-based episode. If you disable this feature, the player will start the main hub level from its entrance.
+
 ## fix-platform-acceleration
 Boolean, default `true`. This option enables the fix of the glitch that makes free-falling platforms and grinders distort their speed while the player transforms between different states.
 
