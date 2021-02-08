@@ -8,8 +8,8 @@ Boolean, default `true`. Allows the player to resume the last entered level warp
 
 <details>
   <summary>Demo result when `true`</summary>
-![tt](https://wohlsoft.ru/TheXTech/images/compat/enable-last-warp-hub-resume-true.gif)
 </details>
+![tt](https://wohlsoft.ru/TheXTech/images/compat/enable-last-warp-hub-resume-true.gif)
 <details>
   <summary>Demo result when `false`</summary>
 ![tt](https://wohlsoft.ru/TheXTech/images/compat/enable-last-warp-hub-resume-false.gif)
