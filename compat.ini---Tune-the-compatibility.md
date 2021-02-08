@@ -6,50 +6,80 @@ Each file should contain the `[compatibility]` section. There are the next param
 ## enable-last-warp-hub-resume
 Boolean, default `true`. Allows the player to resume the last entered level warp when loading the saved game of the HUB-based episode. If you disable this feature, the player will start the main hub level from its entrance.
 
-<details>
-  <summary>Demo result when `true`</summary>
-</details>
-![tt](https://wohlsoft.ru/TheXTech/images/compat/enable-last-warp-hub-resume-true.gif)
-<details>
-  <summary>Demo result when `false`</summary>
-![tt](https://wohlsoft.ru/TheXTech/images/compat/enable-last-warp-hub-resume-false.gif)
-</details>
+* Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/enable-last-warp-hub-resume-true.gif).
+* Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/enable-last-warp-hub-resume-false.gif).
 
 ## fix-platform-acceleration
 Boolean, default `true`. This option enables the fix of the glitch that makes free-falling platforms and grinders distort their speed while the player transforms between different states.
 
+* Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/fix-platform-acceleration-true.gif).
+* Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-platform-acceleration-false.gif).
+
 ## fix-pokey-collapse
 Boolean, default `true`. This option enables the fix of the case when Pokey collapses while passing slopes.
+
+* Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/fix-pokey-collapse-true.gif).
+* Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-pokey-collapse-false.gif).
 
 ## fix-player-filter-bounce
 Boolean, default `true`. This option enables the fix of the case when a player gets clip or die when bouncing off an NPC while overlapping a player filter block.
 
+* Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/fix-player-filter-bounce-true.gif).
+* Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-player-filter-bounce-false.gif).
+
 ## fix-player-downward-clip
 Boolean, default `true`. This option enables the fix of the case when the playable character gets "buried" into the floor while standing on the moving layer blocks that go through another group of blocks.
+
+* Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/fix-player-downward-clip-true.gif).
+* Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-player-downward-clip-false.gif).
 
 ## fix-npc-downward-clip
 Boolean, default `true`. This option enables the fix of the case when NPC gets "buried" into the floor while standing on the moving layer blocks that go through another group of blocks.
 
+* Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/fix-npc-downward-clip-true.gif).
+* Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-npc-downward-clip-false.gif).
+
 ## fix-npc55-kick-ice-blocks
 Boolean, Default `false`. This option allows NPC-55 (Legacy variant of the Blue Beech Koopa) to kick ice blocks.
+
+* Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/fix-npc55-kick-ice-blocks-true.gif).
+* Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-npc55-kick-ice-blocks-false.gif).
 
 ## fix-climb-invisible-fences
 Boolean, default `true`. This option prevents the unexpected ability to climb any fence BGO while they on a hidden layer.
 
+* Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/fix-climb-invisible-fences-true.gif).
+* Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-climb-invisible-fences-false.gif).
+
 ## fix-climb-bgo-speed-adding
 Boolean, default `true`. This option enables the fix of the glitch caused an unexpected speed-adding at idling climbable BGOs after the player had to stand any other moving layer.
+
+* Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/fix-climb-bgo-speed-adding-true.gif).
+* Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-climb-bgo-speed-adding-false.gif).
 
 ## enable-climb-bgo-layer-move
 Boolean, default `true`. This option allows players to move together with a climbable BGO at the moving layer as vine NPC does.
 
+* Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/enable-climb-bgo-layer-move-true.gif).
+* Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/enable-climb-bgo-layer-move-false.gif).
+
 ## fix-player-clip-wall-at-npc
 Boolean, default `true`. This option allows players to jump at standing on NPC and being pushed into the wall and get not be clipped into it. Resolves the old conveyor bug (also affecting by other NPCs too) that causes players to clip into the wall.
+
+* Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/fix-player-clip-wall-at-npc-true.gif).
+* Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-player-clip-wall-at-npc-false.gif).
 
 ## fix-skull-raft
 Boolean, default `true`. This option makes a skull raft being not squished during the work, and also, makes it to don't work like a conveyor.
 
+* Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/fix-skull-raft-true.gif).
+* Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-skull-raft-false.gif).
+
 ## fix-peach-escape-shell-surf
 Boolean, default `true`. This option allows Peach to escape the running shell-surf by the alt-jump key. Without this fix, Peach can only escape the shell-surf with a tanooki suit power-up by turning into the statue.
+
+* Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/fix-peach-escape-shell-surf-true.gif).
+* Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-peach-escape-shell-surf-false.gif).
 
 # Example of the file:
 ```ini
