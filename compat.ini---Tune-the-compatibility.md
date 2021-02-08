@@ -45,6 +45,7 @@ Boolean, default `true`. This option allows Peach to escape the running shell-su
 # Example of the file:
 ```ini
 [compatibility]
+enable-last-warp-hub-resume = true
 fix-platform-acceleration = true
 fix-pokey-collapse = true
 fix-player-filter-bounce = true 
