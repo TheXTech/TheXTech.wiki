@@ -1,4 +1,4 @@
-An executable of TheXTech engine has a support for command line arguments to get a bit more control over the game:
+The executable of TheXTech engine has a support for command line arguments to get a bit more control over the game:
 
 ```bash
 thextech  [-i] [-k] [-x] [-m] [-a] [-g] [-b] [-p] [-s] [-f] 
@@ -11,8 +11,8 @@ thextech  [-i] [-k] [-x] [-m] [-a] [-g] [-b] [-p] [-s] [-f]
 
 ## Setup
 * `-m,  --show-fps` - Show FPS counter on the screen.
-* `-x,  --max-fps` - Run FPS as fast as possible (when vertical synchronisation is active, this option has no effect).
-* `-s,  --no-sound` - Disable sound and play game in a silence.
+* `-x,  --max-fps` - Run FPS as fast as possible (when vertical synchronization is active, this option has no effect).
+* `-s,  --no-sound` - Disable sound and play the game in silence.
 * `-f,  --frameskip` - Enable frame skipping mode.
 * `-p,  --never-pause` - Keep game always active even window have no focus (useful for debugging and testing).
 * `-r <render type>,  --render <render type>` Render mode:
@@ -21,16 +21,19 @@ thextech  [-i] [-k] [-x] [-m] [-a] [-g] [-b] [-p] [-s] [-f]
   * `vsync` - Hardware with vsync
 
 ## Speed-Running mode
-It's a special feature that was added since The X-Tech version 1.3.4. It enables the playthrough stopwatch that shows how long was passed since the level and episode start.
+It's a special feature that was added to The X-Tech 1.3.4. It enables the playthrough stopwatch that shows how long was passed since the level and episode start.
 * `--speed-run-mode <mode>` - Enable the Speed-Running mode:
   * Mode `0` - Disable the Speed-Running, default behavior.
-  * Mode `1` - Enable the X-Tech native mode, the stopwatch will be shown, no special limits will be enabled. Can be used for The X-Tech exclusive episodes (those episodes that were designed for The X-Tech engine originally and intended to work on The X-Tech).
-  * Mode `2` - Enable the X-Tech limited mode, same as 1, also, **disables** the [last warp hub resume](https://github.com/Wohlstand/TheXTech/wiki/compat.ini---Tune-the-compatibility#enable-last-warp-hub-resume) feature that allows the player to resume the hub-based episode game at the last entered level door. **Required for SMBX episodes speed-runs**, [see details here](https://www.speedrun.com/smbx/thread/ui9sx/1).
-  * Mode `3` - Enable the strict vanilla SMBX 1.3 mode, the stopwatch will be shown and **all gameplay bugfixes will be disabled** to reproduce the buggy behavior of the original game. Can be used for the fair playthrough of the game has to feel all the original game's bugs.
+  * Mode `1` - Enable the X-Tech native mode, the timer will be shown, no special limits will be enabled. Can be used for The X-Tech exclusive episodes (those episodes that were designed for The X-Tech engine originally and are intended to work on The X-Tech).
+  * Mode `2` - Shows the timer and simulates the physics of SMBX2, [see here for the details](https://www.speedrun.com/smbx/thread/ui9sx/3#e68r6).
+  * Mode `3` - Simulates vanilla SMBX 1.3 physics, the timer will be shown and **all gameplay bugfixes will be disabled** to reproduce the original game's behavior.
 * `--speed-run-semitransparent` - Make the stopwatch be shown in a semi-transparent form.
 
+**Mode 2 or Mode 3 is required to speedrun SMBX Episodes.**
+
+
 ## Level testing
-* <s>`-l <file path>, --leveltest <file path>` - Start a level test of a given level file.</s> OBSOLETE OPTION: now you able to specify the file path without -l or --leveltest argument.
+* <s>`-l <file path>, --leveltest <file path>` - Start a level test on a given level file.</s> OBSOLETE OPTION: now you able to specify the file path without -l or --leveltest argument.
 * `-a,  --grab-all` - Enable ability to grab everything while level testing.
 * `-g,  --god-mode` - Enable god mode in level testing.
 * `-k,  --magic-hand` - Enable magic hand functionality while level test running (allows you to pick-up, place, and remove elements from a scene while playing a level test).
