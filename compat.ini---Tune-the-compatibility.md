@@ -81,6 +81,9 @@ Boolean, default `true`. This option allows Peach to escape the running shell-su
 * Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/fix-peach-escape-shell-surf-true.gif).
 * Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-peach-escape-shell-surf-false.gif).
 
+## fix-keyhole-framerate
+Boolean, default `true`. This option makes key-hole exit waiter to work with the same frame-rate controller as all other scenes and modules. The normal workflow runs the aproximately 65 FPS. When option is disabled, the key-hole exit waiter will work with 100 FPS that causes all blocks and BGO animations to speed-up their animation.
+
 # Example of the file:
 ```ini
 [compatibility]
@@ -97,4 +100,5 @@ enable-climb-bgo-layer-move = true
 fix-player-clip-wall-at-npc = true
 fix-skull-raft = true
 fix-peach-escape-shell-surf = true
+fix-keyhole-framerate = true
 ```
