@@ -10,7 +10,7 @@ There are just builds of the engine itself without specific game assets, can be 
 
 ***
 
-# Adventures of Demo
+# Adventures of Demo game
 A little remix of old SMBX episodes made by Wohlstand with the use of A2XT assets by raocow and his fans at the [Talkhaus](https://talkhaus.raocow.com). [Visit the project page](https://wohlsoft.ru/forum/viewtopic.php?f=94&t=4088).
 
 ## Windows x86
