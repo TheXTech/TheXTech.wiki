@@ -34,7 +34,7 @@ There are unsigned packages for macOS, you are required to unlock them at the Ga
 * [Adventures of Demo for Apple Silicon (M1)](https://builds.wohlsoft.ru/macosx/thextech-adventures-of-demo-arm-dev.dmg)
 
 ## WebAssembly - Emscripten
-This is the special version of the game that can work in your browser! Install it on your webserver to enjoy the game.
+This is the special version of the game that can work in your browser! Install it on your webserver to enjoy the game. If you want to add custom episodes or customize assets, you should build the game from sources (the manual on how to make that is here: [[Building-on-Emscripten]]).
 * [Self-hosted WebAssembly package for Adventures of Demo](https://builds.wohlsoft.ru/webassembly/thextech-adventures-of-demo-webassembly-dev.tar.gz)
 
 
@@ -64,5 +64,5 @@ There are unsigned packages for macOS, you are required to unlock them at the Ga
 * [SMBX for Apple Silicon (M1) Mac](https://builds.wohlsoft.ru/macosx/thextech-super-mario-bros-x-arm-dev.dmg)
 
 ## WebAssembly - Emscripten
-This is the special version of the game that can work in your browser! Install it on your webserver to enjoy the game.
+This is the special version of the game that can work in your browser! Install it on your webserver to enjoy the game. If you want to add custom episodes or customize assets, you should build the game from sources (the manual on how to make that is here: [[Building-on-Emscripten]]).
 * [Self-hosted WebAssembly package for SMBX](https://builds.wohlsoft.ru/webassembly/thextech-super-mario-bros-x-webassembly-dev.tar.gz)
