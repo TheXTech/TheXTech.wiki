@@ -1,0 +1,68 @@
+There are links to all in-development and experimental versions for TheXTech engine and games built with it:
+
+***
+
+# Plain runtime
+There are just builds of the engine itself without specific game assets, can be used for updates of existing TheXTech-based games, or for use as a replacement for vanilla SMBX engine.
+
+* [Plain runtime for Windows 64-bit (Modern platforms)](https://builds.wohlsoft.ru/win32/thextech-master-MinGW-w64-MinSizeRel-x64.7z)
+* [Plain runtime for Windows 32-bit (Legacy platforms)](https://builds.wohlsoft.ru/win32/thextech-master-MinGW-w32-MinSizeRel-Win32.7z)
+
+***
+
+# Adventures of Demo
+A little remix of old SMBX episodes made by Wohlstand with the use of A2XT assets by raocow and his fans at the [Talkhaus](https://talkhaus.raocow.com). [Visit the project page](https://wohlsoft.ru/forum/viewtopic.php?f=94&t=4088).
+
+## Windows x86
+The rest of the desktop computers and laptops were based on this processor architecture.
+* [Adventures of Demo for Windows 64-bit (Modern platforms)](https://builds.wohlsoft.ru/win32/thextech-adventures-of-demo-win64-dev.7z)
+* [Adventures of Demo for Windows 32-bit (Legacy platforms)](https://builds.wohlsoft.ru/win32/thextech-adventures-of-demo-win32-dev.7z)
+
+## Windows ARM64
+There are some tablets running Windows that have the ARM64 processor.
+* [Adventures of Demo for Windows ARM64](https://builds.wohlsoft.ru/win-arm/thextech-adventures-of-demo-arm64-dev.7z), Requires the [compatible VC runtime](https://builds.wohlsoft.ru/win-arm/VC_redist.arm64.exe) to be installed.
+
+## Linux x86_64
+There are assemblies built on the Ubuntu system of various versions. May work on other Linux distributions in the condition of libc and OpenGL libraries.
+* [Adventures of Demo for Ubuntu 16.04](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-adventures-of-demo-ubuntu-16-04-amd64-dev.tar.gz)
+* [Adventures of Demo for Ubuntu 18.04](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-adventures-of-demo-ubuntu-18-04-amd64-dev.tar.gz)
+* [Adventures of Demo for Ubuntu 20.04](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-adventures-of-demo-ubuntu-20-04-amd64-dev.tar.gz)
+
+## macOS
+There are unsigned packages for macOS, you are required to unlock them at the Gatekeeper manually.
+* [Adventures of Demo for Intel](https://builds.wohlsoft.ru/macosx/thextech-adventures-of-demo-intel-dev.dmg)
+* [Adventures of Demo for Apple Silicon (M1)](https://builds.wohlsoft.ru/macosx/thextech-adventures-of-demo-arm-dev.dmg)
+
+## WebAssembly - Emscripten
+This is the special version of the game that can work in your browser! Install it on your webserver to enjoy the game.
+* [Self-hosted WebAssembly package for Adventures of Demo](https://builds.wohlsoft.ru/webassembly/thextech-adventures-of-demo-webassembly-dev.tar.gz)
+
+
+***
+
+# Super Mario Bros. X game
+The notable fangame about the Mario universe originally developed by Andrew Spinks in 2009'th year and supported up to 2011. From the ported source code of this game the X-Tech engine was made. [Visit the project page](https://wohlsoft.ru/forum/viewtopic.php?f=5&t=3677).
+
+## Windows x86
+The rest of the desktop computers and laptops were based on this processor architecture.
+* [SMBX for Windows 64-bit (Modern platforms)](https://builds.wohlsoft.ru/win32/thextech-super-mario-bros-x-win64-dev.7z)
+* [SMBX for Windows 32-bit (Legacy platforms)](https://builds.wohlsoft.ru/win32/thextech-super-mario-bros-x-win32-dev.7z)
+
+## Windows ARM64
+There are some tablets running Windows that have the ARM64 processor.
+* [SMBX for Windows ARM64](https://builds.wohlsoft.ru/win-arm/thextech-super-mario-bros-x-arm64-dev.7z), Requires the [compatible VC runtime](https://builds.wohlsoft.ru/win-arm/VC_redist.arm64.exe) to be installed.
+
+## Linux x86_64
+There are assemblies built on the Ubuntu system of various versions. May work on other Linux distributions in the condition of libc and OpenGL libraries.
+* [SMBX for Ubuntu 16.04](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-super-mario-bros-x-ubuntu-16-04-amd64-dev.tar.gz)
+* [SMBX for Ubuntu 18.04](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-super-mario-bros-x-ubuntu-18-04-amd64-dev.tar.gz)
+* [SMBX for Ubuntu 20.04](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-super-mario-bros-x-ubuntu-20-04-amd64-dev.tar.gz)
+
+## macOS
+There are unsigned packages for macOS, you are required to unlock them at the Gatekeeper manually.
+* [SMBX for Intel Mac](https://builds.wohlsoft.ru/macosx/thextech-super-mario-bros-x-intel-dev.dmg)
+* [SMBX for Apple Silicon (M1) Mac](https://builds.wohlsoft.ru/macosx/thextech-super-mario-bros-x-arm-dev.dmg)
+
+## WebAssembly - Emscripten
+This is the special version of the game that can work in your browser! Install it on your webserver to enjoy the game.
+* [Self-hosted WebAssembly package for SMBX](https://builds.wohlsoft.ru/webassembly/thextech-super-mario-bros-x-webassembly-dev.tar.gz)
