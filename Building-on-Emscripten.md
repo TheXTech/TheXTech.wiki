@@ -14,9 +14,13 @@ To make your game working, you need to prepare an assets folder that will be emb
 ## Building the stuff
 The build of this on Linux or macOS suggested. Windows didn't test but should be possible.
 
-- Open a terminal in the root of Emscripten toolchain, and execute next command:
+- Open a terminal in the root of the Emscripten toolchain, and execute the next command:
 ```bash
 source ./emsdk_env.sh
+```
+If you work on Windows, the next command should work:
+```cmd
+emsdk_env.bat
 ```
 
 - Make a new build directory (where build-cache will be generated) in any convenient place.
