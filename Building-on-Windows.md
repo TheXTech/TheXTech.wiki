@@ -13,7 +13,7 @@ The game should work with MinGW-w64 (both 32 and 64 bit), Clang, or with MSVC at
 
 **If you going to use Qt Creator for a development process, [please read this manual](https://wohlsoft.ru/pgewiki/Installing_Qt_on_Windows) to properly install Qt toolchain on Windows.**
 
-After you will install compiler toolchains, [CMake](https://cmake.org/download/), [Git](https://git-scm.com/download/win), [Mercurial](https://www.mercurial-scm.org/downloads), and (optionally) a [Ninja-Build](https://github.com/ninja-build/ninja/releases) (You need to put an EXE file into any folder available in PATH environment, for example, the same place where your compiler executables are placed), you can run the build!
+After you will install compiler toolchains, [CMake](https://cmake.org/download/), [Git](https://git-scm.com/download/win), and (optionally) a [Ninja-Build](https://github.com/ninja-build/ninja/releases) (You need to put an EXE file into any folder available in PATH environment, for example, the same place where your compiler executables are placed), you can run the build!
 
 - **Clone repository:**
 ```cmd
