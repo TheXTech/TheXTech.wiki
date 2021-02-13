@@ -1,13 +1,13 @@
-The game should work with GCC, Clang or with IntelCC on your choice. A compiler must support the C++11 standard.
+The game should work with GCC, Clang, or with IntelCC on your choice. A compiler must support the C++11 standard.
 
-After you will install a compiler toolchains, CMake, GIT, Mercurial, and (optionally) a ninja-build, you can run the build!
+After you will install compiler toolchains, CMake, GIT, and (optionally) a ninja-build, you can run the build!
 
 - **Clone repository:**
 ```bash
 git clone https://github.com/Wohlstand/TheXTech.git
 ```
 
-- **Make sure all submodules where pulled, otherwise, it won't build:**
+- **Make sure all submodules were pulled, otherwise, it won't build:**
 ```bash
 cd TheXTech
 git submodule init
