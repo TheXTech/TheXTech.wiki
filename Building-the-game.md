@@ -12,3 +12,6 @@ To build it, you need to have the next things:
 * [[Building on macOS]]
 * [[Building on Haiku]]
 * [[Building on Emscripten]] (to run game in a browser)
+
+### Extra
+* [[CMake parameters explained]] - Detailed explanation of available CMake project options.
