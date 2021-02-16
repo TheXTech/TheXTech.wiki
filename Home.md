@@ -5,15 +5,19 @@ If you were interested to compile and use the game, look at this manual here: [[
 If you looking for the latest development builds, you can find all links here: [[Fresh devel builds]].
 
 # Contents
+## Using
+* [[Use the game|Running and playing the game]] - The explanation of the basic use of the game and its abilities and features.
+* [[Create levels and episodes|Create levels and episodes for TheXTech]] - The manual on how to set up the Moondust (PGE Project) development kit to create levels and episodes targetted to TheXTech engine exclusively.
+
+## Advanced use
+* [[Command-line arguments|Command-line-arguments]] - Run the game with various options usually unavailable from the in-game menu.
+* [[compat.ini - tune the compatibility|compat.ini---Tune-the-compatibility]] - The explanation for the level and episode-specific configuration file that allows re-enabling certain vanilla bugs if they are required for the walkthrough.
+* [[TheXTech-izing|How to TheXTech-ize the old game]] - The full manual on how to replace the vanilla SMBX executable with the TheXTech at the full-game like episodes (the big example is the [Sarasaland Adventure 2](https://rpgmaker.net/games/5438/) which does ship the full game with the replaced set of default-resources).
 
 ## Hacking
 * [[Build the game from source|Building-the-game]] - An explanation on how to compile the game from the source code.
 * [[CMake parameters explained|CMake-parameters-explained]] - Tune the build as you needed.
 * [[IPC-protocol]] - How to integrate your custom level Editor with TheXTech to run level tests and communicate with the running game.
-
-## Advanced use
-* [[Command-line arguments|Command-line-arguments]] - Run the game with various options usually unavailable from the in-game menu.
-* [[compat.ini - tune the compatibility|compat.ini---Tune-the-compatibility]] - The explanation for the level and episode-specific configuration file that allows re-enabling certain vanilla bugs if they are required for the walkthrough.
 
 ## Downloads and links
 * [Official discussion and stable release downloads](https://wohlsoft.ru/forum/viewtopic.php?f=5&t=3677)
