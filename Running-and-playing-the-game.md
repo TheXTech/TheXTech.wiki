@@ -1,0 +1,66 @@
+The pre-build game packages are usable in the same way as old SMBX games were. Once you downloaded one of [latest releases](https://github.com/Wohlstand/TheXTech/releases) of the game, unpack the archive and run the executable to start the game itself. Unlike SMBX, there are native builds for Linux-based and macOS operating systems. Right now there are two game packages that were released officially: 
+* "Super Mario Bros. X" - the successor of the old fan-game which is fully compatible with the rest of the episodes made for previous SMBX versions.
+* "Adventures of Demo" - the remixed game with using of the characters and content made by [Talkhaus](https://talkhaus.raocow.com) community of raocow and his fans.
+
+# New features of TheXTech
+Since the TheXTech project was created, it gives you a set of new features that will make your life better:
+- Built-in support for the episode and level wide music.ini and sounds.ini to override default music and sounds assets.
+- Support for the LVLX and WLDX file formats from the Moondust Project that giving more features.
+- Players can resume the episode playing at the last entered door in the HUB episodes rather than appear at the episode beginning.
+- Support for the PNG custom graphics.
+- Speed-Runner mode allows you to count your episode and individual level playthrough time accurately (Can be activated via [command line arguments](https://github.com/Wohlstand/TheXTech/wiki/Command-line-arguments#speed-running-mode)).
+- Using the MixerX audio library that allows you to use [many music and sound formats](https://wohlsoft.ru/pgewiki/SDL_Mixer_X#Music_Formats) include chiptunes and trackers!
+- Built-in GIF recorder you can use by the **F11** key (**F10** on macOS).
+- The full integration with the Moondust Editor (a.k.a. PGE Editor): you can run direct level tests, you can perform the real-time editing by taking items from the Editor and placing them into the Game directly as you did at the Legacy Editor.
+- Using less RAM than SMBX had.
+- Faster loading of the game.
+- Checkpoints now have multi-points! You can use them in your levels multiple times without limits!
+- Fixed the rest of the most annoying gameplay bugs with keeping the ability to [re-enable them back](https://github.com/Wohlstand/TheXTech/wiki/compat.ini---Tune-the-compatibility).
+- Some internal limits have been expanded, for example, you can use more than 21 sections on your levels (the 201 section maximum).
+
+And more other things...
+
+# Controlling the game
+The game supports many ways of controlling.
+
+## Keyboard
+ The first and most important way is the keyboard. There are default keys for every in-game control that you can change in the settings:
+- Left - left
+- Right - Right
+- Up - Up
+- Down - Down
+- Jump - Z ('Y' on German QWERTZ keyboard)
+- Run - A
+- Alt-Jump - X
+- Alt-Run - S
+
+However, there are also functional keys used that you can't re-map:
+- F11 - Start/Stop the GIF recording (except macOS, the key has been reserved for use with the "show desktop" built-in feature)
+- F10 - Start/Stop the GIF recording on macOS
+- F12 - Take the screenshot
+
+And key-combinations:
+- Alt-F / Alt-Enter - Toggle the Full-Screen and Windowed modes.
+
+## Joysticks and gamepads
+The game does support a wide amount of game controllers and joysticks that can be used with the game. You should plug the device in before starting the game. Then, open the OPTIONS / and choose the player to set up controls. Toggle the controller into the gamepad you want to use with the game and be sure all controls were mapped properly, otherwise, set them up manually.
+
+
+# Platform notes
+Unlike the SMBX, TheXTech is a cross-platform game that can be built and run also on other platforms than Windows.
+
+## Windows and Linux
+There are Windows native builds for x86_64 (modern computers), x86 (old computers manufactured up to 2005'th year), and ARM64 (some tablets and rare models of laptops that using ARM architecture). Simply unpack the archive with the game package and run the executable (there would be "smbx-win64.exe", "smbx.exe", or "advdemo.exe" depending on the downloaded package). Linux packages were usable in the same way as for Windows. The Linux builds were pre-built for x86_64 architecture only, using Ubuntu 16.04, 18.04, and 20.04. The assembly that was made on Ubuntu 16.04 may work on other distros (confirmed the work on Debian 10 and the latest openSUSE). If the game doesn't work on your distro or you do use the architecture different from the x86_64 (for example, x86, ARM, ARM64, PowerPC-x, etc.), you can try to [build the game from the source code by yourself](https://github.com/Wohlstand/TheXTech/wiki/Building-on-Linux-or-xBSD).
+
+## macOS
+Unlike Linux and Windows versions, the Mac version getting the different way of use:
+- The game is shipping as a DMG image with the app bundle that includes the executable and all game assets inside of self embedded.
+- Custom episodes should be stored at the home directory into the `TheXTech Episodes` sub-directory that will appear on the first launch.
+- You should know how to deal with the GateKeeper to run the unsigned application.
+- All screenshots and GIF recordings getting saved into the sub-directory that will be automatically created at your screenshots directory specified at your local settings (the desktop is the default location for all screenshots).
+- All logs, settings files, game saves, and other things were saved at the `~/Library/Application Support/PGE Project/thextech` directory.
+
+The game builds for macOS do support the x86_64 (the rest of Mac devices) and ARM64 (the new Apple Silicon M1 processors appear at modern laptops and MacMini devices) architectures.
+
+## Haiku
+Right now there are no pre-built packages made for Haiku yet. However, you can [build the game from the source code yourself](https://github.com/Wohlstand/TheXTech/wiki/Building-on-Haiku).
