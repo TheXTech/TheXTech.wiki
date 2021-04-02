@@ -92,20 +92,14 @@ Now, you need to generate the project:
 
 * for Visual Studio 2015:
 ```cmd
-md build
-cd build
 cmake -G "Visual Studio 14 2015" -A Win64 ..
 ```
 * for Visual Studio 2017:
 ```cmd
-md build
-cd build
 cmake -G "Visual Studio 15 2017" -A Win64 ..
 ```
 * for Visual Studio 2019:
 ```cmd
-md build
-cd build
 cmake -G "Visual Studio 16 2019" -A Win64 ..
 ```
 
