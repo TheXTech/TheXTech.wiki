@@ -2,6 +2,26 @@ The game should work with GCC, Clang, or with IntelCC on your choice. A compiler
 
 After you will install compiler toolchains, CMake, GIT, and (optionally) a ninja-build, you can run the build!
 
+## Dependencies
+Until you will get the ability to build the game, there are next dependencies you will need to install:
+
+### Ubuntu / Debian / Mint
+```
+sudo apt-get install gcc g++ git cmake ninja-build libsdl2-dev libpng-dev libjpeg-dev
+```
+
+### RedHat 8+ / CentOS 8+ / Fedora
+```
+sudo dnf install gcc gcc-c++ git cmake ninja-build SDL2-devel libpng-devel openjpeg-devel
+```
+
+### CentOS 7
+```
+sudo yum install gcc gcc-c++ git cmake ninja-build SDL2-devel libpng-devel openjpeg-devel
+```
+
+## Building
+
 - **Clone repository:**
 ```bash
 git clone https://github.com/Wohlstand/TheXTech.git
@@ -21,6 +41,8 @@ cd build
 ```
 
 - **Run a CMake configuring:**
+
+**For the local debugging**
 ```bash
 # when you want to use the regular GNU Make
 cmake -DCMAKE_BUILD_TYPE=Debug ..
@@ -29,7 +51,12 @@ cmake -DCMAKE_BUILD_TYPE=Debug ..
 # OR when you want to use Ninja which does better parallel processes management
 cmake -G Ninja -DCMAKE_BUILD_TYPE=Debug ..
 ```
-**A note:** if you going to deploy a release build, the "MinSizeRel" configuration suggested.
+
+**To produce the release build you plan to share with others**
+```bash
+cmake -G Ninja -DCMAKE_BUILD_TYPE=MinSizeRel -DUSE_SYSTEM_SDL2=OFF -DUSE_SYSTEM_LIBS=OFF -DUSE_STATIC_LIBC=ON -DPGE_SHARED_SDLMIXER=OFF ..
+```
+
 **A note for ppc64xx builds:** Please add the `-DUSE_FREEIMAGE_SYSTEM_LIBS=ON` flag to use PNG and JPEG libraries from the system if project gets unbuildable.
 
 - **Run the build itself:**
