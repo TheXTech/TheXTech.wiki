@@ -1,4 +1,4 @@
-**compat.ini** is the per-episode and per-level INI file that allows you to disable or enable certain bug-fixes in a purpose to utilize the buggy logic of the old game. Supported since X-Tech version 1.3.4. You can put one file at the episode root directory to apply the setup for the entire episode, or put this file at the specific level file to tune the compatibility between levels individually. Parameters defined at the level-wide file have the highest priority over episode-wide: the same parameter at the level-wide file will replace the value defined at the episode-wide file.
+**compat.ini** is the per-episode and per-level INI file that allows you to disable or enable certain bug fixes in a purpose to utilize the buggy logic of the old game. Supported since X-Tech version 1.3.4. You can put one file at the episode root directory to apply the setup for the entire episode, or put this file at the specific level file to tune the compatibility between levels individually. Parameters defined at the level-wide file have the highest priority over episode-wide: the same parameter at the level-wide file will replace the value defined at the episode-wide file.
 
 # `[compatibility]` section
 Each file should contain the `[compatibility]` section. There are the next parameters supported:
@@ -82,7 +82,16 @@ Boolean, default `true`. This option allows Peach to escape the running shell-su
 * Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-peach-escape-shell-surf-false.gif).
 
 ## fix-keyhole-framerate
-Boolean, default `true`. This option makes key-hole exit waiter to work with the same frame-rate controller as all other scenes and modules. The normal workflow runs the aproximately 65 FPS. When option is disabled, the key-hole exit waiter will work with 100 FPS that causes all blocks and BGO animations to speed-up their animation.
+Boolean, default `true`. This option makes the key-hole exit waiter work with the same frame-rate controller as all other scenes and modules. The normal workflow runs approximately 65 FPS. When the option is disabled, the key-hole exit waiter will work with 100 FPS that causes all blocks and BGO animations to speed up their animation.
+
+## fix-link-clowncar-fairy
+Boolean, default `true`. This option fixes the problem when Link riding on a Clown Car is able to die in an attempt to fly up while fence or vines behind him: that causes him to immediately fly down with lightning speed and die in the pit.
+
+## fix-dont-switch-player-by-clowncar
+Boolean, default `true`. Prevents players to switch the playable character while riding on a Clown Car by stomping any player blocks at their top. This should avoid several glitches that may happen when the playable character gets switched with the Clown Car removal.
+
+## enable-multipoints
+Boolean, default `true`. Allows using the checkpoint (NPC-192) multiple times at the same level. Some levels require this option to be disabled. For example, at the "It's Wonderful Demo" level in the "ASMBXT: Prelude to the Stupid" episode ([See details](https://github.com/Wohlstand/TheXTech/issues/52)).
 
 # Example of the file:
 ```ini
@@ -101,4 +110,7 @@ fix-player-clip-wall-at-npc = true
 fix-skull-raft = true
 fix-peach-escape-shell-surf = true
 fix-keyhole-framerate = true
+fix-link-clowncar-fairy = true
+fix-dont-switch-player-by-clowncar = true
+enable-multipoints = true
 ```
