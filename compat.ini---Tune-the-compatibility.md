@@ -85,13 +85,16 @@ Boolean, default `true`. This option allows Peach to escape the running shell-su
 Boolean, default `true`. This option makes the key-hole exit waiter work with the same frame-rate controller as all other scenes and modules. The normal workflow runs approximately 65 FPS. When the option is disabled, the key-hole exit waiter will work with 100 FPS that causes all blocks and BGO animations to speed up their animation.
 
 ## fix-link-clowncar-fairy
-Boolean, default `true`. This option fixes the problem when Link riding on a Clown Car is able to die in an attempt to fly up while fence or vines behind him: that causes him to immediately fly down with lightning speed and die in the pit. (_Since TheXTech version 1.3.4.1_)
+Boolean, default `true`. This option fixes the problem when Link riding on a Clown Car is able to die in an attempt to fly up while fence or vines behind him: that causes him to immediately fly down with lightning speed and die in the pit. (_Since TheXTech version 1.3.5_)
 
 ## fix-dont-switch-player-by-clowncar
-Boolean, default `true`. Prevents players to switch the playable character while riding on a Clown Car by stomping any player blocks at their top. This should avoid several glitches that may happen when the playable character gets switched with the Clown Car removal. (_Since TheXTech version 1.3.4.1_)
+Boolean, default `true`. Prevents players to switch the playable character while riding on a Clown Car by stomping any player blocks at their top. This should avoid several glitches that may happen when the playable character gets switched with the Clown Car removal. (_Since TheXTech version 1.3.5_)
 
 ## enable-multipoints
-Boolean, default `true`. Allows using the checkpoint (NPC-192) multiple times at the same level. Some levels require this option to be disabled. For example, at the "It's Wonderful Demo" level in the "ASMBXT: Prelude to the Stupid" episode ([See details](https://github.com/Wohlstand/TheXTech/issues/52)). (_Since TheXTech version 1.3.4.1_)
+Boolean, default `true`. Allows using the checkpoint (NPC-192) multiple times at the same level. Some levels require this option to be disabled. For example, at the "It's Wonderful Demo" level in the "ASMBXT: Prelude to the Stupid" episode ([See details](https://github.com/Wohlstand/TheXTech/issues/52)). (_Since TheXTech version 1.3.5_)
+
+## fix-autoscroll-speed
+Boolean, default `true`. Allows the proper section auto-scroll setup by events for any section than first. ([See details](https://github.com/Wohlstand/TheXTech/issues/44)). (_Since TheXTech version 1.3.5_)
 
 # Example of the file:
 ```ini
@@ -113,4 +116,5 @@ fix-keyhole-framerate = true
 fix-link-clowncar-fairy = true
 fix-dont-switch-player-by-clowncar = true
 enable-multipoints = true
+fix-autoscroll-speed = true
 ```
