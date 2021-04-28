@@ -6,8 +6,16 @@ Each file should contain the `[compatibility]` section. There are the next param
 ## enable-last-warp-hub-resume
 Boolean, default `true`. Allows the player to resume the last entered level warp when loading the saved game of the HUB-based episode. If you disable this feature, the player will start the main hub level from its entrance.
 
-* Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/enable-last-warp-hub-resume-true.gif).
-* Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/enable-last-warp-hub-resume-false.gif).
+<details>
+<summary>Demo result when 'true'</summary>
+
+![Preview true](https://wohlsoft.ru/TheXTech/images/compat/enable-last-warp-hub-resume-true.gif)
+</details>
+<details>
+<summary>Demo result when 'false'</summary>
+
+![Preview true](https://wohlsoft.ru/TheXTech/images/compat/enable-last-warp-hub-resume-false.gif)
+</details>
 
 ## fix-platform-acceleration
 Boolean, default `true`. This option enables the fix of the glitch that makes free-falling platforms and grinders distort their speed while the player transforms between different states.
