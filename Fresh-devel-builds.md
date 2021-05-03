@@ -20,6 +20,11 @@ There are just builds of the engine itself without specific game assets, can be 
 ## Linux i386
 * [Plain runtime for Ubuntu 16.04 i386 and compatible](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-i386-dev.tar.gz)
 
+## Android
+* [The engine runtime for Android](https://builds.wohlsoft.ru/android/thextech-releaseci.apk) (Minimum supported Android version is 4.1)
+
+To start using this version you are required to download an assets archive to your phone and unpack it into the sub-directory. You may switch between different directories of the game assets from the settings at the launcher screen that allows you to play different games made for TheXTech by the same application.
+
 ***
 
 # Adventures of Demo game
@@ -51,6 +56,13 @@ There are unsigned packages for macOS, you are required to unlock them at the Ga
 ## WebAssembly - Emscripten
 This is the special version of the game that can work in your browser! Install it on your webserver to enjoy the game. If you want to add custom episodes or customize assets, you should build the game from sources (the manual on how to make that is here: [[Building-on-Emscripten]]).
 * [Self-hosted WebAssembly package for Adventures of Demo](https://builds.wohlsoft.ru/webassembly/thextech-adventures-of-demo-webassembly-dev.tar.gz)
+
+## Assets archive
+This is the archive that contains the game resources for "Adventures of Demo" which you can download with the purpose to play the game on Android, prepare the debug environment for your hacking, produce macOS or Emscripten builds that includes the game resources, or upgrade existing game without touching of the engine.
+* [Download the "Adventures of Demo" assets archive](https://wohlsoft.ru/TheXTech/_downloads/thextech-adventure-of-demo-assets-full.7z)
+
+## Android
+To get this game to work on Android, you should download the plain runtime engine above and the game assets archive you should unpack on your device in order to get the game to work.
 
 
 ***
@@ -84,3 +96,10 @@ There are unsigned packages for macOS, you are required to unlock them at the Ga
 ## WebAssembly - Emscripten
 This is the special version of the game that can work in your browser! Install it on your webserver to enjoy the game. If you want to add custom episodes or customize assets, you should build the game from sources (the manual on how to make that is here: [[Building-on-Emscripten]]).
 * [Self-hosted WebAssembly package for SMBX](https://builds.wohlsoft.ru/webassembly/thextech-super-mario-bros-x-webassembly-dev.tar.gz)
+
+## Assets archive
+This is the archive that contains the game resources for "Adventures of Demo" which you can download with the purpose to play the game on Android, prepare the debug environment for your hacking, produce macOS or Emscripten builds that includes the game resources, or upgrade existing game without touching of the engine.
+* [Download the "Super Mario Bros. X" assets archive](https://wohlsoft.ru/TheXTech/_downloads/thextech-smbx13-assets-full.7z)
+
+## Android
+To get this game to work on Android, you should download the plain runtime engine above and the game assets archive you should unpack on your device in order to get the game to work.
