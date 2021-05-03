@@ -62,7 +62,7 @@ This is the archive that contains the game resources for "Adventures of Demo" wh
 * [Download the "Adventures of Demo" assets archive](https://wohlsoft.ru/TheXTech/_downloads/thextech-adventure-of-demo-assets-full.7z)
 
 ## Android
-To get this game to work on Android, you should download the plain runtime engine above and the game assets archive you should unpack on your device in order to get the game to work.
+To get this game to work on Android, you should [download the plain runtime engine](#android) above and the game assets archive you should unpack on your device in order to get the game to work.
 
 
 ***
@@ -102,4 +102,4 @@ This is the archive that contains the game resources for "Adventures of Demo" wh
 * [Download the "Super Mario Bros. X" assets archive](https://wohlsoft.ru/TheXTech/_downloads/thextech-smbx13-assets-full.7z)
 
 ## Android
-To get this game to work on Android, you should download the plain runtime engine above and the game assets archive you should unpack on your device in order to get the game to work.
+To get this game to work on Android, you should [download the plain runtime engine](#android) above and the game assets archive you should unpack on your device in order to get the game to work.
