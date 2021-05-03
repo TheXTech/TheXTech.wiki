@@ -23,7 +23,7 @@ There are just builds of the engine itself without specific game assets, can be 
 ## Android
 * [The engine runtime for Android](https://builds.wohlsoft.ru/android/thextech-releaseci.apk) (Minimum supported Android version is 4.1)
 
-To start using this version you are required to download an assets archive to your phone and unpack it into the sub-directory. You can find the assets downloads below: "Adventures of Demo" or "Super Mario Bros. X". You may switch between different directories of the game assets from the settings at the launcher screen that allows you to play different games made for TheXTech by the same application.
+To start using this version you are required to download an assets archive to your phone and unpack it into the sub-directory. You can find the assets downloads below: "[Adventures of Demo](#assets-archive)" or "[Super Mario Bros. X](#assets-archive-1)". You may switch between different directories of the game assets from the settings at the launcher screen that allows you to play different games made for TheXTech by the same application.
 
 ***
 
