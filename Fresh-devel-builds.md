@@ -20,6 +20,10 @@ There are just builds of the engine itself without specific game assets, can be 
 ## Linux i386
 * [Plain runtime for Ubuntu 16.04 i386 and compatible](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-i386-dev.tar.gz)
 
+## macOS
+This is the simply a template app intended you will make the package of the game by yourself by adding assets into the `Content/Resources/assets` subdirectory at the bundle, and tweaking the `Content/Info.plist` to specify the custom bundle name and the path to a custom icon (ICNS format).
+* [The engine runtime for both Intel and Apple Silicon (M1)](https://builds.wohlsoft.ru/macosx/thextech-macos-uni-dev.zip)
+
 ## Android
 * [The engine runtime for Android](https://builds.wohlsoft.ru/android/thextech-releaseci.apk) (Minimum supported Android version is 4.1)
 
@@ -50,8 +54,9 @@ There are assemblies built on the Ubuntu system of various versions. May work on
 
 ## macOS
 There are unsigned packages for macOS, you are required to unlock them at the Gatekeeper manually.
-* [Adventures of Demo for Intel](https://builds.wohlsoft.ru/macosx/thextech-adventures-of-demo-intel-dev.dmg)
-* [Adventures of Demo for Apple Silicon (M1)](https://builds.wohlsoft.ru/macosx/thextech-adventures-of-demo-arm-dev.dmg)
+* [Adventures of Demo for both Intel and Apple Silicon (M1)](https://builds.wohlsoft.ru/macosx/thextech-adventures-of-demo-macos-uni-dev.dmg)
+
+**Note:** On Apple Silicon (M1) devices, you will need to run the `xattr -rd com.apple.quarantine "Adventures of Demo.app"` from your terminal at the applications directory to get the game work.
 
 ## WebAssembly - Emscripten
 This is the special version of the game that can work in your browser! Install it on your webserver to enjoy the game. If you want to add custom episodes or customize assets, you should build the game from sources (the manual on how to make that is here: [[Building-on-Emscripten]]).
@@ -90,8 +95,10 @@ There are assemblies built on the Ubuntu system of various versions. May work on
 
 ## macOS
 There are unsigned packages for macOS, you are required to unlock them at the Gatekeeper manually.
-* [SMBX for Intel Mac](https://builds.wohlsoft.ru/macosx/thextech-super-mario-bros-x-intel-dev.dmg)
-* [SMBX for Apple Silicon (M1) Mac](https://builds.wohlsoft.ru/macosx/thextech-super-mario-bros-x-arm-dev.dmg)
+* [SMBX for both Intel and Apple Silicon (M1)](https://builds.wohlsoft.ru/macosx/thextech-super-mario-bros-x-macos-uni-dev.dmg)
+
+**Note:** On Apple Silicon (M1) devices, you will need to run the `xattr -rd com.apple.quarantine "Super Mario Bros. X.app"` from your terminal at the applications directory to get the game work.
+
 
 ## WebAssembly - Emscripten
 This is the special version of the game that can work in your browser! Install it on your webserver to enjoy the game. If you want to add custom episodes or customize assets, you should build the game from sources (the manual on how to make that is here: [[Building-on-Emscripten]]).
