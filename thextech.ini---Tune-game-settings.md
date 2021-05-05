@@ -30,5 +30,11 @@ This section allows you to set up the audio output options.
 - **format=** - (`s8 / pcm_s8 / u8 / pcm_u8 / u16 / pcm_u16 / s32 / pcm_s32 / float32 / pcm_f32`) Set the output sample format.
 - **buffer-size=** - (`integer`) The size of the output buffer. Set the smaller value to reduce the latency, or set the bigger value if you hear the choppy sound output. 512 is the default buffer size.
 
+# [effects]
+This section allows you to enable or disable certain graphical effects
+- **enable-bowser-iiird-screen-shake=** - (`true/false`) Enable the screen shaking effect when Bowser III'rd stomps the ground.
+- **enable-thwomp-screen-shake=** - (`true/false`) Enable the screen shaking effect when the thwomp fall down to the ground.
+- **enable-yoshi-ground-pound-screen-shake=** - (`true/false`) Enable the screen shaking effect when the Purple Yoshi stomps the ground using a ground pound skill.
+
 # Other sections
 There are other sections like player-x-keyboard, player-x-joystick, joystick-uuid-x-y, etc. that specifies the player's controls.
