@@ -6,9 +6,10 @@ This manual will help you to convert the packed game into TheXTech-compatible fo
 2. Depending on your system, run the conversion script in the terminal (or command line):
    * On Windows, you need to run the `gfx-convert-win.cmd` script.
    * On Linux, you need to run the `bash gfx-convert-lin.sh` script.
-3. The script will ask you, do remove all old GIFs while the conversion process or keep them? Press the Y key to remove all old GIFs after conversion, or N to keep. Once conversion process will finish, you will see the message in the terminal that tells about finishing the conversion process.
+3. The script will ask you, do remove all old GIFs while the conversion process or keep them? Press the Y key to remove all old GIFs after conversion, or N to keep. Once the conversion process will finish, you will see the message in the terminal that tells about finishing the conversion process.
 4. Find the "plain runtime" section at the [downloads page](https://wohlsoft.ru/forum/viewtopic.php?f=5&t=3677) and take the version compatible with your platform. Take the executable file (`thextech` at Linux archives, or `thextech.exe` and all DLL files at Windows archives) and put it at the packed game directory.
 5. Try to launch the "thextech" application, the game should work now.
+6. Optionally, edit the "gameinfo.ini" file and change the game title and character names for consistency.
 
 ## Notes
 * Currently the kit is not able to extract and convert all hardcoded GFX that got embedded into the shipped executable. You may extract them manually and put them into the `graphics/ui` directory to apply the same changes as the original packed game had to provide.
