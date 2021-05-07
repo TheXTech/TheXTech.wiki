@@ -43,7 +43,9 @@ And key-combinations:
 - Alt-F / Alt-Enter - Toggle the Full-Screen and Windowed modes.
 
 ## Joysticks and gamepads
-The game does support a wide amount of game controllers and joysticks that can be used with the game. You should plug the device in before starting the game. Then, open the OPTIONS / and choose the player to set up controls. Toggle the controller into the gamepad you want to use with the game and be sure all controls were mapped properly, otherwise, set them up manually.
+The game does support a wide amount of game controllers and joysticks that can be used with the game. You can plug in your game controller at any convenient moment. You can switch the controller for the specific player into the gamepad you want to use with the game and be sure all controls were mapped properly, otherwise, set them up manually.
+
+**Note:** at TheXTech version 1.3.4 and older you should plug the device in before starting the game. Then, open the OPTIONS / and choose the player to set up controls.
 
 
 # Platform notes
