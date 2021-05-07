@@ -19,7 +19,13 @@ Once you will start the Moondust (PGE) Editor, to get the direct level testing w
 ## New features of TheXTech engine
 Together with the full compatibility to episodes of the old format, TheXTech gives you a lot of new features you can use in your episodes.
 
-* You can save your level and world maps in LVLX and WLDX format, they are natively supported by TheXTech include the numerous unique features that came from Moondust and SMBX-38A standards.
+You can save your level and world maps in modern LVLX and WLDX formats as they are natively supported by TheXTech include the numerous unique features that came from the Moondust and the SMBX-38A standards.
+
+### General extras
+* The engine does the full support for PNG graphics for level-wide and episode-wide customization.
+* Supported for a lot of [music and sound formats](https://wohlsoft.ru/pgewiki/SDL_Mixer_X#Music_Formats).
+* Customizable player hitbox calibration files (the same as for Moondust (PGE) Engine and SMBX2 being used) which you can create through the [PGE Calibrator utility](https://wohlsoft.ru/pgewiki/Playable_character_Calibrator), included with Moondust Project toolchain.
+* Support for level-wide and episode-wide "[sounds.ini](https://wohlsoft.ru/pgewiki/Sounds.ini_(Config_pack))" and "[music.ini](https://wohlsoft.ru/pgewiki/Music.ini_(Config_pack))" files to override the default music and SFX.
 
 ### Level extras
 #### Sections
@@ -39,9 +45,3 @@ Together with the full compatibility to episodes of the old format, TheXTech giv
 * On world maps, there are more than 5 credit lines available.
 * The ability to set up the custom music file provided.
 * World maps have their own directory (by the same method as levels) that allows you to avoid the episode root directory being filled by the world map resources.
-
-### General extras
-* The engine does the full support for PNG graphics for level-wide and episode-wide customization.
-* Supported for a lot of [music and sound formats](https://wohlsoft.ru/pgewiki/SDL_Mixer_X#Music_Formats).
-* Customizable player hitbox calibration files (the same as for Moondust (PGE) Engine and SMBX2 being used) which you can create through the [PGE Calibrator utility](https://wohlsoft.ru/pgewiki/Playable_character_Calibrator), included with Moondust Project toolchain.
-* Support for level-wide and episode-wide "[sounds.ini](https://wohlsoft.ru/pgewiki/Sounds.ini_(Config_pack))" and "[music.ini](https://wohlsoft.ru/pgewiki/Music.ini_(Config_pack))" files to override the default music and SFX.
