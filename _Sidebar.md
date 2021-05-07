@@ -3,7 +3,7 @@
 * [Contents](.)
 
 ## Downloads and links
-* [Official topic](https://wohlsoft.ru/forum/viewtopic.php?f=5&t=3677)
+* [Official topic and downloads](https://wohlsoft.ru/forum/viewtopic.php?f=5&t=3677)
 * [Stable releases](https://github.com/Wohlstand/TheXTech/releases)
 * [Fresh devel builds](Fresh-devel-builds)
 * [We at Discord](https://discord.gg/qPBsvMy)
