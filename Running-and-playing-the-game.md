@@ -49,7 +49,7 @@ The game does support a wide amount of game controllers and joysticks that can b
 
 
 # Platform notes
-Unlike the SMBX, TheXTech is a cross-platform game that can be built and run also on other platforms than Windows.
+Unlike the SMBX, TheXTech is a cross-platform game that can be built and run also on other platforms than Windows and run on other architecture than x86.
 
 ## Windows and Linux
 There are Windows native builds for x86_64 (modern computers), x86 (old computers manufactured up to 2005'th year), and ARM64 (some tablets and rare models of laptops that using ARM architecture). Simply unpack the archive with the game package and run the executable (there would be "smbx-win64.exe", "smbx.exe", or "advdemo.exe" depending on the downloaded package). Linux packages were usable in the same way as for Windows. The Linux builds were pre-built for x86_64 architecture only, using Ubuntu 16.04, 18.04, and 20.04. The assembly that was made on Ubuntu 16.04 may work on other distros (confirmed the work on Debian 10 and the latest openSUSE). If the game doesn't work on your distro or you do use the architecture different from the x86_64 (for example, x86, ARM, ARM64, PowerPC-x, etc.), you can try to [build the game from the source code by yourself](https://github.com/Wohlstand/TheXTech/wiki/Building-on-Linux-or-xBSD).
