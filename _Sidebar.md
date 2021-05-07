@@ -2,6 +2,11 @@
 
 * [Contents](.)
 
+## Downloads and links
+* [Official topic](https://wohlsoft.ru/forum/viewtopic.php?f=5&t=3677)
+* [Stable releases](https://github.com/Wohlstand/TheXTech/releases)
+* [Fresh devel builds](Fresh-devel-builds)
+
 ## Using
 * [Use the game](Running-and-playing-the-game)
 * [Create levels and episodes](Create-levels-and-episodes-for-TheXTech)
@@ -22,8 +27,3 @@
   * [Android](Building-on-Android)
 * [CMake parameters](CMake-parameters-explained)
 * [IPC protocol](IPC-protocol)
-
-## Downloads and links
-* [Official topic](https://wohlsoft.ru/forum/viewtopic.php?f=5&t=3677)
-* [Stable releases](https://github.com/Wohlstand/TheXTech/releases)
-* [Fresh devel builds](Fresh-devel-builds)
