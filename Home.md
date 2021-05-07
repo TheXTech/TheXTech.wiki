@@ -28,3 +28,4 @@ If you looking for the latest development builds, you can find all links here: [
 * [Official discussion and stable release downloads](https://wohlsoft.ru/forum/viewtopic.php?f=5&t=3677)
 * [Stable release downloads at GitHub](https://github.com/Wohlstand/TheXTech/releases)
 * [[Fresh development builds links|Fresh-devel-builds]]
+* [Join our Discord community](https://discord.gg/qPBsvMy) - The official Discord server for the Moondust Project, also an official place for TheXTech.
