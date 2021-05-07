@@ -1,9 +1,9 @@
-This engine has full compatibility with almost all old episodes developed for SMBX 1.3 with some minor exceptions (if the certain level or episode do rely on the bug of the old game, you can add the ["compat.ini" file](compat.ini---Tune-the-compatibility) at your level or episode to re-enable certain bugs which are required for level or episode to work normally). Also, you may switch the speed-run mode that will fell back into the enforced compatibility mode depending on the selected mode (mode 2 keeps these bug fixes have existed at SMBX2, and mode 3 enables all bugs of the SMBX 1.3 game).
+This engine has full compatibility with almost all old episodes developed for SMBX 1.3 with some minor exceptions (if the certain level or episode do rely on the bug of the old game, you can add the ["compat.ini" file](compat.ini---Tune-the-compatibility) at your level or episode to re-enable certain bugs which are required for level or episode to work normally). Also, you may switch the speed-run mode that will fell back into the enforced compatibility mode depending on the selected mode (mode 2 keeps these bug fixes have existed at SMBX2, and mode 3 enables all bugs of the SMBX 1.3 game). At the same time, the engine gives a lot of extra features, and you are not enforced to fully target SMBX 1.3 limits (see the paragraph below), all levels and episodes saved in the new format will work on TheXTech for all platforms it supports.
 
 ## Using classic development kit of SMBX 1.3
 You can use the same tools as you used to develop episodes for the original SMBX 1.3 (include the classic built-in editor of the old game). The new engine doesn't include its own editor anymore, instead, you have two options to get the editor for this engine:
-* Do use the vanilla Editor and have all limits as SMBX 1.3.
-* Do development in the modern Moondust Editor that will allow you to use brand-new features of the engine that were inaccessible from the old editor.
+* Do use the vanilla Editor and have all limits as SMBX 1.3
+* Do development in the modern Moondust Editor that will allow you to use brand-new features of the engine that were inaccessible from the old editor
 
 ## Getting modern development kit
 You need to simply download the [standalone Moondust (PGE Project) toolchain](https://wohlsoft.ru/PGE/#downloads) and take the [latest "SMBX 1.3 Compatible" configuration package](https://wohlsoft.ru/config_packs/pack_info.php?pack=SMBX13/). 
