@@ -7,23 +7,23 @@
 * [Create levels and episodes](Create-levels-and-episodes-for-TheXTech)
 
 ## Advanced use
-* Command-line arguments
-* More game settings
-* Tune the compatibility
-* Use old packed games
+* [Command-line arguments](Command-line-arguments)
+* [Tune game settings](thextech.ini---Tune-game-settings)
+* [Tune the compatibility](compat.ini---Tune-the-compatibility)
+* [Run old packed games](How-to-TheXTechize-the-old-game)
 
 ## Hacking
-* Build the game
-  * Linux or xBSD
-  * Windows
-  * macOS
-  * Haiku
-  * Emscripten
-  * Android
-* CMake parameters
-* IPC protocol
+* [Build the game](Building-the-game)
+  * [Linux or xBSD](Building-on-Linux-or-xBSD)
+  * [Windows](Building-on-Windows)
+  * [macOS](Building-on-macOS)
+  * [Haiku](Building-on-Haiku)
+  * [Emscripten (for Web)](Building-on-Emscripten)
+  * [Android](Building-on-Android)
+* [CMake parameters](CMake-parameters-explained)
+* [IPC protocol](IPC-protocol)
 
 ## Downloads and links
-* Official topic
-* Stable releases
-* Devel builds
+* [Official topic](https://wohlsoft.ru/forum/viewtopic.php?f=5&t=3677)
+* [Stable releases](https://github.com/Wohlstand/TheXTech/releases)
+* [Fresh devel builds](Fresh-devel-builds)
