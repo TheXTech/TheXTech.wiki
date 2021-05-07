@@ -1,4 +1,4 @@
-There are several episodes such as "Sarasaland Adventures", "Super Talking Time Brothers", "Super Mario Enigmatic", etc. that get shipped with the modified game assets. You can't simply take the episode from it as it will don't work properly, mainly because every packed game provides the major replacement of global SMBX assets including music and sounds that was been impossible to replace until modern engines allowed that.
+What there are **packed games**? There are several episodes such as "Sarasaland Adventures", "Super Talking Time Brothers", "Super Mario Enigmatic", etc. that get shipped with the modified game assets and have their own SMBX game executable, modded in most cases. You can't simply take the episode from it as it will don't work properly, mainly because every packed game provides the major replacement of global SMBX assets including music and sounds that was been impossible to replace until modern engines allowed that.
 
 This manual will help you to convert the packed game into TheXTech-compatible format. While TheXTech allows you to play old episodes in as-is form without conversion, packed games do require you to convert entire default GFX assets (everything inside the "graphics" sub-directory) into the PNG format.
 
@@ -13,4 +13,4 @@ This manual will help you to convert the packed game into TheXTech-compatible fo
 
 ## Notes
 * Currently the kit is not able to extract and convert all hardcoded GFX that got embedded into the shipped executable. You may extract them manually and put them into the `graphics/ui` directory to apply the same changes as the original packed game had to provide.
-* TheXTech unlike original SMBX, doesn't have any truly hardcoded GFX assets, all previously hardcoded GFX now located at the `graphics/ui` directory.
+* TheXTech unlike the original SMBX doesn't have any truly hardcoded GFX assets, all previously hardcoded GFX now located at the `graphics/ui` directory.
