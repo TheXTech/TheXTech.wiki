@@ -1,6 +1,10 @@
 Welcome to the TheXTech wiki!
 
-If you were interested to compile and use the game, look at this manual here: [[Building the game]]
+Do you still not know what is TheXTech? It's the full port of the [Super Mario Bros. X](https://wohlsoft.ru/pgewiki/Super_Mario_Bros._X) fan game's engine ported from Visual Basic 6 into C++ with SDL2 after its sources got been released on February 2, 2020. This is the sort of a clone of SMBX, but it's cross-platform and it's a full replica of an original code that includes most of its old bugs and logic.
+
+If you want to get on how to use it, look at this manual: [[Use the game|Running and playing the game]]
+
+If you were interested to compile from sources and use the game, look at this manual here: [[Building the game]]
 
 If you looking for the latest development builds, you can find all links here: [[Fresh devel builds]].
 
