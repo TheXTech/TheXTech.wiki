@@ -27,7 +27,7 @@ To apply every option from the command line, you need to use the `-D...` prefix,
 * `RANGE_ARR_USE_HEAP` - Make use of the heap instead of static arrays to store the internal data such as item arrays (blocks, BGO, NPC, etc.). This option should slightly reduce the size of the final binary. Keep a note that this would slow down the whole performance.
 * `ENABLE_ANTICHEAT_TRAP` - Makes `redigitiscool` cheat code is a trap that will remove the game save and will immediately stop the game with a message box. Disabled by default. Use this option if you really won't make players cheating.
 * `ENABLE_OLD_CREDITS` - Enforce original Redigit's credits as they were in the original SMBX 1.3 game. Disabled by default.
-* `ENABLE_LOGGING` - Enable the writing of log files during the game working. You may disable it if you don't want to disable the writing of the log files. Enabled by default.
+* `ENABLE_LOGGING` - Enable the writing of log files during the game working. You may disable it if you don't want to write any log files. Enabled by default.
 
 # Engine meta options
 * `THEXTECH_GAME_NAME_TITLE` - Custom game title that is shown in the title bar of the window.
