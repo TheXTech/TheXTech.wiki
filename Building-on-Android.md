@@ -16,5 +16,5 @@ From the Android Studio, you can run the `Build -> Make` to compile the project 
 The APK you have built can be simply installed into the device through ADB or by the manual placement into the device and installing via any file manager.
 
 To make it work right you will need:
-* Download any of [Game assets packages](Game-assets-packages) and unpack it into the convenient directory.
+* Download any of [game assets packages](Game-assets-packages) and unpack it into the convenient directory.
 * Run the game and select the directory that contains assets you had to unpack.
