@@ -32,3 +32,5 @@ The big game released by the Talkhaus community in the 2013'th year. This is **t
 The big adventure game made by Sednaiur. This is the special adaptation of his work for TheXTech especially, it has a smaller size than the original package.
 
 [Download Lowser's Conquest BETA assets for TheXTech](https://wohlsoft.ru/TheXTech/_downloads/thextech-lowser-s-conquest-beta-assets-full.7z) (~200 MB)
+
+[Visit official discussion topic for the project](https://www.supermariobrosx.org/forums/viewtopic.php?f=90&t=16513)
