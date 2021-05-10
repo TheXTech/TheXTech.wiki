@@ -7,7 +7,7 @@
 * [💬 Our Discord](https://discord.gg/qPBsvMy)
 * [Stable releases at GitHub](https://github.com/Wohlstand/TheXTech/releases)
 * [Fresh devel builds](Fresh-devel-builds)
-* [Game assets packages](Game assets packages)
+* [Game assets packages](Game-assets-packages)
 
 
 ## Using
