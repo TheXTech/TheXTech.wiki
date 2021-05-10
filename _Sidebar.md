@@ -2,11 +2,12 @@
 
 * [Contents](.)
 
-## Downloads and links
-* [Official topic and downloads](https://wohlsoft.ru/forum/viewtopic.php?f=5&t=3677)
+## Links and Downloads
+* [🦊 Official Wohlsoft.ru Thread](https://wohlsoft.ru/forum/viewtopic.php?f=5&t=3677)
+* [💬 Our Discord](https://discord.gg/qPBsvMy)
 * [Stable releases at GitHub](https://github.com/Wohlstand/TheXTech/releases)
 * [Fresh devel builds](Fresh-devel-builds)
-* [We at Discord](https://discord.gg/qPBsvMy)
+
 
 ## Using
 * [Use the game](Running-and-playing-the-game)
