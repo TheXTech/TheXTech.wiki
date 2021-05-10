@@ -1,7 +1,7 @@
 There are game assets packages for TheXTech available for download.
 
 # Mainstream assets
-There are packages used in the build process and using for official releases of the game.
+There are packages used in the build process and using for official TheXTech releases.
 
 ## Super Mario Bros. X
 The greatest fan-made tribute to Super Mario of all time! Originally developed by Andrew Spinks in 2009'th year and supported up to 2011. This is the directive assets package that contains all stuff from the last SMBX 1.3 release with some minor additions. All episodes originally made for the SMBX 1.3 should be fully compatible with this set.
