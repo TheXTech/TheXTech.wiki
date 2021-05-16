@@ -12,12 +12,12 @@ sudo apt-get install gcc g++ git cmake ninja-build libsdl2-dev libpng-dev libjpe
 
 ### RedHat 8+ / CentOS 8+ / Fedora
 ```
-sudo dnf install gcc gcc-c++ git cmake ninja-build SDL2-devel libpng-devel openjpeg-devel
+sudo dnf install gcc gcc-c++ git cmake ninja-build SDL2-devel libpng-devel openjpeg-devel alsa-lib-devel
 ```
 
 ### CentOS 7
 ```
-sudo yum install gcc gcc-c++ git cmake ninja-build SDL2-devel libpng-devel openjpeg-devel
+sudo yum install gcc gcc-c++ git cmake ninja-build SDL2-devel libpng-devel openjpeg-devel alsa-lib-devel
 ```
 
 ## Building
