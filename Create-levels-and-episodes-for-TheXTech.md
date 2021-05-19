@@ -31,6 +31,7 @@ You can save your level and world maps in modern LVLX and WLDX formats as they a
 * Support for level-wide and episode-wide "[sounds.ini](https://wohlsoft.ru/pgewiki/Sounds.ini_(Config_pack))" and "[music.ini](https://wohlsoft.ru/pgewiki/Music.ini_(Config_pack))" files to override the default music and SFX.
 
 ### Level extras
+* Checkpoints can be used multiple times: the player will resume at the last taken point, all previously taken points will disappear with triggering of "dead" event per every taken checkpoint. The old behavior can be restored back using the "compat.ini" property per episode or per level.
 #### Sections
 * Vertical section wrap
 * Support for more than 21 section
