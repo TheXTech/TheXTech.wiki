@@ -113,6 +113,9 @@ Boolean, default `true`. Keep the same direction of a bullet bill when unfrozen.
 * Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/keep-bullet-bill-direction-true.gif).
 * Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/keep-bullet-bill-direction-false.gif).
 
+## fix-pswitch-dragon-coin
+Boolean, default `true`. Avoids the dragon coins (NPC-274) being transformed into the block by the P-Switch activation. (_Since TheXTech version 1.3.5.1_)
+
 
 # Example of the file:
 ```ini
@@ -137,4 +140,5 @@ enable-multipoints = true
 fix-autoscroll-speed = true
 fix-blooper-stomp-effect = true
 keep-bullet-bill-direction = true
+fix-pswitch-dragon-coin = true
 ```
