@@ -110,6 +110,10 @@ Boolean, default `true`. Fixes the blooper death effect when get stomped (in a c
 ## keep-bullet-bill-direction
 Boolean, default `true`. Keep the same direction of a bullet bill when unfrozen. (_Since TheXTech version 1.3.5.1_)
 
+* Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/keep-bullet-bill-direction-true.gif).
+* Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/keep-bullet-bill-direction-false.gif).
+
+
 # Example of the file:
 ```ini
 [compatibility]
