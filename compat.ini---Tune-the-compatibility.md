@@ -104,6 +104,12 @@ Boolean, default `true`. Allows using the checkpoint (NPC-192) multiple times at
 ## fix-autoscroll-speed
 Boolean, default `true`. Allows the proper section auto-scroll setup by events for any section than first. ([See details](https://github.com/Wohlstand/TheXTech/issues/44)). (_Since TheXTech version 1.3.5_)
 
+## fix-blooper-stomp-effect
+Boolean, default `true`. Fixes the blooper death effect when get stomped (in a condition when the `jumphurt` option is disabled). (_Since TheXTech version 1.3.5.1_)
+
+## keep-bullet-bill-direction
+Boolean, default `true`. Keep the same direction of a bullet bill when unfrozen. (_Since TheXTech version 1.3.5.1_)
+
 # Example of the file:
 ```ini
 [compatibility]
@@ -125,4 +131,6 @@ fix-link-clowncar-fairy = true
 fix-dont-switch-player-by-clowncar = true
 enable-multipoints = true
 fix-autoscroll-speed = true
+fix-blooper-stomp-effect = true
+keep-bullet-bill-direction = true
 ```
