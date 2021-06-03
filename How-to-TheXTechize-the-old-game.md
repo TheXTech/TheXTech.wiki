@@ -8,7 +8,7 @@ This manual will help you to convert the packed game into TheXTech-compatible fo
    * On Windows, you need to run the `gfx-convert-win.cmd` script.
    * On Linux, you need to run the `bash gfx-convert-lin.sh` script.
 4. The script will ask you, do remove all old GIFs while the conversion process or keep them? Press the Y key to remove all old GIFs after conversion, or N to keep. Once the conversion process will finish, you will see the message in the terminal that tells about finishing the conversion process.
-5. Find the "plain runtime" section at the [downloads page](https://wohlsoft.ru/forum/viewtopic.php?f=5&t=3677) and take the version compatible with your platform. Take the executable file (`thextech` at Linux archives, or `thextech.exe` and all DLL files at Windows archives) and put it at the packed game directory.
+5. Find the "plain runtime" section at the [downloads page](https://wohlsoft.ru/forum/viewtopic.php?f=5&t=3677) and take the version compatible with your platform. Take the executable file (`thextech` at Linux archives, or `thextech.exe` and all DLL files at Windows archives) and put it at the packed game directory. OR, pack the entire directory into the archive and upload it into your Android devices. You can use the Andriod version of TheXTech to run the game (select the directory from the Settings menu at the launcher).
 6. Try to launch the "thextech" application, the game should work now.
 7. Optionally, edit the "gameinfo.ini" file and change the game title and character names for consistency.
 
