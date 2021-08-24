@@ -1,4 +1,4 @@
-There are links to all in-masterelopment and experimental versions for TheXTech engine and games built with it:
+There are links to all in-development and experimental versions for TheXTech engine and games built with it:
 
 ***
 
