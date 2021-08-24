@@ -10,7 +10,7 @@ There are just builds of the engine itself without specific game assets, can be 
 * [Plain runtime for Windows 32-bit (Legacy platforms)](https://builds.wohlsoft.ru/win32/thextech-bin-win32-master.7z)
 
 ## Windows ARM64
-* [Plain runtime for Windows ARM64](https://builds.wohlsoft.ru/win-arm/thextech-bin-arm32-master.7z), Requires the [compatible VC runtime](https://builds.wohlsoft.ru/win-arm/VC_redist.arm64.exe) to be installed.
+* [Plain runtime for Windows ARM64](https://builds.wohlsoft.ru/win-arm/thextech-bin-arm64-master.7z), Requires the [compatible VC runtime](https://builds.wohlsoft.ru/win-arm/VC_redist.arm64.exe) to be installed.
 
 ## Linux x86_64
 * [Plain runtime for Ubuntu 20.04 amd64 and compatible](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-amd64-master.tar.gz)
