@@ -1,12 +1,12 @@
-The IPC protocol is fully compatible with PGE Engine. To begin the IPC session, it's need to start the game with an `-i` or `--interprocessing` flag. A whole communication process does use of stdin and stdout asynchroniously to exchange messages between client (Editor) and server (Engine). Every sending message must be encoded with a BASE64 and every sending message must end with a new-line character '\n'. When engine loading will be completed, a notify message will be sent to the Editor to confirm a readyness to receive a level data.
+The IPC protocol is fully compatible with Moondust Engine. To begin the IPC session, it's need to start the game with an `-i` or `--interprocessing` flag. A whole communication process does use of stdin and stdout asynchronously to exchange messages between client (Editor) and server (Engine). Every sending message must be encoded with a BASE64 and every sending message must end with a new-line character '\n'. When engine loading will be completed, a notify message will be sent to the Editor to confirm a readiness to receive a level data.
 
 ## Low level
 
 ### Sending message
 * Format a command string.
-* Encode the message string with BASE64 algorithm.
+* Encode the message string with the BASE64 algorithm.
 * Append the `\n` character to the end.
-* Write a result into pipe.
+* Write a result into the pipe.
 
 ### Receive message
 * While pipe input reading, collect all input data into the buffer until receiving a new line character `\n` which shouldn't be written into the buffer.
@@ -14,7 +14,7 @@ The IPC protocol is fully compatible with PGE Engine. To begin the IPC session, 
 * Do command the parse of a command string.
 
 ## Commands
-All commands should work asynchroniously.
+All commands should work asynchronously.
 
 ### Editor (client-side)
 Right now Editor has two client-side commands which can be executed by a message sent from Engine:
@@ -25,16 +25,16 @@ Right now Editor has two client-side commands which can be executed by a message
 ### Engine (server-side)
 Engine together with an ability to receive raw data of a scratch level file and run it, also has a set of useful commands.
 
-* `SEND_LVLX: <full path to level>\n` - A greeting message, sent by Editor after initial Engine's request. After sending of this message, Editor must send a full dump of a full level file in the PGE-X LVLX format as a message (means, this dump must be base64-encoded). It's allowed to split level data into multiple small pices which can be sent sequentially as a separated messages. When all level data was sent, Editor must send the `PARSE_LVLX` message to confirm that level transferring have been completed. Engine will start a parsing of received level data and will start a game if no errors occured.
+* `SEND_LVLX: <full path to level>\n` - A greeting message, sent by Editor after initial Engine's request. After sending of this message, Editor must send a full dump of a full level file in the PGE-X LVLX format as a message (means, this dump must be base64-encoded). It's allowed to split level data into multiple small pieces which can be sent sequentially as a separated messages. When all level data was sent, Editor must send the `PARSE_LVLX` message to confirm that level transferring have been completed. Engine will start a parsing of received level data and will start a game if no errors occurred.
 * `MSGBOX: <any text>` - Show a pop-up message box with a given raw text while level testing game is running.
 * `CHEAT: <cheat code string>` - Execute a cheat code.
-* `PLACEITEM: BLOCK_PLACE\nBLOCK_PLACE_END\n<PGE-X block data>` - (Magic Hand mode only) - Turn the placing mode of block with given propertoes, or alter properties of a holding block entry. Block data should be in a same as in LVLX file, for example:
+* `PLACEITEM: BLOCK_PLACE\nBLOCK_PLACE_END\n<PGE-X block data>` - (Magic Hand mode only) - Turn the placing mode of block with given propertoes, or alter properties of a holding block entry. Block data should be in the same as in the LVLX file, for example:
 ```
 BLOCK\n
 ID:437;X:-199552;Y:-200288;W:320;H:224;AS:0;
 BLOCK_END\n
 ```
-* `PLACEITEM: BGO_PLACE\nBGO_PLACE_END\n\n<PGE-X BGO data>` - (Magic Hand mode only) - Turn the placing mode of background object (BGO) with given propertoes, or alter properties of a holding BGO entry. BGO data should be in a same format as in LVLX file.
+* `PLACEITEM: BGO_PLACE\nBGO_PLACE_END\n\n<PGE-X BGO data>` - (Magic Hand mode only) - Turn the placing mode of background object (BGO) with given properties, or alter properties of a holding BGO entry. BGO data should be in the same format as in the LVLX file.
 * `PLACEITEM: NPC_PLACE\nNPC_PLACE_END\n\n<PGE-X NPC data>` - (Magic Hand mode only) - Turn the placing mode of non-playable character (NPC) with given propertoes, or alter properties of a holding NPC entry. NPC data should be in a same format as in LVLX file.
 * `SET_LAYER: <name of layer>` - Change a destination layer of currently placing object. 
 (Added in [April 19, 2020](https://github.com/Wohlstand/TheXTech/commit/3a1fd7722a4e89fc78a8488977095bfcfb14bf05))
