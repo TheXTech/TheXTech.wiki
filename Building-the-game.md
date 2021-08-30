@@ -3,7 +3,7 @@ To build it, you need to have the next things:
 - Ninja optionally (to speeds-up the build process)
 - Compatible C/C++ compiler (GCC, Clang, MSVC at least 2017, didn't test with 2015, possibly may work)
 - Git (required to pull submodules and clone source of dependent libraries to build them in place)
-- Optionally: system-wide installed dependencies: SDL2, libFreeImageLite (a modded implementation of the FreeImage), MixerX sound library, AudioCodecs collection of libraries. Having them be installed in a system gives a major build speed up. However, it's possible to build all these dependencies in place here with a cost of extra build time being added.
+- Optionally: system-wide installed dependencies: SDL2, libFreeImageLite (a modded implementation of the FreeImage), MixerX sound library, AudioCodecs collection of libraries. Having them be installed in a system gives a major build speed up. However, it's possible to build all these dependencies in place here with the cost of extra build time being added.
 
 ## A complete guide for each platform
 * [[Building on Linux or xBSD]]
@@ -14,4 +14,5 @@ To build it, you need to have the next things:
 * [[Building on Android]]
 
 ### Extra
+* [[About repository]] - Explanation of repository' organizing, mainstream branches, and their roles and about the general development workflow.
 * [[CMake parameters explained]] - Detailed explanation of available CMake project options.
