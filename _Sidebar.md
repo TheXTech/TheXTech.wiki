@@ -28,5 +28,6 @@
   * [Haiku](Building-on-Haiku)
   * [Emscripten (for Web)](Building-on-Emscripten)
   * [Android](Building-on-Android)
+* [About repository](About repository)
 * [CMake parameters](CMake-parameters-explained)
 * [IPC protocol](IPC-protocol)
