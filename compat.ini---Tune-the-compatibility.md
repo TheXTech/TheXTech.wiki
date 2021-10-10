@@ -93,28 +93,84 @@ Boolean, default `true`. This option allows Peach to escape the running shell-su
 Boolean, default `true`. This option makes the key-hole exit waiter work with the same frame-rate controller as all other scenes and modules. The normal workflow runs approximately 65 FPS. When the option is disabled, the key-hole exit waiter will work with 100 FPS that causes all blocks and BGO animations to speed up their animation.
 
 ## fix-link-clowncar-fairy
-Boolean, default `true`. This option fixes the problem when Link riding on a Clown Car is able to die in an attempt to fly up while fence or vines behind him: that causes him to immediately fly down with lightning speed and die in the pit. (_Since TheXTech version 1.3.5_)
+Boolean, default `true`. This option fixes the problem when Link riding on a Clown Car is able to die in an attempt to fly up while fence or vines behind him: that causes him to immediately fly down with lightning speed and die in the pit. 
+
+(_Since TheXTech version 1.3.5_)
 
 ## fix-dont-switch-player-by-clowncar
-Boolean, default `true`. Prevents players to switch the playable character while riding on a Clown Car by stomping any player blocks at their top. This should avoid several glitches that may happen when the playable character gets switched with the Clown Car removal. (_Since TheXTech version 1.3.5_)
+Boolean, default `true`. Prevents players to switch the playable character while riding on a Clown Car by stomping any player blocks at their top. This should avoid several glitches that may happen when the playable character gets switched with the Clown Car removal. 
+
+(_Since TheXTech version 1.3.5_)
 
 ## enable-multipoints
-Boolean, default `true`. Allows using the checkpoint (NPC-192) multiple times at the same level. Some levels require this option to be disabled. For example, at the "It's Wonderful Demo" level in the "ASMBXT: Prelude to the Stupid" episode ([See details](https://github.com/Wohlstand/TheXTech/issues/52)). (_Since TheXTech version 1.3.5_)
+Boolean, default `true`. Allows using the checkpoint (NPC-192) multiple times at the same level. Some levels require this option to be disabled. For example, at the "It's Wonderful Demo" level in the "ASMBXT: Prelude to the Stupid" episode ([See details](https://github.com/Wohlstand/TheXTech/issues/52)). 
+
+(_Since TheXTech version 1.3.5_)
 
 ## fix-autoscroll-speed
-Boolean, default `true`. Allows the proper section auto-scroll setup by events for any section than first. ([See details](https://github.com/Wohlstand/TheXTech/issues/44)). (_Since TheXTech version 1.3.5_)
+Boolean, default `false` (since 1.3.5.2 because of [bug](https://github.com/Wohlstand/TheXTech/issues/65)). (Default `true` at 1.3.5.1 and below). Allows the proper section auto-scroll setup by events for any section than first. ([See details](https://github.com/Wohlstand/TheXTech/issues/44)). 
+
+(_Since TheXTech version 1.3.5_)
 
 ## fix-blooper-stomp-effect
-Boolean, default `true`. Fixes the blooper death effect when get stomped (in a condition when the `jumphurt` option is disabled). (_Since TheXTech version 1.3.5.1_)
+Boolean, default `true`. Fixes the blooper death effect when get stomped (in a condition when the `jumphurt` option is disabled). 
+
+(_Since TheXTech version 1.3.5.1_)
 
 ## keep-bullet-bill-direction
-Boolean, default `true`. Keep the same direction of a bullet bill when unfrozen. (_Since TheXTech version 1.3.5.1_)
+Boolean, default `true`. Keep the same direction of a bullet bill when unfrozen. 
+
+(_Since TheXTech version 1.3.5.1_)
 
 * Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/keep-bullet-bill-direction-true.gif).
 * Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/keep-bullet-bill-direction-false.gif).
 
 ## fix-pswitch-dragon-coin
-Boolean, default `true`. Avoids the dragon coins (NPC-274) being transformed into the block by the P-Switch activation. (_Since TheXTech version 1.3.5.1_)
+Boolean, default `true`. Avoids the dragon coins (NPC-274) being transformed into the block by the P-Switch activation. 
+
+(_Since TheXTech version 1.3.5.1_)
+
+## fix-swooper-start-while-inactive
+Boolean, default `true`. Prevent the Swoooer (NPC-271) being activated while inactive. If disabled, the On-Activation event and flight start sound will be played when swooper is inactive: flight away off the screen and re-appeared back into the visible area where NPC won't re-spawn until player get off the area. 
+
+(_Since TheXTech version 1.3.5.2_)
+
+## fix-FreezeNPCs-no-reset
+Boolean, default `false`. Avoid frozen NPC (using stopwatch or green P-Switch) being de-spawned after player gone away and came back again. The fix is **very experimental and works unstable**, kept disabled by default. 
+
+(_Since TheXTech version 1.3.5.2_)
+
+## world-map-stars-show-policy
+Enumeration, default `unspecified`. Select the policy of the per-level stars amount on the world map. **Note:** The WLDX-side option has higher priority over this value. This value at compat.ini has higher priority over global game settings.
+
+Allowed values:
+* `unspecified` - Prefer the behavior, defined by global game settings.
+* `hide` - Always hide any per-level stars counters.
+* `show-collected` - Display the number of already-collected stars only. Don't display the amount number at all.
+* `show` - Display the number of collected and available stars.
+
+- **Note 1:** The stars counter will not be shown if level has no available stars.
+- **Note 2:** Some levels may display improer stars count (because of friendly (i.e. non-collectable) stars being counted). This is the fault of the old level editor. To fix the issue, you can open the level and re-save it using Moondust Editor that will properly count the available stars number exclude all friendly stars.
+
+(_Since TheXTech version 1.3.5.2_)
+
+
+# `[speedrun]` section
+_This section is available since TheXTech 1.3.5.2_
+
+The `[speedrun]` section allows configuring the behavior of the speed-run timer at the episode or at the evety individual level. There are the next parameters supported:
+
+## stop-timer-by
+Enumeration, default `none`. The type of event that should trigger the global timer stop.
+
+Allowed values:
+* `none` - No special timer stop conditions. The timer will stop once "End Game" built-in event got triggered.
+* `event` - Stop the timer when event with given name got triggered (for example, trigger when defeating the final boss of the episode, or getting the goal treasure that means episode has been completed, etc.).
+* `leave` - Stop the timer when player left the level by one of available exit types. Suggested at the final level in the episode that finishes the story.
+* `enter` - Stop the timer when player entered the level. Suggested for levels built as credits.
+
+## stop-timer-at
+String, default `Boss Dead`. Depending on the `stop-timer-by` value, this means the name of the event got triggered, or the level file name (without extension) got been entered or left.
 
 
 # Example of the file:
@@ -141,4 +197,11 @@ fix-autoscroll-speed = true
 fix-blooper-stomp-effect = true
 keep-bullet-bill-direction = true
 fix-pswitch-dragon-coin = true
+fix-swooper-start-while-inactive = true
+fix-FreezeNPCs-no-reset = false
+world-map-stars-show-policy = unspecified
+
+[speedrun]
+stop-timer-by = event
+stop-timer-at = "Demon dead, demon dead!"
 ```
