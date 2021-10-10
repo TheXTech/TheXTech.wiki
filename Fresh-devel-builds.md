@@ -13,12 +13,12 @@ There are just builds of the engine itself without specific game assets, can be 
 * [Plain runtime for Windows ARM64](https://builds.wohlsoft.ru/win-arm/thextech-bin-arm64-master.7z), Requires the [compatible VC runtime](https://builds.wohlsoft.ru/win-arm/VC_redist.arm64.exe) to be installed.
 
 ## Linux x86_64
-* [Plain runtime for Ubuntu 20.04 amd64 and compatible](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-amd64-master.tar.gz)
-* [Plain runtime for Ubuntu 18.04 amd64 and compatible](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-bin-ubuntu-18-04-amd64-master.tar.gz)
-* [Plain runtime for Ubuntu 16.04 amd64 and compatible](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-amd64-master.tar.gz)
+* [Plain runtime for Generic Linux (Built on Ubuntu 20.04) amd64 and compatible](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-amd64-master.tar.gz)
+* [Plain runtime for Generic Linux (Built on Ubuntu 18.04) amd64 and compatible](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-bin-ubuntu-18-04-amd64-master.tar.gz)
+* [Plain runtime for Generic Linux (Built on Ubuntu 16.04) amd64 and compatible](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-amd64-master.tar.gz)
 
 ## Linux i386
-* [Plain runtime for Ubuntu 16.04 i386 and compatible](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-i386-master.tar.gz)
+* [Plain runtime for Generic Linux (Built on Ubuntu 16.04) i386 and compatible](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-i386-master.tar.gz)
 
 ## macOS
 This is the simply a template app intended you will make the package of the game by yourself by adding assets into the `Content/Resources/assets` subdirectory at the bundle, and tweaking the `Content/Info.plist` to specify the custom bundle name and the path to a custom icon (ICNS format).
