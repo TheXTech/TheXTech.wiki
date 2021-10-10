@@ -17,13 +17,23 @@ The IPC protocol is fully compatible with Moondust Engine. To begin the IPC sess
 All commands should work asynchronously.
 
 ### Editor (client-side)
-Right now Editor has two client-side commands which can be executed by a message sent from Engine:
+There are Editor side commands which can be executed by a message sent from Engine into Editor:
 
 * `CMD:CONNECT_TO_ENGINE` - A first Engine message which notifies that it's ready to receive a level data. When Editor receives this command, it should send an `SEND_LVLX: <full path to level>` message with a following raw level data (see Engine's messages). Otherwise, Engine will send this message again, and later, Engine will be closed with a timeout error message.
 * `CMD:ENGINE_CLOSED` - This command notifies that Engine preparing to be closed and disconnects the IPC interface.
+* `CMD:NUM_STARS <num stars>` - This command returns the number of collected stars back to the Editor.
+* `CMD:TAKEN_BLOCK\nTAKEN_BLOCK_END\n<PGE-X block data>` - This command notifies Editor about the taken block object at the game to pop-up the properties box you can use to change its properties and place back into the game. Block data should be in the same as in the LVLX file, for example:
+```
+BLOCK\n
+ID:437;X:-199552;Y:-200288;W:320;H:224;AS:0;
+BLOCK_END\n
+```
+* `CMD:TAKEN_BGO\nTAKEN_BGO_END\n<PGE-X BGO data>` - This command notifies Editor about the taken background object at the game to pop-up the properties box you can use to change its properties and place back into the game. BGO data should be in the same format as in the LVLX file.
+* `CMD:TAKEN_NPC\nTAKEN_NPC_END\n<PGE-X NPC data>` - This command notifies Editor about the taken NPC at the game to pop-up the properties box you can use to change its properties and place back into the game. NPC data should be in a same format as in LVLX file.
+* `CMD:PLAYER_SETUP_UPDATE <pid> <cr> <st> <vt> <vs>` - This command returns the last playable character state that can be used again in the next test. `pid` - number of the player (1 or 2); `cr` - Number of character; `st` - Number of state; `vt` - Type of the vehicle/mount; `vs` - State of the vehicle/mount. **Note:** in a two-player mode, this command will be sent twice: one sent command per player.
 
 ### Engine (server-side)
-Engine together with an ability to receive raw data of a scratch level file and run it, also has a set of useful commands.
+Engine together with an ability to receive raw data of a scratch level file and run it, also has a set of useful commands that can be sent from Editor into Engine.
 
 * `SEND_LVLX: <full path to level>\n` - A greeting message, sent by Editor after initial Engine's request. After sending of this message, Editor must send a full dump of a full level file in the PGE-X LVLX format as a message (means, this dump must be base64-encoded). It's allowed to split level data into multiple small pieces which can be sent sequentially as a separated messages. When all level data was sent, Editor must send the `PARSE_LVLX` message to confirm that level transferring have been completed. Engine will start a parsing of received level data and will start a game if no errors occurred.
 * `MSGBOX: <any text>` - Show a pop-up message box with a given raw text while level testing game is running.
@@ -38,3 +48,4 @@ BLOCK_END\n
 * `PLACEITEM: NPC_PLACE\nNPC_PLACE_END\n\n<PGE-X NPC data>` - (Magic Hand mode only) - Turn the placing mode of non-playable character (NPC) with given propertoes, or alter properties of a holding NPC entry. NPC data should be in a same format as in LVLX file.
 * `SET_LAYER: <name of layer>` - Change a destination layer of currently placing object. 
 (Added in [April 19, 2020](https://github.com/Wohlstand/TheXTech/commit/3a1fd7722a4e89fc78a8488977095bfcfb14bf05))
+* `SET_NUMSTARS: <number>` - Specify the number of collected starts to verify the work of stars-dependent features and scripts. (_Since TheXTech 1.3.5.2_)
