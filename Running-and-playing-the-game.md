@@ -35,6 +35,7 @@ The game supports many ways of controlling.
 - Alt-Run - S
 
 However, there are also functional keys used that you can't re-map:
+- F3 - Show/Hide the render statistics at the top of the screen. Mainly used to debug the performance of the game.
 - F11 - Start/Stop the GIF recording (except macOS, the key has been reserved for use with the "show desktop" built-in feature)
 - F10 - Start/Stop the GIF recording on macOS
 - F12 - Take the screenshot
