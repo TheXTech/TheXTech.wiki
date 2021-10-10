@@ -1,24 +1,46 @@
 The executable of TheXTech engine has a support for command line arguments to get a bit more control over the game:
 
 ```bash
-thextech  [-i] [-k] [-x] [-m] [-a] [-g] [-b] [-p] [-s] [-f] 
-          [-2 <c1;s2;m0;t0 : c - character, s - state, m - mount, t - mount type>] 
-          [-1 <c1;s2;m0;t0 : c - character, s - state, m - mount, t - mount type>] 
-          [-n <number 1 or 2>] 
-          [-l <file path>] [-r <render type>] [--] [--version] [-h]
+thextech  [-abfghikmpsx] [--bg-input] [--no-frameskip] [--show-controls]
+          [--speed-run-semitransparent] [--verbose] [--version] [-1
+          <c1;s2;m0;t0>] [-2 <c1;s2;m0;t0>] [-c <directory path>] [-l
+          <file path>] [-n <number 1 or 2>] [-r <render type>]
+          [--compat-level <modern, smbx2, smbx3>] [--show-battery-status
+          <0, 1, 2, 3, or 4>] [--speed-run-mode <0, 1, 2, or 3>]
           <path to file>
 ```
+
+# General
+* `--,  --ignore_rest` - Ignores the rest of the labeled arguments following this flag.
+* `--version` - Displays version information and exits.
+* `-h,  --help` - Displays usage information and exits.
 
 ## Setup
 * `-m,  --show-fps` - Show FPS counter on the screen.
 * `-x,  --max-fps` - Run FPS as fast as possible (when vertical synchronization is active, this option has no effect).
 * `-s,  --no-sound` - Disable sound and play the game in silence.
 * `-f,  --frameskip` - Enable frame skipping mode.
+* ` --bg-input` - Allow background input for joysticks
 * `-p,  --never-pause` - Keep game always active even window have no focus (useful for debugging and testing).
 * `-r <render type>,  --render <render type>` Render mode:
-  * `sw` - Software (used as a fallback when hardware doesn't works)
-  * `hw` - Hardware (working by default)
-  * `vsync` - Hardware with vsync
+  * `sw` - Software render (used as a fallback when hardware doesn't works)
+  * `hw` - Hardware accelerated render (working by default)
+  * `vsync` - Hardware accelerated with the v-sync enabled
+* `--show-battery-status` - Display the battery status indicator (if available)
+  * `0` - Never show (Default)
+  * `1` - Show on fullscreen only when battery low
+  * `2` - Show when battery low
+  * `3` - Show always on fullscreen only
+  * `4` - Always show
+* `--show-controls` - Display current controller state while the game process
+* `-c <directory path>` Specify the different assets root directory to play (**Note:** The user directory will stay the same as without this option, the assets root gets never written)
+
+
+## Gameplay
+* `--compat-level` - Enforce the specific gameplay compatibiltiy level
+  * `modern` - TheXTech native, all features and fixes enabled (Default)
+  * `smbx2` - Disables all features and bugfixes except fixed at SMBX2
+  * `smbx13` - Enforces the full compatibility with the SMBX 1.3 behaviour
 
 ## Speed-Running mode
 It's a special feature that was added to The X-Tech 1.3.4. It enables the playthrough stopwatch that shows how long was passed since the level and episode start.
