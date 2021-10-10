@@ -13,12 +13,12 @@ There are just builds of the engine itself without specific game assets, can be 
 * [Plain runtime for Windows ARM64](https://builds.wohlsoft.ru/win-arm/thextech-bin-arm64-master.7z), Requires the [compatible VC runtime](https://builds.wohlsoft.ru/win-arm/VC_redist.arm64.exe) to be installed.
 
 ## Linux x86_64
-* [Plain runtime for Generic Linux (Built on Ubuntu 20.04) amd64 and compatible](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-amd64-master.tar.gz)
-* [Plain runtime for Generic Linux (Built on Ubuntu 18.04) amd64 and compatible](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-bin-ubuntu-18-04-amd64-master.tar.gz)
-* [Plain runtime for Generic Linux (Built on Ubuntu 16.04) amd64 and compatible](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-amd64-master.tar.gz)
+* [Plain runtime for Generic Linux (Built on Ubuntu 20.04) amd64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-amd64-master.tar.gz)
+* [Plain runtime for Generic Linux (Built on Ubuntu 18.04) amd64](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-bin-ubuntu-18-04-amd64-master.tar.gz)
+* [Plain runtime for Generic Linux (Built on Ubuntu 16.04) amd64](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-amd64-master.tar.gz)
 
 ## Linux i386
-* [Plain runtime for Generic Linux (Built on Ubuntu 16.04) i386 and compatible](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-i386-master.tar.gz)
+* [Plain runtime for Generic Linux (Built on Ubuntu 16.04) i386](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-i386-master.tar.gz)
 
 ## macOS
 This is the simply a template app intended you will make the package of the game by yourself by adding assets into the `Content/Resources/assets` subdirectory at the bundle, and tweaking the `Content/Info.plist` to specify the custom bundle name and the path to a custom icon (ICNS format).
@@ -45,12 +45,12 @@ There are some tablets running Windows that have the ARM64 processor.
 
 ## Linux x86_64
 There are assemblies built on the Ubuntu system of various versions. May work on other Linux distributions in the condition of libc and OpenGL libraries.
-* [Adventures of Demo for Ubuntu 16.04 64-bit](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-adventures-of-demo-ubuntu-16-04-amd64-master.tar.gz)
-* [Adventures of Demo for Ubuntu 18.04 64-bit](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-adventures-of-demo-ubuntu-18-04-amd64-master.tar.gz)
-* [Adventures of Demo for Ubuntu 20.04 64-bit](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-adventures-of-demo-ubuntu-20-04-amd64-master.tar.gz)
+* [Adventures of Demo for Generic Linux (Built on Ubuntu 16.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-adventures-of-demo-ubuntu-16-04-amd64-master.tar.gz)
+* [Adventures of Demo for Generic Linux (Built on Ubuntu 18.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-adventures-of-demo-ubuntu-18-04-amd64-master.tar.gz)
+* [Adventures of Demo for Generic Linux (Built on Ubuntu 20.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-adventures-of-demo-ubuntu-20-04-amd64-master.tar.gz)
 
 ## Linux i386
-* [Adventures of Demo for Ubuntu 16.04 32-bit](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-adventures-of-demo-ubuntu-16-04-i386-master.tar.gz)
+* [Adventures of Demo for Generic Linux (Built on Ubuntu 16.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-adventures-of-demo-ubuntu-16-04-i386-master.tar.gz)
 
 ## macOS
 There are unsigned packages for macOS, you are required to unlock them at the Gatekeeper manually.
@@ -86,12 +86,12 @@ There are some tablets running Windows that have the ARM64 processor.
 
 ## Linux x86_64
 There are assemblies built on the Ubuntu system of various versions. May work on other Linux distributions in the condition of libc and OpenGL libraries.
-* [SMBX for Ubuntu 16.04 64-bit](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-super-mario-bros-x-ubuntu-16-04-amd64-master.tar.gz)
-* [SMBX for Ubuntu 18.04 64-bit](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-super-mario-bros-x-ubuntu-18-04-amd64-master.tar.gz)
-* [SMBX for Ubuntu 20.04 64-bit](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-super-mario-bros-x-ubuntu-20-04-amd64-master.tar.gz)
+* [SMBX for Generic Linux (Built on Ubuntu 16.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-super-mario-bros-x-ubuntu-16-04-amd64-master.tar.gz)
+* [SMBX for Generic Linux (Built on Ubuntu 18.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-super-mario-bros-x-ubuntu-18-04-amd64-master.tar.gz)
+* [SMBX for Generic Linux (Built on Ubuntu 20.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-super-mario-bros-x-ubuntu-20-04-amd64-master.tar.gz)
 
 ## Linux i386
-* [SMBX for Ubuntu 16.04 32-bit](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-super-mario-bros-x-ubuntu-16-04-i386-master.tar.gz)
+* [SMBX for Generic Linux (Built on Ubuntu 16.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-super-mario-bros-x-ubuntu-16-04-i386-master.tar.gz)
 
 ## macOS
 There are unsigned packages for macOS, you are required to unlock them at the Gatekeeper manually.
