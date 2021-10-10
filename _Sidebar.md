@@ -16,9 +16,10 @@
 
 ## Advanced use
 * [Command-line arguments](Command-line-arguments)
-* [Tune game settings](thextech.ini---Tune-game-settings)
-* [Tune the compatibility](compat.ini---Tune-the-compatibility)
+* [thextech.ini: Tune game settings](thextech.ini---Tune-game-settings)
+* [compat.ini: Tune the compatibility](compat.ini---Tune-the-compatibility)
 * [Run old packed games](How-to-TheXTechize-the-old-game)
+* [gameinfo.ini: Customize the game](gameinfo.ini)
 
 ## Hacking
 * [Build the game](Building-the-game)
