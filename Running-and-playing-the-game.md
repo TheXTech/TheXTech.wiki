@@ -65,5 +65,8 @@ Unlike Linux and Windows versions, the Mac version getting the different way of 
 
 The game builds for macOS do support the x86_64 (the rest of Mac devices) and ARM64 (the new Apple Silicon M1 processors appear at modern laptops and MacMini devices) architectures.
 
+## Android
+The version for Android is the sort of a general runtime package. You can unpack various assets archives and switch between them while launching the game. Every assets pack means the different set of default resources, and also may mean the different game or modification.
+
 ## Haiku
 Right now there are no pre-built packages made for Haiku yet. However, you can [build the game from the source code yourself](https://github.com/Wohlstand/TheXTech/wiki/Building-on-Haiku).
