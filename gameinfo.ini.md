@@ -1,4 +1,4 @@
-This is a special file used to declare the game settings per assets package: Define the game title, character names, specify behavior for intro and outro scenes, add more credits lines, and some other properties.
+This is a special file used to declare the game settings per assets package: Define the game title, character names, specify behavior for intro and outro scenes, add more credits lines, and some other properties. This file should be placed at the assets root directory (among with intro.lvl(x) and outro.lvl(x)).
 
 # `[game]`
 General game properties.
