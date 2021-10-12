@@ -69,6 +69,18 @@ make -j 4
 ninja
 ```
 
+**If you plan to make the package of the game**
+
+You can produce the game build that will be suitable for installable packages if you follow the next conditions:
+* Suggested to use the system-wide installed SDL2 `-DUSE_SYSTEM_SDL2=ON`. Use the vendored SDL2 version once system-wide version is too old (minimal SDL2 version supported is 2.0.8)
+* Customize the executable name using `-DTHEXTECH_EXECUTABLE_NAME="gamename"` to avoid the possible name collision when installing multiple games built on the same engine.
+* Specify the default path where assets package (read-only) will be installed: `-DTHEXTECH_FIXED_ASSETS_PATH=/usr/share/games/gamename`
+* Specify the name of the user directory that will be created at user's home directory where are settings, game saves, taken screenshots and GIF recordings, logs, and user-providen episodes and battle levels: `-DTHEXTECH_USER_DIR_NAME=.my-game-name`
+* When building the package, download one of existing [game assets packages](Game-assets-packages) or provide your own modification you do have. All content of the assets archive should be installed into the directory specified at the `THEXTECH_FIXED_ASSETS_PATH` argument.
+
+**Troubleshooting:**
+* On ArchLinux, please avoid using the `-Wformat` and `-Wformat-security` arguments as they breaks the libFfeeImage build.
+
 
 ## Running and debugging a build
 The built game will not work until you will prepare the game root. Please prepare the game root until you will be able to run a game. The game root by default is located at your home directory and you can have multiple builds with different configurations and modes, all will use the same game root directory at your home directory.
