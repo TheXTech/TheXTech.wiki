@@ -121,6 +121,7 @@ cmake \
     -DDESKTOP_GENERIC_NAME="Super Mario Bros. X" \
     -DDESKTOP_COMMENT="The Mario fan game" \
     -DTHEXTECH_EXECUTABLE_NAME="thextech-smbx" \
+    -DTHEXTECH_PACKAGE_NAME="thextech-smbx" \
     -DCPACK_DEBIAN_PACKAGE_HOMEPAGE="https://wohlsoft.ru" \
     \
     -DCPACK_GENERATOR=DEB \
