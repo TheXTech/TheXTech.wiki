@@ -122,9 +122,9 @@ cmake \
     -DDESKTOP_COMMENT="The Mario fan game" \
     -DTHEXTECH_EXECUTABLE_NAME="thextech-smbx" \
     -DTHEXTECH_PACKAGE_NAME="thextech-smbx" \
-    -DCPACK_DEBIAN_PACKAGE_HOMEPAGE="https://wohlsoft.ru" \
     \
     -DCPACK_GENERATOR=DEB \
+    -DCPACK_DEBIAN_PACKAGE_HOMEPAGE="https://wohlsoft.ru" \
     -DCPACK_DEBIAN_PACKAGE_RELEASE=1 \
     -DCPACK_DEBIAN_PACKAGE_ARCHITECTURE=amd64 \
     -DCPACK_DEBIAN_PACKAGE_DEPENDS="libsdl2-2.0-0, libpng16-16, libjpeg8" \
