@@ -88,6 +88,8 @@ mkdir -p ~/.PGE_Project/thextech/
 ## Packages creation
 You can produce the game build that will be suitable for installable packages if you follow the next conditions:
 * Suggested to use the system-wide installed SDL2 `-DUSE_SYSTEM_SDL2=ON`. Use the vendored SDL2 version once system-wide version is too old (minimal SDL2 version supported is 2.0.8)
+* Disable the shared mode of MixerX using the `-DPGE_SHARED_SDLMIXER=OFF` flag.
+* Make usage of system-wide libPNG and libJPEG: `-DUSE_FREEIMAGE_SYSTEM_LIBS=ON`.
 * Customize the executable name using `-DTHEXTECH_EXECUTABLE_NAME="gamename"` to avoid the possible name collision when installing multiple games built on the same engine.
 * Specify the default path where assets package (read-only) will be installed: `-DTHEXTECH_FIXED_ASSETS_PATH=/usr/share/games/gamename`
 * Specify the name of the user directory that will be created at user's home directory where are settings, game saves, taken screenshots and GIF recordings, logs, and user-providen episodes and battle levels: `-DTHEXTECH_USER_DIR_NAME=.my-game-name`
