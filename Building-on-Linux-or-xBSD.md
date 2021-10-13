@@ -138,4 +138,51 @@ ninja
 cpack .
 ```
 
+Extra parameters for DEB that you can set: https://cmake.org/cmake/help/v3.14/cpack_gen/deb.html
+
+Please edit this script to fit the thing into your local system specifics.
+
+### RPM example
+
+Here is a little script example on how to make the RPM package for x86_64 architecture:
+
+```bash
+# Create a build directory
+mkdir build-deb
+cd build-deb
+
+# Configure the build
+cmake \
+    -G Ninja \
+    -DPGE_SHARED_SDLMIXER=OFF \
+    -DUSE_SYSTEM_SDL2=ON \
+    -DUSE_FREEIMAGE_SYSTEM_LIBS=ON \
+    -DCMAKE_INSTALL_PREFIX=/usr \
+    -DCMAKE_BUILD_TYPE=MinSizeRel \
+    -DTHEXTECH_FIXED_ASSETS_PATH=/usr/share/games/smbx \
+    -DTHEXTECH_SOURCE_ASSETS_PATH="/home/vitaly/.PGE_Project/a2xtech-packs/assets/thextech-smbx13-assets-full" \
+    -DTHEXTECH_USER_DIR_NAME=".thextech-smbx" \
+    -DDESKTOP_NAME="Super Mario Bros. X" \
+    -DDESKTOP_GENERIC_NAME="Super Mario Bros. X" \
+    -DDESKTOP_COMMENT="The Mario fan game" \
+    -DTHEXTECH_EXECUTABLE_NAME="thextech-smbx" \
+    -DTHEXTECH_PACKAGE_NAME="thextech-smbx" \
+    \
+    -DCPACK_GENERATOR=RPM \
+    -DCPACK_RPM_PACKAGE_URL="https://wohlsoft.ru" \
+    -DCPACK_RPM_PACKAGE_RELEASE=1 \
+    -DCPACK_RPM_PACKAGE_ARCHITECTURE=x86_64 \
+    -DCPACK_RPM_PACKAGE_REQUIRES="SDL2, libpng" \
+    -DCPACK_RPM_PACKAGE_DESCRIPTION="The Super Mario fan game" \
+..
+
+# Build the project
+ninja
+
+# Pack the project
+cpack .
+```
+
+Extra parameters for RPM that you can set: https://cmake.org/cmake/help/v3.14/cpack_gen/rpm.html
+
 Please edit this script to fit the thing into your local system specifics.
