@@ -69,19 +69,6 @@ make -j 4
 ninja
 ```
 
-**If you plan to make the package of the game**
-
-You can produce the game build that will be suitable for installable packages if you follow the next conditions:
-* Suggested to use the system-wide installed SDL2 `-DUSE_SYSTEM_SDL2=ON`. Use the vendored SDL2 version once system-wide version is too old (minimal SDL2 version supported is 2.0.8)
-* Customize the executable name using `-DTHEXTECH_EXECUTABLE_NAME="gamename"` to avoid the possible name collision when installing multiple games built on the same engine.
-* Specify the default path where assets package (read-only) will be installed: `-DTHEXTECH_FIXED_ASSETS_PATH=/usr/share/games/gamename`
-* Specify the name of the user directory that will be created at user's home directory where are settings, game saves, taken screenshots and GIF recordings, logs, and user-providen episodes and battle levels: `-DTHEXTECH_USER_DIR_NAME=.my-game-name`
-* When building the package, download one of existing [game assets packages](Game-assets-packages) or provide your own modification you do have. All content of the assets archive should be installed into the directory specified at the `THEXTECH_FIXED_ASSETS_PATH` argument.
-
-**Troubleshooting:**
-* On ArchLinux, please avoid using the `-Wformat` and `-Wformat-security` arguments as they breaks the libFfeeImage build.
-
-
 ## Running and debugging a build
 The built game will not work until you will prepare the game root. Please prepare the game root until you will be able to run a game. The game root by default is located at your home directory and you can have multiple builds with different configurations and modes, all will use the same game root directory at your home directory.
 
@@ -96,3 +83,56 @@ mkdir -p ~/.PGE_Project/thextech/
 - Unpack content of archive into your `~/.PGE_Project/thextech/` directory
 - Make in the `~/.PGE_Project/thextech/` directory the "worlds" folder and put any compatible episodes you have (all episodes made for an original SMBX 1.3 and earlier will work here). Optionally you can make the "battle" folder and put a bunch of level fils which will be used for battle arena purposes.
 - Once your game root directory is ready, feel free to run the `output/bin/thextech` binary to start a game.
+
+
+## Packages creation
+You can produce the game build that will be suitable for installable packages if you follow the next conditions:
+* Suggested to use the system-wide installed SDL2 `-DUSE_SYSTEM_SDL2=ON`. Use the vendored SDL2 version once system-wide version is too old (minimal SDL2 version supported is 2.0.8)
+* Customize the executable name using `-DTHEXTECH_EXECUTABLE_NAME="gamename"` to avoid the possible name collision when installing multiple games built on the same engine.
+* Specify the default path where assets package (read-only) will be installed: `-DTHEXTECH_FIXED_ASSETS_PATH=/usr/share/games/gamename`
+* Specify the name of the user directory that will be created at user's home directory where are settings, game saves, taken screenshots and GIF recordings, logs, and user-providen episodes and battle levels: `-DTHEXTECH_USER_DIR_NAME=.my-game-name`
+* When building the package, download one of existing [game assets packages](Game-assets-packages) or provide your own modification you do have. All content of the assets archive should be installed into the directory specified at the `THEXTECH_FIXED_ASSETS_PATH` argument.
+
+**Troubleshooting:**
+* On ArchLinux, please avoid using the `-Wformat` and `-Wformat-security` arguments as they breaks the libFfeeImage build.
+
+### DEB example
+Here is a little script example on how to make the DEB package on Ubuntu 20.04 for amd64 architecture:
+
+```bash
+# Create a build directory
+mkdir build-deb
+cd build-deb
+
+# Configure the build
+cmake \
+    -G Ninja \
+    -DPGE_SHARED_SDLMIXER=OFF \
+    -DUSE_SYSTEM_SDL2=ON \
+    -DUSE_FREEIMAGE_SYSTEM_LIBS=ON \
+    -DCMAKE_INSTALL_PREFIX=/usr \
+    -DCMAKE_BUILD_TYPE=MinSizeRel \
+    -DTHEXTECH_FIXED_ASSETS_PATH=/usr/share/games/smbx \
+    -DTHEXTECH_SOURCE_ASSETS_PATH="/full/path/to/unpacket/assets/thextech-smbx13-assets-full" \
+    -DTHEXTECH_USER_DIR_NAME=".thextech-smbx" \
+    -DDESKTOP_NAME="Super Mario Bros. X" \
+    -DDESKTOP_GENERIC_NAME="Super Mario Bros. X" \
+    -DDESKTOP_COMMENT="The Mario fan game" \
+    -DTHEXTECH_EXECUTABLE_NAME="thextech-smbx" \
+    -DCPACK_DEBIAN_PACKAGE_HOMEPAGE="https://wohlsoft.ru" \
+    \
+    -DCPACK_GENERATOR=DEB \
+    -DCPACK_DEBIAN_PACKAGE_RELEASE=1 \
+    -DCPACK_DEBIAN_PACKAGE_ARCHITECTURE=amd64 \
+    -DCPACK_DEBIAN_PACKAGE_DEPENDS="libsdl2-2.0-0, libpng16-16, libjpeg8" \
+    -DCPACK_DEBIAN_PACKAGE_DESCRIPTION="The Super Mario fan game developed by Andrew Spinks in the past" \
+..
+
+# Build the project
+ninja
+
+# Pack the project
+cpack .
+```
+
+Please edit this script to fit the thing into your local system specifics.
