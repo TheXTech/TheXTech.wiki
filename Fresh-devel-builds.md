@@ -71,7 +71,7 @@ The game will be installed at system, default assets will appear at `/usr/share/
 * [Adventures of Demo for Debian-liek Linux (Built on Ubuntu 16.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-adventures-of-demo-ubuntu-16-04-i386-master.deb)
 
 ### AUR packages
-There is an AUR package, maintanied by YidaozhanYa. The game will be installed at system, default assets will appear at `/usr/share/games/thextech-aod`, and user directory for game saves, custom worlds, logs, screenshots will appear at `~/.thextech-aod` directory.
+There is an AUR package, maintained by YidaozhanYa. The game will be installed at system, default assets will appear at `/usr/share/games/thextech-aod`, and user directory for game saves, custom worlds, logs, screenshots will appear at `~/.thextech-aod` directory.
 
 ```bash
 yay -Sua --batchinstall thextech-adventuresofdemo
@@ -136,7 +136,7 @@ The game will be installed at system, default assets will appear at `/usr/share/
 * [SMBX for Debian-like Linux (Built on Ubuntu 16.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-super-mario-bros-x-ubuntu-16-04-i386-master.deb)
 
 ### AUR packages
-There is an AUR package, maintanied by YidaozhanYa. The game will be installed at system, default assets will appear at `/usr/share/games/thextech-smbx`, and user directory for game saves, custom worlds, logs, screenshots will appear at `~/.thextech-smbx` directory.
+There is an AUR package, maintained by YidaozhanYa. The game will be installed at system, default assets will appear at `/usr/share/games/thextech-smbx`, and user directory for game saves, custom worlds, logs, screenshots will appear at `~/.thextech-smbx` directory.
 
 ```bash
 yay -Sua --batchinstall thextech-supermariobrosx
