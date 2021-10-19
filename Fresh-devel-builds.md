@@ -5,19 +5,21 @@ There are links to all in-development and experimental versions for TheXTech eng
 # Plain runtime
 There are just builds of the engine itself without specific game assets, can be used for updates of existing TheXTech-based games, or for use as a replacement for vanilla SMBX engine.
 
-## Windows x86
+## Windows
+### x86
 * [Plain runtime for Windows 64-bit (Modern platforms)](https://builds.wohlsoft.ru/win32/thextech-bin-win64-master.7z)
 * [Plain runtime for Windows 32-bit (Legacy platforms)](https://builds.wohlsoft.ru/win32/thextech-bin-win32-master.7z)
 
-## Windows ARM64
+### ARM64
 * [Plain runtime for Windows ARM64](https://builds.wohlsoft.ru/win-arm/thextech-bin-arm64-master.7z), Requires the [compatible VC runtime](https://builds.wohlsoft.ru/win-arm/VC_redist.arm64.exe) to be installed.
 
-## Linux x86_64
+## Linux
+### x86_64
 * [Plain runtime for Generic Linux (Built on Ubuntu 20.04) amd64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-amd64-master.tar.gz)
 * [Plain runtime for Generic Linux (Built on Ubuntu 18.04) amd64](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-bin-ubuntu-18-04-amd64-master.tar.gz)
 * [Plain runtime for Generic Linux (Built on Ubuntu 16.04) amd64](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-amd64-master.tar.gz)
 
-## Linux i386
+### i386
 * [Plain runtime for Generic Linux (Built on Ubuntu 16.04) i386](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-i386-master.tar.gz)
 
 ## macOS
@@ -43,14 +45,32 @@ The rest of the desktop computers and laptops were based on this processor archi
 There are some tablets running Windows that have the ARM64 processor.
 * [Adventures of Demo for Windows ARM64](https://builds.wohlsoft.ru/win-arm/thextech-adventures-of-demo-arm64-master.7z), Requires the [compatible VC runtime](https://builds.wohlsoft.ru/win-arm/VC_redist.arm64.exe) to be installed.
 
-## Linux x86_64
-There are assemblies built on the Ubuntu system of various versions. May work on other Linux distributions in the condition of libc and OpenGL libraries.
+## Linux
+There are assemblies built on the Ubuntu system of various versions. They work on other Linux distributions in the condition of libc and OpenGL libraries aren't newer than Ubuntu version used in the build process.
+
+### Portable tar.gz
+Unpack at any directory and use with the same way as on Windows
+
+#### x86_64
 * [Adventures of Demo for Generic Linux (Built on Ubuntu 16.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-adventures-of-demo-ubuntu-16-04-amd64-master.tar.gz)
 * [Adventures of Demo for Generic Linux (Built on Ubuntu 18.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-adventures-of-demo-ubuntu-18-04-amd64-master.tar.gz)
 * [Adventures of Demo for Generic Linux (Built on Ubuntu 20.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-adventures-of-demo-ubuntu-20-04-amd64-master.tar.gz)
 
-## Linux i386
+#### i386
 * [Adventures of Demo for Generic Linux (Built on Ubuntu 16.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-adventures-of-demo-ubuntu-16-04-i386-master.tar.gz)
+
+### DEB-packages
+The game will be installed at system, default assets will appear at `/usr/share/games/thextech/aod`, and user directory for game saves, custom worlds, logs, screenshots will appear at `~/.thextech-aod` directory.
+
+`<Comming soon>`
+
+### AUR packages
+There is an AUR package, maintanied by YidaozhanYa. The game will be installed at system, default assets will appear at `/usr/share/games/thextech-aod`, and user directory for game saves, custom worlds, logs, screenshots will appear at `~/.thextech-aod` directory.
+
+```bash
+yay -Sua --batchinstall thextech-adventuresofdemo
+```
+
 
 ## macOS
 There are unsigned packages for macOS, you are required to unlock them at the Gatekeeper manually.
@@ -84,14 +104,38 @@ The rest of the desktop computers and laptops were based on this processor archi
 There are some tablets running Windows that have the ARM64 processor.
 * [SMBX for Windows ARM64](https://builds.wohlsoft.ru/win-arm/thextech-super-mario-bros-x-arm64-master.7z), Requires the [compatible VC runtime](https://builds.wohlsoft.ru/win-arm/VC_redist.arm64.exe) to be installed.
 
-## Linux x86_64
-There are assemblies built on the Ubuntu system of various versions. May work on other Linux distributions in the condition of libc and OpenGL libraries.
+## Linux
+There are assemblies built on the Ubuntu system of various versions. They work on other Linux distributions in the condition of libc and OpenGL libraries aren't newer than Ubuntu version used in the build process.
+
+### Portable tar.gz
+Unpack at any directory and use with the same way as on Windows
+
+#### x86_64
 * [SMBX for Generic Linux (Built on Ubuntu 16.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-super-mario-bros-x-ubuntu-16-04-amd64-master.tar.gz)
 * [SMBX for Generic Linux (Built on Ubuntu 18.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-super-mario-bros-x-ubuntu-18-04-amd64-master.tar.gz)
 * [SMBX for Generic Linux (Built on Ubuntu 20.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-super-mario-bros-x-ubuntu-20-04-amd64-master.tar.gz)
 
-## Linux i386
+#### Linux i386
 * [SMBX for Generic Linux (Built on Ubuntu 16.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-super-mario-bros-x-ubuntu-16-04-i386-master.tar.gz)
+
+### DEB-packages
+The game will be installed at system, default assets will appear at `/usr/share/games/thextech/smbx`, and user directory for game saves, custom worlds, logs, screenshots will appear at `~/.thextech-smbx` directory.
+
+#### x86_64
+* [SMBX for Debian-like Linux (Built on Ubuntu 16.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-super-mario-bros-x-ubuntu-16-04-amd64-master.deb)
+* [SMBX for Debian-like Linux (Built on Ubuntu 18.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-super-mario-bros-x-ubuntu-18-04-amd64-master.deb)
+* [SMBX for Debian-like Linux (Built on Ubuntu 20.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-super-mario-bros-x-ubuntu-20-04-amd64-master.deb)
+
+#### Linux i386
+* [SMBX for Debian-like Linux (Built on Ubuntu 16.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-super-mario-bros-x-ubuntu-16-04-i386-master.deb)
+
+### AUR packages
+There is an AUR package, maintanied by YidaozhanYa. The game will be installed at system, default assets will appear at `/usr/share/games/thextech-smbx`, and user directory for game saves, custom worlds, logs, screenshots will appear at `~/.thextech-smbx` directory.
+
+```bash
+yay -Sua --batchinstall thextech-supermariobrosx
+```
+
 
 ## macOS
 There are unsigned packages for macOS, you are required to unlock them at the Gatekeeper manually.
