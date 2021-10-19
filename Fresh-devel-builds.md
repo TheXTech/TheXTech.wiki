@@ -149,7 +149,7 @@ This is the special version of the game that can work in your browser! Install i
 * [Self-hosted WebAssembly package for SMBX](https://builds.wohlsoft.ru/webassembly/thextech-super-mario-bros-x-webassembly-master.tar.gz)
 
 ## Assets archive
-This is the archive that contains the game resources for "Adventures of Demo" which you can download with the purpose to play the game on Android, prepare the debug environment for your hacking, produce macOS or Emscripten builds that includes the game resources, or upgrade existing game without touching of the engine.
+This is the archive that contains the game resources for "Super Mario Bros. X" which you can download with the purpose to play the game on Android, prepare the debug environment for your hacking, produce macOS or Emscripten builds that includes the game resources, or upgrade existing game without touching of the engine.
 * [Download the "Super Mario Bros. X" assets archive](https://wohlsoft.ru/TheXTech/_downloads/thextech-smbx13-assets-full.7z)
 
 ## Android
