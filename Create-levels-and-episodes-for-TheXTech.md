@@ -42,6 +42,7 @@ You can save your level and world maps in modern LVLX and WLDX formats as they a
 * The custom "stars needed" message text.
 * Two-way warps.
 * Portal warps.
+* Cannon pipes.
 * "No interscene" flag (when the player enters, show the black screen instead of the player's portrait and their lives left)
 * Ability to don't print the number of collected stars at the destination level when the player stands at the warp entrance.
 
