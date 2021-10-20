@@ -1,4 +1,4 @@
-**thextech.ini** - is the settings file of TheXTech. It will appear in the "*settings*" subdirectory once you start the game for the first time. Here you can easily configure the game options to your liking.
+**thextech.ini** is the settings file of TheXTech. It will appear in the "*settings*" subdirectory once you start the game for the first time. Here you can easily configure the game options to your liking.
 
 # [main]
 This section contains generic settings of the game.
