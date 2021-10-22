@@ -158,7 +158,7 @@ Allowed values:
 # `[speedrun]` section
 _This section is available since TheXTech 1.3.5.2_
 
-The `[speedrun]` section allows configuring the behavior of the speed-run timer at the episode or at the evety individual level. There are the next parameters supported:
+The `[speedrun]` section allows configuring the behavior of the speed-run timer at the episode or at the every individual level. There are the next parameters supported:
 
 ## stop-timer-by
 Enumeration, default `none`. The type of event that should trigger the global timer stop.
