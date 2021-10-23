@@ -36,7 +36,7 @@ This table lists features were available at every branch of SMBX:
 | More than 21 section        |      -     |     -     |       -       |     +    |        +        |
 | Vertical section wrap       |      -     |     +     |       +       |     +    |        +        |
 | Portal warps                |      -     |     +     |       +       |     +    |        +        |
-| Cannon pipes                |      -     |     +     |       -       |     -    |        +        |
+| Cannon pipes                |      -     |     +     |       ?       |     +    |        +        |
 | Two-way warps               |      -     |     +     |       +       |     +    |        +        |
 | BGO Z-Layer/Offset          |      -     |     -     |   Partially*  |     +    |        +        |
 | Warp on-enter event         |      -     |     +     |       -       |     +    |        +        |
