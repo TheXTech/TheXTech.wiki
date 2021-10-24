@@ -94,6 +94,52 @@ The first implementation of the SMBX engine. It was made with Visual Basic 6. Th
 ## Super Mario Bros. X2
 The extension mod over SMBX 1.3 was made as an attempt to resolve the fragmentation around LunaLua and additions, making the organized and united project, founded by Horikawa Otane in 2016'th year. Generally, it's a big hack over the original SMBX executable taken from SMBX 1.3 package, using the DLL Injection method and direct address assembly hacks.
 
+## Advantages of TheXTech over X2
+- Cross-platform support: Windows, macOS, Linux-based systems, Haiku, Emscripten, Android. X2 is able to work on Windows or on UNIX-like operating systems with the Wine. It no longer worked on macOS since 10.15 because of wine support broken.
+- Support for many architectures: x86_64, x86, ARM-compatible, PowerPC-compatible, WebAssembly, etc. X2 supports the x86 and x86_64 architectures only.
+- Lesser RAM usage (Average 70...120 MB usage compared to the 150...300 MB of X2).
+- Lesser processor load (4...40% compared to 30...60% of X2).
+- Much faster loading time (on fast computers it goes almost instant). X2 loads very slow even on averagely powerful computers.
+- Gamesaves will appear at the isolated directory (`settings/gamesaves/<name of episode directory>/<name of world map>.savx`) to don't fill the episode directory with any junk content. Old game saves at episode directory will still be read by the game in order to allow the player to resume their game after the update from SMBX 1.3 to TheXTech.
+- Support for WLDX formats of the Moondust Project, and the almost complete support for LVLX. X2 has partial LVLX support, several unique features of the LVLX format aren't supported by X2.
+- Unicode file paths supported: you are no longer limited with ASCII-only file paths, you can freely name your music files and levels as you want in a condition you save your levels and LVLX and world maps as WLDX.
+- Has the ability to copy and delete game saves from the game menu (at X2 you also can remove game saves through the separated launcher application, but not through the game menu itself).
+- Has the full interprocess integration with Moondust Editor including the magic hand support for real-time editing (placing items selected at the Editor into the game directly, and taking items from the game, and modifying their properties at the editor). X2 has the level testing only without magic hand.
+- Has the doze of new functions been added:
+  - Added an ability to use up to 201 sections. X2 doesn't support this and keeps 21 sections limit.
+  - Added the native multi-points support for NPC-192 (You are allowed to use multiple checkpoints at the same level: all taken checkpoints will disappear, the player will appear at last taken). X2 uses two new-added NPC and keeps NPC-192 with the old untouched behavior, marked as "deprecated".
+  - Added the support for world map custom directories (You are no longer need to fill your episode directory with world map resources, you can put them at the world map file's namesake directory instead). X2 still doesn't support them.
+  - Added the section vertical wrap support. X2 supports this through extra lua scripts, but this doesn't work natively by level file yet.
+  - Added the ability to customize the "You need X stars to enter" message at warps. X2 doesn't support this.
+  - Added the on-enter event at warps. X2 doesn't support this.
+  - Added the ability to disable the inter-level scene (that shows player's portrait and lives left). X2 doesn't support this.
+  - Added the ability to disable stars count printing per warp. X2 doesn't support this.
+  - Added the cannon pipes. X2 supports this through extra lua scripts.
+  - Added the ability to use portal warps as inter-level warps (can be used as exit as well as entrance). X2 doesn't support this.
+  - Added an own timeout sound-92 for the P-Switch timer (will be played with 3 seconds before the end).
+  - Added an option to make use of the Alt-Run key for Yoshi's Ground-Pound ([gameplay] section and 'ground-pound-by-alt-run' boolean field).
+  - Message box line breaking algorithm has been improved, added support for new-line characters.
+  - Added the support for playable character custom INI calibrations (made using the Moondust Player Calibrator).
+  - Added an ability to globally override NPC settings by placing of npc-*.txt file into graphics/npc directly of assets.
+  - Added the [["gameinfo.ini"|gameinfo.ini]] to give support for the partial customization of internals (window/game title, character names in menu, credits, etc.) and control the behavior of intro and outro scenes.
+  - Added the speed-runner mode that enables the special built-in timer that counts the time spent on the walkthrough and sets the compatibility mode (to ensure all gameplay and physics improvements got been disabled) which is required for speed-running of episodes developed for original SMBX 1.3.
+  - Added a better autoscrolling method that works from the section settings per each section.
+  - Added the "Reset to default" menu item to reset controls at the game menu. X2 has this ability through the launcher application.
+  - Added option to show a number of stars available/obtained in level on the world map. X2 has this ability through extra lua scripts.
+  - Added the Yoshi mode support for specified songs at the music.ini: mute selected track number without Yoshi, enable it back when Yoshi is presented. X2 doesn't support this.
+  - Added mask fallback support for custom graphics mask compatibility for old episodes. X2 doesn't support this. Attempt to play old episodes with missing masks, may cause some elements distorted (for example, beech Koopas and togglable barrier blocks).
+
+## Disadvantages of TheXTech compare to X2
+- There is no scripting support yet. X2 has robust lua scripting support and the LunaDLL Autocode for backward compatibility with pre-LunaLua episodes.
+ 
+## Advantages that both TheXTech and X2 has
+- New functions have been added:
+  - The built-in GIF recorder is activated by F11 (F10 on macOS) key.
+  - Added the native support for episode-wide and level-wide music.ini to override default music with custom.
+  - Added the native support for episode-wide and level-wide sounds.ini to override default SFX with custom.
+  - Added the two-way warps support.
+  - Added portal warps (instant warps that save the X and Y speed non-zeroed).
+
 ## Super Mario Bros. X By 38A
 SMBX-38A - The alternative SMBX Engine implementation made by Chinese developer 5438A38A and released in 2015th year. It's a fully different implementation made from scratch and it has different everything: physics, most of the workflow logic, and functionality.
 
