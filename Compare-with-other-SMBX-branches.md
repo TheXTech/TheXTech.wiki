@@ -99,6 +99,8 @@ The extension mod over SMBX 1.3 was made as an attempt to resolve the fragmentat
 - Support for many architectures: x86_64, x86, ARM-compatible, PowerPC-compatible, WebAssembly, etc. X2 supports the x86 and x86_64 architectures only.
 - Lesser RAM usage (Average 70...120 MB usage compared to the 150...300 MB of X2).
 - Lesser processor load (4...40% compared to 30...60% of X2).
+- Has a much smaller package size (30...40 MB instead of 250-300 MB of X2).
+- Fully portable installation, doesn't require an installer to run, doesn't require admin/root rights in order to work.
 - Much faster loading time (on fast computers it goes almost instant). X2 loads very slow even on averagely powerful computers.
 - Gamesaves will appear at the isolated directory (`settings/gamesaves/<name of episode directory>/<name of world map>.savx`) to don't fill the episode directory with any junk content. Old game saves at episode directory will still be read by the game in order to allow the player to resume their game after the update from SMBX 1.3 to TheXTech.
 - Support for WLDX formats of the Moondust Project, and the almost complete support for LVLX. X2 has partial LVLX support, several unique features of the LVLX format aren't supported by X2.
@@ -128,9 +130,43 @@ The extension mod over SMBX 1.3 was made as an attempt to resolve the fragmentat
   - Added option to show a number of stars available/obtained in level on the world map. X2 has this ability through extra lua scripts.
   - Added the Yoshi mode support for specified songs at the music.ini: mute selected track number without Yoshi, enable it back when Yoshi is presented. X2 doesn't support this.
   - Added mask fallback support for custom graphics mask compatibility for old episodes. X2 doesn't support this. Attempt to play old episodes with missing masks, may cause some elements distorted (for example, beech Koopas and togglable barrier blocks).
+- Many old bugs of SMBX 1.3 got been fixed to provide more convenient and less annoying gameplay. The ability to [[re-enable certain bugs of SMBX 1.3|compat.ini---Tune-the-compatibility]] back was kept in order to correctly play certain levels and episodes expected these bugs being presented.
+  - Known crash bugs got been fixed: 
+    - The attempt of NPC to go far off the screen and its attempts to find any nearest blocks. The latest X2 still crashes in this case.
+    - When attempting to enter the locked warp or take the star with star-locked warp the game will crash if a level has no BGO at all. The latest X2 still crashes in this case.
+    - etc.
+  - Fixed the wrong speed-adding while climbing fence background objects. The latest X2 hasn't this fix.
+  - Fixed the unnecessary ability to climb fences at invisible layers. The latest X2 hasn't this fix.
+  - Resolved the problem of the moving layer after the level got restarted after the player's failure at it. The latest X2 hasn't this fix.
+  - Fixed the True Bowser's behavior at old levels (such as "The Invasion 1" final level). The latest X2 hasn't this fix.
+  - Fixed the incorrect BGO-65 appearance while playing old levels (made for SMBX 1.0.x). The latest X2 hasn't this fix.
+  - Fixed the wrong framerate while processing the keyhole exit. The latest X2 hasn't this fix.
+  - Fixed the inability of Peach to escape the running shell surf. The latest X2 hasn't this fix.
+  - Stabilized the work of the Skull Raft. The latest X2 hasn't this fix.
+  - Fixed the "conveyor bug": resolving the problem when a player attempts to jump while standing on NPC (any, including conveyor belt) that pushes them into the wall, causing them to go through the wall. The latest X2 hasn't this fix.
+  - Fixed the case when Pokey getting collapsed during walking on slopes.
+  - Fixed an inability to autostart events when "restart level after death" mode is enabled on the world map. The latest X2 hasn't this fix.
+  - Fixed the speed confusion of free-falling platforms while the player is in process of power-up state-changing (that leads all platforms to pause their move, and then resume it). The latest X2 hasn't this fix.
+  - Fixed the unexpected water splash effect appearance at BGOs. The latest X2 hasn't this fix.
+  - Fixed an incorrect Link's alignment at the clown car after being transformed from anybody who rides Yoshi. The latest X2 hasn't this fix.
+  - Fixed the problem that causes Link to die when attempting to fly up on the Clown Car while any vines behind him. The latest X2 hasn't this fix.
+  - Fixed the thwomp's ground pound dirt effect being improperly aligned. The latest X2 hasn't this fix.
+  - Fixed the dragon coins being transformed into the block by P-Switch activation. The latest X2 hasn't this fix.
+  - Fixed the bullet bill that goes in the wrong direction after being unfrozen. The latest X2 hasn't this fix.
+  - Fixed the incorrect blooper effect when stomped (when the npc-txt disables the "jumphurt" option). The latest X2 hasn't this fix.
+  - Added the fixed behavior for the rail platforms and the grinder NPC (added special value that can choose the algorithm between buggy at SMBX 1.3 and fixed that allows safely resize their hitboxes with keeping rail attach spot being always centered). The latest X2 hasn't this fix. Instead, X2 adds new NPCs that represent old, but with the fixed behavior.
+  - Fixed a bug when the last world map music is not remembered when sound is disabled. The latest X2 hasn't this fix.
+  - Fixed the inability to resume the world map music when going through the warp that leads to no music points or to music points with the same song. The latest X2 hasn't this fix.
 
 ## Disadvantages of TheXTech compare to X2
-- There is no scripting support yet. X2 has robust lua scripting support and the LunaDLL Autocode for backward compatibility with pre-LunaLua episodes.
+- There is no scripting support yet. X2 has robust lua scripting support with a wide library of extensions, and the LunaDLL Autocode for backward compatibility with pre-LunaLua episodes.
+- No new added in-game objects. TheXTech keeps all existing in-game elements to follow the SMBX64 standard without any additions.
+- No new playable characters: there are 5 classic characters were only.
+- Can't customize HUD as the scripting system is needed.
+- Can't customize the behavior of playable characters and/or NPC as the scripting system is needed.
+- Has no support for blocks, background objects, and backgrounds custom configs.
+- Has no support for customizable multi-layer backgrounds yet.
+- No shaders and graphical effects have been used.
  
 ## Advantages that both TheXTech and X2 has
 - New functions have been added:
@@ -139,9 +175,28 @@ The extension mod over SMBX 1.3 was made as an attempt to resolve the fragmentat
   - Added the native support for episode-wide and level-wide sounds.ini to override default SFX with custom.
   - Added the two-way warps support.
   - Added portal warps (instant warps that save the X and Y speed non-zeroed).
+- Fixed old bugs of SMBX 1.3:
+  - Known crash bugs got been fixed: 
+    - "mushroom lava soup" crash.
+    - Venus Firetrap with a pipe exit division by zero.
+    - etc.
+  - Fixed the problem that causes NPC to get clipped into the floor while standing on a block of a down-moving layer.
+  - Fixed the problem that causes players to get clipped into the floor while standing on a block of a down-moving layer.
+  - Fixed an unwanted player bounce by a filter block after NPC stomp.
+
 
 ## Super Mario Bros. X By 38A
 SMBX-38A - The alternative SMBX Engine implementation made by Chinese developer 5438A38A and released in 2015th year. It's a fully different implementation made from scratch and it has different everything: physics, most of the workflow logic, and functionality.
+
+## Advantages of TheXTech over SMBX-38A
+-- not written yet --
+
+## Disadvantages of TheXTech compare to SMBX-38A
+-- not written yet --
+
+## Advantages that both TheXTech and SMBX-38A has
+-- not written yet --
+
 
 ## Functionality comparison
 This table lists features that were available at every branch of SMBX:
