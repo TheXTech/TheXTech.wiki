@@ -12,39 +12,6 @@
 The first implementation of the SMBX engine. It was made with Visual Basic 6. TheXTech is the directive port made from it with rewriting all code into C++ using cross-platform libraries and methods. All new updates made on TheXTech were are extending the functionality and stabilizing. So, TheXTech is a direct continuation of the SMBX 1.3 branch with its own path. It still has a lot in common with SMBX 1.3, it still has a lot of bugs and a very accurate physics workflow that makes this engine being a full drop-in replacement of SMBX 1.3 to play old episodes with better convenience, and have the ability to run the game on any other platforms than Windows and x86, including mobile platforms and single-board computers.
 
 ## Advantages of TheXTech over SMBX 1.3
-- Many old bugs of SMBX 1.3 got been fixed to provide more convenient and less annoying gameplay.
-  - Known crash bugs got been fixed: 
-    - "mushroom lava soup" crash.
-    - Venus Firetrap with a pipe exit division by zero.
-    - The attempt of NPC to go far off the screen and its attempts to find any nearest blocks
-    - When attempting to enter the locked warp or take the star with star-locked warp the game will crash if a level has no BGO at all.
-    - etc.
-  - Fixed the wrong speed-adding while climbing fence background objects.
-  - Fixed the unnecessary ability to climb fences at invisible layers.
-  - Resolved the problem of the moving layer after the level got restarted after the player's failure at it.
-  - Fixed the True Bowser's behavior at old levels (such as "The Invasion 1" final level).
-  - Fixed the incorrect BGO-65 appearance while playing old levels (made for SMBX 1.0.x).
-  - Fixed the wrong framerate while processing the keyhole exit.
-  - Fixed the inability of Peach to escape the running shell surf.
-  - Stabilized the work of the Skull Raft.
-  - Fixed the "conveyor bug": resolving the problem when a player attempts to jump while standing on NPC (any, including conveyor belt) that pushes them into the wall, causing them to go through the wall.
-  - Fixed the problem that causes NPC to get clipped into the floor while standing on a block of a down-moving layer.
-  - Fixed the problem that causes players to get clipped into the floor while standing on a block of a down-moving layer.
-  - Fixed an unwanted player bounce by a filter block after NPC stomp.
-  - Fixed the case when Pokey getting collapsed during walking on slopes.
-  - Fixed an inability to autostart events when "restart level after death" mode is enabled on the world map.
-  - Fixed the speed confusion of free-falling platforms while the player is in process of power-up state-changing (that leads all platforms to pause their move, and then resume it).
-  - Fixed the unexpected water splash effect appearance at BGOs.
-  - Fixed an incorrect Link's alignment at the clown car after being transformed from anybody who rides Yoshi.
-  - Fixed the problem that causes Link to die when attempting to fly up on the Clown Car while any vines behind him.
-  - Fixed the thwomp's ground pound dirt effect being improperly aligned.
-  - Fixed the dragon coins being transformed into the block by P-Switch activation.
-  - Fixed the bullet bill that goes in the wrong direction after being unfrozen.
-  - Fixed the incorrect blooper effect when stomped (when the npc-txt disables the "jumphurt" option).
-  - Added the fixed behavior for the rail platforms and the grinder NPC (added special value that can choose the algorithm between buggy at SMBX 1.3 and fixed that allows safely resize their hitboxes with keeping rail attach spot being always centered).
-  - Fixed a bug when the last world map music is not remembered when sound is disabled.
-  - Fixed the inability to resume the world map music when going through the warp that leads to no music points or to music points with the same song.
-- Kept the ability to [[re-enable certain bugs of SMBX 1.3|compat.ini---Tune-the-compatibility]] back if they needed to correctly play certain levels and episodes.
 - MixerX audio library support adds the support for a big range of sound and music formats, and the number of extra abilities related to sound and music.
 - Cross-platform support: Windows, macOS, Linux-based systems, Haiku, Emscripten, Android.
 - Support for many architectures: x86_64, x86, ARM-compatible, PowerPC-compatible, WebAssembly, etc.
@@ -53,7 +20,7 @@ The first implementation of the SMBX engine. It was made with Visual Basic 6. Th
 - Much faster loading time (on fast computers it goes almost instant).
 - Native support for PNG graphics.
 - Support for LVLX and WLDX formats of the Moondust Project.
-- Gamesaves will appear at the isolated directory (`settings/gamesaves/<name of episode directory>/<name of world map>.savx`) to don't fill the episode directory with any junk content. Old game saves at episode directory will still can be read by the game in order to allow the player to resume their game after the update from SMBX 1.3 to TheXTech.
+- Gamesaves will appear at the isolated directory (`settings/gamesaves/<name of episode directory>/<name of world map>.savx`) to don't fill the episode directory with any junk content. Old game saves at episode directory will still be read by the game in order to allow the player to resume their game after the update from SMBX 1.3 to TheXTech.
 - Better support for game controllers include the ability to plug/unplug controllers while the game runs.
 - Unicode file paths supported: you are no longer limited with ASCII-only file paths, you can freely name your music files and levels as you want in a condition you save your levels and LVLX and world maps as WLDX.
 - Has the ability to copy and delete game saves from the game menu.
@@ -86,9 +53,41 @@ The first implementation of the SMBX engine. It was made with Visual Basic 6. Th
   - Added option to show a number of stars available/obtained in level on the world map.
   - Added the Yoshi mode support for specified songs at the music.ini: mute selected track number without Yoshi, enable it back when Yoshi is presented.
   - Added mask fallback support for custom graphics mask compatibility for old episodes.
+- Many old bugs of SMBX 1.3 got been fixed to provide more convenient and less annoying gameplay. The ability to [[re-enable certain bugs of SMBX 1.3|compat.ini---Tune-the-compatibility]] back was kept in order to correctly play certain levels and episodes expected these bugs being presented.
+  - Known crash bugs got been fixed: 
+    - "mushroom lava soup" crash.
+    - Venus Firetrap with a pipe exit division by zero.
+    - The attempt of NPC to go far off the screen and its attempts to find any nearest blocks
+    - When attempting to enter the locked warp or take the star with star-locked warp the game will crash if a level has no BGO at all.
+    - etc.
+  - Fixed the wrong speed-adding while climbing fence background objects.
+  - Fixed the unnecessary ability to climb fences at invisible layers.
+  - Resolved the problem of the moving layer after the level got restarted after the player's failure at it.
+  - Fixed the True Bowser's behavior at old levels (such as "The Invasion 1" final level).
+  - Fixed the incorrect BGO-65 appearance while playing old levels (made for SMBX 1.0.x).
+  - Fixed the wrong framerate while processing the keyhole exit.
+  - Fixed the inability of Peach to escape the running shell surf.
+  - Stabilized the work of the Skull Raft.
+  - Fixed the "conveyor bug": resolving the problem when a player attempts to jump while standing on NPC (any, including conveyor belt) that pushes them into the wall, causing them to go through the wall.
+  - Fixed the problem that causes NPC to get clipped into the floor while standing on a block of a down-moving layer.
+  - Fixed the problem that causes players to get clipped into the floor while standing on a block of a down-moving layer.
+  - Fixed an unwanted player bounce by a filter block after NPC stomp.
+  - Fixed the case when Pokey getting collapsed during walking on slopes.
+  - Fixed an inability to autostart events when "restart level after death" mode is enabled on the world map.
+  - Fixed the speed confusion of free-falling platforms while the player is in process of power-up state-changing (that leads all platforms to pause their move, and then resume it).
+  - Fixed the unexpected water splash effect appearance at BGOs.
+  - Fixed an incorrect Link's alignment at the clown car after being transformed from anybody who rides Yoshi.
+  - Fixed the problem that causes Link to die when attempting to fly up on the Clown Car while any vines behind him.
+  - Fixed the thwomp's ground pound dirt effect being improperly aligned.
+  - Fixed the dragon coins being transformed into the block by P-Switch activation.
+  - Fixed the bullet bill that goes in the wrong direction after being unfrozen.
+  - Fixed the incorrect blooper effect when stomped (when the npc-txt disables the "jumphurt" option).
+  - Added the fixed behavior for the rail platforms and the grinder NPC (added special value that can choose the algorithm between buggy at SMBX 1.3 and fixed that allows safely resize their hitboxes with keeping rail attach spot being always centered).
+  - Fixed a bug when the last world map music is not remembered when sound is disabled.
+  - Fixed the inability to resume the world map music when going through the warp that leads to no music points or to music points with the same song.
 
 ## Disadvantages of TheXTech compare to SMBX 1.3
-- WMA music format is not supported anymore.
+- WMA music format is not supported anymore. This is a proprietary format that hasn't have proper decoders that can be re-used to support this format (there is FFMPEG has the support).
 - No longer ships a built-in editor has been removed in favor of Moondust Devkit native support.
 - On computers with a slow drive, may cause minor lags (especially at the main menu) because of the lazy-decompression algorithm implemented to reduce the memory usage and decompress only textures that was been actually requested for the rendering a first time.
 
