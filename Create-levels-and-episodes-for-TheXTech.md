@@ -9,7 +9,7 @@ You can use the same tools as you used to develop episodes for the original SMBX
 * Do development in the modern Moondust Editor that will allow you to use brand-new features of the engine that were inaccessible from the old editor
 
 ## Getting modern development kit
-You need to simply download the [standalone Moondust (PGE Project) toolchain](https://wohlsoft.ru/PGE/#downloads) and take the [latest "TheXTech SDK" configuration package](https://github.com/Wohlstand/TheXTech-SDK). 
+You need to simply download the [standalone Moondust (PGE Project) toolchain](https://wohlsoft.ru/PGE/#downloads) (You will need the **laboratory** version!) and take the [latest "TheXTech SDK" configuration package](https://github.com/Wohlstand/TheXTech-SDK). 
 
 ### How to enable the level testing
 Once you will start the Moondust (PGE) Editor, to get the direct level testing work, you should:
