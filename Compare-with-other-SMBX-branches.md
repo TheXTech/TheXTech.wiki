@@ -107,6 +107,10 @@ The extension mod over SMBX 1.3 was made as an attempt to resolve the fragmentat
 - Unicode file paths supported: you are no longer limited with ASCII-only file paths, you can freely name your music files and levels as you want in a condition you save your levels and LVLX and world maps as WLDX.
 - Has the ability to copy and delete game saves from the game menu (at X2 you also can remove game saves through the separated launcher application, but not through the game menu itself).
 - Has the full interprocess integration with Moondust Editor including the magic hand support for real-time editing (placing items selected at the Editor into the game directly, and taking items from the game, and modifying their properties at the editor). X2 has the level testing only without magic hand.
+- **Working battle mode.** X2 has it broken and glitchy.
+- **Working two-player mode.** X2 has working two-player mode, but it works faulty when using any new-added playable characters.
+- **Customizable title scene.** X2 just disables it completely because it's hard to alter it.
+- **Customizable outro scene.** X2 just avoids and breaks it.
 - Has the doze of new functions been added:
   - Added an ability to use up to 201 sections. X2 doesn't support this and keeps 21 sections limit.
   - Added the native multi-points support for NPC-192 (You are allowed to use multiple checkpoints at the same level: all taken checkpoints will disappear, the player will appear at last taken). X2 uses two new-added NPC and keeps NPC-192 with the old untouched behavior, marked as "deprecated".
