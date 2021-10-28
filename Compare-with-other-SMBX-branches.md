@@ -193,10 +193,24 @@ The extension mod over SMBX 1.3 was made as an attempt to resolve the fragmentat
 SMBX-38A - The alternative SMBX Engine implementation made by Chinese developer 5438A38A and released in 2015th year. It's a fully different implementation made from scratch and it has different everything: physics, most of the workflow logic, and functionality.
 
 ## Advantages of TheXTech over SMBX-38A
--- not written yet --
+- Has the generally more stable physics implementation (except for several cases that are explained at "disadvantages")
+  - At SMBX-38A there is the wrong block hit way: it always hits the block at left, it should hit the block that is closer by the center to the player's center as every SMBX branch generally does
+  - Peach won't float after juped from vines
+- Better support for MixerX library (there is an update needed at the side of the SMBX-38A game to handle several nice features)
+- Don't have the music volume problem (SMBX-38A sets all music to the full 128 volume that is incorrect: level music volume must use the 54 volume as every SMBX branch does by default)
+- Never converts old levels, world maps, and graphics into the new format without user's asking (SMBX-38A does that automatically once level was opened)
 
 ## Disadvantages of TheXTech compare to SMBX-38A
--- not written yet --
+- Still being faulty at collision physics:
+  - Faulty at slope blocks
+  - Has several collision issues causing the player to behave weirdly
+- Lack of scripting system such as TeaScript
+- Lack of extra physical environment zones
+- Lack of custom angles for NPC generators
+- Lack of spawn events
+- Lack of world map layers and events system
+- Lack of expressions at all
+- etc.
 
 ## Advantages that both TheXTech and SMBX-38A has
 -- not written yet --
