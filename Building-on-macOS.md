@@ -56,12 +56,12 @@ The built game will not work until you will prepare the game root. Please prepar
 
 - Make a folder in your home directory:
 ```bash
-mkdir -p ~/Library/Application Support/PGE Project/thextech
+mkdir -p ~/TheXTech Games/Debug Assets/
 ```
 
 - Download one of two archives with compatible assets:
   * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-smbx13-assets-full.7z)
   * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-adventure-of-demo-assets-full.7z)
-- Unpack content of archive into your `~/Library/Application Support/PGE Project/thextech` directory
-- Make in the `~/Library/Application Support/PGE Project/thextech` directory the "worlds" folder and put any compatible episodes you have (all episodes made for an original SMBX 1.3 and earlier will work here). Optionally you can make the "battle" folder and put a bunch of level files which will be used for battle arena purposes.
-- Once your game root directory is ready, feel free to run the `output/bin/thextech` binary to start a game.
+- Unpack content of archive into your `~/TheXTech Games/Debug Assets/` directory
+- Find the "worlds" directory inside and put any compatible episodes you have (all episodes made for an original SMBX 1.3 and earlier will work here, also episodes designed for TheXTech exclusively). Optionally you can make the "battle" folder and put a bunch of level files which will be used for battle arena purposes.
+- Once your game root directory is ready, feel free to run the `bin/TheXTech.app` executable bundle to start a game.
