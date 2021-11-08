@@ -11,7 +11,7 @@ To build it, you need to have the next things:
 * [[Building on macOS]]
 * [[Building on Haiku]]
 * [[Building on Emscripten]] (to run game in a browser)
-* [[Building on Android]]
+* [[Building for Android]]
 * [[Building for PS Vita]] (using homebrew SDK)
 
 ### Extra
