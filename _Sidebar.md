@@ -29,6 +29,7 @@
   * [Haiku](Building-on-Haiku)
   * [Emscripten (for Web)](Building-on-Emscripten)
   * [Android](Building-for-Android)
+  * [PS Vita](Building-for-PS-Vita)
 * [About repository](About-repository)
 * [CMake parameters](CMake-parameters-explained)
 * [IPC protocol](IPC-protocol)
