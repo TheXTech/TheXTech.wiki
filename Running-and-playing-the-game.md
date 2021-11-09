@@ -48,6 +48,19 @@ The game does support a wide amount of game controllers and joysticks that can b
 
 **Note:** at TheXTech version 1.3.4 and older you should plug the device in before starting the game. Then, open the OPTIONS / and choose the player to set up controls.
 
+## PS Vita
+The PS Vita version has some touch support for selecting menu items. It also supports DualShock controllers, they are mapped the same as the PS Vita gamepad swapping out the L & R buttons for L1 & R1 respectively. 
+
+- Left - DPad Left
+- Right - DPad Right
+- Up - DPad Up
+- Down - DPad Down
+- Jump - (X)
+- Run - (Square)
+- Alt-Jump - (Circle)
+- Alt-Run - (Triangle)
+- Pause - (Start)
+- Drop Item - Select)
 
 # Platform notes
 Unlike the SMBX, TheXTech is a cross-platform game that can be built and run also on other platforms than Windows and run on other architecture than x86.
