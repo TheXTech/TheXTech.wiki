@@ -34,3 +34,23 @@ The big adventure game made by Sednaiur. This is the special adaptation of his w
 [Download Lowser's Conquest BETA assets for TheXTech](https://wohlsoft.ru/TheXTech/_downloads/thextech-lowser-s-conquest-beta-assets-full.7z) (~200 MB)
 
 [Visit official discussion topic for the project](https://www.supermariobrosx.org/forums/viewtopic.php?f=90&t=16513)
+
+## Super Mario Bros. X Nostalgy
+This is the recreation of the original assets that came from early SMBX versions (from 1.0.0 to 1.1.x). 
+
+It has developed with a collaborated effort by Wohlstand, vitzie629, and P-Tux7 (aka FanofSMBX).
+
+[Download SMBX Nostalgy assets for TheXTech](https://wohlsoft.ru/projects/TheXTech/_downloads/thextech-smbx-nostaligic-assets-full.7z) (30.6 MB)
+
+### Differences to SMBX 1.3 assets
+- Three mushroom sizable blocks from Super Mario World were painted with an SMA2 palette (they were brighter than blocks used in SMBX 1.3).
+- Most of the music had used NES OST, SMBX 1.3 used mostly SNES music instead.
+- Switch blocks had different colors than SMBX 1.3 has.
+- Title theme was the same as the "Super Mario 64 title screen".
+- Ghost house theme was the "Haunted House" theme from the "Super Mario 64".
+- The "Lost woods" theme was the "Forest of Mystery" from the "The Legend of Zelda: A Link Between Worlds" 3DS game while SMBX 1.3 used the "Forest of Mystery" theme from the "The Legend of Zelda: A Link to the past" SNES game.
+
+### There are three legendary episodes included
+- **The Invasion** - the original episode made by Redigit and included with the first release of Super Mario Bros. X made in the year 2009.
+- **The Princess Cliche** - another episode made by Redigit which was packaged together with the SMBX 1.1.
+- **The Great Castle Adventure** - the third major episode made by Zephyr was packaged together with the SMBX 1.1.
