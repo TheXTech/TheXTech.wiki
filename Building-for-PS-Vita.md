@@ -37,9 +37,11 @@ make install
 
 ## Building
 
+Currently, the `devel` branch is required for PS Vita build support. 
 - **Clone repository:**
 ```bash
-git clone https://github.com/Wohlstand/TheXTech.git
+# Clone TheXTech repo & switch to 'devel' branch
+git clone -b devel https://github.com/Wohlstand/TheXTech.git
 ```
 
 - **Make sure all submodules have been pulled, otherwise, it won't build:**
@@ -57,6 +59,15 @@ cd build_vita
 
 - **Run CMake configuration:**
 
+**For the optimized, fast build**
+```bash
+# when you want to use the regular GNU Make
+cmake -DCMAKE_BUILD_TYPE=MinSizeRel -DCMAKE_TOOLCHAIN_FILE=$VITASDK/share/vita.toolchain.cmake ..
+```
+```bash
+# OR when you want to use Ninja which does better parallel processes management
+cmake -G Ninja -DCMAKE_BUILD_TYPE=MinSizeRel -DCMAKE_TOOLCHAIN_FILE=$VITASDK/share/vita.toolchain.cmake ..
+```
 
 **For a slower, debug build (useful for symbols)**
 ```bash
