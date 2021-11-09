@@ -1,6 +1,6 @@
 # TheXTech Docs
 
-* [Contents](.)
+* [Contents](Home)
 
 ## Links and Downloads
 * [🦊 Official Wohlsoft.ru Thread](https://wohlsoft.ru/f/t3677)
