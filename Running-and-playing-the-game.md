@@ -70,3 +70,12 @@ The version for Android is the sort of a general runtime package. You can unpack
 
 ## Haiku
 Right now there are no pre-built packages made for Haiku yet. However, you can [build the game from the source code yourself](https://github.com/Wohlstand/TheXTech/wiki/Building-on-Haiku).
+
+## PS Vita
+- The Vita version is distributed as a .vpk file, which is really just a fancy wrapper for a zip that contains the Vita's `EBOOT.BIN` (Executable), icons, manifest, and livearea contents
+- The Vita version is also unique in the sense that it uses SDL2 for everything *except* video. A small, custom vitaGL renderer written in C is used for video.
+    - The original reason for this was severe graphical issues while using SDL2 for video in this project
+- User "DerpyBubblez" has found that bluetooth keyboards [*technically* work on PS Vita](https://www.youtube.com/watch?v=y9AMB8ObZ9I). However, not all keys are 100% supported.
+- The game supports split screen on PS Vita TV natively, it can also work on a handheld Vita in a pinch, provided both players use a bluetooth controller (DualShock 3/4)
+- [Axiom](https://github.com/suicvne/) contributed the bulk of the PS Vita code, based on [ds-sloth's](https://github.com/ds-sloth/) 3DS version. 
+      - The bulk of the code modification needed was contained in the `src/FrmMain.cpp`. The Vita specific version is in `src/vita/FrmMain.cpp`. 
