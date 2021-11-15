@@ -1,4 +1,4 @@
-The executable of TheXTech engine has a support for command line arguments to get a bit more control over the game:
+The executable of TheXTech engine has support for command-line arguments to get a bit more control over the game:
 
 ```bash
 thextech  [-abfghikmpsx] [--bg-input] [--no-frameskip] [--show-controls]
@@ -43,7 +43,7 @@ thextech  [-abfghikmpsx] [--bg-input] [--no-frameskip] [--show-controls]
   * `smbx13` - Enforces the full compatibility with the SMBX 1.3 behaviour
 
 ## Speed-Running mode
-It's a special feature that was added to The X-Tech 1.3.4. It enables the playthrough stopwatch that shows how long was passed since the level and episode start.
+It's a special feature that was added to The X-Tech 1.3.4. It enables the playthrough stopwatch that shows how long was passed since the level and episode started.
 * `--speed-run-mode <mode>` - Enable the Speed-Running mode:
   * Mode `0` - Disable the Speed-Running, default behavior.
   * Mode `1` - Enable the X-Tech native mode, the timer will be shown, no special limits will be enabled. Can be used for The X-Tech exclusive episodes (those episodes that were designed for The X-Tech engine originally and are intended to work on The X-Tech).
@@ -71,4 +71,4 @@ It's a special feature that was added to The X-Tech 1.3.4. It enables the playth
 * `<path to file>` - Path to level file to run the test.
 
 ## Special
-* `-i,  --interprocessing` - Run level testing in the interprocessing mode. After using this option, game starts in a level test mode and will start the waiting for a raw level file data to run it. A PGE Engine compatible [[IPC protocol]] is used to communicate.
+* `-i,  --interprocessing` - Run level testing in the interprocess mode. After using this option, the game starts in a level test mode and will start waiting for raw level file data to run it. A Moondust Engine compatible [[IPC protocol]] is used to communicate.
