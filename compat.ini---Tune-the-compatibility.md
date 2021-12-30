@@ -155,22 +155,48 @@ Allowed values:
 (_Since TheXTech version 1.3.5.2_)
 
 
+## require-ground-to-enter-warps
+Boolean, default `false`. Makes all warps require players standing on the ground to enter.
+
+(_Since TheXTech version 1.3.5.3_)
+
+
+## fix-npc-activation-event-loop-bug
+Boolean, default `true`. Fixes the possible deadlock caused by recursive activation of NPCs with an event that spawns the message box and hides the layer with it.
+
+(_Since TheXTech version 1.3.5.3_)
+
+
 # `[speedrun]` section
 _This section is available since TheXTech 1.3.5.2_
 
-The `[speedrun]` section allows configuring the behavior of the speed-run timer at the episode or at the every individual level. There are the next parameters supported:
+The `[speedrun]` section allows configuring the behavior of the speed-run timer at the episode or at every individual level. There are the next parameters supported:
 
 ## stop-timer-by
 Enumeration, default `none`. The type of event that should trigger the global timer stop.
 
 Allowed values:
-* `none` - No special timer stop conditions. The timer will stop once "End Game" built-in event got triggered.
-* `event` - Stop the timer when event with given name got triggered (for example, trigger when defeating the final boss of the episode, or getting the goal treasure that means episode has been completed, etc.).
-* `leave` - Stop the timer when player left the level by one of available exit types. Suggested at the final level in the episode that finishes the story.
-* `enter` - Stop the timer when player entered the level. Suggested for levels built as credits.
+* `none` - No special timer stop conditions. The timer will stop once the "End Game" built-in event got triggered.
+* `event` - Stop the timer when the event with a given name got triggered (for example, trigger when defeating the final boss of the episode, or getting the goal treasure that means the episode has been completed, etc.).
+* `leave` - Stop the timer when a player left the level by one of the available exit types. Suggested at the final level in the episode that finishes the story.
+* `enter` - Stop the timer when the player entered the level. Suggested for levels built as credits.
 
 ## stop-timer-at
 String, default `Boss Dead`. Depending on the `stop-timer-by` value, this means the name of the event got triggered, or the level file name (without extension) got been entered or left.
+
+
+# `[effects]` section
+_This section is available since TheXTech 1.3.5.3_
+
+The `[effects]` section allows configuring the behavior of some non-gameplay (sound or graphical) effects at an episode or individual level. There are the next parameters supported:
+
+# sfx-player-grow-with-got-item
+Enumeration, default `unpsecified`. Enables playing of the player growing sound together with the got item to represent the Super Mario World behavior.
+
+Allowed values:
+* `unpsecified` - Prefer game global settings (`settings/thextech.ini`, section `[effects]`, field `sfx-player-grow-with-got-item`).
+* `enable` - Force enable the effect at this episode or level, global setting will be ignored.
+* `disable` - Force disable the effect at this episode or level, global setting will be ignored.
 
 
 # Example of the file:
@@ -200,8 +226,13 @@ fix-pswitch-dragon-coin = true
 fix-swooper-start-while-inactive = true
 fix-FreezeNPCs-no-reset = false
 world-map-stars-show-policy = unspecified
+require-ground-to-enter-warps = false
+fix-npc-activation-event-loop-bug = true
 
 [speedrun]
 stop-timer-by = event
 stop-timer-at = "Demon dead, demon dead!"
+
+[effects]
+sfx-player-grow-with-got-item = enable
 ```
