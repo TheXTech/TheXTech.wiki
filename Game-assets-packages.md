@@ -26,7 +26,7 @@ The big game released by the Talkhaus community in the 2013'th year. This is **t
 
 **Caution 1:** Some levels require you to cheat: the "Superb Demo 128" will request you to type the "superbdemo128" cheat (right now you should use the "supermario128" instead), and then the "raomode" (Use "1player" instead) to remove all 128 Demos and then "redigitiscool" to return back the game save ability.
 
-**Passwords system:** Around levels you will find some secret places that will give you a special keyword called passwords. The passwords system intended you to type the password at the special place to get reward content, however, it's now is non-functional as it was a web application now is dead. In future versions of TheXTech, it's planned to implement the built-in passwords system processor mode that will allow you to run gotten passwords and get the reward content in the game's main menu directly.
+**Passwords system:** Around levels you will find some secret places that will give you a special keyword called passwords. The passwords system intended you to type the password at the special place to get reward content, however, it's now is non-functional as it was a web application now is dead. In future versions of TheXTech, it's planned to implement the built-in passwords system processor mode that will allow you to run gotten passwords and get the reward content in the game's main menu directly. You may want to [join the related discussion](https://github.com/Wohlstand/TheXTech/discussions/247) for the planning repack project.
 
 ## Lowser's Conquest BETA
 The big adventure game made by Sednaiur. This is the special adaptation of his work for TheXTech especially, it has a smaller size than the original package.
