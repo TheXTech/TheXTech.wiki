@@ -13,7 +13,7 @@ Using the app template on macOS. Unlike other desktop platforms, for macOS, ther
 - Now, try to launch the application. **Be aware of the GateKeeper challenge that affects any unsigned bundles.**
 
 ## Android
-Playing the game on Android. The engine itself is the standalone APK that gets installed globally. To play the game from assets, you should put an archive of assets on your device and use any available archivers (for example, built-in archiver of Total Commander) to extract the assets archive into a convenient directory (Suggested to put at phone storage for the best accessibility, but could work from the SD card too with a note that all game saves will be written at application's directory that is hard to access by normal user).
+Playing the game on Android. The engine itself is the standalone APK that gets installed globally. To play the game from assets, you should put an archive of assets on your device and use any available archivers (for example, built-in archiver of Total Commander) to extract the assets archive into a convenient directory (Suggested to put at phone storage for the best accessibility, but could work from the SD card too with a note that all game saves will be written at application's directory that is hard to access by normal user). And then, use the settings menu to select the directory that contains your unpacked assets.
 
 ## Emscripten
 Unlike other platforms, to get the specific game to work on Emscripten, you are required to build your own copy of the game by specifying the path to the assets directory to pre-include with the build. There is no other way to add custom files to the web version of the game.
