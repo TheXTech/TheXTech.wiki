@@ -133,12 +133,14 @@ The built game will not work until you will prepare the game root. Please prepar
 md %UserProfile%\.PGE_Project
 md %UserProfile%\.PGE_Project\thextech
 ```
+
 **Note:** Where `%UserProfile%` is an environment variable that contains a path to your user directory, for example, `C:\Users\Wohlstand`.
+
 **Tip:** Instead of manual directory making, try to run the game executable: it will span an error of missing UI assets, and will automatically create the tree of directories!
 
 - Download one of two archives with compatible assets:
   * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-smbx13-assets-full.7z)
   * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-adventure-of-demo-assets-full.7z)
-- Unpack the content of an archive into your `%UserProfile%\.PGE_Project` directory
-- Make in the `%UserProfile%\.PGE_Project` directory the "worlds" folder and put any compatible episodes you have (all episodes made for an original SMBX 1.3 and earlier will work here). Optionally you can make the "battle" folder and put a bunch of level fils which will be used for battle arena purposes.
+- Unpack the content of an archive into your `%UserProfile%\.PGE_Project\thextech` directory
+- Make in the `%UserProfile%\.PGE_Project\thextech` directory the "worlds" folder and put any compatible episodes you have (all episodes made for an original SMBX 1.3 and earlier will work here). Optionally you can make the "battle" folder and put a bunch of level fils which will be used for battle arena purposes.
 - Once your game root directory is ready, feel free to run the `output\bin\thextech.exe` binary to start a game.
