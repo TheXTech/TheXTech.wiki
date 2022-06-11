@@ -15,6 +15,7 @@ After you will install compiler toolchains, [CMake](https://cmake.org/download/)
 ```cmd
 git clone https://github.com/Wohlstand/TheXTech.git
 ```
+**CAUTION:** If you met the "path too long" errors during the cloning process, you can switch to another directory where you want to clone the repository, making sure the path is shorter (for example `C:\Repos`, or `E:\myproj`) to avoid the "path too long" error while cloning some of the dependencies.
 
 - **Make sure all submodules were pulled, otherwise, it won't build:**
 ```cmd
@@ -34,12 +35,15 @@ You can build the game using one of next methods:
 - [Building for ARM64 with the Visual Studio 2019 and CMake](#building-for-arm64-with-the-visual-studio-2019-and-cmake)
 
 ## Building with MinGW from the command line
+Before starting the work, you should install the [MinGW-w64](https://www.mingw-w64.org/) toolchain into your system and make sure the "bin" directory is listed in the `PATH` environment. Also, you will need to install the [CMake](https://cmake.org/) and (optionally) [Ninja build](https://ninja-build.org/) (To install it, simply unpack the downloaded executable into MinGW's bin directory).
+
+Once your build environment is ready, open the command line at the repository's directory and follow the next instruction:
+
 - **Make the building directory:**
 ```cmd
 md build
 cd build
 ```
-**CAUTION:** Please make a shorter build path (for example `C:\Repos\xtech-32` or `C:\Repos\xtech-64`, or `E:\my\xt-32`) to avoid the "path too long" error while unpacking sources of SDL2 dependency.
 
 - **Run a CMake configuring from a command line:**
 If you going to use the MinGW toolchain, be sure the "bin" folder of the necessary toolchain is available in the PATH environment!
