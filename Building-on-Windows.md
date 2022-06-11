@@ -42,9 +42,9 @@ This is the simplest way to build the project on Windows.
 1. Run the MSYS2 installer as per [https://www.msys2.org#installation](https://www.msys2.org/#installation) steps 1 to 4.
 2. Run "MSYS2 MinGW 64-bit" from the start menu, to open an MSYS2 command line. (To be clear, you really want to run the "MinGW 64-bit" version, not any of the other MSYS2 options).
 3. Run the following command to install the required programs (git, gcc, cmake, ninja) in MSYS2:
-```
-pacman --noconfirm --needed -S git mingw-w64-x86_64-toolchain mingw-w64-x86_64-cmake mingw-w64-x86_64-ninja
-```
+   ```
+   pacman --noconfirm --needed -S git mingw-w64-x86_64-toolchain mingw-w64-x86_64-cmake mingw-w64-x86_64-ninja
+   ```
 
 ### Download the project
 4. Run the following command to get TheXTech via Git, including all submodules, though not including unnecessary history:
