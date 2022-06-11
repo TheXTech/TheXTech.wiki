@@ -1,16 +1,11 @@
 **Content**
 - [Intro](#intro)
-- Build the game using one of next methods:
-  - [Building with MinGW from the command line](#building-with-mingw-from-the-command-line) (Suggested for MinGW/MinGW-w64)
-  - [Building with MinGW from Qt Creator](#building-with-mingw-from-qt-creator)
-  - [Building in Visual Studio 2017/2019 by direct open of the CMake project](#building-in-visual-studio-20172019-by-direct-open-of-the-cmake-project)
-  - [Building in Visual Studio 2015/2017/2019 and CMake](#building-in-visual-studio-201520172019-and-cmake) (Suggested for MSVC)
-  - [Building for ARM64 with the Visual Studio 2019 and CMake](#building-for-arm64-with-the-visual-studio-2019-and-cmake)
+- [Build the game](build-the-game)
 - [Running and debugging a build](#running-and-debugging-a-build)
 
 ## Intro
 
-The game should work with MinGW-w64 (both 32 and 64 bit), Clang, or with MSVC at least 2015 on your choice. A compiler must support the C++11 standard. With the MSVC 2019 and CMake, you also can produce the ARM64 build.
+The game should work with MinGW-w64 (both 32 and 64-bit), Clang, or with MSVC at least 2015 on your choice. A compiler must support the C++11 standard. With the MSVC 2019 and CMake, you also can produce the ARM64 build.
 
 **If you going to use Qt Creator for a development process, [please read this manual](https://wohlsoft.ru/pgewiki/Installing_Qt_on_Windows) to install the Qt toolchain on Windows properly.**
 
@@ -28,6 +23,15 @@ git submodule init
 git submodule update
 ```
 Keep a note that these commands usually print nothing.
+
+# Build the game
+
+You can build the game using one of next methods:
+- [Building with MinGW from the command line](#building-with-mingw-from-the-command-line) (Suggested for MinGW/MinGW-w64)
+- [Building with MinGW from Qt Creator](#building-with-mingw-from-qt-creator)
+- [Building in Visual Studio 2017/2019 by direct open of the CMake project](#building-in-visual-studio-20172019-by-direct-open-of-the-cmake-project)
+- [Building in Visual Studio 2015/2017/2019 and CMake](#building-in-visual-studio-201520172019-and-cmake) (Suggested for MSVC)
+- [Building for ARM64 with the Visual Studio 2019 and CMake](#building-for-arm64-with-the-visual-studio-2019-and-cmake)
 
 ## Building with MinGW from the command line
 - **Make the building directory:**
@@ -61,10 +65,12 @@ ninja
 
 After the build will be complete, you can run the game at `output\bin\thextech.exe`. Before that, you need to prepare a game root directory in your user directory.
 
+Next: [Running and debugging a build](#running-and-debugging-a-build)
 
 ## Building with MinGW from Qt Creator
 If you have to use Qt Creator IDE, you can simply open the CMakeLists.txt as a project, it will be automatically configured with the toolchains you will choose for that. Make only sure that build directories were short, otherwise, the build would fail with a "too long path" error in a process of unpacking a source code of SDL2 dependency.
 
+Next: [Running and debugging a build](#running-and-debugging-a-build)
 
 ## Building in Visual Studio 2017/2019 by direct open of the CMake project
 Visual Studio since 2017 supports a direct building of CMake projects, you can open the directory of TheXTech's episode root as a project!
@@ -74,6 +80,8 @@ Once you will open it, make a small tune of `CMakeSettings.json`: change `buildR
 Then, start a build.
 
 After the build will be complete, you can run the game. Before that, you need to prepare a game root directory in your user directory.
+
+Next: [Running and debugging a build](#running-and-debugging-a-build)
 
 
 ## Building in Visual Studio 2015/2017/2019 and CMake
@@ -114,6 +122,8 @@ cmake --build . --config Debug --parallel 4
 **A note:** Where `--config Debug` is a type of the build. Debug means the assembly with debug symbols and has disabled optimizations. If you going to deploy a release build, the "MinSizeRel" configuration is suggested. It will enable the rest of the optimizations and will strip all debug symbols from target binaries. Where `--parallel 4` means run 4 parallel build processes that speeds-up the whole build. You can specify the different number of parallel builds by looking at the number of cores on your CPU.
 - Or open the .sln file you can find in the `build` directory after the project generating in the Visual Studio IDE directly.
 
+Next: [Running and debugging a build](#running-and-debugging-a-build)
+
 ## Building for ARM64 with the Visual Studio 2019 and CMake
 To produce the assembly for ARM64 architecture, you need to run the next from your MSVC 2019 command line (Your MSVC toolchain should contain the ARM libraries set being installed):
 ```cmd
@@ -125,6 +135,8 @@ And then, run a build itself:
 ```
 cmake --build . --config Debug --parallel 3
 ```
+
+Next: [Running and debugging a build](#running-and-debugging-a-build)
 
 ## Running and debugging a build
 The built game will not work until you will prepare the game root. Please prepare the game root until you will be able to run a game. The game root by default is located in your home directory and you can have multiple builds with different configurations and modes, all will use the same game root directory at your home directory.
