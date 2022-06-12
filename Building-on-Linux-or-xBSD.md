@@ -1,4 +1,4 @@
-The game should work with GCC, Clang, or with IntelCC on your choice. A compiler must support the C++11 standard.
+The game should work with GCC, Clang, or IntelCC on your choice. A compiler must support the C++11 standard.
 
 After you will install compiler toolchains, CMake, GIT, and (optionally) a ninja-build, you can run the build!
 
@@ -22,55 +22,55 @@ sudo yum install gcc gcc-c++ git cmake ninja-build SDL2-devel libpng-devel openj
 
 ## Building
 
-- **Clone repository:**
-```bash
-git clone https://github.com/Wohlstand/TheXTech.git
-```
+1. **Clone repository:**
+   ```bash
+   git clone https://github.com/Wohlstand/TheXTech.git
+   ```
 
-- **Make sure all submodules were pulled, otherwise, it won't build:**
-```bash
-cd TheXTech
-git submodule init
-git submodule update
-```
+2. **Make sure all submodules were pulled, otherwise, it won't build:**
+   ```bash
+   cd TheXTech
+   git submodule init
+   git submodule update
+   ```
 
-- **Make the building directory:**
-```bash
-mkdir build
-cd build
-```
+3. **Make the building directory:**
+   ```bash
+   mkdir build
+   cd build
+   ```
 
-- **Run a CMake configuring:**
+4. **Run a CMake configuring:**
 
-**For the local debugging**
-```bash
-# when you want to use the regular GNU Make
-cmake -DCMAKE_BUILD_TYPE=Debug ..
-```
-```bash
-# OR when you want to use Ninja which does better parallel processes management
-cmake -G Ninja -DCMAKE_BUILD_TYPE=Debug ..
-```
+   **For the local debugging**
+   ```bash
+   # when you want to use the regular GNU Make
+   cmake -DCMAKE_BUILD_TYPE=Debug ..
+   ```
+   ```bash
+   # OR when you want to use Ninja which does better parallel processes management
+   cmake -G Ninja -DCMAKE_BUILD_TYPE=Debug ..
+   ```
 
-**To produce the release build you plan to share with others**
-```bash
-cmake -G Ninja -DCMAKE_BUILD_TYPE=MinSizeRel -DUSE_SYSTEM_SDL2=OFF -DUSE_SYSTEM_LIBS=OFF -DUSE_STATIC_LIBC=ON -DPGE_SHARED_SDLMIXER=OFF ..
-```
+   **To produce the release build you plan to share with others**
+   ```bash
+   cmake -G Ninja -DCMAKE_BUILD_TYPE=MinSizeRel -DUSE_SYSTEM_SDL2=OFF -DUSE_SYSTEM_LIBS=OFF -DUSE_STATIC_LIBC=ON -DPGE_SHARED_SDLMIXER=OFF ..
+   ```
 
-**A note for ppc64xx builds:** Please add the `-DUSE_FREEIMAGE_SYSTEM_LIBS=ON` flag to use PNG and JPEG libraries from the system if project gets unbuildable.
+   **A note for ppc64xx builds:** Please add the `-DUSE_FREEIMAGE_SYSTEM_LIBS=ON` flag to use PNG and JPEG libraries from the system if project gets unbuildable.
 
-- **Run the build itself:**
-```bash
-# Run regular GNU Make build with 4 parallel tasks (suggested on 4-core CPU, if you have more cores, use a different number than 4)
-make -j 4
-```
-```bash
-# Or run a Ninja build
-ninja
-```
+5. **Run the build itself:**
+   ```bash
+   # Run regular GNU Make build with 4 parallel tasks (suggested on 4-core CPU, if you have more cores, use a different number than 4)
+   make -j 4
+   ```
+   ```bash
+   # Or run a Ninja build
+   ninja
+   ```
 
 ## Running and debugging a build
-The built game will not work until you will prepare the game root. Please prepare the game root until you will be able to run a game. The game root by default is located at your home directory and you can have multiple builds with different configurations and modes, all will use the same game root directory at your home directory.
+The built game will not work until you will prepare the game root. Please prepare the game root until you will be able to run a game. The game root by default is located in your home directory and you can have multiple builds with different configurations and modes, all will use the same game root directory at your home directory.
 
 - Make a folder in your home directory:
 ```bash
@@ -82,21 +82,21 @@ mkdir -p ~/.PGE_Project/thextech/
   * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-adventure-of-demo-assets-full.7z)
 - Unpack content of archive into your `~/.PGE_Project/thextech/` directory
 - Make in the `~/.PGE_Project/thextech/` directory the "worlds" folder and put any compatible episodes you have (all episodes made for an original SMBX 1.3 and earlier will work here). Optionally you can make the "battle" folder and put a bunch of level fils which will be used for battle arena purposes.
-- Once your game root directory is ready, feel free to run the `output/bin/thextech` binary to start a game.
+- Once your game root directory is ready, feel free to run the `output/bin/thextech` binary (or the "Run"/"Debug" button at your IDE) to start a game.
 
 
 ## Packages creation
 You can produce the game build that will be suitable for installable packages if you follow the next conditions:
-* Suggested to use the system-wide installed SDL2 `-DUSE_SYSTEM_SDL2=ON`. Use the vendored SDL2 version once system-wide version is too old (minimal SDL2 version supported is 2.0.8)
+* Suggested to use the system-wide installed SDL2 `-DUSE_SYSTEM_SDL2=ON`. Use the vendored SDL2 version once a system-wide version is too old (the minimal SDL2 version supported is 2.0.8)
 * Disable the shared mode of MixerX using the `-DPGE_SHARED_SDLMIXER=OFF` flag.
 * Make usage of system-wide libPNG and libJPEG: `-DUSE_FREEIMAGE_SYSTEM_LIBS=ON`.
 * Customize the executable name using `-DTHEXTECH_EXECUTABLE_NAME="gamename"` to avoid the possible name collision when installing multiple games built on the same engine.
 * Specify the default path where assets package (read-only) will be installed: `-DTHEXTECH_FIXED_ASSETS_PATH=/usr/share/games/gamename`
-* Specify the name of the user directory that will be created at user's home directory where are settings, game saves, taken screenshots and GIF recordings, logs, and user-providen episodes and battle levels: `-DTHEXTECH_USER_DIR_NAME=.my-game-name`
-* When building the package, download one of existing [game assets packages](Game-assets-packages) or provide your own modification you do have. All content of the assets archive should be installed into the directory specified at the `THEXTECH_FIXED_ASSETS_PATH` argument.
+* Specify the name of the user directory that will be created at the user's home directory where are settings, game saves, taken screenshots and GIF recordings, logs, and user-provided episodes and battle levels: `-DTHEXTECH_USER_DIR_NAME=.my-game-name`
+* When building the package, download one of the existing [game assets packages](Game-assets-packages) or provide your own modification you do have. All content of the assets archive should be installed into the directory specified at the `THEXTECH_FIXED_ASSETS_PATH` argument.
 
 **Troubleshooting:**
-* On ArchLinux, please avoid using the `-Wformat` and `-Wformat-security` arguments as they breaks the libFfeeImage build.
+* On ArchLinux, please avoid using the `-Wformat` and `-Wformat-security` arguments as they break the libFfeeImage build.
 
 ### DEB example
 Here is a little script example on how to make the DEB package on Ubuntu 20.04 for amd64 architecture:
