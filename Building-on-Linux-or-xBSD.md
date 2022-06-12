@@ -54,10 +54,16 @@ sudo yum install gcc gcc-c++ git cmake ninja-build SDL2-devel libpng-devel openj
 
    **To produce the release build you plan to share with others**
    ```bash
-   cmake -G Ninja -DCMAKE_BUILD_TYPE=MinSizeRel -DUSE_SYSTEM_SDL2=OFF -DUSE_SYSTEM_LIBS=OFF -DUSE_STATIC_LIBC=ON -DPGE_SHARED_SDLMIXER=OFF ..
+   cmake -G Ninja \
+       -DCMAKE_BUILD_TYPE=MinSizeRel \
+       -DUSE_SYSTEM_SDL2=OFF \
+       -DUSE_SYSTEM_LIBS=OFF \
+       -DUSE_STATIC_LIBC=ON \
+       -DPGE_SHARED_SDLMIXER=OFF \
+   ..
    ```
 
-   **A note for ppc64xx builds:** Please add the `-DUSE_FREEIMAGE_SYSTEM_LIBS=ON` flag to use PNG and JPEG libraries from the system if project gets unbuildable.
+   **A note for ppc64xx builds:** Please add the `-DUSE_FREEIMAGE_SYSTEM_LIBS=ON` flag to use PNG and JPEG libraries from the system if the project gets unbuildable.
 
 5. **Run the build itself:**
    ```bash
@@ -72,17 +78,17 @@ sudo yum install gcc gcc-c++ git cmake ninja-build SDL2-devel libpng-devel openj
 ## Running and debugging a build
 The built game will not work until you will prepare the game root. Please prepare the game root until you will be able to run a game. The game root by default is located in your home directory and you can have multiple builds with different configurations and modes, all will use the same game root directory at your home directory.
 
-- Make a folder in your home directory:
+1. Make a folder in your home directory:
 ```bash
 mkdir -p ~/.PGE_Project/thextech/
 ```
 
-- Download one of two archives with compatible assets:
-  * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-smbx13-assets-full.7z)
-  * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-adventure-of-demo-assets-full.7z)
-- Unpack content of archive into your `~/.PGE_Project/thextech/` directory
-- Make in the `~/.PGE_Project/thextech/` directory the "worlds" folder and put any compatible episodes you have (all episodes made for an original SMBX 1.3 and earlier will work here). Optionally you can make the "battle" folder and put a bunch of level fils which will be used for battle arena purposes.
-- Once your game root directory is ready, feel free to run the `output/bin/thextech` binary (or the "Run"/"Debug" button at your IDE) to start a game.
+2. Download one of two archives with compatible assets:
+   * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-smbx13-assets-full.7z)
+   * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-adventure-of-demo-assets-full.7z)
+3. Unpack the content of the archive into your `~/.PGE_Project/thextech/` directory
+4. Make in the `~/.PGE_Project/thextech/` directory the "worlds" folder and put any compatible episodes you have (all episodes made for an original SMBX 1.3 and earlier will work here). Optionally you can make the "battle" folder and put a bunch of level fils which will be used for battle arena purposes.
+5. Once your game root directory is ready, feel free to run the `output/bin/thextech` binary (or the "Run"/"Debug" button at your IDE) to start a game.
 
 
 ## Packages creation
