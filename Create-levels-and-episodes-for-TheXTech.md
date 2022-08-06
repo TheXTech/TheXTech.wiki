@@ -3,12 +3,12 @@ This engine has full compatibility with almost all old episodes developed for SM
     You should give a note that your episode requires SMBX on TheXTech engine 
     for the work of your episode when you do publish it.
 
-## Using classic development kit of SMBX 1.3
-You can use the same tools as you used to develop episodes for the original SMBX 1.3 (include the classic built-in editor of the old game). The new engine doesn't include its own editor anymore, instead, you have two options to get the editor for this engine:
+## Using the classic development kit of SMBX 1.3
+You can use the same tools as you used to develop episodes for the original SMBX 1.3 (including the classic built-in editor of the old game). The new engine doesn't include its own editor anymore, instead, you have two options to get the editor for this engine:
 * Do use the vanilla Editor and have all limits as SMBX 1.3
 * Do development in the modern Moondust Editor that will allow you to use brand-new features of the engine that were inaccessible from the old editor
 
-## Getting modern development kit
+## Getting a modern development kit
 You need to simply download the [standalone Moondust Devkit (former PGE Project Devkit)](https://wohlsoft.ru/projects/Moondust/#downloads) (You will need the **laboratory** version!) and take the [latest "TheXTech SDK" configuration package](https://github.com/Wohlstand/TheXTech-SDK). 
 
 ### How to enable the level testing
@@ -17,12 +17,54 @@ Once you will start the Moondust (PGE) Editor, to get the direct level testing w
 * Open the `Test -> TheXTech` menu, and choose the `Change path to TheXTech...` menu item. 
 * You need to specify (or browse) the full path to the actual executable of the game and press the Ok button.
 * Once you set this properly, you can press the F5 key to start the level testing now.
-* While the level testing is going, you can use the "magic hand" feature to grab/put elements in the running game: select the element at the editor's toolbox, then switch into the running game's window, and put the element into the screen. You can toggle the eraser by pressing the middle mouse button or switch the selection mode by pressing the right mouse button.
+* While the level testing is going, you can use the "magic hand" feature to grab/put elements in the running game: select the element at the editor's toolbox, then switch to the running game's window, and put the element into the screen. You can toggle the eraser by pressing the middle mouse button or switch the selection mode by pressing the right mouse button.
+
+## Or even using SMBX-38A Editor to make TheXTech episode
+You also can use SMBX-38A editor to develop episodes for TheXTech normally as game is able to read SMBX-38A files. However, you should pay attention that there are not all functions of SMBX-38A supported by TheXTech:
+
+**Important note:** Due to a number of critical bugs that prevent normal work of some SMBX-38A levels, highly recommend targeting your episode to the TheXTech 1.3.6 and higher.
+
+### Unique features of SMBX-38A supported by TheXTech
+- **Levels**
+  - PNG graphics.
+  - Lot of music and SFX formats supported (powered by [MixerX sound library](https://wohlsoft.ru/pgewiki/SDL_Mixer_X)).
+  - Sections
+    - Vertical wrap flag is supported
+  - Warps
+    - Standing on the ground is a required flag (since TheXTech 1.3.6)
+    - Portal warp type (called "loop" in SMBX-38A)
+    - On-enter event hook
+    - Customizing of "You needed X stars to enter" message
+    - Option to hide the number of destination level stars
+    - Cannon exit
+    - Ability to disable the showing the enter scene (the screen where the playable character's portrait with a number of lives remaining is shown)
+  - Events
+    - New well-controllable auto-scroll system (simple style only, the advanced style (so-called "SMM"-style) is not available yet).
+  - **LIMITATIONS**
+    - You can't use diagonal or absolute-degree angles at generators and warp enter/exists, you still need to use 4-direction angles (0, 90, 180, 270)
+    - Advanced auto-scroll style (SMM-style) doesn't work yet. Simple (SMBX 1.3) autoscroll works fine and can be disabled/enabled dynamically with no limits.
+    - You can't use conditional expressions and variables.
+    - You can't use game objects (blocks, BGOs, NPCs) out of the SMBX64 range.
+    - You can't use physical environment zones other than water and quicksand types.
+    - TeaScript is not supported at all as well as variables and event conditions that depend on them. You can use LunaDLL Autocode (natively supported by TheXTech since 1.3.6) features to implement some of the features you want.
+    - Wings on any block/BGO/NPC are not supported.
+    - NPC customisation by the Editor side is not supported.
+    - Block/BGO can't be customised (except for graphics).
+- **World maps**
+  - More than 5 lines of credits.
+  - Custom music at world map fields.
+  - **LIMITATIONs**
+     - You can't use world map events, they aren't supported.
+     - You can't use event boxes except for the music boxes only.
+     - Variables aren't supported as well as TeaScript.
+
+For other needs, you can use different tools and features to customise the overall of your episode: music.ini and sounds.ini files, player calibrator's INI files to customize hitbox setup per playable character. For scripts, you can use [LunaDLL Autocode](https://wohlsoft.ru/pgewiki/LunaDLL_Autocode) language, but, pay attention that TheXTech has a different implementation with some extra features that are not supported by the original LunaDLL as well as its successors in face of LunaLUA and SMBX2. In later versions of TheXTech possibly the Lua scripting language with TheXTech's own API will be added.
+
 
 ## New features of TheXTech engine
-Together with the full compatibility to episodes of the old format, TheXTech gives you a lot of new features you can use in your episodes.
+Together with the full compatibility with episodes of the old format, TheXTech gives you a lot of new features you can use in your episodes.
 
-You can save your level and world maps in modern LVLX and WLDX formats as they are natively supported by TheXTech include the numerous unique features that came from the Moondust and the SMBX-38A standards.
+You can save your level and world maps in modern LVLX and WLDX formats as they are natively supported by TheXTech including the numerous unique features that came from the Moondust and the SMBX-38A standards.
 
 ### General extras
 * The engine does the full support for PNG graphics for level-wide and episode-wide customization.
@@ -31,7 +73,7 @@ You can save your level and world maps in modern LVLX and WLDX formats as they a
 * Support for level-wide and episode-wide "[sounds.ini](https://wohlsoft.ru/pgewiki/Sounds.ini_(Config_pack))" and "[music.ini](https://wohlsoft.ru/pgewiki/Music.ini_(Config_pack))" files to override the default music and SFX.
 
 ### Level extras
-* Checkpoints can be used multiple times: the player will resume at the last taken point, all previously taken points will disappear with triggering of "dead" event per every taken checkpoint. The old behavior can be restored back using the "compat.ini" property per episode or per level.
+* Checkpoints can be used multiple times: the player will resume at the last taken point, and all previously taken points will disappear with the triggering of a "dead" event per every taken checkpoint. The old behaviour can be restored back using the "compat.ini" property per episode or per level.
 #### Sections
 * Vertical section wrap
 * Support for more than 21 section
