@@ -1,6 +1,6 @@
-This engine has full compatibility with almost all old episodes developed for SMBX 1.3 with some minor exceptions (if the certain level or episode do rely on the bug of the old game, you can add the ["compat.ini" file](compat.ini---Tune-the-compatibility) at your level or episode to re-enable certain bugs which are required for level or episode to work normally). Also, you may switch the speed-run mode that will fell back into the enforced compatibility mode depending on the selected mode (mode 2 keeps these bug fixes have existed at SMBX2, and mode 3 enables all bugs of the SMBX 1.3 game). At the same time, the engine gives a lot of extra features, and you are not enforced to fully target SMBX 1.3 limits (see the paragraph below), all levels and episodes saved in the new format will work on TheXTech for all platforms it supports.
+This engine has full compatibility with almost all old episodes developed for SMBX 1.3 with some minor exceptions (if a certain level or episode does rely on the bug of the old game, you can add the ["compat.ini" file](compat.ini---Tune-the-compatibility) at your level or episode to re-enable certain bugs which are required for level or episode to work normally). Also, you may switch the speed-run mode that will fall back into the enforced compatibility mode depending on the selected mode (mode 2 keeps these bug fixes that have existed at SMBX2, and mode 3 enables all bugs of the SMBX 1.3 game). At the same time, the engine gives a lot of extra features, and you are not enforced to fully target SMBX 1.3 limits (see the paragraph below), all levels and episodes saved in the new format will work on TheXTech for all platforms it supports.
 
-    You should give a note that your episode requires SMBX on TheXTech engine 
+    You should give a note that your episode requires SMBX on the TheXTech engine 
     for the work of your episode when you do publish it.
 
 ## Using the classic development kit of SMBX 1.3
@@ -20,9 +20,11 @@ Once you will start the Moondust (PGE) Editor, to get the direct level testing w
 * While the level testing is going, you can use the "magic hand" feature to grab/put elements in the running game: select the element at the editor's toolbox, then switch to the running game's window, and put the element into the screen. You can toggle the eraser by pressing the middle mouse button or switch the selection mode by pressing the right mouse button.
 
 ## Or even using SMBX-38A Editor to make TheXTech episode
-You also can use SMBX-38A editor to develop episodes for TheXTech normally as game is able to read SMBX-38A files. However, you should pay attention that there are not all functions of SMBX-38A supported by TheXTech:
+You also can use the SMBX-38A editor to develop episodes for TheXTech normally as the game is able to read SMBX-38A files. However, you should pay attention that there are not all functions of SMBX-38A supported by TheXTech:
 
 **Important note:** Due to a number of critical bugs that prevent normal work of some SMBX-38A levels, highly recommend targeting your episode to the TheXTech 1.3.6 and higher.
+
+**Important note 2:** Until to claim episode is compatible with TheXTech, please carefully test it on this engine and make sure there is no unexpected behaviour happening here.
 
 ### Unique features of SMBX-38A supported by TheXTech
 - **Levels**
