@@ -28,21 +28,22 @@ You also can use SMBX-38A editor to develop episodes for TheXTech normally as ga
 - **Levels**
   - PNG graphics.
   - Lot of music and SFX formats supported (powered by [MixerX sound library](https://wohlsoft.ru/pgewiki/SDL_Mixer_X)).
+  - Checkpoints can be used multiple times at the same level.
   - Sections
-    - Vertical wrap flag is supported
+    - Vertical wrap flag is supported.
   - Warps
-    - Standing on the ground is a required flag (since TheXTech 1.3.6)
-    - Portal warp type (called "loop" in SMBX-38A)
-    - On-enter event hook
-    - Customizing of "You needed X stars to enter" message
-    - Option to hide the number of destination level stars
-    - Cannon exit
-    - Ability to disable the showing the enter scene (the screen where the playable character's portrait with a number of lives remaining is shown)
+    - Standing on the ground is a required flag (since TheXTech 1.3.6).
+    - Portal warp type (called "loop" in SMBX-38A).
+    - On-enter event hook.
+    - Customizing the "You needed X stars to enter" message.
+    - Option to hide the number of destination-level stars.
+    - Cannon exit.
+    - Ability to disable the showing of the enter scene (the screen where the playable character's portrait with a number of lives remaining is shown).
   - Events
     - New well-controllable auto-scroll system (simple style only, the advanced style (so-called "SMM"-style) is not available yet).
   - **LIMITATIONS**
-    - You can't use diagonal or absolute-degree angles at generators and warp enter/exists, you still need to use 4-direction angles (0, 90, 180, 270)
-    - Advanced auto-scroll style (SMM-style) doesn't work yet. Simple (SMBX 1.3) autoscroll works fine and can be disabled/enabled dynamically with no limits.
+    - You can't use diagonal or absolute-degree angles at generators and warp enter/exists, you still need to use 4-direction angles (0, 90, 180, 270).
+    - Advanced auto-scroll style (SMM-style) doesn't work yet. Simple (SMBX 1.3) auto scroll works fine and can be disabled/enabled dynamically with no limits.
     - You can't use conditional expressions and variables.
     - You can't use game objects (blocks, BGOs, NPCs) out of the SMBX64 range.
     - You can't use physical environment zones other than water and quicksand types.
