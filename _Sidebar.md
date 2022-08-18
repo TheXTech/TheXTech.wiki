@@ -31,5 +31,6 @@
   * [Android](Building-for-Android)
   * [PS Vita](Building-for-PS-Vita)
 * [About repository](About-repository)
+* [Project goals](Project-Goals)
 * [CMake parameters](CMake-parameters-explained)
 * [IPC protocol](IPC-protocol)
