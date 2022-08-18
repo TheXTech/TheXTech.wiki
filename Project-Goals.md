@@ -18,7 +18,7 @@ Additional goals, sorted by priority:
 
 In summary, our main focus is on preservation and accessibility of the existing content standards, while the addition of new gameplay features is more of an optional sidequest. Our team is not trying to introduce further fragmentation into the community. We welcome new content for TheXTech, but Content Creators will have to understand the limitations entailed by the above.
 
-**If a feature request for any goal creates a conflict with a higher-ranking priority, it will be rejected.**
+**If a feature request for any goal creates a conflict with a higher-ranking priority, it will be rejected for this project.**
 
 # Moondust: A Home for New Projects without Limitations
 <img align="right" width="128" height="128" src="https://raw.githubusercontent.com/WohlSoft/Moondust-Project/master/Engine/_resources/icon/cat_256.png">
