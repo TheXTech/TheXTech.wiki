@@ -23,6 +23,7 @@ If you looking for the latest development builds, you can find all links here: [
 ## Hacking
 * [[Build the game from source|Building-the-game]] - An explanation on how to compile the game from the source code.
 * [[About repository]] - Explanation of repository' organizing, mainstream branches, and their roles and about the general development workflow.
+* [[Project goals]] - Explanation of the development goals for the project and future development directions.
 * [[CMake parameters explained|CMake-parameters-explained]] - Tune the build as you needed.
 * [[IPC-protocol]] - How to integrate your custom level Editor with TheXTech to run level tests and communicate with the running game.
 
