@@ -1,6 +1,7 @@
 # TheXTech Docs
 
 * [Contents](Home)
+* [Project Goals](Project-Goals)
 
 ## Links and Downloads
 * [🦊 Official Wohlsoft.ru Thread](https://wohlsoft.ru/f/t3677)
