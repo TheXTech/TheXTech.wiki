@@ -25,7 +25,7 @@ Make sure that automated builders do not fail and they can produce valid assembl
 Get rid of the "-dev" suffix and set the proper version number of the release and wait until CI builds every package.
 
 ## Run the script to download all CI-built packages
-Use the special script `download-all-dev.sh` to download all packages required to make a release.
+Use the special script `download-all-dev.sh` to download all packages required to make a release. Before, modify the script and set the version number equal to the destination release number.
 
 ## Upload packages
 Upload these packages to the WohlSoft server and the GitHub release draft. Remove old versions from WohlSoft (move them into [archive.wohlnet.ru](https://archive.wohlsoft.ru/TheXTech-old-releases/)).
