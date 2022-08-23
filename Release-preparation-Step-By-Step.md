@@ -1,0 +1,46 @@
+This is a small step-by-step note to remind you on how to proceed with the stable release of a new version of TheXTech
+
+# Before start
+## 1. Fix known bugs if possible
+Ensure all native bugs (not counting vanilla) were fixed and related issues were closed
+
+## 2. Keep mainstream assets packs up to date
+Make sure all important resources were provided to mainstream assets packages and into the TheXTech conversion kit for packet cames.
+
+## 3. Actualize translations
+Remind all translators to actualize their translations as fast as they can.
+
+## 4. Ensure all CI builds are valid and work
+Make sure that automated builders do not fail and they can produce valid assemblies for the rest of the supported platforms and they work.
+
+# Release
+## Synchronise documentations
+- Ensure command-line arguments were all documented
+- Ensure new options for compat.ini and gameinfo.ini are documented
+- Ensure CMake options are all documented
+- Ensure "how to make episodes" and "converting packed games" manuals are up to date
+- Ensure README.md is up to date
+
+## Change version number at "version.cmake"
+Get rid of the "-dev" suffix and set the proper version number of the release and wait until CI builds every package.
+
+## Run the script to download all CI-built packages
+Use the special script `download-all-dev.sh` to download all packages required to make a release.
+
+## Upload packages
+Upload these packages to the WohlSoft server and the GitHub release draft. Remove old versions from WohlSoft (move them into [archive.wohlnet.ru](https://archive.wohlsoft.ru/TheXTech-old-releases/)).
+
+## Update forum posts to point to new versions and changelog
+Update all links at the forum to make sure they are linked to the latest release. Include an updated changelog.
+
+## Write a brief description for the new version and post it
+- Make a brief description of the update
+- Post it with the release page on GitHub
+- Post it at the WohlSoft news
+- Post it on forum topics:
+  - [WohlSoft forum](https://wohlsoft.ru/forum/viewtopic.php?f=5&t=3677)
+  - [SMBX Forum](https://www.supermariobrosx.org/forums/viewtopic.php?f=69&t=25352)
+  - [Talkhaus](https://talkhaus.raocow.com/viewtopic.php?f=54&t=19188)
+
+## Take a break
+The release has been created, so, it's time to take a break with a cup of tea.
