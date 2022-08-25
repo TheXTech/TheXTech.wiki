@@ -225,15 +225,15 @@ String, default `Boss Dead`. Depending on the `stop-timer-by` value, this means 
 # `[effects]` section
 _This section is available since TheXTech 1.3.5.3_
 
-The `[effects]` section allows configuring the behavior of some non-gameplay (sound or graphical) effects at an episode or individual level. There are the next parameters supported:
+The `[effects]` section allows configuring the behaviour of some non-gameplay (sound or graphical) effects at an episode or individual level. There are the next parameters supported:
 
 # sfx-player-grow-with-got-item
-Enumeration, default `unpsecified`. Enables playing of the player growing sound together with the got item to represent the Super Mario World behavior.
+Enumeration, default `unspecified`. Enables playing of the player growing sound together with the got item to represent the Super Mario World behaviour.
 
 Allowed values:
-* `unpsecified` - Prefer game global settings (`settings/thextech.ini`, section `[effects]`, field `sfx-player-grow-with-got-item`).
-* `enable` - Force enable the effect at this episode or level, global setting will be ignored.
-* `disable` - Force disable the effect at this episode or level, global setting will be ignored.
+* `unspecified` - Prefer game global settings (`settings/thextech.ini`, section `[effects]`, field `sfx-player-grow-with-got-item`).
+* `enable` - Force enable the effect at this episode or level, the global setting will be ignored.
+* `disable` - Force disable the effect at this episode or level, the global setting will be ignored.
 
 
 # `[death-counter]` section
@@ -242,19 +242,22 @@ _This section is available since TheXTech 1.3.6_
 The `[death-counter]` section allows you to set up a deaths counter.
 
 ## enabled
-Boolean, default `false`. Enables the deaths counter being shown at the left-top corner of the screen. When this option is enabled, there are two values will be shown: a total number of player deaths on a current level, and a total number of deaths at the current gamesave of this episode.
+Boolean, default `false`. Enables the deaths counter being shown at the left-top corner of the screen. When this option is enabled, there are two values that will be shown: a total number of player deaths on a current level, and a total number of deaths at the current gamesave of this episode.
+
+## title
+String, default empty. Allows overriding game default deaths counter title label ("DEMOS" by default).
 
 
 # `[luna-script]` section
 _This section is available since TheXTech 1.3.6_
 
-The `[luna-script]` section allows you to set up properties of LunaScript engine (a custom implementation of LunaDLL AutoCode).
+The `[luna-script]` section allows you to set up properties of the LunaScript engine (custom implementation of LunaDLL AutoCode).
 
 ## enable-engine
-Enumeration, default `unpsecified`. Enable or disable the work of LunaScript engine at this episode.
+Enumeration, default `unspecified`. Enable or disable the work of the LunaScript engine at this episode.
 
 Allowed values:
-* `unpsecified` - Prefer game info file setup (`gameinfo.ini`, section `[luna-script]`, field `enable-engine`).
+* `unspecified` - Prefer game info file setup (`gameinfo.ini`, section `[luna-script]`, field `enable-engine`).
 * `enable` - Force enable the LunaScript engine at this episode or level, the global setting will be ignored.
 * `disable` - Force disable the LunaScript engine at this episode or level, the global setting will be ignored.
 
