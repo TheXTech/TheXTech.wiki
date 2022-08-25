@@ -156,7 +156,7 @@ Allowed values:
 
 
 ## require-ground-to-enter-warps
-Boolean, default `false`. Makes all warps require players standing on the ground to enter.
+Boolean, default `false`. Makes all warps require players to stand on the ground to enter.
 
 (_Since TheXTech version 1.3.5.3_)
 
@@ -167,10 +167,47 @@ Boolean, default `true`. Fixes the possible deadlock caused by recursive activat
 (_Since TheXTech version 1.3.5.3_)
 
 
+## pause-on-disconnect
+Boolean, default `true`. Pause and enter the drop/add menu when a controller is disconnected.
+
+(_Since TheXTech version 1.3.6_)
+
+
+## allow-drop-add
+Boolean, default `true`. Allow players to be dropped/added from a pause menu item during gameplay.
+
+(_Since TheXTech version 1.3.6_)
+
+
+## multiplayer-pause-controls
+Boolean, default `true`. Allows players other than P1 to pause the game and control the pause menu.
+
+(_Since TheXTech version 1.3.6_)
+
+
+## fix-fairy-stuck-in-pipe
+Boolean, default `true`. Enable the fix of the bug when Link could stuck in a pipe when entering it while a fairy form, leading to the deadlock of gameplay.
+
+(_Since TheXTech version 1.3.6_)
+
+
+## world-map-fast-move
+Boolean, default `false`. Enable the fast move feature on the world map: the player will automatically walk through the selected path until reaches the crossing or the level entry point.
+
+(_Since TheXTech version 1.3.6_)
+
+
+## fix-framethrower-gravity
+Boolean, default `true`. Enables the fix of the gravity logic of the frame thrower propeller block.
+
+(_Since TheXTech version 1.3.6_)
+
+
+
 # `[speedrun]` section
 _This section is available since TheXTech 1.3.5.2_
 
-The `[speedrun]` section allows configuring the behavior of the speed-run timer at the episode or at every individual level. There are the next parameters supported:
+The `[speedrun]` section allows configuring the behaviour of the speed-run timer at the episode or at every individual level. There are the next parameters supported:
 
 ## stop-timer-by
 Enumeration, default `none`. The type of event that should trigger the global timer stop.
@@ -197,6 +234,32 @@ Allowed values:
 * `unpsecified` - Prefer game global settings (`settings/thextech.ini`, section `[effects]`, field `sfx-player-grow-with-got-item`).
 * `enable` - Force enable the effect at this episode or level, global setting will be ignored.
 * `disable` - Force disable the effect at this episode or level, global setting will be ignored.
+
+
+# `[death-counter]` section
+_This section is available since TheXTech 1.3.6_
+
+The `[death-counter]` section allows you to set up a deaths counter.
+
+## enabled
+Boolean, default `false`. Enables the deaths counter being shown at the left-top corner of the screen. When this option is enabled, there are two values will be shown: a total number of player deaths on a current level, and a total number of deaths at the current gamesave of this episode.
+
+
+# `[luna-script]` section
+_This section is available since TheXTech 1.3.6_
+
+The `[luna-script]` section allows you to set up properties of LunaScript engine (a custom implementation of LunaDLL AutoCode).
+
+## enable-engine
+Enumeration, default `unpsecified`. Enable or disable the work of LunaScript engine at this episode.
+
+Allowed values:
+* `unpsecified` - Prefer game info file setup (`gameinfo.ini`, section `[luna-script]`, field `enable-engine`).
+* `enable` - Force enable the LunaScript engine at this episode or level, the global setting will be ignored.
+* `disable` - Force disable the LunaScript engine at this episode or level, the global setting will be ignored.
+
+## allow-level-codes
+Boolean, default `false`. Enable the handling of built-in level code processing. All of these are code intended to work with the "A Second Mario Bros. X Thing, Episode 1: Analog Funk", and for all other cases, these codes were has no sense, so, they should not been enabled until you play the Analog Funk game.
 
 
 # Example of the file:
@@ -228,6 +291,12 @@ fix-FreezeNPCs-no-reset = false
 world-map-stars-show-policy = unspecified
 require-ground-to-enter-warps = false
 fix-npc-activation-event-loop-bug = true
+pause-on-disconnect = true
+allow-drop-add = true
+multiplayer-pause-controls = true
+fix-fairy-stuck-in-pipe = true
+world-map-fast-move = false
+fix-framethrower-gravity = true
 
 [speedrun]
 stop-timer-by = event
@@ -235,4 +304,11 @@ stop-timer-at = "Demon dead, demon dead!"
 
 [effects]
 sfx-player-grow-with-got-item = enable
+
+[death-counter]
+enabled = false
+
+[luna-script]
+enable-engine = unspecified
+allow-level-codes = false
 ```
