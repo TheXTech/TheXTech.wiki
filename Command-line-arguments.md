@@ -1,17 +1,18 @@
-The executable of TheXTech engine has support for command-line arguments to get a bit more control over the game:
+The executable of the TheXTech engine has support for command-line arguments to get a bit more control over the game:
 
 ```bash
-thextech  [-abfghikmpsx] [--bg-input] [--no-frameskip] [--show-controls]
-          [--speed-run-semitransparent] [--verbose] [--version] [-1
-          <c1;s2;m0;t0>] [-2 <c1;s2;m0;t0>] [-c <directory path>] [-l
-          <file path>] [-n <number 1 or 2>] [-r <render type>]
-          [--compat-level <modern, smbx2, smbx3>] [--show-battery-status
-          <0, 1, 2, 3, or 4>] [--speed-run-mode <0, 1, 2, or 3>]
-          <path to file>
+   thextech  [-abefghikmpsx] [--bg-input] [--no-frameskip]
+             [--show-controls] [--speed-run-semitransparent] [--verbose]
+             [--version] [-1 <c1;s2;m0;t0>] [-2 <c1;s2;m0;t0>] [-c
+             <directory path>] [-l <file path>] [-n <number 1 or 2>] [-r
+             <render type>] [-u <directory path>] [--compat-level <modern,
+             smbx2, smbx3>] [--show-battery-status <0, 1, 2, 3, or 4>]
+             [--speed-run-mode <0, 1, 2, or 3>] 
+             <path to file>
 ```
 
 # General
-* `--,  --ignore_rest` - Ignores the rest of the labeled arguments following this flag.
+* `--,  --ignore_rest` - Ignores the rest of the labelled arguments following this flag.
 * `--version` - Displays version information and exits.
 * `-h,  --help` - Displays usage information and exits.
 
@@ -28,24 +29,28 @@ thextech  [-abfghikmpsx] [--bg-input] [--no-frameskip] [--show-controls]
   * `vsync` - Hardware accelerated with the v-sync enabled
 * `--show-battery-status` - Display the battery status indicator (if available)
   * `0` - Never show (Default)
-  * `1` - Show on fullscreen only when battery low
+  * `1` - Show on fullscreen only when the battery low
   * `2` - Show when battery low
   * `3` - Show always on fullscreen only
   * `4` - Always show
-* `--show-controls` - Display current controller state while the game process
-* `-c <directory path>` Specify the different assets root directory to play (**Note:** The user directory will stay the same as without this option, the assets root gets never written)
+* `--show-controls` - Display the current controller state while the game process
+* `-c <directory path>, --assets-root <directory path>` Specify the different assets root directory to play (**Note:** The user directory will stay the same as without this option, the assets root gets never written)
+* `-u <directory path>,  --user-directory <directory path>` Specify the different writable user directory to store settings, gamesaves, logs, screenshots, etc.
 
 
 ## Gameplay
-* `--compat-level` - Enforce the specific gameplay compatibiltiy level
+* `--compat-level` - Enforce the specific gameplay compatibility level
   * `modern` - TheXTech native, all features and fixes enabled (Default)
   * `smbx2` - Disables all features and bugfixes except fixed at SMBX2
   * `smbx13` - Enforces the full compatibility with the SMBX 1.3 behaviour
 
+**Note:** If speed-run mode is set, the compatibility level will be overridden by the speed-run mode.
+
+
 ## Speed-Running mode
 It's a special feature that was added to The X-Tech 1.3.4. It enables the playthrough stopwatch that shows how long was passed since the level and episode started.
 * `--speed-run-mode <mode>` - Enable the Speed-Running mode:
-  * Mode `0` - Disable the Speed-Running, default behavior.
+  * Mode `0` - Disable the Speed-Running, default behaviour.
   * Mode `1` - Enable the X-Tech native mode, the timer will be shown, no special limits will be enabled. Can be used for The X-Tech exclusive episodes (those episodes that were designed for The X-Tech engine originally and are intended to work on The X-Tech).
   * Mode `2` - Shows the timer and simulates the physics of SMBX2, [see here for the details](https://www.speedrun.com/smbx/thread/ui9sx/3#e68r6).
   * Mode `3` - Simulates vanilla SMBX 1.3 physics, the timer will be shown and **all gameplay bugfixes will be disabled** to reproduce the original game's behavior.
@@ -56,6 +61,7 @@ It's a special feature that was added to The X-Tech 1.3.4. It enables the playth
 
 ## Level testing
 * <s>`-l <file path>, --leveltest <file path>` - Start a level test on a given level file.</s> OBSOLETE OPTION: now you able to specify the file path without -l or --leveltest argument.
+* `-e,  --editor` - Open a level file in the editor.
 * `-a,  --grab-all` - Enable ability to grab everything while level testing.
 * `-g,  --god-mode` - Enable god mode in level testing.
 * `-k,  --magic-hand` - Enable magic hand functionality while level test running (allows you to pick-up, place, and remove elements from a scene while playing a level test).
