@@ -1,14 +1,53 @@
-This engine has full compatibility with almost all old episodes developed for SMBX 1.3 with some minor exceptions (if a certain level or episode does rely on the bug of the old game, you can add the ["compat.ini" file](compat.ini---Tune-the-compatibility) at your level or episode to re-enable certain bugs which are required for level or episode to work normally). Also, you may switch the speed-run mode that will fall back into the enforced compatibility mode depending on the selected mode (mode 2 keeps these bug fixes that have existed at SMBX2, and mode 3 enables all bugs of the SMBX 1.3 game). At the same time, the engine gives a lot of extra features, and you are not enforced to fully target SMBX 1.3 limits (see the paragraph below), all levels and episodes saved in the new format will work on TheXTech for all platforms it supports.
+This engine has full compatibility with almost all old episodes developed for SMBX 1.3 with some minor exceptions (if a certain level or episode does rely on the bug of the old game, you can add the ["compat.ini" file](compat.ini---Tune-the-compatibility) at your level or episode to re-enable certain bugs which are required for level or episode to work normally). Also, you may switch the speed-run mode that will fall back into the enforced compatibility mode depending on the selected mode (mode 2 keeps these bug fixes that have existed at SMBX2, and mode 3 enables all bugs of the SMBX 1.3 game). At the same time, the engine gives **a lot of extra features** and **you are not enforced** to fully target SMBX 1.3 limits (see the paragraph below), all levels and episodes saved in the new format will work on TheXTech for all supported platforms.
 
     You should give a note that your episode requires SMBX on the TheXTech engine 
     for the work of your episode when you do publish it.
 
-## Using the classic development kit of SMBX 1.3
-You can use the same tools as you used to develop episodes for the original SMBX 1.3 (including the classic built-in editor of the old game). The new engine doesn't include its own editor anymore, instead, you have two options to get the editor for this engine:
-* Do use the vanilla Editor and have all limits as SMBX 1.3
-* Do development in the modern Moondust Editor that will allow you to use brand-new features of the engine that were inaccessible from the old editor
+## Content
+* New features of TheXTech engine
+* Using a modern development kit
+* Alternative ways to develop episodes for TheXTech
+  * Using the built-in experimental editor
+  * Using the classic development kit of SMBX 1.3
+  * Or even using SMBX-38A Editor to make TheXTech episode
 
-## Getting a modern development kit
+## New features of TheXTech engine
+Together with the full compatibility with episodes of the old format, TheXTech gives you a lot of new features you can use in your episodes.
+
+You can save your level and world maps in modern LVLX and WLDX formats as they are natively supported by TheXTech including the numerous unique features that came from the Moondust and the SMBX-38A standards.
+
+### General extras
+* The engine does the full support for PNG graphics for level-wide and episode-wide customization.
+* Supported for a lot of [music and sound formats](https://wohlsoft.ru/pgewiki/SDL_Mixer_X#Music_Formats).
+* Customizable player hitbox calibration files (the same as for Moondust (PGE) Engine and SMBX2 being used) which you can create through the [Moondust Calibrator utility](https://wohlsoft.ru/pgewiki/Playable_character_Calibrator), included with Moondust Project toolchain.
+* Support for level-wide and episode-wide "[sounds.ini](https://wohlsoft.ru/pgewiki/Sounds.ini_(Config_pack))" and "[music.ini](https://wohlsoft.ru/pgewiki/Music.ini_(Config_pack))" files to override the default music and SFX.
+* LunaDLL Autocode support as a built-in platform-independent implementation. This system allows you to use the [Autocode scripts](https://wohlsoft.ru/pgewiki/LunaDLL_Autocode) from the LunaDLL hack for SMBX 1.3.
+
+### Level extras
+* Checkpoints can be used multiple times: the player will resume at the last taken point, and all previously taken points will disappear with the triggering of a "dead" event per every taken checkpoint. The old behaviour can be restored back using the "compat.ini" property per episode or per level.
+#### Sections
+* Vertical section wrap
+* Support for more than 21 section
+#### Background objects
+* The full ability to use the Z-Layer and Z-Offset at background objects.
+#### Warps
+* The warp on entering the event.
+* The custom "stars needed" message text.
+* Two-way warps.
+* Portal warps.
+* Cannon pipes.
+* Various transition effects when going through warps.
+* "No interscene" flag (when the player enters, show the black screen instead of the player's portrait and their lives left).
+* Ability to don't print the number of collected stars at the destination level when the player stands at the warp entrance.
+#### NPC
+* Some bunch of NPC (Rail platforms, Billy Gun, Bowser the IIIrd, etc.) got their own special option (accessible via TheXTech SDK for Moonudst Project) which could toggle the behaviour of these NPCs.
+
+### World map extras
+* On world maps, there are more than 5 credit lines available.
+* The ability to set up the custom music file provided.
+* World maps have their own directory (by the same method as levels) that allows you to avoid the episode root directory being filled by the world map resources.
+
+## Using a modern development kit
 You need to simply download the [standalone Moondust Devkit (former PGE Project Devkit)](https://wohlsoft.ru/projects/Moondust/#downloads) (You will need the **laboratory** version!) and take the [latest "TheXTech SDK" configuration package](https://github.com/Wohlstand/TheXTech-SDK). 
 
 ### How to enable the level testing
@@ -19,7 +58,17 @@ Once you will start the Moondust (PGE) Editor, to get the direct level testing w
 * Once you set this properly, you can press the F5 key to start the level testing now.
 * While the level testing is going, you can use the "magic hand" feature to grab/put elements in the running game: select the element at the editor's toolbox, then switch to the running game's window, and put the element into the screen. You can toggle the eraser by pressing the middle mouse button or switch the selection mode by pressing the right mouse button.
 
-## Or even using SMBX-38A Editor to make TheXTech episode
+## Alternative ways to develop episodes for TheXTech
+
+### Using built-in experimental editor
+This editor is introduced in the TheXTech version 1.3.6. Its main purpose is to be used on portable and mobile devices, or as a tiny alternative on the desktop. However, it doesn't handle all features of TheXTech. This editor is based on the code of the default editor of SMBX 1.3.
+
+### Using the classic development kit of SMBX 1.3
+You can use the same tools as you used to develop episodes for the original SMBX 1.3 (including the classic built-in editor of the old game). The new engine doesn't include its own editor (until TheXTech 1.3.6), instead, you have two options to get the editor for this engine:
+* Do use the vanilla Editor and have all limits as SMBX 1.3
+* Do development in the modern Moondust Editor that will allow you to use brand-new features of the engine that were inaccessible from the old editor
+
+### Or even using SMBX-38A Editor to make TheXTech episode
 You also can use the SMBX-38A editor to develop episodes for TheXTech normally as the game is able to read SMBX-38A files. However, you should pay attention that there are not all functions of SMBX-38A supported by TheXTech:
 
 **Important note:** Due to a number of critical bugs that prevent normal work of some SMBX-38A levels, highly recommend targeting your episode to the TheXTech 1.3.6 and higher.
@@ -62,36 +111,3 @@ You also can use the SMBX-38A editor to develop episodes for TheXTech normally a
      - Variables aren't supported as well as TeaScript.
 
 For other needs, you can use different tools and features to customise the overall of your episode: music.ini and sounds.ini files, player calibrator's INI files to customize hitbox setup per playable character. For scripts, you can use [LunaDLL Autocode](https://wohlsoft.ru/pgewiki/LunaDLL_Autocode) language, but, pay attention that TheXTech has a different implementation with some extra features that are not supported by the original LunaDLL as well as its successors in face of LunaLUA and SMBX2. In later versions of TheXTech possibly the Lua scripting language with TheXTech's own API will be added.
-
-
-## New features of TheXTech engine
-Together with the full compatibility with episodes of the old format, TheXTech gives you a lot of new features you can use in your episodes.
-
-You can save your level and world maps in modern LVLX and WLDX formats as they are natively supported by TheXTech including the numerous unique features that came from the Moondust and the SMBX-38A standards.
-
-### General extras
-* The engine does the full support for PNG graphics for level-wide and episode-wide customization.
-* Supported for a lot of [music and sound formats](https://wohlsoft.ru/pgewiki/SDL_Mixer_X#Music_Formats).
-* Customizable player hitbox calibration files (the same as for Moondust (PGE) Engine and SMBX2 being used) which you can create through the [Moondust Calibrator utility](https://wohlsoft.ru/pgewiki/Playable_character_Calibrator), included with Moondust Project toolchain.
-* Support for level-wide and episode-wide "[sounds.ini](https://wohlsoft.ru/pgewiki/Sounds.ini_(Config_pack))" and "[music.ini](https://wohlsoft.ru/pgewiki/Music.ini_(Config_pack))" files to override the default music and SFX.
-
-### Level extras
-* Checkpoints can be used multiple times: the player will resume at the last taken point, and all previously taken points will disappear with the triggering of a "dead" event per every taken checkpoint. The old behaviour can be restored back using the "compat.ini" property per episode or per level.
-#### Sections
-* Vertical section wrap
-* Support for more than 21 section
-#### Background objects
-* The full ability to use the Z-Layer and Z-Offset at background objects.
-#### Warps
-* The warp on entering the event.
-* The custom "stars needed" message text.
-* Two-way warps.
-* Portal warps.
-* Cannon pipes.
-* "No interscene" flag (when the player enters, show the black screen instead of the player's portrait and their lives left)
-* Ability to don't print the number of collected stars at the destination level when the player stands at the warp entrance.
-
-### World map extras
-* On world maps, there are more than 5 credit lines available.
-* The ability to set up the custom music file provided.
-* World maps have their own directory (by the same method as levels) that allows you to avoid the episode root directory being filled by the world map resources.
