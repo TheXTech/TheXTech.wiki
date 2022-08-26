@@ -2,13 +2,24 @@ This is a special file used to declare the game settings per assets package: Def
 
 # `[game]`
 General game properties.
-- **title** - (string) The game title shown at the window title and at the credits.
+- **title** - (string) The game title is shown at the window title and at the credits.
 - **disable-two-player** - (`false/true`) Block the ability to use two-player mode. Please use this for packed games developed for single-player only.
 - **disable-battle-mode** - (`false/true`) Block the ability to use battle mode. Use this for packed games that don't ship any battle levels.
 
+# `[death-counter]`
+__(since TheXTech 1.3.6)__
+The counter of playable character deaths and display the counter at the left-top of the screen. There are title ("DEMOS" by default), the number of deaths on a current level, and number of deaths at the episode on a current game save.
+- **enabled** - (`false/true`) Enable the deaths to counter globally for all episodes (including these are don't enable it).
+- **title** - (string) Set the title shown at the death counter ("DEMOS" shown by default).
+
+# `[luna-script]`
+__(since TheXTech 1.3.6)__
+The built-in implementation of LunaDLL Autocode scripting system which works on TheXTech at all supported platforms.
+- **enable-engine** - (`true/false`) Enable the LunaScript engine globally for all episodes. When you disable it, episodes will be unable to use the LunaScript engine. Enabled by default.
+
 # `[characters]`
 List of character names.
-- **nameX** - (string) The character names, with "X" being replaced by corresponding number. So, to rename Mario, specify `name1 = Demo`, to rename Peach, specify `name3 = Kood`, etc.
+- **nameX** - (string) The character names, with "X" being replaced by the corresponding number. So, to rename Mario, specify `name1 = Demo`, to rename Peach, specify `name3 = Kood`, etc.
 
 Example:
 ```ini
@@ -22,7 +33,7 @@ name5 = "Sheath"
 
 # `[android]`
 Android launcher specific settings.
-- **logo** - (string) The relative path to the logo image shown at the launcher. (Example: `graphics/ui/MenuGFX2.png`)
+- **logo** - (string) The relative path to the logo image is shown at the launcher. (Example: `graphics/ui/MenuGFX2.png`)
 - **background** - (string) The relative path to the background image shown at the launcher. (Example: `graphics/background2/background2-2.png`)
 - **background-frames** - (integer) The number of animation frames on the background picture. Frames are going sequentially by vertical direction from up to down. The count of frames will split the full image into 4 pieces vertically. Every piece will be shown after the delay. Default 1 (i.e. no animation specified).
 - **background-delay** - (integer) The millisecond delay between background animation frames. Default 125.
@@ -30,12 +41,12 @@ Android launcher specific settings.
 # `[intro]`
 Intro scene behaviour customization.
 - **enable-activity** - (`true/false`) Enables player activity on the intro scene. If disabled, no players will walk on the scene, the camera will stay fixed on the same position, visible NPCs will work.
-- **max-players-count** - (integer) Specify the number of playable characters that will walk on the intro scene. Default is 6. If set to 0, it's equal to `enable-activity = false`
+- **max-players-count** - (integer) Specify the number of playable characters that will walk on the intro scene. The default is 6. If set to 0, it's equal to `enable-activity = false`
 - **characters** - (comma-separated integer list) Specify which playable characters are seen. Default `1,2,3,4,5`. To keep Mario and Peach only, specify `1,3`.
 
 # `[outro]`
 Outro (credits) scene behaviour customization.
-- **enable-activity** - (`true/false`) Enables player activity on the outro scene. If disabled, no players will walk on the scene, the camera will stay fixed on the same position (where you will place your player start points), visible NPCs will work.
+- **enable-activity** - (`true/false`) Enables player activity on the outro scene. If disabled, no players will walk on the scene, the camera will stay fixed in the same position (where you will place your player start points), and visible NPCs will work.
 - **max-players-count** - (integer) Specify the number of playable characters that will walk on the outro scene. Default is 5. If set to 0, it's equal to `enable-activity = false`
 - **characters** - (comma-separated integer list) Specify which playable characters are seen. Default `1,2,3,4,5`. Example, to keep Mario and Peach only, specify `1,3`.
 - **states** - (comma-separated integer list) Specify which states playable characters will have.
@@ -47,8 +58,8 @@ Outro (credits) scene behaviour customization.
 # `[credits]`
 Tune the credits list.
 - **font** - (integer) The built-in font type number used to print the text. Default 4.
-- **homepage** - (string) The last line shown at the credits. Usually the home page is shown. Can be replaced with a phrase such as "Thanks for playing our game!", etc.
-- **game-credit-X** - (string) Additional credits lines. The "X" is the counter of additional lines. You should start it with 1, and every new line, increase the value. Lines will continue until the next number will not be specified in the section.
+- **homepage** - (string) The last line is shown at the credits. Usually the home page is shown. Can be replaced with a phrase such as "Thanks for playing our game!", etc.
+- **game-credit-X** - (string) Additional credits lines. The "X" is the counter of additional lines. You should start it with 1, and for every new line, increase the value. Lines will continue until the next number will not be specified in the section.
 
 Example:
 ```ini
@@ -57,4 +68,64 @@ game-credit-1 = "Cool author one"
 game-credit-2 = "A friend"
 game-credit-3 = "The sister"
 game-credit-4 = "The reader of this article"
+```
+
+# `[cheats-global-aliases]`
+__(since TheXTech 1.3.6)__
+Adds additional aliases to existing cheats globally (for both levels and worlds). Every key in this section should contain the original name of the cheat code and the value as the alias name. Both original and alias cheat codes will work.
+
+Example:
+```ini
+[cheats-global-aliases]
+donthurtme = iddqd
+```
+
+# `[cheats-global-renames]`
+__(since TheXTech 1.3.6)__
+Renames existing cheat codes globally (for both levels and worlds). Every key in this section should contain the original name of the cheat code and the value as a new name of the cheat. The original name of the cheat code will not work.
+
+Example:
+```ini
+[cheats-global-renames]
+needahammersuit = idkfa
+```
+
+# `[cheats-world-aliases]`
+__(since TheXTech 1.3.6)__
+Adds additional aliases to existing cheats at the world map only. Every key in this section should contain the original name of the cheat code and the value of the alias name. Both original and alias cheat codes will work.
+
+Example:
+```ini
+[cheats-world-aliases]
+illparkwhereiwant = iridetractor
+```
+
+# `[cheats-world-renames]`
+__(since TheXTech 1.3.6)__
+Renames existing cheat codes on the world map only. Every key in this section should contain the original name of the cheat code and the value as a new name of the cheat. The original name of the cheat code will not work.
+
+Example:
+```ini
+[cheats-world-renames]
+illparkwhereiwant = pickupbyufo
+```
+
+# `[cheats-level-aliases]`
+__(since TheXTech 1.3.6)__
+Adds additional aliases to existing cheats at the levels only. Every key in this section should contain the original name of the cheat code and the value of the alias name. Both original and alias cheat codes will work.
+
+Example:
+```ini
+[cheats-level-aliases]
+donttypethis = destroytheworld
+```
+
+# `[cheats-level-renames]`
+__(since TheXTech 1.3.6)__
+Renames existing cheat codes on levels only. Every key in this section should contain the original name of the cheat code and the value as a new name of the cheat. The original name of the cheat code will not work.
+
+Example:
+```ini
+[cheats-level-renames]
+needashell = whereismystone
 ```
