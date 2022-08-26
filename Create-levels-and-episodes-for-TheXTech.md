@@ -50,8 +50,21 @@ You can save your level and world maps in modern LVLX and WLDX formats as they a
 ## Using a modern development kit
 You need to simply download the [standalone Moondust Devkit (former PGE Project Devkit)](https://wohlsoft.ru/projects/Moondust/#downloads) (You will need the **laboratory** version!) and take the [latest "TheXTech SDK" configuration package](https://github.com/Wohlstand/TheXTech-SDK). 
 
-### How to enable the level testing
-Once you will start the Moondust (PGE) Editor, to get the direct level testing work, you should:
+### How to prepare the development kit
+* [Download](https://wohlsoft.ru/projects/Moondust/_laboratory/) the latest **laboratory** version of the Moondust Project kit for your platform
+* [Download](https://github.com/Wohlstand/TheXTech-SDK/archive/refs/heads/main.zip) the content of the "TheXTech SDK" repository and install it:
+  * Note: If you install the Moondust Project on Windows using Online Installer, you can skip this step.
+  * Find the directory for configuration packages of the Moondust Project
+    * On Windows, if you downloaded the portable package, the configuration packages directory is the "configs" at the same directory as executables
+    * On Windows, if you installed the package via Online Installer, the configuration packages directory will appear at your user directory: `%UserProfile%\.PGE_Project\configs`
+    * On Linux, if you downloaded the portable package, the configuration packages directory is the "configs" in the same directory as executables
+    * On macOS, the configuration packages directory is the `/Library/Application Support/PGE Project/configs`
+  * Unpack content of the "TheXTech SDK" archive into the configuration packages (`configs/TheXTech SDK`) directory.
+* Try to start the Editor application and select the "TheXTech SDK" configuration package.
+* If you use the TheXTech SDK, the first time, it will ask you to select the directory that contains TheXTech assets which you want to use in the development process.
+
+### How to fix the level testing
+Once you will start the Moondust (PGE) Editor, to get the direct level testing work (if it doesn't work from the first run), you should:
 * Open (or create a new) any level file
 * Open the `Test -> TheXTech` menu, and choose the `Change path to TheXTech...` menu item. 
 * You need to specify (or browse) the full path to the actual executable of the game and press the Ok button.
