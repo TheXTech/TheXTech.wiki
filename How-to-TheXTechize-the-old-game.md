@@ -11,6 +11,7 @@ This manual will help you to convert the packed game into TheXTech-compatible fo
 5. Find the "plain runtime" section at the [downloads page](https://wohlsoft.ru/forum/viewtopic.php?f=5&t=3677) and take the version compatible with your platform. Take the executable file (`thextech` at Linux archives, or `thextech.exe` and all DLL files at Windows archives) and put it in the packed game directory. OR, pack the entire directory into the archive and upload it to your Android devices, then unpack it on the device itself. You can use the Andriod version of TheXTech to run the game (select the directory from the Settings menu at the launcher).
 6. Try to launch the "thextech" application, the game should work now.
 7. Optionally, edit the "[gameinfo.ini](gameinfo.ini)" file and change the game title and character names for consistency, overlook, and other options.
+8. If you met certain unexpected behaviour during a playthrough, it's possible a violation of the bug compatibility. You can re-enable any past bugs using a special [compat.ini](compat.ini---Tune-the-compatibility) file, created at the episode or at the level data directory.
 
 ## Notes
 * TheXTech unlike the original SMBX doesn't have any truly hardcoded GFX assets, all previously hardcoded GFX are now located at the `graphics/ui` directory.
