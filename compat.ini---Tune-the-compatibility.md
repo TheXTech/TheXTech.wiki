@@ -154,12 +154,12 @@ Allowed values:
 
 (_Since TheXTech version 1.3.5.2_)
 
-
+<!--
 ## require-ground-to-enter-warps
 Boolean, default `false`. Makes all warps require players to stand on the ground to enter.
 
-(_Since TheXTech version 1.3.5.3_)
-
+(_1.3.5.3 - 1.3.6 _)
+-->
 
 ## fix-npc-activation-event-loop-bug
 Boolean, default `true`. Fixes the possible deadlock caused by recursive activation of NPCs with an event that spawns the message box and hides the layer with it.
@@ -292,7 +292,6 @@ fix-pswitch-dragon-coin = true
 fix-swooper-start-while-inactive = true
 fix-FreezeNPCs-no-reset = false
 world-map-stars-show-policy = unspecified
-require-ground-to-enter-warps = false
 fix-npc-activation-event-loop-bug = true
 pause-on-disconnect = true
 allow-drop-add = true
