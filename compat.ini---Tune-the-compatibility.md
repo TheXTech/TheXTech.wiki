@@ -158,7 +158,7 @@ Allowed values:
 ## require-ground-to-enter-warps
 Boolean, default `false`. Makes all warps require players to stand on the ground to enter.
 
-(_1.3.5.3 - 1.3.6 _)
+(_1.3.5.3 only _)
 -->
 
 ## fix-npc-activation-event-loop-bug
