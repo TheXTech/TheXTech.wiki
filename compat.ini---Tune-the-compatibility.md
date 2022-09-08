@@ -236,10 +236,10 @@ Allowed values:
 * `disable` - Force disable the effect at this episode or level, the global setting will be ignored.
 
 
-# `[death-counter]` section
+# `[fails-counter]` section
 _This section is available since TheXTech 1.3.6_
 
-The `[death-counter]` section allows you to set up a deaths counter.
+The `[fails-counter]` section allows you to set up a counter of how many times a player failed a level during the playthrough.
 
 ## enabled
 Boolean, default `false`. Enables the deaths counter being shown at the left-top corner of the screen. When this option is enabled, there are two values that will be shown: a total number of player deaths on a current level, and a total number of deaths at the current gamesave of this episode.
@@ -307,7 +307,7 @@ stop-timer-at = "Demon dead, demon dead!"
 [effects]
 sfx-player-grow-with-got-item = enable
 
-[death-counter]
+[fails-counter]
 enabled = false
 
 [luna-script]
