@@ -1,4 +1,6 @@
-**compat.ini** is the per-episode and per-level INI file that allows you to disable or enable certain bug fixes in a purpose to utilize the buggy logic of the old game. Supported since TheXTech version 1.3.4. You can put one file at the episode root directory to apply the setup for the entire episode, or put this file at the specific level file to tune the compatibility between levels individually. Parameters defined at the level-wide file have the highest priority over episode-wide: the same parameter at the level-wide file will replace the value defined at the episode-wide file.
+**compat.ini** is the per-episode and per-level INI file that allows you to disable or enable certain bug fixes for the purpose to utilize the buggy logic of the old game. Supported since TheXTech version 1.3.4. You can put one file in the episode root directory to apply the setup for the entire episode, or put this file at the specific level file to tune the compatibility between levels individually. Parameters defined at the level-wide file have the highest priority over episode-wide: the same parameter at the level-wide file will replace the value defined at the episode-wide file.
+
+**Important note:** Since the 1.3.6 release, some fields [got been renamed](#renamed-fields). Consider renaming these fields in your compat.ini files as soon as possible.
 
 # `[compatibility]` section
 Each file should contain the `[compatibility]` section. There are the next parameters supported:
@@ -23,11 +25,13 @@ Boolean, default `true`. This option enables the fix of the glitch that makes fr
 * Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/fix-platform-acceleration-true.gif).
 * Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-platform-acceleration-false.gif).
 
-## fix-pokey-collapse
+## fix-npc247-collapse
 Boolean, default `true`. This option enables the fix of the case when Pokey collapses while passing slopes.
 
 * Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/fix-pokey-collapse-true.gif).
 * Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-pokey-collapse-false.gif).
+
+The old name `fix-pokey-collapse` is deprecated since 1.3.6.
 
 ## fix-player-filter-bounce
 Boolean, default `true`. This option enables the fix of the case when a player gets clip or die when bouncing off an NPC while overlapping a player filter block.
@@ -83,57 +87,63 @@ Boolean, default `true`. This option makes a skull raft being not squished durin
 * Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/fix-skull-raft-true.gif).
 * Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-skull-raft-false.gif).
 
-## fix-peach-escape-shell-surf
+## fix-char3-escape-shell-surf
 Boolean, default `true`. This option allows Peach to escape the running shell-surf by the alt-jump key. Without this fix, Peach can only escape the shell-surf with a tanooki suit power-up by turning into the statue.
 
 * Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/fix-peach-escape-shell-surf-true.gif).
 * Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-peach-escape-shell-surf-false.gif).
 
+The old name `fix-peach-escape-shell-surf` is deprecated since 1.3.6.
+
 ## fix-keyhole-framerate
 Boolean, default `true`. This option makes the key-hole exit waiter work with the same frame-rate controller as all other scenes and modules. The normal workflow runs approximately 65 FPS. When the option is disabled, the key-hole exit waiter will work with 100 FPS that causes all blocks and BGO animations to speed up their animation.
 
-## fix-link-clowncar-fairy
+## fix-char5-vehicle-climb
 Boolean, default `true`. This option fixes the problem when Link riding on a Clown Car is able to die in an attempt to fly up while fence or vines behind him: that causes him to immediately fly down with lightning speed and die in the pit. 
 
 (_Since TheXTech version 1.3.5_)
 
-## fix-dont-switch-player-by-clowncar
+The old name `fix-link-clowncar-fairy` is deprecated since 1.3.6.
+
+## fix-vehicle-char-switch
 Boolean, default `true`. Prevents players to switch the playable character while riding on a Clown Car by stomping any player blocks at their top. This should avoid several glitches that may happen when the playable character gets switched with the Clown Car removal. 
 
 (_Since TheXTech version 1.3.5_)
 
-## enable-multipoints
+The old name `fix-dont-switch-player-by-clowncar` is deprecated since 1.3.6.
+
+## fix-vanilla-checkpoints
 Boolean, default `true`. Allows using the checkpoint (NPC-192) multiple times at the same level. Some levels require this option to be disabled. For example, at the "It's Wonderful Demo" level in the "ASMBXT: Prelude to the Stupid" episode ([See details](https://github.com/Wohlstand/TheXTech/issues/52)). 
 
 (_Since TheXTech version 1.3.5_)
+
+The old name `enable-multipoints` is deprecated since 1.3.6.
 
 ## fix-autoscroll-speed
 Boolean, default `false` (since 1.3.5.2 because of [bug](https://github.com/Wohlstand/TheXTech/issues/65)). (Default `true` at 1.3.5.1 and below). Allows the proper section auto-scroll setup by events for any section than first. ([See details](https://github.com/Wohlstand/TheXTech/issues/44)). 
 
 (_Since TheXTech version 1.3.5_)
 
-## fix-blooper-stomp-effect
-Boolean, default `true`. Fixes the blooper death effect when get stomped (in a condition when the `jumphurt` option is disabled). 
+## fix-squid-stomp-effect
+Boolean, default `true`. Fixes the squid NPC death effect when get stomped (in a condition when the `jumphurt` option is disabled). 
 
 (_Since TheXTech version 1.3.5.1_)
 
-## keep-bullet-bill-direction
-Boolean, default `true`. Keep the same direction of a bullet bill when unfrozen. 
+The old name `fix-blooper-stomp-effect` is deprecated since 1.3.6.
 
-(_Since TheXTech version 1.3.5.1_)
-
-* Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/keep-bullet-bill-direction-true.gif).
-* Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/keep-bullet-bill-direction-false.gif).
-
-## fix-pswitch-dragon-coin
+## fix-special-coin-switch
 Boolean, default `true`. Avoids the dragon coins (NPC-274) being transformed into the block by the P-Switch activation. 
 
 (_Since TheXTech version 1.3.5.1_)
 
-## fix-swooper-start-while-inactive
+The old name `fix-pswitch-dragon-coin` is deprecated since 1.3.6.
+
+## fix-bat-start-while-inactive
 Boolean, default `true`. Prevent the Swoooer (NPC-271) being activated while inactive. If disabled, the On-Activation event and flight start sound will be played when swooper is inactive: flight away off the screen and re-appeared back into the visible area where NPC won't re-spawn until player get off the area. 
 
 (_Since TheXTech version 1.3.5.2_)
+
+THe old name `fix-swooper-start-while-inactive` is deprecated since 1.3.6.
 
 ## fix-FreezeNPCs-no-reset
 Boolean, default `false`. Avoid frozen NPC (using stopwatch or green P-Switch) being de-spawned after player gone away and came back again. The fix is **very experimental and works unstable**, kept disabled by default. 
@@ -270,7 +280,7 @@ Boolean, default `false`. Enable the handling of built-in level code processing.
 [compatibility]
 enable-last-warp-hub-resume = true
 fix-platform-acceleration = true
-fix-pokey-collapse = true
+fix-npc247-collapse = true
 fix-player-filter-bounce = true 
 fix-player-downward-clip = true
 fix-npc-downward-clip = true
@@ -280,16 +290,15 @@ fix-climb-bgo-speed-adding = true
 enable-climb-bgo-layer-move = true
 fix-player-clip-wall-at-npc = true
 fix-skull-raft = true
-fix-peach-escape-shell-surf = true
+fix-char3-escape-shell-surf = true
 fix-keyhole-framerate = true
-fix-link-clowncar-fairy = true
-fix-dont-switch-player-by-clowncar = true
-enable-multipoints = true
+fix-char5-vehicle-climb = true
+fix-vehicle-char-switch = true
+fix-vanilla-checkpoints = true
 fix-autoscroll-speed = false
-fix-blooper-stomp-effect = true
-keep-bullet-bill-direction = true
-fix-pswitch-dragon-coin = true
-fix-swooper-start-while-inactive = true
+fix-squid-stomp-effect = true
+fix-special-coin-switch = true
+fix-bat-start-while-inactive = true
 fix-FreezeNPCs-no-reset = false
 world-map-stars-show-policy = unspecified
 fix-npc-activation-event-loop-bug = true
@@ -314,3 +323,17 @@ enabled = false
 enable-engine = unspecified
 allow-level-codes = false
 ```
+
+# Renamed fields
+This is the list of compat.ini fields that got been renamed during updates:
+
+## 1.3.6
+There are new names introduced, but compatibility aliases were kept. Usage of old names will lead to a set of warning messages in the log of the game.
+* `"fix-pokey-collapse"` renamed into `"fix-npc247-collapse"`
+* `"fix-peach-escape-shell-surf"` renamed into `"fix-char3-escape-shell-surf"`
+* `"fix-link-clowncar-fairy"` renamed into `"fix-char5-vehicle-climb"`
+* `"fix-dont-switch-player-by-clowncar"` renamed into `"fix-vehicle-char-switch"`
+* `"enable-multipoints"` renamed into `"fix-vanilla-checkpoints"`
+* `"fix-blooper-stomp-effect"` renamed into `"fix-squid-stomp-effect"`
+* `"fix-pswitch-dragon-coin"` renamed into `"fix-special-coin-switch"`
+* `"fix-swooper-start-while-inactive"` renamed into `"fix-bat-start-while-inactive"`
