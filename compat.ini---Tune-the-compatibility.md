@@ -318,6 +318,7 @@ sfx-player-grow-with-got-item = enable
 
 [fails-counter]
 enabled = false
+title = "DEMOS"
 
 [luna-script]
 enable-engine = unspecified
