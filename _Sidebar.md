@@ -14,6 +14,11 @@
 ## Using
 * [Use the game](Running-and-playing-the-game)
 * [Create levels and episodes](Create-levels-and-episodes-for-TheXTech)
+* Tutorials
+  * [Sound FX (Echo/Reverb)](Using-the-Sound-FX-in-your-levels)
+  * [Style of Android Launcher](Style-of-Android-Launcher)
+  * [Playable characters](Customise-a-playable-character)
+  * [LunaScript Autocode](LunaScript-Autocode-scripts)
 
 ## Advanced use
 * [Command-line arguments](Command-line-arguments)
