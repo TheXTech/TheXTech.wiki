@@ -1,0 +1,166 @@
+**----- This article is a draft -----**
+
+**Sound FX** - is a feature of TheXTech since version 1.3.6 which allows you to apply real-time sound effects on your level sections. 
+
+**Currently there are two effects available:**
+- **SPC Echo** - makes the same echo effect as the sound chip of SNES does, giving its full functionality. This effect allows you to make the sound environment being closer to SNES games.
+- **Reverb** - the standard reverbation effect based off the FreeVerb library.
+
+If you want to enable any of supported environment sound effects, you will need to fill at least two `sounds.ini` files:
+- The first file should be placed at the episode directory. This file allows you to store episode-wide sound effects set, available to be used by any level at the episode.
+- The second file should be placed at the level data directory (the directory that has the same name as the level file). At this file you will need specify the list of section and assign desired effect by name from the first file.
+
+**Note:** the `sounds.ini` file is also used to replace default sounds with your own. So, if you already have this file to replace default sounds at your episode, you should append the Sound FX settings into this file normally.
+
+# sounds.ini settings file
+**The sounds.ini file** is a general sound environment setup file that allows you specify the list of sound files to override default effects, and also, this file allows you to set up the sound environment.
+
+## Store effect at the episode (or level)
+Before you can use any environment effects, you should create (or open exist) `sounds.ini` file at your episode directory. Each sound effect stored in the episode is the section of the `[fx-<effect name>]` formatting:
+```ini
+[fx-<effect name>]
+fx = <effect type>     ; allowed: "echo" or "reverb"
+; other settings are specific to each effect type
+```
+Once you added this effect entry at your episode, you can use it at any level of your episode.
+
+**Note:** You also can store these effects at the level specific `sounds.ini` file to make these effects being available for the single level only.
+
+## Assigning effect to the level section
+In order to assign an environment effect to the section, you should append the section of the next format into your `sounds.ini` file at the level data directory:
+```ini
+[section-fx-<0-based Section Number>]
+custom-fx = <Name of effect>
+```
+Where `<0-based Section Number>` is the number of the section starting from 0, and where `Name of effect` is the name of the effect entry at the episode-side sounds.ini file.
+
+**Example:**
+```ini
+; Set the sound effect "bonusroom" at the section 3 (0-based, 4 if 1-based)
+[section-fx-3]
+custom-fx = bonusroom
+```
+
+# Creating new sound effects
+You may want to create a new sound effect setup rather using one of existing examples. You will need to [download the Moondust Project](https://wohlsoft.ru/projects/Moondust/_laboratory/) and use the **Moondust MusPlay** utility (**pge_musplay**) that has the flexible interface which allows you to configure your own sound FX setup and preview it in action by playing any music or sound effects in the player itself. To access these editors, you should click the player's window by the right mouse button and select the "Echo" to enable the echo effect, or "Reverb" to enable the reverb effect, and then, click the window by the right mouse button again, and select the "Echo tuner..." or "Reverb tuner..." to show up the dialog that allows you to configure the desired effect. After you configured the effect, you can copy settings and paste them into `sounds.ini` after creating the header section for it:
+```ini
+[fx-<effect-name>]
+spc-echo-off = true
+; ------------------------------- ;
+; !!! Paste the settings here !!! ;
+; ------------------------------- ;
+```
+
+**Tip:** If you would like to repeat the same effect as in your favourite SPC song file, drop it into the Echo tuner dialog in order to extract its setup and apply to the current state.
+
+**Tip 2:** For the better testing of the enviuronment, open the "Setup / Multi-SFX testing" menu and run playing of a bunch of sound files in a parallel with a playing music.
+
+## Example level
+[Download the working Sound FX example](samples/Sound_FX_Example.zip)
+
+This is a simple demo level which uses the environment sound FX and you can see it in action.
+
+
+# Example effects
+There are example environment effects which you can store into your `sounds.ini` files to take them for the use:
+
+## Room
+```ini
+[fx-bonusroom]
+fx = echo
+spc-echo-off = true
+echo-on = 1
+delay = 2
+feedback = 80
+main-volume-left = 127
+main-volume-right = 127
+echo-volume-left = 93
+echo-volume-right = 93
+fir-0 = 127
+fir-1 = 0
+fir-2 = 0
+fir-3 = 0
+fir-4 = 0
+fir-5 = 0
+fir-6 = 0
+fir-7 = 0
+```
+
+## Cave
+```ini
+[fx-cave]
+fx = echo
+spc-echo-off = true
+echo-on = 1
+delay = 4
+feedback = 108
+main-volume-left = 127
+main-volume-right = 127
+echo-volume-left = 21
+echo-volume-right = 21
+fir-0 = -1
+fir-1 = 8
+fir-2 = 23
+fir-3 = 36
+fir-4 = 36
+fir-5 = 23
+fir-6 = 8
+fir-7 = -1
+```
+
+## Dungeon
+```ini
+[fx-dungeon]
+fx = echo
+spc-echo-off = true
+echo-on = 1
+delay = 2
+feedback = 50
+main-volume-left = 127
+main-volume-right = 127
+echo-volume-left = 79
+echo-volume-right = 79
+fir-0 = 127
+fir-1 = 0
+fir-2 = 0
+fir-3 = 0
+fir-4 = 0
+fir-5 = 0
+fir-6 = 0
+fir-7 = 0
+```
+
+## Boss room
+```ini
+[fx-bossroom]
+spc-echo-off = true
+fx = echo
+echo-on = 1
+delay = 2
+feedback = 50
+main-volume-left = 96
+main-volume-right = 96
+echo-volume-left = 60
+echo-volume-right = 60
+fir-0 = 127
+fir-1 = 0
+fir-2 = 0
+fir-3 = 0
+fir-4 = 0
+fir-5 = 0
+fir-6 = 0
+fir-7 = 0
+```
+
+## Basic reverb
+```ini
+[fx-watercave]
+fx = reverb
+spc-echo-off = true
+mode = 0
+room-size = 0.7
+damping = 0.42
+wet-level = 0.16
+dry-level = 0.5
+width = 1
+```
