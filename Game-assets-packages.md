@@ -20,13 +20,35 @@ It's a small game based on the TheXTech engine with the A2XT content pack made b
 There are additional game assets packages developed separately.
 
 ## A Super Mario Bros. X Thing: Prelude To The Stupid
-The big game was released by the Talkhaus community in the 2013'th year. This is **the preview package** for the planned remake release of the game intended to revive all its concepts and logic including the password system. It's fully functional except for some levels that require you to cheat.
+The big game was released by the Talkhaus community in the 2013'th year. This is **the preview package** for the planned remake release of the game intended to revive all its concepts and logic including the password system. It's fully functional with a note that TheXTech version 1.3.6 and higher is required to play this game. 
 
+_This is an unofficial repack made by Wohlstand without any coordination with the Talkhaus community in order to make this game work on the TheXTech engine._
+
+### Story
+Demo (the armless cyclopic alien) and her sister Iris visit "The Castle of No Significance" and have various adventures in its rooms and corridors.
+
+### Download
 [Download ASMBXT: PTTS assets for TheXTech](https://wohlsoft.ru/TheXTech/_downloads/thextech-a2xt-ptts-assets-full.7z) (This Is the heavy package, almost 500 MebaBytes)
+
+**Note:** In order to play this game, you are required to use TheXTech version 1.3.6 or higher.
 
 **Caution 1:** Some levels require you to cheat: the "Superb Demo 128" will request you to type the "superbdemo128" cheat (right now you should use the "supermario128" instead), and then the "raomode" (Use "1player" instead) to remove all 128 Demos and then "redigitiscool" to return back the game save ability.
 
 **Passwords system:** Around levels you will find some secret places that will give you a special keyword called passwords. The password system intended for you to type the password at a special place to get reward content, however, it's now non-functional as it was a web application and now is dead. In future versions of TheXTech, it's planned to implement the built-in passwords system processor mode that will allow you to run gotten passwords and get the reward content in the game's main menu directly. For the planning repack project, you may want to [join the related discussion](https://github.com/Wohlstand/TheXTech/discussions/247).
+
+## A Second Mario Bros. X Thing, Episode 1: Analog Funk
+This is a direct sequel to "A Super Mario Bros. X Thing: Prelude To The Stupid" which was released by the Talkhaus community in the 2014'th year. This game introduces the LunaDLL module with an "Autocode" scripting language and embedded extras. TheXTech since 1.3.6 got its own built-in implementation of LunaDLL Autocode features, and therefore, this game requires TheXTech 1.3.6 and newer in order to play it. 
+
+_This is an unofficial repack made by Wohlstand without any coordination with the Talkhaus community in order to make this game work on the TheXTech engine._
+
+### Story
+After Demo (the armless cyclopic alien) and Iris (her sister) completed their adventures at "The Castle of No Significance", they returned to their space station. They suddenly learn terrible news: while they were gone, someone stole from their station super-leeks, which is the power source of the station. As a result, they were forced to use a reserve supply of celery to restore power to the station. After that, they gathered all their friends together to start searching for the stolen super-leeks on different planets and worlds.
+
+### Download
+[Download A2MBXT: Analog Funk assets for TheXTech](https://wohlsoft.ru/projects/TheXTech/_downloads/thextech-a2xt-analog-funk-assets.7z) (This Is the heavy package, 616 MebaBytes)
+
+**Note:** In order to play this game, you are required to use **TheXTech version 1.3.6 or higher**.
+
 
 ## Lowser's Conquest BETA
 The big adventure game made by Sednaiur. This is the special adaptation of his work for TheXTech especially, it has a smaller size than the original package.
@@ -38,7 +60,7 @@ The big adventure game made by Sednaiur. This is the special adaptation of his w
 ## Super Mario Bros. X Nostalgy
 This is the recreation of the original assets that came from early SMBX versions (from 1.0.0 to 1.1.x). 
 
-It has developed with a collaborated effort by Wohlstand, vitzie629, and P-Tux7 (aka FanofSMBX).
+It developed with a collaborative effort by Wohlstand, vitzie629, and P-Tux7 (aka FanofSMBX).
 
 [Download SMBX Nostalgy assets for TheXTech](https://wohlsoft.ru/projects/TheXTech/_downloads/thextech-smbx-nostaligic-assets-full.7z) (30.6 MB)
 
