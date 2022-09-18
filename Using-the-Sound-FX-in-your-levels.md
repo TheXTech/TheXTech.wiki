@@ -38,7 +38,7 @@ In order to assign an environment effect to the section, you should append the s
 [section-fx-<0-based Section Number>]
 custom-fx = <Name of effect>
 ```
-Where `<0-based Section Number>` is the number of the section starting from 0, and where `Name of effect` is the name of the effect entry at the episode-side sounds.ini file.
+Where `<0-based Section Number>` is the number of the section starting from 0, and where `<Name of effect>` is the name of the effect entry at the episode-side sounds.ini file.
 
 **Example:**
 ```ini
