@@ -1,5 +1,3 @@
-**----- This article is a draft -----**
-
 **Sound FX** - is a feature of TheXTech since version 1.3.6 which allows you to apply real-time sound effects on your level sections. 
 
 **Currently there are two effects available:**
