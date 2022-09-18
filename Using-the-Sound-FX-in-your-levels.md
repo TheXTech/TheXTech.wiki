@@ -24,11 +24,11 @@ Before you can use any environment effects, you should create (or open exist) th
 ```ini
 [fx-<effect name>]
 fx = <effect type>     ; allowed: "echo" or "reverb"
-; other settings are specific to each effect type
+; other settings are specific to each effect type, see full examples below
 ```
-Once you added this effect entry at your episode, you can use it at any level of your episode.
+Once you added this effect entry to your episode, you can use it at any level of your episode.
 
-**Note:** You also can store these effects at the level specific `sounds.ini` file to make these effects being available for the single level only.
+**Note:** You also can store these effects at the level-specific `sounds.ini` file to make these effects available for a single level only.
 
 ## Assigning effect to the level section
 In order to assign an environment effect to the section, you should append the section of the next format into your `sounds.ini` file at the level data directory:
@@ -40,13 +40,26 @@ Where `<0-based Section Number>` is the number of the section starting from 0, a
 
 **Example:**
 ```ini
-; Set the sound effect "bonusroom" at the section 3 (0-based, 4 if 1-based)
+; Set the sound effect "bonusroom" at section 3 (0-based, 4 if 1-based)
 [section-fx-3]
 custom-fx = bonusroom
 ```
 
 # Creating new sound effects
-You may want to create a new sound effect setup rather using one of existing examples. You will need to [download the Moondust Project](https://wohlsoft.ru/projects/Moondust/_laboratory/) and use the **Moondust MusPlay** utility (**pge_musplay**) that has the flexible interface which allows you to configure your own sound FX setup and preview it in action by playing any music or sound effects in the player itself. To access these editors, you should click the player's window by the right mouse button and select the "Echo" to enable the echo effect, or "Reverb" to enable the reverb effect, and then, click the window by the right mouse button again, and select the "Echo tuner..." or "Reverb tuner..." to show up the dialog that allows you to configure the desired effect. After you configured the effect, you can copy settings and paste them into `sounds.ini` after creating the header section for it:
+You may want to create a new sound effect setup rather than using one of the existing examples. You will need to [download the Moondust Project](https://wohlsoft.ru/projects/Moondust/_laboratory/) and use the **Moondust MusPlay** utility (**pge_musplay**) that has a flexible interface which allows you to configure your own sound FX setup and preview it in action by playing any music or sound effects in the player itself. To access these editors, you should click the player's window by the right mouse button and select the "Echo" to enable the echo effect, or "Reverb" to enable the reverb effect, and then, click the window by the right mouse button again:
+
+![context menu](images/sound-fx-tutorial/musplay-context-menu.png)
+
+and select the "Echo tuner...": or "Reverb tuner..." to show up the dialogue that allows you to configure the desired effect. 
+
+## Echo tuner dialogue explained
+![echo tuner](images/sound-fx-tutorial/musplay-echo-tuner.png)
+
+## Reverb tuner dialogue explained
+![reverb tuner](images/sound-fx-tutorial/musplay-reverb-tuner.png)
+
+## Taking the result into your levels
+After you configured the effect, you can copy settings and paste them into `sounds.ini` after creating the header section for it:
 ```ini
 [fx-<effect-name>]
 spc-echo-off = true
@@ -55,9 +68,9 @@ spc-echo-off = true
 ; ------------------------------- ;
 ```
 
-**Tip:** If you would like to repeat the same effect as in your favourite SPC song file, drop it into the Echo tuner dialog in order to extract its setup and apply to the current state.
+**Tip:** If you would like to repeat the same effect as in your favourite SPC song file, drop it into the Echo tuner dialogue in order to extract its setup and apply it to the current state.
 
-**Tip 2:** For the better testing of the enviuronment, open the "Setup / Multi-SFX testing" menu and run playing of a bunch of sound files in a parallel with a playing music.
+**Tip 2:** For better testing of the environment, open the "Setup / Multi-SFX testing" menu and run the playing of a bunch of sound files in parallel with playing music.
 
 ## Example level
 [Download the working Sound FX example](samples/Sound_FX_Example.zip)
@@ -66,7 +79,7 @@ This is a simple demo level which uses the environment sound FX and you can see 
 
 
 # Example effects
-There are example environment effects which you can store into your `sounds.ini` files to take them for the use:
+There are example environment effects which you can store in your `sounds.ini` files to take them for use:
 
 ## Room
 ```ini
