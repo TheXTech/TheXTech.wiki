@@ -28,7 +28,11 @@ fx = <effect type>     ; allowed: "echo" or "reverb"
 ```
 Once you added this effect entry to your episode, you can use it at any level of your episode.
 
-**Note:** You also can store these effects at the level-specific `sounds.ini` file to make these effects available for a single level only.
+**Note:** Where `<effect name>`, you should put your own unique name of the effect. Suggested to use Latin characters and numbers without spaces, minus "-" and underline "_" characters also can be used.
+
+Example effect names: "bonusroom", "cave", "castle", "my-toilet-room", etc.
+
+**Note 2:** You also can store these effects at the level-specific `sounds.ini` file to make these effects available for a single level only.
 
 ## Assigning effect to the level section
 In order to assign an environment effect to the section, you should append the section of the next format into your `sounds.ini` file at the level data directory:
@@ -67,6 +71,9 @@ spc-echo-off = true
 ; !!! Paste the settings here !!! ;
 ; ------------------------------- ;
 ```
+**Note:** Where `<effect name>`, you should put your own unique name of the effect. Suggested to use Latin characters and numbers without spaces, minus "-" and underline "_" characters also can be used.
+
+Example effect names: "bonusroom", "cave", "castle", "my-toilet-room", etc.
 
 **Tip:** If you would like to repeat the same effect as in your favourite SPC song file, drop it into the Echo tuner dialogue in order to extract its setup and apply it to the current state.
 
