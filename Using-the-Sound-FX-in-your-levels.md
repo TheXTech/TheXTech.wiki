@@ -17,7 +17,7 @@ If you want to enable any of the supported environment sound effects, you will n
 
 ![Demo structure](images/sound-fx-tutorial/sound-fx-demo-structure.png)
 
-__Structure of the level (or episode) directory__
+<u>Structure of the level (or episode) directory</u>
 
 ## Store effect at the episode (or level)
 Before you can use any environment effects, you should create (or open exist) the `sounds.ini` file in your episode directory. Each sound effect stored in the episode is the section of the `[fx-<effect name>]` formatting:
