@@ -3,20 +3,24 @@
 **Sound FX** - is a feature of TheXTech since version 1.3.6 which allows you to apply real-time sound effects on your level sections. 
 
 **Currently there are two effects available:**
-- **SPC Echo** - makes the same echo effect as the sound chip of SNES does, giving its full functionality. This effect allows you to make the sound environment being closer to SNES games.
-- **Reverb** - the standard reverbation effect based off the FreeVerb library.
+- **SPC Echo** - makes the same echo effect as the sound chip of SNES does, giving its full functionality. This effect allows you to make the sound environment closer to SNES games.
+- **Reverb** - the standard reverberation effect based on the FreeVerb library.
 
-If you want to enable any of supported environment sound effects, you will need to fill at least two `sounds.ini` files:
-- The first file should be placed at the episode directory. This file allows you to store episode-wide sound effects set, available to be used by any level at the episode.
-- The second file should be placed at the level data directory (the directory that has the same name as the level file). At this file you will need specify the list of section and assign desired effect by name from the first file.
+If you want to enable any of the supported environment sound effects, you will need to fill at least two `sounds.ini` files:
+- The first file should be placed in the episode directory. This file allows you to store episode-wide sound effects set, available to be used by any level at the episode.
+- The second file should be placed in the level data directory (the directory that has the same name as the level file). In this file, you will need to specify the list of sections and assign the desired effect by name from the first file.
 
-**Note:** the `sounds.ini` file is also used to replace default sounds with your own. So, if you already have this file to replace default sounds at your episode, you should append the Sound FX settings into this file normally.
+**Note:** The `sounds.ini` file is also used to replace default sounds with your own. So, if you already have this file to replace default sounds at your episode, you should append the Sound FX settings into this file normally.
 
 # sounds.ini settings file
-**The sounds.ini file** is a general sound environment setup file that allows you specify the list of sound files to override default effects, and also, this file allows you to set up the sound environment.
+**The sounds.ini file** is a general sound environment setup file that allows you to specify the list of sound files to override default effects, and also, this file allows you to set up the sound environment.
+
+![Demo structure](images/sound-fx-tutorial/sound-fx-demo-structure.png)
+
+__Structure of the level (or episode) directory__
 
 ## Store effect at the episode (or level)
-Before you can use any environment effects, you should create (or open exist) `sounds.ini` file at your episode directory. Each sound effect stored in the episode is the section of the `[fx-<effect name>]` formatting:
+Before you can use any environment effects, you should create (or open exist) the `sounds.ini` file in your episode directory. Each sound effect stored in the episode is the section of the `[fx-<effect name>]` formatting:
 ```ini
 [fx-<effect name>]
 fx = <effect type>     ; allowed: "echo" or "reverb"
