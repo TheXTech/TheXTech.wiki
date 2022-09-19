@@ -31,7 +31,7 @@ You can save your level and world maps in modern LVLX and WLDX formats as they a
 #### Background objects
 * The full ability to use the Z-Layer and Z-Offset at background objects.
 #### Warps
-* The warp on entering the event.
+* The warp now has an "on enter" event trigger.
 * The custom "stars needed" message text.
 * Two-way warps.
 * Portal warps.
