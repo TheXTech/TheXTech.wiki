@@ -31,13 +31,13 @@ You can save your level and world maps in modern LVLX and WLDX formats as they a
 #### Background objects
 * The full ability to use the Z-Layer and Z-Offset at background objects.
 #### Warps
-* The warp now has an "on enter" event trigger.
-* The custom "stars needed" message text.
-* Two-way warps.
-* Portal warps.
-* Cannon pipes.
+* The warp now has an "on-enter" event trigger.
+* The custom "stars needed" message text: you can tell everything instead of the standard "you need X stars to enter" message at a specific warp entry.
+* Two-way warps: you can use only a single warp entry to allow the player to go through the warp in both directions.
+* Portal warps: like an instant, but horizontal speed won't be zeroed and the player continues their move in the same direction as entered.
+* Cannon pipes: players will exit from the pipe with a shot effect with a given force value.
 * Various transition effects when going through warps.
-* "No interscene" flag (when the player enters, show the black screen instead of the player's portrait and their lives left).
+* "No interscene" flag: when the player enters, show the black screen instead of the player's portrait and their lives left.
 * Ability to don't print the number of collected stars at the destination level when the player stands at the warp entrance.
 #### NPC
 * Some bunch of NPC (Rail platforms, Billy Gun, Bowser the IIIrd, etc.) got their own special option (accessible via TheXTech SDK for Moonudst Project) which could toggle the behaviour of these NPCs.
@@ -59,7 +59,7 @@ You need to simply download the [standalone Moondust Devkit (former PGE Project 
     * On Windows, if you installed the package via Online Installer, the configuration packages directory will appear at your user directory: `%UserProfile%\.PGE_Project\configs`
     * On Linux, if you downloaded the portable package, the configuration packages directory is the "configs" in the same directory as executables
     * On macOS, the configuration packages directory is the `/Library/Application Support/PGE Project/configs`
-  * Unpack content of the "TheXTech SDK" archive into the configuration packages (`configs/TheXTech SDK`) directory.
+  * Unpack the content of the "TheXTech SDK" archive into the configuration packages (`configs/TheXTech SDK`) directory.
 * Try to start the Editor application and select the "TheXTech SDK" configuration package.
 * If you use the TheXTech SDK, the first time, it will ask you to select the directory that contains TheXTech assets which you want to use in the development process.
 
@@ -77,14 +77,14 @@ Once you will start the Moondust (PGE) Editor, to get the direct level testing w
 This editor is introduced in the TheXTech version 1.3.6. Its main purpose is to be used on portable and mobile devices, or as a tiny alternative on the desktop. However, it doesn't handle all features of TheXTech. This editor is based on the code of the default editor of SMBX 1.3.
 
 ### Using the classic development kit of SMBX 1.3
-You can use the same tools as you used to develop episodes for the original SMBX 1.3 (including the classic built-in editor of the old game). The new engine doesn't include its own editor (until TheXTech 1.3.6), instead, you have two options to get the editor for this engine:
+You can use the same tools as you used to develop episodes for the original SMBX 1.3 (including the classic built-in editor of the old game). The new engine doesn't include its editor (until TheXTech 1.3.6), instead, you have two options to get the editor for this engine:
 * Do use the vanilla Editor and have all limits as SMBX 1.3
 * Do development in the modern Moondust Editor that will allow you to use brand-new features of the engine that were inaccessible from the old editor
 
 ### Or even using SMBX-38A Editor to make TheXTech episode
-You also can use the SMBX-38A editor to develop episodes for TheXTech normally as the game is able to read SMBX-38A files. However, you should pay attention that there are not all functions of SMBX-38A supported by TheXTech:
+You also can use the SMBX-38A editor to develop episodes for TheXTech normally as the game can read SMBX-38A files. However, you should pay attention that there are not all functions of SMBX-38A supported by TheXTech:
 
-**Important note:** Due to a number of critical bugs that prevent normal work of some SMBX-38A levels, highly recommend targeting your episode to the TheXTech 1.3.6 and higher.
+**Important note:** Due to several critical bugs that prevent normal work of some SMBX-38A levels, highly recommend targeting your episode to the TheXTech 1.3.6 and higher.
 
 **Important note 2:** Until to claim episode is compatible with TheXTech, please carefully test it on this engine and make sure there is no unexpected behaviour happening here.
 
