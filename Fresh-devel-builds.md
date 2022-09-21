@@ -32,7 +32,7 @@ This is the simply a template app intended you will make the package of the game
 To start using this version you are required to download an assets archive to your phone and unpack it into the sub-directory. You can find the assets downloads below: "[Adventures of Demo](#assets-archive)" or "[Super Mario Bros. X](#assets-archive-1)". You may switch between different directories of the game assets from the settings at the launcher screen that allows you to play different games made for TheXTech by the same application.
 
 ## PS Vita
-* [The engine package for PS Vita](https://builds.wohlsoft.ru/vita/thextech-vita-devel.zip)
+* [The engine package for PS Vita](https://builds.wohlsoft.ru/vita/thextech-vita-main.zip)
 
 The game will not work until you will prepare the game root. Please prepare the game root until you will be able to run a game. The game root by default for PS Vita is located at `ux0:data/TheXTech/`. Please create this directory and place your preferred game assets inside that directory before attempting to launch the PS Vita version of the game. See [the installation guide here](https://github.com/Wohlstand/TheXTech/wiki/Building-for-PS-Vita#running-and-debugging-a-build).
 
