@@ -36,6 +36,11 @@ To start using this version you are required to download an assets archive to yo
 
 The game will not work until you will prepare the game root. Please prepare the game root until you will be able to run a game. The game root by default for PS Vita is located at `ux0:data/TheXTech/`. Please create this directory and place your preferred game assets inside that directory before attempting to launch the PS Vita version of the game. See [the installation guide here](https://github.com/Wohlstand/TheXTech/wiki/Building-for-PS-Vita#running-and-debugging-a-build).
 
+## Nintendo Switch
+* [The engine package for Nintendo Switch](https://builds.wohlsoft.ru/switch/thextech-switch-main.zip)
+
+The game will not work until you prepare the game root on your SD card. Please read the "README.md" file (which you can find inside the downloaded archive) on how to prepare the game root and run the game. This game also can be played on the [Yuzu emulator](https://yuzu-emu.org/) as a homebrew application (which means, it doesn't require you to have the `prod.keys` file).
+
 ***
 
 # Adventures of Demo game
