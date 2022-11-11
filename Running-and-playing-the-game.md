@@ -35,10 +35,11 @@ The game supports many ways of controlling.
 - Alt-Run - S
 
 However, there are also functional keys used that you can't re-map:
+- F1 - Show/Hide the standard HUD (i.e. lives, points, health, and coins).
 - F3 - Show/Hide the render statistics at the top of the screen. Mainly used to debug the performance of the game.
-- F11 - Start/Stop the GIF recording (except macOS, the key has been reserved for use with the "show desktop" built-in feature)
-- F10 - Start/Stop the GIF recording on macOS
-- F12 - Take the screenshot
+- F11 - Start/Stop the GIF recording (except macOS, the key has been reserved for use with the "show desktop" built-in feature).
+- F10 - Start/Stop the GIF recording on macOS. The taken record will be saved in the system's default screenshot directory.
+- F12 - Take the screenshot. The taken screenshots will be saved in the "screenshots" sub-directory in the game’s user directory.
 
 And key-combinations:
 - Alt-F / Alt-Enter - Toggle the Full-Screen and Windowed modes.
