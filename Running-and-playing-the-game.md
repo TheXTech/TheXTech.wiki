@@ -1,24 +1,24 @@
 The pre-build game packages are usable in the same way as old SMBX games were. Once you downloaded one of [latest releases](https://github.com/Wohlstand/TheXTech/releases) of the game, unpack the archive and run the executable to start the game itself. Unlike SMBX, there are native builds for Linux-based and macOS operating systems. Right now there are two game packages that were released officially: 
-* "Super Mario Bros. X" - the successor of the old fan-game which is fully compatible with the rest of the episodes made for previous SMBX versions.
-* "Adventures of Demo" - the remixed game with using of the characters and content made by [Talkhaus](https://talkhaus.raocow.com) community of raocow and his fans.
+* "Super Mario Bros. X" - the successor of the old fan game which is fully compatible with the rest of the episodes made for previous SMBX versions.
+* "Adventures of Demo" - the remixed game that uses the characters and content made by [Talkhaus](https://talkhaus.raocow.com) community of raocow and his fans.
 
 # New features of TheXTech
 Since the TheXTech project was created, it gives you a set of new features that will make your life better:
-- Built-in support for the episode and level wide music.ini and sounds.ini to override default music and sounds assets.
-- Support for the LVLX and WLDX file formats from the Moondust Project that giving more features.
+- Built-in support for the episode and level-wide music.ini and sounds.ini to override default music and sound assets.
+- Support for the LVLX and WLDX file formats from the Moondust Project that gives more features.
 - Players can resume the episode playing at the last entered door in the HUB episodes rather than appear at the episode beginning.
 - Support for the PNG custom graphics.
 - Speed-Runner mode allows you to count your episode and individual level playthrough time accurately (Can be activated via [command line arguments](https://github.com/Wohlstand/TheXTech/wiki/Command-line-arguments#speed-running-mode)).
-- Using the MixerX audio library that allows you to use [many music and sound formats](https://wohlsoft.ru/pgewiki/SDL_Mixer_X#Music_Formats) include chiptunes and trackers!
+- Using the MixerX audio library that allows you to use [many music and sound formats](https://wohlsoft.ru/pgewiki/SDL_Mixer_X#Music_Formats) including chiptunes and trackers!
 - Built-in GIF recorder you can use by the **F11** key (**F10** on macOS).
-- The full integration with the Moondust Editor (a.k.a. PGE Editor): you can run direct level tests, you can perform the real-time editing by taking items from the Editor and placing them into the Game directly as you did at the Legacy Editor.
+- The full integration with the Moondust Editor (a.k.a. PGE Editor): you can run direct level tests, and you can perform real-time editing by taking items from the Editor and placing them into the Game directly as you did at the Legacy Editor.
 - Using less RAM than SMBX had.
 - Faster loading of the game.
 - Checkpoints now have multi-points! You can use them in your levels multiple times without limits!
 - Fixed the rest of the most annoying gameplay bugs with keeping the ability to [re-enable them back](https://github.com/Wohlstand/TheXTech/wiki/compat.ini---Tune-the-compatibility).
 - Some internal limits have been expanded, for example, you can use more than 21 sections on your levels (the 201 section maximum).
 
-And more other things...
+And more of other things...
 
 # Controlling the game
 The game supports many ways of controlling.
@@ -50,7 +50,7 @@ The game does support a wide amount of game controllers and joysticks that can b
 **Note:** at TheXTech version 1.3.4 and older you should plug the device in before starting the game. Then, open the OPTIONS / and choose the player to set up controls.
 
 ## PS Vita
-The PS Vita version has some touch support for selecting menu items. It also supports DualShock controllers, they are mapped the same as the PS Vita gamepad swapping out the L & R buttons for L1 & R1 respectively. 
+The PS Vita version has some touch support for selecting menu items. It also supports DualShock controllers, which are mapped the same as the PS Vita gamepad swapping out the L & R buttons for L1 & R1 respectively. 
 
 - Left - DPad Left
 - Right - DPad Right
@@ -67,7 +67,7 @@ The PS Vita version has some touch support for selecting menu items. It also sup
 Unlike the SMBX, TheXTech is a cross-platform game that can be built and run also on other platforms than Windows and run on other architecture than x86.
 
 ## Windows and Linux
-There are Windows native builds for x86_64 (modern computers), x86 (old computers manufactured up to 2005'th year), and ARM64 (some tablets and rare models of laptops that using ARM architecture). Simply unpack the archive with the game package and run the executable (there would be "smbx-win64.exe", "smbx.exe", or "advdemo.exe" depending on the downloaded package). Linux packages were usable in the same way as for Windows. The Linux builds were pre-built for x86_64 and i686 architectures only, using Ubuntu 16.04, 18.04, and 20.04. The assembly that was made on Ubuntu 16.04 may work on other distros (confirmed the work on Debian 10 and the latest openSUSE). If the game doesn't work on your distro or you do use the architecture different from the x86_64 (for example, x86, ARM, ARM64, PowerPC-x, etc.), you can try to [build the game from the source code by yourself](https://github.com/Wohlstand/TheXTech/wiki/Building-on-Linux-or-xBSD).
+There are Windows native builds for x86_64 (modern computers), x86 (old computers manufactured up to the 2005'th year), and ARM64 (some tablets and rare models of laptops that use ARM architecture). Simply unpack the archive with the game package and run the executable (there would be "smbx-win64.exe", "smbx.exe", or "advdemo.exe" depending on the downloaded package). Linux packages were usable in the same way as Windows. The Linux builds were pre-built for x86_64 and i686 architectures only, using Ubuntu 16.04, 18.04, and 20.04. The assembly that was made on Ubuntu 16.04 may work on other distros (confirmed the work on Debian 10 and the latest openSUSE). If the game doesn't work on your distro or you do use an architecture different from the x86_64 (for example, x86, ARM, ARM64, PowerPC-x, etc.), you can try to [build the game from the source code by yourself](https://github.com/Wohlstand/TheXTech/wiki/Building-on-Linux-or-xBSD).
 
 ## macOS
 Unlike Linux and Windows versions, the Mac version getting different ways of use:
