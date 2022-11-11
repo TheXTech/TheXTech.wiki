@@ -70,26 +70,26 @@ Unlike the SMBX, TheXTech is a cross-platform game that can be built and run als
 There are Windows native builds for x86_64 (modern computers), x86 (old computers manufactured up to 2005'th year), and ARM64 (some tablets and rare models of laptops that using ARM architecture). Simply unpack the archive with the game package and run the executable (there would be "smbx-win64.exe", "smbx.exe", or "advdemo.exe" depending on the downloaded package). Linux packages were usable in the same way as for Windows. The Linux builds were pre-built for x86_64 and i686 architectures only, using Ubuntu 16.04, 18.04, and 20.04. The assembly that was made on Ubuntu 16.04 may work on other distros (confirmed the work on Debian 10 and the latest openSUSE). If the game doesn't work on your distro or you do use the architecture different from the x86_64 (for example, x86, ARM, ARM64, PowerPC-x, etc.), you can try to [build the game from the source code by yourself](https://github.com/Wohlstand/TheXTech/wiki/Building-on-Linux-or-xBSD).
 
 ## macOS
-Unlike Linux and Windows versions, the Mac version getting the different way of use:
-- The game is shipping as a DMG image with the app bundle that includes the executable and all game assets inside of self embedded.
-- Custom episodes should be stored at the home directory into the `TheXTech Episodes` sub-directory that will appear on the first launch.
+Unlike Linux and Windows versions, the Mac version getting different ways of use:
+- The game is shipping as a DMG image with the app bundle that includes the executable and all embedded game assets inside of it.
+- Custom episodes should be stored in the User's home directory in the `~/TheXTech Games/<game name>/worlds/` sub-directory that will appear on the first launch.
 - You should know how to deal with the GateKeeper to run the unsigned application.
-- All screenshots and GIF recordings getting saved into the sub-directory that will be automatically created at your screenshots directory specified at your local settings (the desktop is the default location for all screenshots).
-- All logs, settings files, game saves, and other things were saved at the `~/Library/Application Support/PGE Project/thextech` directory.
+- All screenshots and GIF recordings get saved into the sub-directory that will be automatically created in your screenshots directory specified at your local settings (the desktop is the default location for all screenshots).
+- All logs, settings files, game saves, and other things were saved in the `~/Library/Application Support/PGE Project/thextech` directory.
 
-The game builds for macOS do support the x86_64 (the rest of Mac devices) and ARM64 (the new Apple Silicon M1 processors appear at modern laptops and MacMini devices) architectures.
+The game builds for macOS do support the x86_64 (the rest of Mac devices) and ARM64 (the new Apple Silicon M1 processors that appear in modern laptops and MacMini devices) architectures.
 
 ## Android
-The version for Android is the sort of a general runtime package. You can unpack various assets archives and switch between them while launching the game. Every assets pack means the different set of default resources, and also may mean the different game or modification.
+The version for Android is the sort of a general runtime package. You can unpack various assets archives and switch between them while launching the game. Every asset pack means a different set of default resources, and also may mean a different game or modification.
 
 ## Haiku
 Right now there are no pre-built packages made for Haiku yet. However, you can [build the game from the source code yourself](https://github.com/Wohlstand/TheXTech/wiki/Building-on-Haiku).
 
 ## PS Vita
-- The Vita version is distributed as a .vpk file, which is really just a fancy wrapper for a zip that contains the Vita's `EBOOT.BIN` (Executable), icons, manifest, and livearea contents
+- The Vita version is distributed as a .vpk file, which is really just a fancy wrapper for a zip that contains the Vita's `EBOOT.BIN` (Executable), icons, manifest, and live area contents
 - The Vita version is also unique in the sense that it uses SDL2 for everything *except* video. A small, custom vitaGL renderer written in C is used for video.
     - The original reason for this was severe graphical issues while using SDL2 for video in this project
-- User "DerpyBubblez" has found that bluetooth keyboards [*technically* work on PS Vita](https://www.youtube.com/watch?v=y9AMB8ObZ9I). However, not all keys are 100% supported.
-- The game supports split screen on PS Vita TV natively, it can also work on a handheld Vita in a pinch, provided both players use a bluetooth controller (DualShock 3/4)
+- User "DerpyBubblez" has found that Bluetooth keyboards [*technically* work on PS Vita](https://www.youtube.com/watch?v=y9AMB8ObZ9I). However, not all keys are 100% supported.
+- The game supports split screen on PS Vita TV natively, it can also work on a handheld Vita in a pinch, provided both players use a Bluetooth controller (DualShock 3/4)
 - [Axiom](https://github.com/suicvne/) contributed the bulk of the PS Vita code, based on [ds-sloth's](https://github.com/ds-sloth/) 3DS version. 
-      - The bulk of the code modification needed was contained in the `src/FrmMain.cpp`. The Vita specific version is in `src/vita/FrmMain.cpp`. 
+      - The bulk of the code modification needed was contained in the `src/FrmMain.cpp`. The Vita-specific version is in `src/vita/FrmMain.cpp`. 
