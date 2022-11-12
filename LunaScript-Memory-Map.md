@@ -61,14 +61,12 @@ This is a structure used to hold the state of control.
 | 0x00000006     |  Player_t::Quicksand         | int32 |  |
 | 0x00000008     |  Player_t::Bombs         | int32 |  |
 | 0x0000000a     |  Player_t::Slippy         | int32 |  |
-
 | 0x0000000c     |  Player_t::Fairy         | int32 |  |
 | 0x0000000e     |  Player_t::FairyCD         | int32 |  |
 | 0x00000010     |  Player_t::FairyTime         | int32 |  |
 | 0x00000012     |  Player_t::HasKey         | int32 |  |
 | 0x00000014     |  Player_t::SwordPoke         | int32 |  |
 | 0x00000016     |  Player_t::Hearts         | int32 |  |
-
 | 0x00000018     |  Player_t::CanFloat         | int32 |  |
 | 0x0000001a     |  Player_t::FloatRelease         | int32 |  |
 | 0x0000001c     |  Player_t::FloatTime         | int32 |  |
@@ -77,7 +75,6 @@ This is a structure used to hold the state of control.
 | 0x00000026     |  Player_t::GrabTime         | int32 |  |
 | 0x00000028     |  Player_t::GrabSpeed         | int32 |  |
 | 0x0000002c     |  Player_t::VineNPC         | int32 |  |
-
 | 0x00000034     |  Player_t::Wet         | int32 |  |
 | 0x00000036     |  Player_t::WetFrame         | int32 |  |
 | 0x00000038     |  Player_t::SwimCount         | int32 |  |
