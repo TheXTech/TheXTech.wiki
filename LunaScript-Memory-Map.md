@@ -48,10 +48,32 @@ Absolute addresses of the SMBX binary global memory.
 | 0x00B2D734     |  noSound         | bool | It's true when the sound engine is disabled. |
 
 # Location_t structure
-This is a structure used to hold coordinates and speed values. Used multiple times below.
+This is a structure used to hold coordinates and speed values. Used multiple times below. All addresses are relative to the base address of the structure field location at the Player_t or NPC_t.
+
+|  Mapped address | Internal field name | Data type | Description |
+|:-------------:|:-------------------:|:---------:|--------------|
+| 0x00     |  Location_t::X         | double | Position X |
+| 0x08     |  Location_t::Y         | double | Position Y |
+| 0x10     |  Location_t::Height         | double | Height of object |
+| 0x18     |  Location_t::Width         | double | Width of object |
+| 0x20     |  Location_t::SpeedX         | double | Speed X in pixels per 1/65 of the second. |
+| 0x28     |  Location_t::SpeedY         | double | Speed Y in pixels per 1/65 of the second. |
 
 # Controls_t structure
-This is a structure used to hold the state of control.
+This is a structure used to hold the state of control. All addresses are relative to the base address of the structure field location at the Player_t.
+
+|  Mapped address | Internal field name | Data type | Description |
+|:-------------:|:-------------------:|:---------:|--------------|
+| 0x00     |  Controls_t::Up         | bool | UP key is pressed. |
+| 0x02     |  Controls_t::Down         | bool | DOWN key is pressed. |
+| 0x04     |  Controls_t::Left         | bool | LEFT key is pressed. |
+| 0x06     |  Controls_t::Right         | bool | RIGHT key is pressed. |
+| 0x08     |  Controls_t::Jump         | bool | JUMP key is pressed. |
+| 0x0A     |  Controls_t::AltJump         | bool | ALT-JUMP key is pressed. |
+| 0x0C     |  Controls_t::Run         | bool | RUN key is pressed. |
+| 0x0E     |  Controls_t::AltRun         | bool | ALT-RUN key is pressed. |
+| 0x10     |  Controls_t::Drop         | bool | DROP key is pressed. |
+| 0x12     |  Controls_t::Start         | bool | START key is pressed. |
 
 # Player memory
 Relative addresses of the Player_t structure used for playable characters.
