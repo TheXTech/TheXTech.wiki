@@ -7,7 +7,7 @@
 - [NPC memory](#npc-memory)
 
 # Memory emulator mapping reference
-Since LunaScript inherited the memory commands and has a goal to allow old script made for original LunaDLL to work on TheXTech. Unlike the original LunaDLL, there is only a part of the global variables is available for manipulation.
+Since LunaScript inherited the memory commands and has a goal to allow old scripts made for original LunaDLL to work on TheXTech. Unlike the original LunaDLL, there is only a part of the global variables is available for manipulation.
 
 # Global memory
 Absolute addresses of the SMBX binary global memory.
