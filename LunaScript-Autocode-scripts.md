@@ -95,16 +95,15 @@ There are only 4 things you'll be writing in your **lunadll.txt**.
 ### 1) Time designator - `#`
 The `#` designates a time of action. They mostly correspond to sections of the level
 
-`#-1` means during level load
-`#0` means "always"
-`#1` means section 1 (section 0 for 0-based numeration)
-`#2` means section 2 (section 1 for 0-based numeration)
-...
-`#21` means section 21 (section 20 for 0-based numeration)
+- `#-1` means during level load
+- `#0` means "always"
+- `#1` means section 1 (section 0 for 0-based numeration)
+- `#2` means section 2 (section 1 for 0-based numeration)
+- ...
+- `#21` means section 21 (section 20 for 0-based numeration)
+- `#1000` and up is an advanced feature for designating custom events/custom blocks of commands
 
-`#1000` and up is an advanced feature for designating custom events/custom blocks of commands
-
-Once you write say #-1, then all commands you write from then on will be run during the level load time of your level, until you write #1 or some other designator.
+Once you write say `#-1`, then all commands you write from then on will be run during the level load time of your level, until you write #1 or some other designator.
 
 ### 2) Comments - `// comment`
 
