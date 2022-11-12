@@ -705,4 +705,4 @@ ModParam is a powerful command that can also totally foul everything up beyond i
 
 ## Reference
 
-In the original LunaDLL tutorial, there was a table of memory address references. If you need the memory mapping table, please see this page.
+In the original LunaDLL tutorial, there was a table of memory address references. If you need the memory mapping table, please [see this page](LunaScript-Memory-Map).
