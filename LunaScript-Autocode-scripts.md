@@ -5,7 +5,7 @@
     * [Using lunadll.txt scripts](#using-lunadlltxt-scripts)
     * [The basics](#the-basics)
     * [Structure](#structure)
-        * [1) Time designator - `#`](#1-time-designator)
+        * [1) Time designator - `#`](#1-time-designator---)
         * [2) Comments - `// comment`](#2-comments----comment)
         * [3) Commands - `Kill,0,0,0,0,0,0`](#3-commands---kill000000)
         * [4) Script footer - `#END`](#4-script-footer---end)
