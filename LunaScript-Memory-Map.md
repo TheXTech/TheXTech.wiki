@@ -86,6 +86,11 @@ This is a structure used to hold the state of control. All addresses are relativ
 # Player memory
 Relative addresses of the Player_t structure used for playable characters.
 
+At LunaScript, you can access these fields using the next commands:
+- `OnPlayerMem` - Trigger a LunaScript event when the referred memory field met the given condition.
+- `LoadPlayerVar` - Load the data of the referred memory field into the variable by name set at the "reference" part.
+- `PlayerMemSet` - Set the data to the referred memory field of the Player_t structure.
+
 |  Mapped address | Internal field name | Data type | Description |
 |:-------------:|:-------------------:|:---------:|--------------|
 | 0x000     |  Player_t::DoubleJump         | bool |  |
@@ -211,6 +216,10 @@ Relative addresses of the Player_t structure used for playable characters.
 
 # NPC memory
 Relative addresses of the Player_t structure used for non-playable characters.
+
+At LunaScript, you can access these fields using the next commands:
+- `LoadNPCVar` - Load the data of the referred memory field into the variable by name set at the "reference" part.
+- `NPCMemSet` - Set the data to the referred memory field of the NPC_t structure.
 
 |  Mapped address | Internal field name | Data type | Description |
 |:-------------:|:-------------------:|:---------:|--------------|
