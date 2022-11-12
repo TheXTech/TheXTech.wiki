@@ -1,17 +1,48 @@
-**THIS ARTICLE IS INCOMPLETE, STILL A WORK IN PROCESS**
-
-***
 # Content
-- About LunaScript
-- Difference between LunaScript compared to LunaDLL Autocode
-- Tutorial
+* [About LunaScript](#about-lunascript)
+* [Difference between LunaScript compared to LunaDLL Autocode](#difference-between-lunascript-compared-to-lunadll-autocode)
+* [Tutorial](#tutorial)
+    * [Using lunadll.txt scripts](#using-lunadlltxt-scripts)
+    * [The basics](#the-basics)
+    * [Structure](#structure)
+        * [1) Time designator - `#`](#1-time-designator)
+        * [2) Comments - `// comment`](#2-comments----comment)
+        * [3) Commands - `Kill,0,0,0,0,0,0`](#3-commands---kill000000)
+        * [4) Script footer - `#END`](#4-script-footer---end)
+    * [Examples](#examples)
+        * [Basic filter script](#basic-filter-script)
+        * [Basic filter script 2](#basic-filter-script-2)
+        * [Basic filter script 3](#basic-filter-script-3)
+        * [Bad Example](#bad-example)
+        * [Multi-character filter](#multi-character-filter)
+        * [Fairness](#fairness)
+        * [Full level](#full-level)
+        * [Modify boss life](#modify-boss-life)
+        * [Trigger an event](#trigger-an-event)
+        * [Is this working?](#is-this-working)
+        * [Double the player's lives](#double-the-players-lives)
+            * [Operation types](#operation-types)
+            * [Data types](#data-types)
+    * [Custom Events examples](#custom-events-examples)
+        * [Cheat a layer](#cheat-a-layer)
+        * [Player switch](#player-switch)
+        * [Suicide dance](#suicide-dance)
+        * [Timer](#timer)
+        * [Pushable layer](#pushable-layer)
+        * [Play a custom sound effect when you collect the axe](#play-a-custom-sound-effect-when-you-collect-the-axe)
+        * [Infinite looping gimmick](#infinite-looping-gimmick)
+        * [Judgement](#judgement)
+        * [Hide layer when a player is Character 4 or Character 5](#hide-layer-when-a-player-is-character-4-or-character-5)
+        * [The same exact thing](#the-same-exact-thing)
+        * [Scroll text up](#scroll-text-up)
+
 
 # About LunaScript
-**LunaScript** - is the built-in scripting system of TheXTech engine. It's a minor and backward-compatible dialect of the [LunaDLL Autocode](https://wohlsoft.ru/pgewiki/LunaDLL_Autocode), the assembly-like script language used in the LunaDLL extension hack for the Super Mario Bros. X 1.3 game made in 2013 and maintained until 2015 when it got turned into [LunaLua](https://wohlsoft.ru/pgewiki/LunaLua) after adding the Lua script language support.
+**LunaScript** - is the built-in scripting system of TheXTech engine. It's a minor and backwards-compatible dialect of the [LunaDLL Autocode](https://wohlsoft.ru/pgewiki/LunaDLL_Autocode), the assembly-like script language used in the LunaDLL extension hack for the Super Mario Bros. X 1.3 game made in 2013 and maintained until 2015 when it got turned into [LunaLua](https://wohlsoft.ru/pgewiki/LunaLua) after adding the Lua script language support.
 
-This script language is only supported in order to bring old levels and episodes origially made with LunaDLL Autocode to work on the TheXTech engine even on a different processor architecture. The LunaScript was introduced in TheXTech version 1.3.6. 
+This scripting language is only supported in order to bring old levels and episodes originally made with LunaDLL Autocode to work on the TheXTech engine even on a different processor architecture. The LunaScript was introduced in TheXTech version 1.3.6. 
 
-We don't recommend you to use this scripting language for new projects, but you still can use it. There are plans to introduce the Lua-based scripting API which is easier to maintain and has more scalability and functionality power.
+We don't recommend you use this scripting language for new projects, but you still can use it. There are plans to introduce the Lua-based scripting API which is easier to maintain and has more scalability and functionality power.
 
 # Difference between LunaScript compared to LunaDLL Autocode
 * The sub-system is called "LunaScript version 9" at TheXTech.
@@ -308,7 +339,7 @@ Where:
 - 4-byte double words aren't used that often and when they are it's usually something you don't WANT to manipulate this way. The decimal types are very often used for spatial positions of things on the game map.
 
 
-## Custom Events
+## Custom Events examples
 There are many actions you can do with all these commands, but the "time" part of the equation will be lacking unless there are more ways to trigger them besides entering sections.
 
 Any commands designated under a section header higher than 999 will be marked as a custom event block.
@@ -638,4 +669,31 @@ ShowText,0,200,400,3,60,TRIGGERING 1003
 ```
 
 The comments explain it all.
+
+### Scroll text up
+```
+///--Scroll text up--/// (luna version 7+)
+#0
+
+// The command we'll modify
+ShowText,0,300,700,3,0,FAREWELL...
+
+// This command won't be modified (and won't appear because it's off-screen)
+ShowText,0,300,700,3,0,FAREWELL?
+
+// Modify 3rd param, by 1, subtraction, section #0, forever, "FAREWELL..."  what?
+ModParam,3,1,2,0,0,FAREWELL...
+
+#END
+```
+
+ModParam is a powerful command that can also totally foul everything up beyond imagining. It changes the parameters of other commands. The challenge is identifying the commands. Param 4 and 6 are used to specify which command you're looking for. Param 4 is which # section the command is in, and Param 6 must match the text exactly of the command you want to modify. Since most commands don't use the text you can just write anything in them and then match it later with ModParam.
+
+`ModParam,3,1,2,0,0,FAREWELL...`
+- 3 = modify the third param (ShowText's Y coordinate)
+- 1 = amount to modify by
+- 2 = modify by subtracting
+- 0 = look in #0 for the command to modify
+- 0 = modify forever
+- FAREWELL... = the command to modify will have this in the text field
 
