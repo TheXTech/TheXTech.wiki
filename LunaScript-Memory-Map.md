@@ -1,5 +1,13 @@
+# Contents
+- [Memory emulator mapping reference](#memory-emulator-mapping-reference)
+- [Global memory](#global-memory)
+- [Location_t structure](#location_t-structure)
+- [Controls_t structure](#controls_t-structure)
+- [Player memory](#player-memory)
+- [NPC memory](#npc-memory)
+
 # Memory emulator mapping reference
-Since LunaScript inherited the memory commands and has a goal to allow old script made for original LunaDLL to work on TheXTech. Unlike original LunaDLL, there is only a part of the global variables is available for manipulation.
+Since LunaScript inherited the memory commands and has a goal to allow old script made for original LunaDLL to work on TheXTech. Unlike the original LunaDLL, there is only a part of the global variables is available for manipulation.
 
 # Global memory
 Absolute addresses of the SMBX binary global memory.
@@ -11,9 +19,9 @@ Absolute addresses of the SMBX binary global memory.
 | 0x00B25134     |  LevelEditor     | bool | It's true when the built-in level editor is active. Can't be used by scripts. |
 | 0x00B251E0     |  numStars        | int32 | The number of collected stars. |
 | 0x00B25700     |  numWater        | int32 | Number of physical environment zones placed on the level. 
-| 0x00B25724     |  StartLevel      | string | The next level to open after exiting current level. Can't be accessed through LunaScript. |
+| 0x00B25724     |  StartLevel      | string | The next level to open after exiting the current level. Can't be accessed through LunaScript. |
 | 0x00B25728     |  NoMap           | bool | It's true when it's a hub-based episode without a world map. |
-| 0x00B2572A     |  RestartLevel    | bool | If it's true, level will get restarted after player fails to play it. 
+| 0x00B2572A     |  RestartLevel    | bool | If it's true, the level will get restarted after the player fails to play it. 
 | 0x00B257A4     |  numTiles        | int32 | Number of terrain tiles placed on the world map. |
 | 0x00B257A6     |  numScenes       | int32 | Number of sceneries placed on the world map. |
 | 0x00B258E0     |  numWorldPaths   | int32 | Number of path cells placed on the world map. |
@@ -28,7 +36,7 @@ Absolute addresses of the SMBX binary global memory.
 | 0x00B2C5AC     |  Lives         | int32 | Amount of lives that player has. |
 | 0x00B2C624     |  WorldName         | string | Name of episode. Can't be accessed through LunaScript. |
 | 0x00B2C62C     |  PSwitchTime       | int32 | P-Switch timer |
-| 0x00B2C62E     |  PSwitchStop       | int32 | Stop watch timer |
+| 0x00B2C62E     |  PSwitchStop       | int32 | Stopwatch timer |
 | 0x00B2C630     |  PSwitchPlayer     | int32 | Player array index who started the P-Switch mechanism. |
 | 0x00B2C684     |  FrameSkip         | bool | When it's true, the frame-skipping mechanism will be enabled. |
 | 0x00B2C87C     |  Physics.NPCPSwitch   | int32 | Duration of the P-Switch effect in 1/65 of seconds (the duration of one in-game frame). |
@@ -36,8 +44,8 @@ Absolute addresses of the SMBX binary global memory.
 | 0x00B2C882     |  MenuMode         | int32 | Current main menu mode identifier. |
 | 0x00B2C894     |  BlocksSorted     | bool | Read-only simulation of the `BlocksSorted` variable. Always true. |
 | 0x00B2C8B4     |  FreezeNPCs        | bool | When it's true, all NPC logic will be suspended. Used by a stopwatch effect. |
-| 0x00B2C8C4     |  Cheater    | bool | This variable gets true when player types any cheat code. When it's true, a player is unable to save the game.|
-| 0x00B2C8E4     |  Score         | int32 | The number of points earned by the player, is show in the HUD. |
+| 0x00B2C8C4     |  Cheater    | bool | This variable gets true when the player types any cheat code. When it's true, a player is unable to save the game.|
+| 0x00B2C8E4     |  Score         | int32 | The number of points earned by the player, is shown in the HUD. |
 | 0x00B2C906     |  maxStars         | int32 | Total stars available in the current episode. |
 | 0x00B2D6BC     |  SharedCursor.X         | double | Mouse cursor position X. |
 | 0x00B2D6C4     |  SharedCursor.Y         | double | Mouse cursor position Y. |
@@ -206,83 +214,84 @@ Relative addresses of the Player_t structure used for non-playable characters.
 
 |  Mapped address | Internal field name | Data type | Description |
 |:-------------:|:-------------------:|:---------:|--------------|
+| 0x000     |  NPC_t::AttLayer     | string | Attached layer name. Can't be accessed through LunaScript. |
 | 0x004     |  NPC_t::Quicksand         | int32 |  |
 | 0x006     |  NPC_t::RespawnDelay         | int32 |  |
-| 0x008     |  NPC_t::Bouce         | int32 |  |
+| 0x008     |  NPC_t::Bouce         | bool |  |
 | 0x00a     |  NPC_t::Pinched1         | int32 |  |
 | 0x00c     |  NPC_t::Pinched2         | int32 |  |
 | 0x00e     |  NPC_t::Pinched3         | int32 |  |
 | 0x010     |  NPC_t::Pinched4         | int32 |  |
 | 0x012     |  NPC_t::MovingPinched         | int32 |  |
 | 0x014     |  NPC_t::NetTimeout         | int32 |  |
-| 0x018     |  NPC_t::RealSpeedX         | int32 |  |
+| 0x018     |  NPC_t::RealSpeedX         | float32 |  |
 | 0x01c     |  NPC_t::Wet         | int32 |  |
 | 0x01e     |  NPC_t::Settings         | int32 |  |
-| 0x020     |  NPC_t::NoLavaSplash         | int32 |  |
+| 0x020     |  NPC_t::NoLavaSplash         | bool |  |
 | 0x022     |  NPC_t::Slope         | int32 |  |
 | 0x024     |  NPC_t::Multiplier         | int32 |  |
 | 0x026     |  NPC_t::TailCD         | int32 |  |
-| 0x028     |  NPC_t::Shadow         | int32 |  |
-| 0x02c     |  NPC_t::TriggerActivate         | int32 |  |
-| 0x030     |  NPC_t::TriggerDeath         | int32 |  |
-| 0x034     |  NPC_t::TriggerTalk         | int32 |  |
-| 0x038     |  NPC_t::TriggerLast         | int32 |  |
-| 0x03c     |  NPC_t::Layer         | int32 |  |
-| 0x040     |  NPC_t::Hidden         | int32 |  |
-| 0x042     |  NPC_t::Legacy         | int32 |  |
-| 0x044     |  NPC_t::Chat         | int32 |  |
-| 0x046     |  NPC_t::Inert         | int32 |  |
-| 0x048     |  NPC_t::Stuck         | int32 |  |
-| 0x04a     |  NPC_t::DefaultStuck         | int32 |  |
-| 0x04c     |  NPC_t::Text         | int32 |  |
-| 0x050     |  NPC_t::oldAddBelt         | int32 |  |
+| 0x028     |  NPC_t::Shadow         | bool |  |
+| 0x02c     |  NPC_t::TriggerActivate         | string | On-Activate event to trigger. Can't be accessed through LunaScript. |
+| 0x030     |  NPC_t::TriggerDeath         | string | On-Death event to trigger. Can't be accessed through LunaScript. |
+| 0x034     |  NPC_t::TriggerTalk         | string | On-Talk event to trigger. Can't be accessed through LunaScript. |
+| 0x038     |  NPC_t::TriggerLast         | string | On-Last event to trigger. Can't be accessed through LunaScript. |
+| 0x03c     |  NPC_t::Layer         | string | Layer name. Can't be accessed through LunaScript. |
+| 0x040     |  NPC_t::Hidden         | bool |  |
+| 0x042     |  NPC_t::Legacy         | bool |  |
+| 0x044     |  NPC_t::Chat         | bool |  |
+| 0x046     |  NPC_t::Inert         | bool |  |
+| 0x048     |  NPC_t::Stuck         | bool |  |
+| 0x04a     |  NPC_t::DefaultStuck         | bool |  |
+| 0x04c     |  NPC_t::Text         | string | Talk message text. Can't be accessed through LunaScript. |
+| 0x050     |  NPC_t::oldAddBelt         | float32 |  |
 | 0x054     |  NPC_t::PinchCount         | int32 |  |
-| 0x056     |  NPC_t::Pinched         | int32 |  |
+| 0x056     |  NPC_t::Pinched         | bool |  |
 | 0x058     |  NPC_t::PinchedDirection         | int32 |  |
-| 0x05c     |  NPC_t::BeltSpeed         | int32 |  |
+| 0x05c     |  NPC_t::BeltSpeed         | float32 |  |
 | 0x060     |  NPC_t::standingOnPlayer         | int32 |  |
 | 0x062     |  NPC_t::standingOnPlayerY         | int32 |  |
-| 0x064     |  NPC_t::Generator         | int32 |  |
-| 0x068     |  NPC_t::GeneratorTimeMax         | int32 |  |
-| 0x06c     |  NPC_t::GeneratorTime         | int32 |  |
+| 0x064     |  NPC_t::Generator         | bool |  |
+| 0x068     |  NPC_t::GeneratorTimeMax         | float32 |  |
+| 0x06c     |  NPC_t::GeneratorTime         | float32 |  |
 | 0x070     |  NPC_t::GeneratorDirection         | int32 |  |
 | 0x072     |  NPC_t::GeneratorEffect         | int32 |  |
-| 0x074     |  NPC_t::GeneratorActive         | int32 |  |
-| 0x076     |  NPC_t::playerTemp         | int32 |  |
+| 0x074     |  NPC_t::GeneratorActive         | bool |  |
+| 0x076     |  NPC_t::playerTemp         | bool |  |
 | 0x078     |  NPC_t::Location | [Location_t](#location_t-structure) | Begin of the Location structure. The absolute position of the NPC. See Location_t reference above. You should add the Location_t address to 0x78 to get the valid address of this sub-structure field. |
 | 0x0a8     |  NPC_t::DefaultLocation | [Location_t](#location_t-structure) | Begin of the Location structure. The initial absolute position of the NPC when it gets (re-)activated. See Location_t reference above. You should add the Location_t address to 0xA8 to get the valid address of this sub-structure field. |
-| 0x0d8     |  NPC_t::DefaultDirection         | int32 |  |
+| 0x0d8     |  NPC_t::DefaultDirection         | float32 |  |
 | 0x0dc     |  NPC_t::DefaultType         | int32 |  |
 | 0x0de     |  NPC_t::DefaultSpecial         | int32 |  |
 | 0x0e0     |  NPC_t::DefaultSpecial2         | int32 |  |
 | 0x0e2     |  NPC_t::Type         | int32 |  |
 | 0x0e4     |  NPC_t::Frame         | int32 |  |
-| 0x0e8     |  NPC_t::FrameCount         | int32 |  |
-| 0x0ec     |  NPC_t::Direction         | int32 |  |
-| 0x0f0     |  NPC_t::Special         | int32 |  |
-| 0x0f8     |  NPC_t::Special2         | int32 |  |
-| 0x100     |  NPC_t::Special3         | int32 |  |
-| 0x108     |  NPC_t::Special4         | int32 |  |
-| 0x110     |  NPC_t::Special5         | int32 |  |
-| 0x118     |  NPC_t::Special6         | int32 |  |
-| 0x120     |  NPC_t::TurnAround         | int32 |  |
+| 0x0e8     |  NPC_t::FrameCount         | float32 |  |
+| 0x0ec     |  NPC_t::Direction         | float32 |  |
+| 0x0f0     |  NPC_t::Special         | double |  |
+| 0x0f8     |  NPC_t::Special2         | double |  |
+| 0x100     |  NPC_t::Special3         | double |  |
+| 0x108     |  NPC_t::Special4         | double |  |
+| 0x110     |  NPC_t::Special5         | double |  |
+| 0x118     |  NPC_t::Special6         | double |  |
+| 0x120     |  NPC_t::TurnAround         | bool |  |
 | 0x122     |  NPC_t::Killed         | int32 |  |
-| 0x124     |  NPC_t::Active         | int32 |  |
+| 0x124     |  NPC_t::Active         | bool |  |
 | 0x12a     |  NPC_t::TimeLeft         | int32 |  |
 | 0x12c     |  NPC_t::HoldingPlayer         | int32 |  |
 | 0x12e     |  NPC_t::CantHurt         | int32 |  |
 | 0x130     |  NPC_t::CantHurtPlayer         | int32 |  |
 | 0x132     |  NPC_t::BattleOwner         | int32 |  |
 | 0x134     |  NPC_t::WallDeath         | int32 |  |
-| 0x136     |  NPC_t::Projectile         | int32 |  |
+| 0x136     |  NPC_t::Projectile         | bool |  |
 | 0x138     |  NPC_t::Effect         | int32 |  |
-| 0x13c     |  NPC_t::Effect2         | int32 |  |
+| 0x13c     |  NPC_t::Effect2         | double |  |
 | 0x144     |  NPC_t::Effect3         | int32 |  |
 | 0x146     |  NPC_t::Section         | int32 |  |
-| 0x148     |  NPC_t::Damage         | int32 |  |
+| 0x148     |  NPC_t::Damage         | float32 |  |
 | 0x14c     |  NPC_t::JustActivated         | int32 |  |
 | 0x14e     |  NPC_t::Block         | int32 |  |
 | 0x150     |  NPC_t::tempBlock         | int32 |  |
-| 0x152     |  NPC_t::onWall         | int32 |  |
-| 0x154     |  NPC_t::TurnBackWipe         | int32 |  |
+| 0x152     |  NPC_t::onWall         | bool |  |
+| 0x154     |  NPC_t::TurnBackWipe         | bool |  |
 | 0x156     |  NPC_t::Immune         | int32 |  |
