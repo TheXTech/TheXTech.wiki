@@ -105,79 +105,79 @@ Relative addresses of the Player_t structure used for playable characters.
 | 0x01c     |  Player_t::FloatTime         | int32 |  |
 | 0x020     |  Player_t::FloatSpeed         | float32 |  |
 | 0x024     |  Player_t::FloatDir         | int32 |  |
-| 0x026     |  Player_t::GrabTime         | int32 |  |
+| 0x026     |  Player_t::GrabTime         | int32 | The time of how long the player has been trying to grab an npc from above. |
 | 0x028     |  Player_t::GrabSpeed         | float32 |  |
-| 0x02c     |  Player_t::VineNPC         | double |  |
-| 0x034     |  Player_t::Wet         | int32 |  |
-| 0x036     |  Player_t::WetFrame         | bool |  |
-| 0x038     |  Player_t::SwimCount         | int32 |  |
+| 0x02c     |  Player_t::VineNPC         | double | The NPC that the player is climbing. |
+| 0x034     |  Player_t::Wet         | int32 | Weather or not the player is underwater. |
+| 0x036     |  Player_t::WetFrame         | bool | True if the play should be swimming. |
+| 0x038     |  Player_t::SwimCount         | int32 | Cool down between swim strokes. |
 | 0x03a     |  Player_t::NoGravity         | int32 |  |
-| 0x03c     |  Player_t::Slide         | bool |  |
-| 0x03e     |  Player_t::SlideKill         | bool |  |
-| 0x040     |  Player_t::Vine         | int32 |  |
-| 0x042     |  Player_t::NoShellKick         | int32 |  |
-| 0x044     |  Player_t::ShellSurf         | bool |  |
+| 0x03c     |  Player_t::Slide         | bool | True if the player is sliding. |
+| 0x03e     |  Player_t::SlideKill         | bool | True if the player is sliding fast enough to kill an NPC. |
+| 0x040     |  Player_t::Vine         | int32 | Greater than 0 if the player is climbing. |
+| 0x042     |  Player_t::NoShellKick         | int32 | Don't kick a shell. |
+| 0x044     |  Player_t::ShellSurf         | bool | True if surfing a shell. |
 | 0x046     |  Player_t::StateNPC         | int32 |  |
-| 0x048     |  Player_t::Slope         | int32 |  |
-| 0x04a     |  Player_t::Stoned         | bool |  |
-| 0x04c     |  Player_t::StonedCD         | int32 |  |
-| 0x04e     |  Player_t::StonedTime         | int32 |  |
-| 0x050     |  Player_t::SpinJump         | bool |  |
-| 0x052     |  Player_t::SpinFrame         | int32 |  |
-| 0x054     |  Player_t::SpinFireDir         | int32 |  |
-| 0x056     |  Player_t::Multiplier         | int32 |  |
-| 0x058     |  Player_t::SlideCounter         | int32 |  |
+| 0x048     |  Player_t::Slope         | int32 | The block that the player is standing on when on a slope. |
+| 0x04a     |  Player_t::Stoned         | bool | True of a statue form (tanooki suit). |
+| 0x04c     |  Player_t::StonedCD         | int32 | Delay before going back into stone form. |
+| 0x04e     |  Player_t::StonedTime         | int32 | The time of how long the player can remain as a statue. |
+| 0x050     |  Player_t::SpinJump         | bool | True if spin jumping. |
+| 0x052     |  Player_t::SpinFrame         | int32 | Frame for spinning. |
+| 0x054     |  Player_t::SpinFireDir         | int32 | For shooting fireballs while spin jumping. |
+| 0x056     |  Player_t::Multiplier         | int32 | For score increase for multiple hops. |
+| 0x058     |  Player_t::SlideCounter         | int32 | For creating the dust effect when sliding. |
 | 0x05a     |  Player_t::ShowWarp         | int32 |  |
-| 0x05c     |  Player_t::GroundPound         | bool |  |
-| 0x05e     |  Player_t::GroundPound2         | bool |  |
-| 0x060     |  Player_t::CanPound         | bool |  |
-| 0x062     |  Player_t::ForceHold         | int32 |  |
-| 0x064     |  Player_t::YoshiYellow         | bool |  |
-| 0x066     |  Player_t::YoshiBlue         | bool |  |
-| 0x068     |  Player_t::YoshiRed         | bool |  |
+| 0x05c     |  Player_t::GroundPound         | bool | For purple Yoshi pound. |
+| 0x05e     |  Player_t::GroundPound2         | bool | For purple Yoshi pound. |
+| 0x060     |  Player_t::CanPound         | bool | For purple Yoshi pound. |
+| 0x062     |  Player_t::ForceHold         | int32 | Force the player to hold an item for a specific amount of time. |
+| 0x064     |  Player_t::YoshiYellow         | bool | Power of Yellow Yoshi. |
+| 0x066     |  Player_t::YoshiBlue         | bool | Power of Blue Yoshi. |
+| 0x068     |  Player_t::YoshiRed         | bool | Power of Red Yoshi. |
 | 0x06a     |  Player_t::YoshiWingsFrame         | int32 |  |
 | 0x06c     |  Player_t::YoshiWingsFrameCount         | int32 |  |
-| 0x06e     |  Player_t::YoshiTX         | int32 |  |
-| 0x070     |  Player_t::YoshiTY         | int32 |  |
-| 0x072     |  Player_t::YoshiTFrame         | int32 |  |
-| 0x074     |  Player_t::YoshiTFrameCount         | int32 |  |
-| 0x076     |  Player_t::YoshiBX         | int32 |  |
-| 0x078     |  Player_t::YoshiBY         | int32 |  |
-| 0x07a     |  Player_t::YoshiBFrame         | int32 |  |
-| 0x07c     |  Player_t::YoshiBFrameCount         | int32 |  |
+| 0x06e     |  Player_t::YoshiTX         | int32 | Yoshi top display offset X. |
+| 0x070     |  Player_t::YoshiTY         | int32 | Yoshi top display offset Y. |
+| 0x072     |  Player_t::YoshiTFrame         | int32 | Yoshi top frame to display. |
+| 0x074     |  Player_t::YoshiTFrameCount         | int32 | Yoshi top frames counter. |
+| 0x076     |  Player_t::YoshiBX         | int32 | Yoshi bottom display offset X. |
+| 0x078     |  Player_t::YoshiBY         | int32 | Yoshi bottom display offset Y. |
+| 0x07a     |  Player_t::YoshiBFrame         | int32 | Yoshi bottom frame to display. |
+| 0x07c     |  Player_t::YoshiBFrameCount         | int32 | Yoshi bottom frames counter. |
 | 0x0с0     |  Player_t::YoshiTongue | [Location_t](#location_t-structure) | Begin of the YoshiTongue structure. The offset of Yoshi's tongue relative to the player. See Location_t reference above. You should add the Location_t address to 0x80 to get the valid address of this sub-structure field. |
 | 0x0b0     |  Player_t::YoshiTongueX         | float32 |  |
-| 0x0b4     |  Player_t::YoshiTongueLength         | int32 |  |
-| 0x0b6     |  Player_t::YoshiTonugeBool         | bool |  |
-| 0x0b8     |  Player_t::YoshiNPC         | int32 |  |
-| 0x0ba     |  Player_t::YoshiPlayer         | int32 |  |
-| 0x0bc     |  Player_t::Dismount         | int32 |  |
+| 0x0b4     |  Player_t::YoshiTongueLength         | int32 | Length of Yoshi's tongue. |
+| 0x0b6     |  Player_t::YoshiTonugeBool         | bool | |
+| 0x0b8     |  Player_t::YoshiNPC         | int32 | The NPC that is in Yoshi's mouth. |
+| 0x0ba     |  Player_t::YoshiPlayer         | int32 | The player that is in Yoshi's mouth. |
+| 0x0bc     |  Player_t::Dismount         | int32 | Delay before you can remount. |
 | 0x0be     |  Player_t::NoPlayerCol         | int32 |  |
 | 0x0с0     |  Player_t::Location | [Location_t](#location_t-structure) | Begin of the Location structure. The absolute position of the player. See Location_t reference above. You should add the Location_t address to 0xC0 to get the valid address of this sub-structure field. |
-| 0x0f0     |  Player_t::Character         | int32 |  |
+| 0x0f0     |  Player_t::Character         | int32 | Playable character ID. |
 | 0x0f2     |  Player_t::Controls | [Controls_t](#controls_t-structure) | Begin of the Controls structure. State of player's controls. See Controls_t reference above. You should add the Location_t address to 0xF2 to get the valid address of this sub-structure field. |
-| 0x106     |  Player_t::Direction         | int32 |  |
-| 0x108     |  Player_t::Mount         | int32 |  |
-| 0x10a     |  Player_t::MountType         | int32 |  |
+| 0x106     |  Player_t::Direction         | int32 | Direction of player's facing. |
+| 0x108     |  Player_t::Mount         | int32 | Mount type (0 - none, 1 - shoe, 2 - clown car, 3 - Yoshi) |
+| 0x10a     |  Player_t::MountType         | int32 | The sub-type of the mount (colour, variant). |
 | 0x10c     |  Player_t::MountSpecial         | int32 |  |
 | 0x10e     |  Player_t::MountOffsetY         | int32 |  |
-| 0x110     |  Player_t::MountFrame         | int32 |  |
-| 0x112     |  Player_t::State         | int32 |  |
+| 0x110     |  Player_t::MountFrame         | int32 | GFX frame for the player's mount. |
+| 0x112     |  Player_t::State         | int32 | 1 for a small state, 2 for super, 3 for fire, 4 for racoon, 5 for tanooki, 6 for hammer, 7 for an ice |
 | 0x114     |  Player_t::Frame         | int32 |  |
 | 0x118     |  Player_t::FrameCount         | int32 |  |
-| 0x11c     |  Player_t::Jump         | int32 |  |
-| 0x11e     |  Player_t::CanJump         | bool |  |
-| 0x120     |  Player_t::CanAltJump         | bool |  |
-| 0x122     |  Player_t::Effect         | int32 |  |
-| 0x124     |  Player_t::Effect2         | double |  |
+| 0x11c     |  Player_t::Jump         | int32 | How long the player can jump for. |
+| 0x11e     |  Player_t::CanJump         | bool | True if the player can jump. |
+| 0x120     |  Player_t::CanAltJump         | bool | True if the player can alt jump. |
+| 0x122     |  Player_t::Effect         | int32 | For various effects like shrinking/growing/warping. |
+| 0x124     |  Player_t::Effect2         | double | Counter for the effects. |
 | 0x12c     |  Player_t::DuckRelease         | bool |  |
-| 0x12e     |  Player_t::Duck         | bool |  |
+| 0x12e     |  Player_t::Duck         | bool | True if ducking. |
 | 0x130     |  Player_t::DropRelease         | bool |  |
-| 0x132     |  Player_t::StandUp         | bool |  |
+| 0x132     |  Player_t::StandUp         | bool | Aid with collision detection after ducking. |
 | 0x134     |  Player_t::StandUp2         | bool |  |
-| 0x136     |  Player_t::Bumped         | bool |  |
+| 0x136     |  Player_t::Bumped         | bool | True if hit by another player. |
 | 0x138     |  Player_t::Bumped2         | float32 |  |
-| 0x13c     |  Player_t::Dead         | bool |  |
+| 0x13c     |  Player_t::Dead         | bool | True when the character got failed the game. |
 | 0x13e     |  Player_t::TimeToLive         | int32 |  |
 | 0x140     |  Player_t::Immune         | int32 |  |
 | 0x142     |  Player_t::Immune2         | bool |  |
