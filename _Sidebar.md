@@ -19,6 +19,7 @@
   * [Style of Android Launcher](Style-of-Android-Launcher)
   * [Playable characters](Customise-a-playable-character)
   * [LunaScript Autocode](LunaScript-Autocode-scripts)
+  * [LunaScript Memory Map](LunaScript-Memory-Map)
 
 ## Advanced use
 * [Command-line arguments](Command-line-arguments)
