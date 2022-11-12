@@ -13,7 +13,7 @@ Since LunaScript inherited the memory commands and has a goal to allow old scrip
 Absolute addresses of the SMBX binary global memory.
 |  Mapped address | Internal field name | Data type | Description |
 |:-------------:|:-------------------:|:---------:|--------------|
-| 0x00B2504C     |  TakeScreen      | bool | Take a screenshot. Set this field to True. |
+| 0x00B2504C     |  TakeScreen      | bool | Take a screenshot. Set this field to True to cause a screenshot to be taken and saved on the next frame. It gets reset back to False after the screenshot got been saved. |
 | 0x00B250D6     |  numLocked       | int32 | Number of locked doors. The number of additional BGOs added into the array together with locked doors. |
 | 0x00B250E2     |  GamePaused      | bool | Read-only simulation of the `GamePaused` variable. Internally it's an enumeration. |
 | 0x00B25134     |  LevelEditor     | bool | It's true when the built-in level editor is active. Can't be used by scripts. |
