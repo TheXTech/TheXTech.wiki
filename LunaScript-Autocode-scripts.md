@@ -35,6 +35,7 @@
         * [Hide layer when a player is Character 4 or Character 5](#hide-layer-when-a-player-is-character-4-or-character-5)
         * [The same exact thing](#the-same-exact-thing)
         * [Scroll text up](#scroll-text-up)
+    * [Reference](#reference)
 
 
 # About LunaScript
@@ -119,11 +120,14 @@ Original LunaDLL Autocode doesn't support this.
 
 ### 3) Commands - `Kill,0,0,0,0,0,0`
 
-Commands are the most important part of lunadll scripts, and the most complicated. There's no way to remember them all or what all of the parts of one do usually, so you have to check the reference.
+Commands are the most important part of LunaScript scripts, and the most complicated. There's no way to remember them all or what all of the parts of one do usually, so you have to check the reference.
+
+Structure of the typical command `CommandName,1,2,3,4,5,6` or command with a reference using `$Reference,CommandName,1,2,3,4,5,6`
 
 They mostly have the same parts, separated by commas:
 
-"Kill" - This first part is the command name. It's the easiest part to remember and explains what the command does, usually. This one kills something. "Infinite flying" activates infinite flying for the player, and so on.
+**CommandName - The name of the command**
+"CommandName" - This first part is the command name. It's the easiest part to remember and explains what the command does, usually. This one kills something. "Infinite flying" activates infinite flying for the player, and so on.
 
 After each command name, there are 6 parameters separated by commas. What each one does is specific to each command, and they're quite hard to remember, which is why you'll have to refer to the reference. But there is some underlying pattern.
 
@@ -141,9 +145,12 @@ A command in #21 with 1 frame active time will sit there forever until the playe
 actually gets to section 21, and then it will run once and then die.
 
 **6 - Text**
-Unlike the others, the 6th parameter can also be entered as text, but is oftentimes
+Unlike the others, the 6th parameter can also be entered as text but is oftentimes
 just left as 0 anyway. It's usually where you type messages, decimal numbers, and
 options.
+
+**$Reference - the variable name reference**
+An additional string is written at begin of the command with a dollar `$` sign prefix. It's used in cases when a command needs two strings to proceed. For example, the `LoadPlayerVar` command needs a data type field as a "Text" and the target variable name as a "reference"; or the `ShowVar` that uses the "reference" for the variable name, and the "text" for the label to print at the left side of the variable.
 
 That's all you need to know about commands.
 
@@ -696,3 +703,6 @@ ModParam is a powerful command that can also totally foul everything up beyond i
 - 0 = modify forever
 - FAREWELL... = the command to modify will have this in the text field
 
+## Reference
+
+In the original LunaDLL tutorial, there was a table of memory address references. If you need the memory mapping table, please see this page.
