@@ -1,7 +1,7 @@
 The repository of TheXTech has the specific structure:
 
 # Branches
-- `master` - The mainstream branch is used to keep the most stable and latest state. All stable releases go from this branch directly.
+- `main` - The mainstream branch is used to keep the most stable and latest state. All stable releases go from this branch directly.
 - `devel` - The prove ground branch intended to implement various brand new features and polish them up into they will be backported into the main branch.
 - `versus-ci` - The special branch intended to debug CI build scripts and avoid the main branch being flooded with "versus CI fight" commits.
 - `wip-*` - Feature branches created to develop and stabilize the brand-new feature or major update until to merge it up with the main branch on final.
