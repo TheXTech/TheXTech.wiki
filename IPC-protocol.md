@@ -1,6 +1,6 @@
 The IPC protocol is fully compatible with Moondust Engine. To begin the IPC session, it's need to start the game with an `-i` or `--interprocessing` flag. A whole communication process does use of stdin and stdout asynchronously to exchange messages between client (Editor) and server (Engine). Every sending message must be encoded with a BASE64 and every sending message must end with a new-line character '\n'. When engine loading will be completed, a notify message will be sent to the Editor to confirm a readiness to receive a level data.
 
-**Caution:** You should never print anything using `stdin`, this will break the protocol workflow! Use the `stderr` to print anything like logs or notifications.
+**Caution:** You should never print anything using `stdout`, this will break the protocol workflow! Use the `stderr` to print anything like logs or notifications.
 
 ## Low level
 
