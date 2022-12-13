@@ -42,8 +42,8 @@ sudo cmake --build build-switch --target install
 
 3. **Make the building directory:**
    ```bash
-   mkdir build_vita
-   cd build_vita
+   mkdir build-switch
+   cd build-switch
    ```
 
 4. **Run CMake configuration:**
