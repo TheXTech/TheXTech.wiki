@@ -40,11 +40,10 @@ make install
 
 ## Building
 
-Currently, the `devel` branch is required for PS Vita build support. 
 1. **Clone repository:**
    ```bash
-   # Clone TheXTech repo & switch to 'devel' branch
-   git clone -b devel https://github.com/Wohlstand/TheXTech.git
+   # Clone TheXTech repo
+   git clone https://github.com/Wohlstand/TheXTech.git
    ```
 
 2. **Make sure all submodules have been pulled, otherwise, it won't build:**
