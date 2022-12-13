@@ -18,7 +18,10 @@ The only externally required dependency for the PS Vita build is CGLM. It can ve
 git clone https://github.com/recp/cglm.git
 cd cglm
 sed -i "s|-Werror||g" CMakeLists.txt
-cmake -B build-vita -DCMAKE_INSTALL_PREFIX=$VITASDK/arm-vita-eabi -DCGLM_STATIC=ON -DCGLM_SHARED=OFF -DCMAKE_BUILD_TYPE=MinSizeRel -DCMAKE_TOOLCHAIN_FILE=$VITASDK/share/vita.toolchain.cmake .
+cmake -B build-vita \
+    -DCMAKE_INSTALL_PREFIX=$VITASDK/arm-vita-eabi \
+    -DCGLM_STATIC=ON -DCGLM_SHARED=OFF -DCMAKE_BUILD_TYPE=MinSizeRel \
+    -DCMAKE_TOOLCHAIN_FILE=$VITASDK/share/vita.toolchain.cmake .
 cmake --build build-vita --target all
 cmake --build build-vita --target install
 ```
