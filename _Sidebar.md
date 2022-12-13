@@ -37,6 +37,7 @@
   * [Emscripten (for Web)](Building-on-Emscripten)
   * [Android](Building-for-Android)
   * [PS Vita](Building-for-PS-Vita)
+  * [Nintendo Switch](Building-for-Nintendo-Switch)
 * [About repository](About-repository)
 * [Project goals](Project-Goals)
 * [CMake parameters](CMake-parameters-explained)
