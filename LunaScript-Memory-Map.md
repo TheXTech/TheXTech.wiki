@@ -43,31 +43,31 @@ Absolute addresses of the SMBX binary global memory.
 | 0x00B2C880     |  MenuCursor        | int32 | Currently selected main menu item at the main menu. |
 | 0x00B2C882     |  MenuMode         | int32 | Current main menu mode identifier. |
 | 0x00B2C894     |  BlocksSorted     | bool | Read-only simulation of the `BlocksSorted` variable. Always true. |
-| 0x00B2C896     |  SingleCoop      | int32 | Two-player game related state. |
-| 0x00B2C898     |  CheatString     | string | Text input buffer used to detect any typed cheat codes. |
-| 0x00B2C89C     |  GameOutro       | bool | It's true when a credits screen is active. |
-| 0x00B2C8A0     |  CreditChop       | float | The size of black edges at the credits screen. |
-| 0x00B2C8A4     |  EndCredits       | int32 | Timer prior to the end of the credits. |
-| 0x00B2C8A6     |  curStars       | int32 | Number of currently taken stars. |
-| 0x00B2C8A8     |  maxStars       | int32 | Total number of stars at current level. |
-| 0x00B2C8AA     |  ShadowMode        | bool | Enable the Shadow Star cheat. |
-| 0x00B2C8AC     |  MultiHop          | bool | Enable the Multi Hop cheat. |
-| 0x00B2C8AE     |  SuperSpeed        | bool | Enable the Super-Speed cheat. |
-| 0x00B2C8B0     |  WalkAnywhere      | bool | Enable the Walk anywhere cheat at the world map. |
-| 0x00B2C8B2     |  FlyForever        | bool | Enable the Forever flying cheat. |
+| 0x00B2C896     |  SingleCoop      | int32 | Two-player game related state. **Since 1.3.6.1** |
+| 0x00B2C898     |  CheatString     | string | Text input buffer used to detect any typed cheat codes. **Since 1.3.6.1** |
+| 0x00B2C89C     |  GameOutro       | bool | It's true when a credits screen is active. **Since 1.3.6.1** |
+| 0x00B2C8A0     |  CreditChop       | float | The size of black edges at the credits screen. **Since 1.3.6.1** |
+| 0x00B2C8A4     |  EndCredits       | int32 | Timer prior to the end of the credits. **Since 1.3.6.1** |
+| 0x00B2C8A6     |  curStars       | int32 | Number of currently taken stars. **Since 1.3.6.1** |
+| 0x00B2C8A8     |  maxStars       | int32 | Total number of stars at the current level. **Since 1.3.6.1** |
+| 0x00B2C8AA     |  ShadowMode        | bool | Enable the Shadow Star cheat. **Since 1.3.6.1** |
+| 0x00B2C8AC     |  MultiHop          | bool | Enable the Multi Hop cheat. **Since 1.3.6.1** |
+| 0x00B2C8AE     |  SuperSpeed        | bool | Enable the Super-Speed cheat. **Since 1.3.6.1** |
+| 0x00B2C8B0     |  WalkAnywhere      | bool | Enable the Walk Anywhere cheat at the world map. **Since 1.3.6.1** |
+| 0x00B2C8B2     |  FlyForever        | bool | Enable the Forever flying cheat. **Since 1.3.6.1** |
 | 0x00B2C8B4     |  FreezeNPCs        | bool | When it's true, all NPC logic will be suspended. Used by a stopwatch effect. |
-| 0x00B2C8B6     |  CaptainN          | bool | Enable the Captain N cheat. |
-| 0x00B2C8B8     |  FlameThrower      | bool | Enable the Flame Thrower cheat. |
-| 0x00B2C8BA     |  CoinMode          | bool | Enable the Money Tree cheat. |
-| 0x00B2C8BE     |  MaxFPS            | bool | Toggle framerate into the maximum. |
-| 0x00B2C8C0     |  GodMode           | bool | Makes playable character being immortal. |
-| 0x00B2C8C2     |  GrabAll           | bool | Enable the Sticky Fingers cheat. |
+| 0x00B2C8B6     |  CaptainN          | bool | Enable the Captain N cheat. **Since 1.3.6.1** |
+| 0x00B2C8B8     |  FlameThrower      | bool | Enable the Flame Thrower cheat. **Since 1.3.6.1** |
+| 0x00B2C8BA     |  CoinMode          | bool | Enable the Money Tree cheat. **Since 1.3.6.1** |
+| 0x00B2C8BE     |  MaxFPS            | bool | Toggle framerate into the maximum. **Since 1.3.6.1** |
+| 0x00B2C8C0     |  GodMode           | bool | Makes playable character being immortal. **Since 1.3.6.1** |
+| 0x00B2C8C2     |  GrabAll           | bool | Enable the Sticky Fingers cheat. **Since 1.3.6.1** |
 | 0x00B2C8C4     |  Cheater           | bool | This variable gets true when the player types any cheat code. When it's true, a player is unable to save the game.|
 | 0x00B2C8E4     |  Score         | int32 | The number of points earned by the player, is shown in the HUD. |
 | 0x00B2C906     |  MaxWorldStars          | int32 | Total stars available in the current episode. |
-| 0x00B2C908     |  Debugger           | bool | It's true when in-editor debugger is shown. |
-| 0x00B2D6B8     |  PlayerCharacter      | int32 | Selected playalbe character for the first player at main menu. |
-| 0x00B2D6BA     |  PlayerCharacter2      | int32 | Selected playalbe character for the second player at main menu. |
+| 0x00B2C908     |  Debugger           | bool | It's true when the in-editor debugger is shown. **Since 1.3.6.1** |
+| 0x00B2D6B8     |  PlayerCharacter      | int32 | Selected playable character for the first player at the main menu. **Since 1.3.6.1** |
+| 0x00B2D6BA     |  PlayerCharacter2      | int32 | Selected playable character for the second player at the main menu. **Since 1.3.6.1** |
 | 0x00B2D6BC     |  SharedCursor.X         | double | Mouse cursor position X. |
 | 0x00B2D6C4     |  SharedCursor.Y         | double | Mouse cursor position Y. |
 | 0x00B2D6CC     |  SharedCursor.Primary   | bool | Gets true when a left mouse button gets pressed down. |
