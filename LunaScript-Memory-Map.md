@@ -11,70 +11,70 @@ Since LunaScript inherited the memory commands and has a goal to allow old scrip
 
 # Global memory
 Absolute addresses of the SMBX binary global memory.
-|  Mapped address | Internal field name | Data type | Description |
-|:-------------:|:-------------------:|:---------:|--------------|
-| 0x00B2504C     |  TakeScreen      | bool | Take a screenshot. Set this field to True to cause a screenshot to be taken and saved on the next frame. It gets reset back to False after the screenshot got been saved. |
-| 0x00B250D6     |  numLocked       | int32 | Number of locked doors. The number of additional BGOs added into the array together with locked doors. |
-| 0x00B250E2     |  GamePaused      | bool | Read-only simulation of the `GamePaused` variable. Internally it's an enumeration. |
-| 0x00B25134     |  LevelEditor     | bool | It's true when the built-in level editor is active. Can't be used by scripts. |
-| 0x00B251E0     |  numStars        | int32 | The number of collected stars. |
-| 0x00B25700     |  numWater        | int32 | Number of physical environment zones placed on the level. 
-| 0x00B25724     |  StartLevel      | string | The next level to open after exiting the current level. Can't be accessed through LunaScript. |
-| 0x00B25728     |  NoMap           | bool | It's true when it's a hub-based episode without a world map. |
-| 0x00B2572A     |  RestartLevel    | bool | If it's true, the level will get restarted after the player fails to play it. 
-| 0x00B257A4     |  numTiles        | int32 | Number of terrain tiles placed on the world map. |
-| 0x00B257A6     |  numScenes       | int32 | Number of sceneries placed on the world map. |
-| 0x00B258E0     |  numWorldPaths   | int32 | Number of path cells placed on the world map. |
-| 0x00B258E2     |  numWarps        | int32 | Number of warp entries placed on a current level. |
-| 0x00B25956     |  numBlock        | int32 | Number of blocks placed on a current level. |
-| 0x00B25958     |  numBackground   | int32 | Number of background objects placed on a current level.  |
-| 0x00B2595A     |  numNPCs         | int32 | Total number of NPCs on a current level. |
-| 0x00B2595E     |  numPlayers      | int32 | Number of playable characters walking on a current level. |
-| 0x00B25960     |  numWorldLevels  | int32 | Number of level entrances placed on the world map. |
-| 0x00B25980     |  numWorldMusic   | int32 | Number of music boxes placed on the world map. |
-| 0x00B2C5A8     |  Coins         | int32 | Number of coins that player holds. |
-| 0x00B2C5AC     |  Lives         | int32 | Amount of lives that player has. |
-| 0x00B2C624     |  WorldName         | string | Name of episode. Can't be accessed through LunaScript. |
-| 0x00B2C62C     |  PSwitchTime       | int32 | P-Switch timer |
-| 0x00B2C62E     |  PSwitchStop       | int32 | Stopwatch timer |
-| 0x00B2C630     |  PSwitchPlayer     | int32 | Player array index who started the P-Switch mechanism. |
-| 0x00B2C684     |  FrameSkip         | bool | When it's true, the frame-skipping mechanism will be enabled. |
-| 0x00B2C87C     |  Physics.NPCPSwitch   | int32 | Duration of the P-Switch effect in 1/65 of seconds (the duration of one in-game frame). |
-| 0x00B2C880     |  MenuCursor        | int32 | Currently selected main menu item at the main menu. |
-| 0x00B2C882     |  MenuMode         | int32 | Current main menu mode identifier. |
-| 0x00B2C894     |  BlocksSorted     | bool | Read-only simulation of the `BlocksSorted` variable. Always true. |
-| 0x00B2C896     |  SingleCoop      | int32 | Two-player game related state. **Since 1.3.6.1** |
-| 0x00B2C898     |  CheatString     | string | Text input buffer used to detect any typed cheat codes. **Since 1.3.6.1** |
-| 0x00B2C89C     |  GameOutro       | bool | It's true when a credits screen is active. **Since 1.3.6.1** |
-| 0x00B2C8A0     |  CreditChop       | float | The size of black edges at the credits screen. **Since 1.3.6.1** |
-| 0x00B2C8A4     |  EndCredits       | int32 | Timer prior to the end of the credits. **Since 1.3.6.1** |
-| 0x00B2C8A6     |  curStars       | int32 | Number of currently taken stars. **Since 1.3.6.1** |
-| 0x00B2C8A8     |  maxStars       | int32 | Total number of stars at the current level. **Since 1.3.6.1** |
-| 0x00B2C8AA     |  ShadowMode        | bool | Enable the Shadow Star cheat. **Since 1.3.6.1** |
-| 0x00B2C8AC     |  MultiHop          | bool | Enable the Multi Hop cheat. **Since 1.3.6.1** |
-| 0x00B2C8AE     |  SuperSpeed        | bool | Enable the Super-Speed cheat. **Since 1.3.6.1** |
-| 0x00B2C8B0     |  WalkAnywhere      | bool | Enable the Walk Anywhere cheat at the world map. **Since 1.3.6.1** |
-| 0x00B2C8B2     |  FlyForever        | bool | Enable the Forever flying cheat. **Since 1.3.6.1** |
-| 0x00B2C8B4     |  FreezeNPCs        | bool | When it's true, all NPC logic will be suspended. Used by a stopwatch effect. |
-| 0x00B2C8B6     |  CaptainN          | bool | Enable the Captain N cheat. **Since 1.3.6.1** |
-| 0x00B2C8B8     |  FlameThrower      | bool | Enable the Flame Thrower cheat. **Since 1.3.6.1** |
-| 0x00B2C8BA     |  CoinMode          | bool | Enable the Money Tree cheat. **Since 1.3.6.1** |
-| 0x00B2C8BE     |  MaxFPS            | bool | Toggle framerate into the maximum. **Since 1.3.6.1** |
-| 0x00B2C8C0     |  GodMode           | bool | Makes playable character being immortal. **Since 1.3.6.1** |
-| 0x00B2C8C2     |  GrabAll           | bool | Enable the Sticky Fingers cheat. **Since 1.3.6.1** |
-| 0x00B2C8C4     |  Cheater           | bool | This variable gets true when the player types any cheat code. When it's true, a player is unable to save the game.|
-| 0x00B2C8E4     |  Score         | int32 | The number of points earned by the player, is shown in the HUD. |
-| 0x00B2C906     |  MaxWorldStars          | int32 | Total stars available in the current episode. |
-| 0x00B2C908     |  Debugger           | bool | It's true when the in-editor debugger is shown. **Since 1.3.6.1** |
-| 0x00B2D6B8     |  PlayerCharacter      | int32 | Selected playable character for the first player at the main menu. **Since 1.3.6.1** |
-| 0x00B2D6BA     |  PlayerCharacter2      | int32 | Selected playable character for the second player at the main menu. **Since 1.3.6.1** |
-| 0x00B2D6BC     |  SharedCursor.X         | double | Mouse cursor position X. |
-| 0x00B2D6C4     |  SharedCursor.Y         | double | Mouse cursor position Y. |
-| 0x00B2D6CC     |  SharedCursor.Primary   | bool | Gets true when a left mouse button gets pressed down. |
-| 0x00B2D6D0     |  MenuMouseRelease       | bool | Gets true for one frame after the mouse button got released. |
-| 0x00B2D6D2     |  SharedCursor.Move      | bool | Gets true after the mouse got moved after the previous frame. |
-| 0x00B2D710     |  numEvents         | int32 | Number of events added into the current level. |
-| 0x00B2D734     |  noSound         | bool | It's true when the sound engine is disabled. |
+|  Mapped address | Internal field name | Data type | Description | TheXTech version |
+|:-------------:|:-------------------:|:---------:|--------------|:----------:|
+| 0x00B2504C     |  TakeScreen      | bool | Take a screenshot. Set this field to True to cause a screenshot to be taken and saved on the next frame. It gets reset back to False after the screenshot got been saved. | 1.3.6 |
+| 0x00B250D6     |  numLocked       | int32 | Number of locked doors. The number of additional BGOs added into the array together with locked doors. | 1.3.6 |
+| 0x00B250E2     |  GamePaused      | bool | Read-only simulation of the `GamePaused` variable. Internally it's an enumeration. | 1.3.6 |
+| 0x00B25134     |  LevelEditor     | bool | It's true when the built-in level editor is active. Can't be used by scripts. | 1.3.6 |
+| 0x00B251E0     |  numStars        | int32 | The number of collected stars. | 1.3.6 |
+| 0x00B25700     |  numWater        | int32 | Number of physical environment zones placed on the level. | 1.3.6 |
+| 0x00B25724     |  StartLevel      | string | The next level to open after exiting the current level. Can't be accessed through LunaScript. | 1.3.6 |
+| 0x00B25728     |  NoMap           | bool | It's true when it's a hub-based episode without a world map. | 1.3.6 |
+| 0x00B2572A     |  RestartLevel    | bool | If it's true, the level will get restarted after the player fails to play it. | 1.3.6 | 
+| 0x00B257A4     |  numTiles        | int32 | Number of terrain tiles placed on the world map. | 1.3.6 |
+| 0x00B257A6     |  numScenes       | int32 | Number of sceneries placed on the world map. | 1.3.6 |
+| 0x00B258E0     |  numWorldPaths   | int32 | Number of path cells placed on the world map. | 1.3.6 |
+| 0x00B258E2     |  numWarps        | int32 | Number of warp entries placed on a current level. | 1.3.6 |
+| 0x00B25956     |  numBlock        | int32 | Number of blocks placed on a current level. | 1.3.6 |
+| 0x00B25958     |  numBackground   | int32 | Number of background objects placed on a current level.  | 1.3.6 |
+| 0x00B2595A     |  numNPCs         | int32 | Total number of NPCs on a current level. | 1.3.6 |
+| 0x00B2595E     |  numPlayers      | int32 | Number of playable characters walking on a current level. | 1.3.6 |
+| 0x00B25960     |  numWorldLevels  | int32 | Number of level entrances placed on the world map. | 1.3.6 |
+| 0x00B25980     |  numWorldMusic   | int32 | Number of music boxes placed on the world map. | 1.3.6 |
+| 0x00B2C5A8     |  Coins         | int32 | Number of coins that player holds. | 1.3.6 |
+| 0x00B2C5AC     |  Lives         | int32 | Amount of lives that player has. | 1.3.6 |
+| 0x00B2C624     |  WorldName         | string | Name of episode. Can't be accessed through LunaScript. | 1.3.6 |
+| 0x00B2C62C     |  PSwitchTime       | int32 | P-Switch timer | 1.3.6 |
+| 0x00B2C62E     |  PSwitchStop       | int32 | Stopwatch timer | 1.3.6 |
+| 0x00B2C630     |  PSwitchPlayer     | int32 | Player array index who started the P-Switch mechanism. | 1.3.6 |
+| 0x00B2C684     |  FrameSkip         | bool | When it's true, the frame-skipping mechanism will be enabled. | 1.3.6 |
+| 0x00B2C87C     |  Physics.NPCPSwitch   | int32 | Duration of the P-Switch effect in 1/65 of seconds (the duration of one in-game frame). | 1.3.6 |
+| 0x00B2C880     |  MenuCursor        | int32 | Currently selected main menu item at the main menu. | 1.3.6 |
+| 0x00B2C882     |  MenuMode         | int32 | Current main menu mode identifier. | 1.3.6 |
+| 0x00B2C894     |  BlocksSorted     | bool | Read-only simulation of the `BlocksSorted` variable. Always true. | 1.3.6 |
+| 0x00B2C896     |  SingleCoop      | int32 | Two-player game related state. | 1.3.6.1 | 1.3.6 |
+| 0x00B2C898     |  CheatString     | string | Text input buffer used to detect any typed cheat codes. | 1.3.6.1 |
+| 0x00B2C89C     |  GameOutro       | bool | It's true when a credits screen is active. | 1.3.6.1 |
+| 0x00B2C8A0     |  CreditChop       | float | The size of black edges at the credits screen. | 1.3.6.1 |
+| 0x00B2C8A4     |  EndCredits       | int32 | Timer prior to the end of the credits. | 1.3.6.1 |
+| 0x00B2C8A6     |  curStars       | int32 | Number of currently taken stars. | 1.3.6.1 |
+| 0x00B2C8A8     |  maxStars       | int32 | Total number of stars at the current level. | 1.3.6.1 |
+| 0x00B2C8AA     |  ShadowMode        | bool | Enable the Shadow Star cheat. | 1.3.6.1 |
+| 0x00B2C8AC     |  MultiHop          | bool | Enable the Multi Hop cheat. | 1.3.6.1 |
+| 0x00B2C8AE     |  SuperSpeed        | bool | Enable the Super-Speed cheat. | 1.3.6.1 |
+| 0x00B2C8B0     |  WalkAnywhere      | bool | Enable the Walk Anywhere cheat at the world map. | 1.3.6.1 |
+| 0x00B2C8B2     |  FlyForever        | bool | Enable the Forever flying cheat. | 1.3.6.1 |
+| 0x00B2C8B4     |  FreezeNPCs        | bool | When it's true, all NPC logic will be suspended. Used by a stopwatch effect. | 1.3.6 |
+| 0x00B2C8B6     |  CaptainN          | bool | Enable the Captain N cheat. | 1.3.6.1 |
+| 0x00B2C8B8     |  FlameThrower      | bool | Enable the Flame Thrower cheat. | 1.3.6.1 |
+| 0x00B2C8BA     |  CoinMode          | bool | Enable the Money Tree cheat. | 1.3.6.1 |
+| 0x00B2C8BE     |  MaxFPS            | bool | Toggle framerate into the maximum. | 1.3.6.1 |
+| 0x00B2C8C0     |  GodMode           | bool | Makes playable character being immortal. | 1.3.6.1 |
+| 0x00B2C8C2     |  GrabAll           | bool | Enable the Sticky Fingers cheat. | 1.3.6.1 |
+| 0x00B2C8C4     |  Cheater           | bool | This variable gets true when the player types any cheat code. When it's true, a player is unable to save the game.| 1.3.6 |
+| 0x00B2C8E4     |  Score         | int32 | The number of points earned by the player, is shown in the HUD. | 1.3.6 |
+| 0x00B2C906     |  MaxWorldStars          | int32 | Total stars available in the current episode. | 1.3.6 |
+| 0x00B2C908     |  Debugger           | bool | It's true when the in-editor debugger is shown. | 1.3.6.1 |
+| 0x00B2D6B8     |  PlayerCharacter      | int32 | Selected playable character for the first player at the main menu. | 1.3.6.1 |
+| 0x00B2D6BA     |  PlayerCharacter2      | int32 | Selected playable character for the second player at the main menu. | 1.3.6.1 |
+| 0x00B2D6BC     |  SharedCursor.X         | double | Mouse cursor position X. | 1.3.6 |
+| 0x00B2D6C4     |  SharedCursor.Y         | double | Mouse cursor position Y. | 1.3.6 |
+| 0x00B2D6CC     |  SharedCursor.Primary   | bool | Gets true when a left mouse button gets pressed down. | 1.3.6 |
+| 0x00B2D6D0     |  MenuMouseRelease       | bool | Gets true for one frame after the mouse button got released. | 1.3.6 |
+| 0x00B2D6D2     |  SharedCursor.Move      | bool | Gets true after the mouse got moved after the previous frame. | 1.3.6 |
+| 0x00B2D710     |  numEvents         | int32 | Number of events added into the current level. | 1.3.6 |
+| 0x00B2D734     |  noSound         | bool | It's true when the sound engine is disabled. | 1.3.6 |
 
 # Location_t structure
 This is a structure used to hold coordinates and speed values. Used multiple times below. All addresses are relative to the base address of the structure field location at the Player_t or NPC_t.
