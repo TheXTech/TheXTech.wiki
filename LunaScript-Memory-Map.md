@@ -11,7 +11,10 @@ Since LunaScript inherited the memory commands and has a goal to allow old scrip
 
 # Global memory
 Absolute addresses of the SMBX binary global memory.
-|  Mapped address | Internal field name | Data type | Description | TheXTech version |
+
+**Note:** Some fields are available since a specific version of TheXTech.
+
+|  Mapped address | Internal field name | Data type | Description | Minimal TheXTech version |
 |:-------------:|:-------------------:|:---------:|--------------|:----------:|
 | 0x00B2504C     |  TakeScreen      | bool | Take a screenshot. Set this field to True to cause a screenshot to be taken and saved on the next frame. It gets reset back to False after the screenshot got been saved. | 1.3.6 |
 | 0x00B250D6     |  numLocked       | int32 | Number of locked doors. The number of additional BGOs added into the array together with locked doors. | 1.3.6 |
@@ -47,7 +50,7 @@ Absolute addresses of the SMBX binary global memory.
 | 0x00B2C898     |  CheatString     | string | Text input buffer used to detect any typed cheat codes. | 1.3.6.1 |
 | 0x00B2C89C     |  GameOutro       | bool | It's true when a credits screen is active. | 1.3.6.1 |
 | 0x00B2C8A0     |  CreditChop       | float | The size of black edges at the credits screen. | 1.3.6.1 |
-| 0x00B2C8A4     |  EndCredits       | int32 | Timer prior to the end of the credits. | 1.3.6.1 |
+| 0x00B2C8A4     |  EndCredits       | int32 | Timer before the end of the credits. | 1.3.6.1 |
 | 0x00B2C8A6     |  curStars       | int32 | Number of currently taken stars. | 1.3.6.1 |
 | 0x00B2C8A8     |  maxStars       | int32 | Total number of stars at the current level. | 1.3.6.1 |
 | 0x00B2C8AA     |  ShadowMode        | bool | Enable the Shadow Star cheat. | 1.3.6.1 |
