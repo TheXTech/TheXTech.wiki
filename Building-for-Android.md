@@ -30,3 +30,15 @@ The APK you have built can be simply installed into the device through ADB or by
 To make it work right you will need:
 * Download any of [game assets packages](Game-assets-packages) and unpack it into the convenient directory.
 * Run the game and select the directory that contains assets you had to unpack.
+
+## Distribute custom builds
+If you whaever want to distribute your own modified builds, make sure they won't conflict with our official version:
+
+1. Open the `android-project/thextech/build.grudle` file.
+2. Navigate the `buildTypes {` line, and find the `release {` and `release-ci {` inside it.
+2. Add next line into them:
+```gradle
+applicationIdSuffix '.kokoko'
+versionNameSuffix '-BYKOKOKO'
+```
+Where is `kokoko` - whatever like you want to put, like your nickname or alias, or anything also your fantasy can. This will make your APKs being identified as different applications, so, there is no conflicts with the official builds, and they can be installed both on the same device.
