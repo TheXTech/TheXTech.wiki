@@ -87,3 +87,5 @@ This is an asset pack that features purely SMAS SMB1 Theme. It was created by Yi
 
 Stable version requires TheXTech 1.3.6 or higher version.<br>
 Beta version requires the latest development build of TheXTech.
+
+[Official Thread](https://wohlsoft.ru/forum/viewtopic.php?f=109&t=4490)
