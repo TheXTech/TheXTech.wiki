@@ -20,7 +20,7 @@ You can save your level and world maps in modern LVLX and WLDX formats as they a
 * The engine does the full support for PNG graphics for level-wide and episode-wide customization.
 * Supported for a lot of [music and sound formats](https://wohlsoft.ru/pgewiki/SDL_Mixer_X#Music_Formats).
 * Customizable player hitbox calibration files (the same as for Moondust (PGE) Engine and SMBX2 being used) which you can create through the [Moondust Calibrator utility](https://wohlsoft.ru/pgewiki/Playable_character_Calibrator), included with Moondust Project toolchain.
-* Support for level-wide and episode-wide "[sounds.ini](https://wohlsoft.ru/pgewiki/Sounds.ini_(Config_pack))" and "[music.ini](https://wohlsoft.ru/pgewiki/Music.ini_(Config_pack))" files to override the default music and SFX.
+* Support for level-wide and episode-wide "[sounds.ini](https://wohlsoft.ru/pgewiki/Sounds.ini_(Episode))" and "[music.ini](https://wohlsoft.ru/pgewiki/Music.ini_(Config_pack))" files to override the default music and SFX.
 * LunaDLL Autocode support as a built-in platform-independent implementation named LunaScript. This system allows you to use the [Autocode scripts](https://wohlsoft.ru/pgewiki/LunaDLL_Autocode) from the LunaDLL hack for SMBX 1.3. Unlike the original LunaDLL, it works on any other operating system (like Linux, macOS, Android, etc.) and on any other processor achitecture including ARM and PowerPC.
 
 ### Level extras
