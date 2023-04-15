@@ -76,3 +76,14 @@ It developed with a collaborative effort by Wohlstand, vitzie629, and P-Tux7 (ak
 - **The Invasion** - the original episode made by Redigit and included with the first release of Super Mario Bros. X made in the 2009 year.
 - **The Princess Cliche** - another episode made by Redigit which was packaged together with the SMBX 1.1.
 - **The Great Castle Adventure** - the third major episode made by Zephyr was packaged together with the SMBX 1.1.
+
+## Nostalgic Paradise
+This is an asset pack that features purely SMAS SMB1 Theme. It was created by Yingchun Soul.
+
+### Download
+
+[Download Stable Version](http://archive.wohlsoft.ru/_User/Yingchun%20Soul/Fan%20Works/TheXTech%20Asset/Nostalgic%20Paradise%20%28Version%200.2-Hotfix%29.7z)<br>
+[Download Beta Version](http://archive.wohlsoft.ru/_User/Yingchun%20Soul/Fan%20Works/TheXTech%20Asset/thextech-nostalgic-paradise-beta.7z)
+
+Stable version requires TheXTech 1.3.6 or higher version.<br>
+Beta version requires the latest development build of TheXTech.
