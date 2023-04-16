@@ -19,6 +19,13 @@ Asset Packs are Graphics, Musics, sound, or anything-related media files for The
 - Path Tiles (path)
 - Level Tiles (level)
 
+## Characters
+
+- Number 1 (mario)
+- Number 1 (mario)
+- Number 1 (mario)
+- Number 1 (mario)
+
 ## Others
 - User Interface (ui)
 - Touch Screen Icons (touchscreen)
