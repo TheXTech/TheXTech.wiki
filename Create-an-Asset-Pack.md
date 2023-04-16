@@ -5,7 +5,6 @@ Asset Packs are Graphics, Musics, sound, or anything-related media files for The
 # Structure
 
 ## Level
-
 - Backgrounds (background2)
 - Background Objects (a.k.a. Decoration) (background)
 - Blocks (block)
@@ -13,18 +12,19 @@ Asset Packs are Graphics, Musics, sound, or anything-related media files for The
 - NPC's (Includes Enemies, Objects and NPC's) (npc)
 
 ## World Map
-
 - Terrain Tiles (tile)
 - Sceneries (scene)
 - Path Tiles (path)
 - Level Tiles (level)
 
 ## Characters
-
 - Number 1 (mario)
-- Number 1 (mario)
-- Number 1 (mario)
-- Number 1 (mario)
+- Number 2 (luigi)
+- Number 3 (peach)
+- Number 4 (toad)
+- Number 5 (link)
+- Mount (yoshi)
+- Map (player)
 
 ## Others
 - User Interface (ui)
@@ -37,6 +37,14 @@ They're total of 58 backgrounds. Backgrounds #40,#49,#50,#51,#52 and #56 scrolls
 
 ## Background Objects
 They're total of 200 background objects.
+
+### Animated BGO's
+- BGO #26 (Has Splash Effect, 1x2, 8 frames)
+- BGO #65 (Has Splash Effect, 1x3, 4 frames)
+- BGO #168 (Has Splash Effect, 2x1, 8 frames)
+- BGO #82 (Has Splash Effect, 4 frames, Slow)
+- BGO's #158, #187-190 (4 frames, fast)
+- BGO's #159 (Has Splash Effect, 8 frames, fast)
 
 ## Blocks
 WIP
