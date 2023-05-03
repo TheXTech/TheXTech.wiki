@@ -34,7 +34,8 @@ Demo (the armless cyclopic alien) and her sister Iris visit "The Castle of No Si
 
 **Caution 1:** Some levels require you to cheat: the "Superb Demo 128" will request you to type the "superbdemo128" cheat (right now you should use the "supermario128" instead), and then the "raomode" (Use "1player" instead) to remove all 128 Demos and then "redigitiscool" to return back the game save ability.
 
-**Passwords system:** Around levels you will find some secret places that will give you a special keyword called passwords. The password system intended for you to type the password at a special place to get reward content, however, it's now non-functional as it was a web application and now is dead. In future versions of TheXTech, it's planned to implement the built-in passwords system processor mode that will allow you to run gotten passwords and get the reward content in the game's main menu directly. For the planning repack project, you may want to [join the related discussion](https://github.com/Wohlstand/TheXTech/discussions/247).
+**Passwords system:** Around levels you will find some secret places that will give you a special keyword called passwords. The password system intended for you to type the password at a special place to get reward content. Please visit this page to obtain reward for given passwords:
+https://wohlsoft.ru/projects/PTTS-PS/
 
 ## A Second Mario Bros. X Thing, Episode 1: Analog Funk
 This is a direct sequel to "A Super Mario Bros. X Thing: Prelude To The Stupid" which was released by the Talkhaus community in the 2014'th year. This game introduces the LunaDLL module with an "Autocode" scripting language and embedded extras. TheXTech since 1.3.6 got its own built-in implementation of LunaDLL Autocode features, and therefore, this game requires TheXTech 1.3.6 and newer in order to play it. 
