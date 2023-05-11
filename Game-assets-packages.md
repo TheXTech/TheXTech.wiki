@@ -20,7 +20,7 @@ It's a small game based on the TheXTech engine with the A2XT content pack made b
 There are additional game assets packages developed separately.
 
 ## A Super Mario Bros. X Thing: Prelude To The Stupid
-The big game was released by the Talkhaus community in the 2013'th year. This is **the preview package** for the planned remake release of the game intended to revive all its concepts and logic including the password system. It's fully functional with a note that TheXTech version 1.3.6 and higher is required to play this game. 
+The big game was released by the Talkhaus community in the 2013'th year. It's fully functional game with a note that TheXTech version 1.3.6 and higher is required to play this game. During playthrough of the game, you may obtain various "passwords", see the note below to get details.
 
 _This is an unofficial repack made by Wohlstand without any coordination with the Talkhaus community in order to make this game work on the TheXTech engine._
 
