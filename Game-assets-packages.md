@@ -46,7 +46,7 @@ _This is an unofficial repack made by Wohlstand without any coordination with th
 After Demo (the armless cyclopic alien) and Iris (her sister) completed their adventures at "The Castle of No Significance", they returned to their space station. They suddenly learn terrible news: while they were gone, someone stole from their station super-leeks, which is the power source of the station. As a result, they were forced to use a reserve supply of leeks to restore power to the station. After that, they gathered all their friends together to start searching for the stolen super-leeks on different planets and worlds.
 
 ### Download
-[Download A2MBXT: Analog Funk assets for TheXTech](https://wohlsoft.ru/projects/TheXTech/_downloads/thextech-a2xt-analog-funk-assets.7z) (This Is the heavy package, 616 MebaBytes)
+[Download A2MBXT: Analog Funk assets for TheXTech](https://wohlsoft.ru/projects/TheXTech/_downloads/thextech-a2xt-analog-funk-assets.7z) (This Is the heavy package, 616 MegaBytes)
 
 **Note:** In order to play this game, you are required to use **TheXTech version 1.3.6 or higher**.
 
