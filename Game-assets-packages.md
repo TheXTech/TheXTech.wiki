@@ -28,7 +28,7 @@ _This is an unofficial repack made by Wohlstand without any coordination with th
 Demo (the armless cyclopic alien) and her sister Iris visit "The Castle of No Significance" and have various adventures in its rooms and corridors.
 
 ### Download
-[Download ASMBXT: PTTS assets for TheXTech](https://wohlsoft.ru/TheXTech/_downloads/thextech-a2xt-ptts-assets-full.7z) (This Is the heavy package, almost 500 MebaBytes)
+[Download ASMBXT: PTTS assets for TheXTech](https://wohlsoft.ru/TheXTech/_downloads/thextech-a2xt-ptts-assets-full.7z) (This Is the heavy package, almost 500 MegaBytes)
 
 **Note:** In order to play this game, you are required to use TheXTech version 1.3.6 or higher.
 
