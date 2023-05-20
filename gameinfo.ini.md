@@ -6,7 +6,7 @@ General game properties.
 - **disable-two-player** - (`false/true`) Block the ability to use two-player mode. Please use this for packed games developed for single-player only.
 - **disable-battle-mode** - (`false/true`) Block the ability to use battle mode. Use this for packed games that don't ship any battle levels.
 
-# `[death-counter]`
+# `[fails-counter]`
 __(since TheXTech 1.3.6)__
 The counter of playable character deaths and display the counter at the left-top of the screen. There are title ("DEMOS" by default), the number of deaths on a current level, and number of deaths at the episode on a current game save.
 - **enabled** - (`false/true`) Enable the deaths to counter globally for all episodes (including these are don't enable it).
