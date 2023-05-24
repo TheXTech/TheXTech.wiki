@@ -54,7 +54,15 @@ They're total of 200 background objects.
 - BGO #166
 
 ## Blocks
-WIP
+
+### Lava / Burning
+- Block #30 (4 frames)
+- Block #371 (8 frames)
+- Block #404 (4 frames)
+- Block #405
+- Block #406
+- Block #420
+- Block #459-487 (4 frames, 472-487 are slopes)
 
 ## Effects
 WIP
