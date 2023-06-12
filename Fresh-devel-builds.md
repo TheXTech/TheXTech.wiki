@@ -3,7 +3,7 @@ There are links to all in-development and experimental versions for TheXTech eng
 ***
 
 # Plain runtime
-There are just builds of the engine itself without specific game assets (i.e. a collection of default graphics, music, sounds, etc.). This package is intended to be used for updates of existing TheXTech-based games, or as a replacement for vanilla SMBX engine at [packed games](How-to-TheXTechize-the-old-game). If you want to download the complete and running game, please look below for "[Adventures of Demo](#adventures-of-demo-game)" or "[Super Mario Bros. X](#super-mario-bros-x-game)": there are complete and working games with all necessary resources being presented.
+There are just builds of the engine itself, it has NO game assets at all (i.e. it has no included collection of default graphics, music, sounds, etc.). This package is intended to be used for updates of existing TheXTech-based games, or as a replacement for vanilla SMBX engine at [packed games](How-to-TheXTechize-the-old-game). If you want to download the complete and running game, please look below for "[Adventures of Demo](#adventures-of-demo-game)" or "[Super Mario Bros. X](#super-mario-bros-x-game)": there are complete and working games with all necessary resources being presented.
 
 ## Windows
 ### x86
