@@ -39,8 +39,8 @@ Update all links at the forum to make sure they are linked to the latest release
 - Post it at the WohlSoft news
 - Post it on forum topics:
   - [WohlSoft forum](https://wohlsoft.ru/forum/viewtopic.php?f=5&t=3677)
-  - [SMBX Forum](https://www.supermariobrosx.org/forums/viewtopic.php?f=69&t=25352)
-  - [Talkhaus](https://talkhaus.raocow.com/viewtopic.php?f=54&t=19188)
+  - ~~[SMBX Forum](https://www.supermariobrosx.org/forums/viewtopic.php?f=69&t=25352)~~ No longer needed
+  - ~~[Talkhaus](https://talkhaus.raocow.com/viewtopic.php?f=54&t=19188)~~ No longer needed
 
 ## Take a break
 The release has been created, so, it's time to take a break with a cup of tea.
