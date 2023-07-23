@@ -68,7 +68,7 @@ It's a special feature that was added to The X-Tech 1.3.4. It enables the playth
 * `-n <number 1 or 2>,  --num-players <number 1 or 2>` - Count of players.
 * `-b,  --battle` - Test level in battle mode.
 * `-1 <setup>, --player1 <setup>` - Setup of playable character for player 1 with a given setup string in following format:
-  * `c1;s2;m0;t0` - a semicolon separated arguments
+  * `"c1;s2;m0;t0"` - a semicolon separated arguments. **Note: The whole string must be quoted**.
     * cX - character (where X - is a digit from 1 to 5)
     * sX - state (where X - is a digit from 1 to 7)
     * mX - mount (where X - is a digit from 0 to 3)
