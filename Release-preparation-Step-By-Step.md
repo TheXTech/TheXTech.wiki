@@ -2,7 +2,7 @@ This is a small step-by-step note to remind you on how to proceed with the stabl
 
 # Before start
 ## 1. Fix known bugs if possible
-Ensure all native bugs (not counting vanilla) were fixed and related issues were closed
+Ensure all [native bugs](https://github.com/Wohlstand/TheXTech/issues?q=is%3Aopen+is%3Aissue+label%3Abug) (not counting vanilla) were fixed and related issues were closed
 
 ## 2. Keep mainstream assets packs up to date
 Make sure all important resources were provided to mainstream assets packages and into the TheXTech conversion kit for packet cames.
