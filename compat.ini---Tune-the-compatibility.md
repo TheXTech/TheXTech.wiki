@@ -96,7 +96,11 @@ Boolean, default `true`. This option allows Peach to escape the running shell-su
 The old name `fix-peach-escape-shell-surf` is deprecated since 1.3.6.
 
 ## fix-keyhole-framerate
+**THIS OPTION IS DEPRECATED SINCE THE VERSION 1.3.6.1 AND TAKES NO EFFECT**
+
 Boolean, default `true`. This option makes the key-hole exit waiter work with the same frame-rate controller as all other scenes and modules. The normal workflow runs approximately 65 FPS. When the option is disabled, the key-hole exit waiter will work with 100 FPS that causes all blocks and BGO animations to speed up their animation.
+
+(_Since TheXTech version 1.3.4_)
 
 ## fix-char5-vehicle-climb
 Boolean, default `true`. This option fixes the problem when Link riding on a Clown Car is able to die in an attempt to fly up while fence or vines behind him: that causes him to immediately fly down with lightning speed and die in the pit. 
@@ -213,6 +217,48 @@ Boolean, default `true`. Enables the fix of the gravity logic of the frame throw
 (_Since TheXTech version 1.3.6_)
 
 
+## fix-npc-ceiling-speed
+Boolean, default `true`. Enables the fix of the problem of NPC being stuck in a ceiling after jump up or being thrown up and hit a ceiling.
+
+(_Since TheXTech version 1.3.6.1_)
+
+
+## emulate-classic-block-order
+Boolean, default `true`. Enables the simulation of old blocks order behaviour.
+
+(_Since TheXTech version 1.3.6.1_)
+
+
+## fix-player-crush-death
+Boolean, default `true`. Enables the fix of the unfair death of playable character because of moving sloped cellings.
+
+(_Since TheXTech version 1.3.6.1_)
+
+
+## fix-pound-skip-warp
+Boolean, default `true`. Allows entering instant warps while performing the ground pound to prevent unfair deaths.
+
+(_Since TheXTech version 1.3.6.1_)
+
+
+## fix-held-item-cancel
+Boolean, default `true`. Enables the fix of problem when held item won't kill an enemy NPC while it touches any other safe item. ([Read details](https://github.com/Wohlstand/TheXTech/issues/330))
+
+(_Since TheXTech version 1.3.6.1_)
+
+
+## modern-section-change
+Boolean, default `true`. Enables the usage of the new section changing algorithm that avoids several problems like an infinite scrolling into nowhere.
+
+(_Since TheXTech version 1.3.6.1_)
+
+
+## fix-frame-perfect-despawn
+Boolean, default `true`. Enables the fix of the unexpected NPC despawn once it got caught by player's camera on the final tick that matches the deactivation moment.
+
+(_Since TheXTech version 1.3.6.1_)
+
+
 
 # `[speedrun]` section
 _This section is available since TheXTech 1.3.5.2_
@@ -308,6 +354,13 @@ multiplayer-pause-controls = true
 fix-fairy-stuck-in-pipe = true
 world-map-fast-move = false
 fix-framethrower-gravity = true
+fix-npc-ceiling-speed = true
+emulate-classic-block-order = true
+fix-player-crush-death = true
+fix-pound-skip-warp = true
+fix-held-item-cancel = true
+modern-section-change = true
+fix-frame-perfect-despawn = true
 
 [speedrun]
 stop-timer-by = event
