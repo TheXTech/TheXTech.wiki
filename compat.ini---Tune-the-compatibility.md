@@ -218,13 +218,13 @@ Boolean, default `true`. Enables the fix of the gravity logic of the frame throw
 
 
 ## fix-npc-ceiling-speed
-Boolean, default `true`. Enables the fix of the problem of NPC being stuck in a ceiling after jump up or being thrown up and hit a ceiling.
+Boolean, default `true`. Enables the fix of the problem of NPC being stuck in a ceiling after jump up or being thrown up and hit a ceiling. (Disabling this emulates an SMBX 1.3 bug that uses the speed of the moving block at the bottom of the column, slowing down performance.)
 
 (_Since TheXTech version 1.3.6.1_)
 
 
 ## emulate-classic-block-order
-Boolean, default `true`. Enables the simulation of old blocks order behaviour.
+Boolean, default `false`. Enables the simulation of old blocks order behaviour from before TheXTech's performance updates. (Enabling this slows down performance.)
 
 (_Since TheXTech version 1.3.6.1_)
 
