@@ -1,14 +1,18 @@
 The executable of the TheXTech engine has support for command-line arguments to get a bit more control over the game:
 
 ```bash
-   thextech  [-abefghikmpsx] [--bg-input] [--no-frameskip]
-             [--show-controls] [--speed-run-semitransparent] [--verbose]
-             [--version] [-1 <c1;s2;m0;t0>] [-2 <c1;s2;m0;t0>] [-c
-             <directory path>] [-l <file path>] [-n <number 1 or 2>] [-r
-             <render type>] [-u <directory path>] [--compat-level <modern,
-             smbx2, smbx3>] [--show-battery-status <0, 1, 2, 3, or 4>]
-             [--speed-run-mode <0, 1, 2, or 3>] 
-             <path to file>
+   thextech  [-abefghikmpsx] [--bg-input] [--export-lang] [--lang-no-blank]
+             [--lang-update] [--no-frameskip] [--show-controls]
+             [--speed-run-semitransparent] [--verbose] [--version]
+             [--vsync] [-1 <c1;s2;m0;t0>] [-2 <c1;s2;m0;t0>] [-c <directory
+             path>] [-l <file path>] [-n <number 1 or 2>] [-r <render
+             type>] [-u <directory path>] [-w <start warp index>]
+             [--compat-level <modern, smbx2, smbx3>] [--game-dirname
+             <directory name>] [--lang <en, ru, zh-cn, etc.>]
+             [--lang-output <path to directory>] [--save-slot <number from
+             1 to 3>] [--show-battery-status <0, 1, 2, 3, or 4>]
+             [--speed-run-blink-mode <opaque, always, never>]
+             [--speed-run-mode <0, 1, 2, or 3>] [levelpath ...]
 ```
 
 # General
@@ -21,12 +25,18 @@ The executable of the TheXTech engine has support for command-line arguments to 
 * `-x,  --max-fps` - Run FPS as fast as possible (when vertical synchronization is active, this option has no effect).
 * `-s,  --no-sound` - Disable sound and play the game in silence.
 * `-f,  --frameskip` - Enable frame skipping mode.
-* ` --bg-input` - Allow background input for joysticks
+* `--bg-input` - Allow background input for joysticks
 * `-p,  --never-pause` - Keep game always active even window have no focus (useful for debugging and testing).
 * `-r <render type>,  --render <render type>` Render mode:
-  * `sw` - Software render (used as a fallback when hardware doesn't works)
-  * `hw` - Hardware accelerated render (working by default)
-  * `vsync` - Hardware accelerated with the v-sync enabled
+  * `sw` - Software render (used as a fallback when hardware doesn't works).
+  * `hw` - Hardware accelerated render (currently SDL2). [Working by default]
+  * `vsync` - Hardware accelerated with the v-sync enabled. [Deprecated]
+  * `sdl` - Hardware accelerated SDL2 render.
+  * `opengl` - Hardware OpenGL 2.1+ render. May be unavailable on some platforms.
+  * `opengles` - Hardware accelerated OpenGL ES (mobile) 2.0+ render. May be unavailable on some platforms.
+  * `opengl11` - Hardware accelerated OpenGL 1.1~2.0 render (legacy). May be unavailable on some platforms.
+  * `opengles11` - Hardware accelerated OpenGL ES 1.1 (legacy). May be unavailable on some platforms.
+* `--vsync` - Limit the framerate to the screen refresh rate.
 * `--show-battery-status` - Display the battery status indicator (if available)
   * `0` - Never show (Default)
   * `1` - Show on fullscreen only when the battery low
@@ -34,8 +44,10 @@ The executable of the TheXTech engine has support for command-line arguments to 
   * `3` - Show always on fullscreen only
   * `4` - Always show
 * `--show-controls` - Display the current controller state while the game process
+* `--lang <en, ru, zh-cn, etc.>` - Run the game with the selected language by code.
 * `-c <directory path>, --assets-root <directory path>` Specify the different assets root directory to play (**Note:** The user directory will stay the same as without this option, the assets root gets never written)
 * `-u <directory path>,  --user-directory <directory path>` Specify the different writable user directory to store settings, gamesaves, logs, screenshots, etc.
+* `--game-dirname <directory name>` - Specify the game directory name for default locations.
 
 
 ## Gameplay
@@ -55,6 +67,11 @@ It's a special feature that was added to The X-Tech 1.3.4. It enables the playth
   * Mode `2` - Shows the timer and simulates the physics of SMBX2, [see here for the details](https://www.speedrun.com/smbx/thread/ui9sx/3#e68r6).
   * Mode `3` - Simulates vanilla SMBX 1.3 physics, the timer will be shown and **all gameplay bugfixes will be disabled** to reproduce the original game's behavior.
 * `--speed-run-semitransparent` - Make the stopwatch be shown in a semi-transparent form.
+* `--speed-run-blink-mode <opaque, always, never>` - Choose the speed-run timer blinking effect for a level/episode completion.
+  * `opaque` - Blink effect works when semi-transparent mode is not enabled.
+  * `always` - Blink effect will work always.
+  * `never` - Disable blink effect completely.
+
 
 **Mode 2 or Mode 3 is required to speedrun SMBX Episodes.**
 
@@ -76,5 +93,15 @@ It's a special feature that was added to The X-Tech 1.3.4. It enables the playth
 * `-2 <setup>, --player2 <setup>` - Setup of playable character for player 2 with a given setup string (same as for player1).
 * `<path to file>` - Path to level file to run the test.
 
+## Episode testing
+* `--save-slot <number from 1 to 3>` - Save slot to use for the world play. If selected save slot is 0, the game will never been saved.
+* `<path to file>` - Path to world file to run the world test.
+
 ## Special
 * `-i,  --interprocessing` - Run level testing in the interprocess mode. After using this option, the game starts in a level test mode and will start waiting for raw level file data to run it. A Moondust Engine compatible [[IPC protocol]] is used to communicate.
+
+## Language tools
+* `--export-lang` - Action to exports the default language template and prints it into `stdout`.
+* `--lang-update` - Action to updated all language of assets package: missing lines will be added.
+* `--lang-output <path to directory>` - Set the path to the languages directory that needs to be updated (Works in combination with `--lang-update` only).
+* `--lang-no-blank` - Don't put blank lines into translation files (Works in combination with `--lang-update` only).
