@@ -4,6 +4,7 @@ Since the TheXTech 1.3.5.2 you are able to customise the look of the launcher sc
 
 ![example](images/android-launcher/launcher.gif)
 
+## Configuring the launcher overlook
 By default, the launcher will use next files at your assets package to decorate the launcher:
 - `graphics/ui/MenuGFX2.png` as a game logo.
 - `graphics/ui/icon/thextech_128.png` as a game icon, you can't change the path to it.
@@ -16,3 +17,13 @@ You may want to provide custom files rather than using defaults. All that you ne
 - `background` - The path to the background picture to use instead of the `background2-2.png`.
 - `background-frames` - The number of animation frames that your background picture contains (1 - animation disabled, otherwise, the sprite animation with vertically placed framed will be used).
 - `background-delay` - The milliseconds delay between animation frames of the background.
+
+## Requirements for pictures
+### Background picture
+Your background picture should be able to loop horizontally without seams, and it should have the monolythic colour at the bottom for the best look. You may want to use a gradient here.
+
+### Logo picture
+It may have any size as you want, suggested to use pictures with a width between 200 and 500 pixels.
+
+### Icon picture
+Android launcher uses the 128x128 pixels variant of the icon. Assets packs do require the presence of the icon on all platforms, so, you don't need to do anything exclusively for Android.
