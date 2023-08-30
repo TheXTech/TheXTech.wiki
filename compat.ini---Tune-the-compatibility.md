@@ -1,9 +1,3 @@
----
-title: compat.ini: Tune-the-compatibility
-redirect_from:
-  - compat.ini---Tune-the-compatibility
----
-
 **compat.ini** is the per-episode and per-level INI file that allows you to disable or enable certain bug fixes for the purpose to utilize the buggy logic of the old game. Supported since TheXTech version 1.3.4. You can put one file in the episode root directory to apply the setup for the entire episode, or put this file at the specific level file to tune the compatibility between levels individually. Parameters defined at the level-wide file have the highest priority over episode-wide: the same parameter at the level-wide file will replace the value defined at the episode-wide file.
 
 **Important note:** Since the 1.3.6 release, some fields [got been renamed](#renamed-fields). Consider renaming these fields in your compat.ini files as soon as possible.
