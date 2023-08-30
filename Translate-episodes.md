@@ -1,4 +1,4 @@
-# This article is WIP
+# [This article is WIP]
 
 Since the TheXTech version 1.3.6.1 it's possible to translate episodes and even single levels into other languages! As well, as game itself can be translated into multiple languages!
 
