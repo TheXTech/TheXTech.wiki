@@ -17,6 +17,7 @@
 * Tutorials
   * [Sound FX (Echo/Reverb)](Using-the-Sound-FX-in-your-levels)
   * [Style of Android Launcher](Style-of-Android-Launcher)
+  * [Episodes translation](Translate-episodes)
   * [Playable characters](Customise-a-playable-character)
   * [LunaScript Autocode](LunaScript-Autocode-scripts)
   * [LunaScript Memory Map](LunaScript-Memory-Map)
