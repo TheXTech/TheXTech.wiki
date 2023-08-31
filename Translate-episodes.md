@@ -60,4 +60,9 @@ One of sub-sections that stores translations and setup for one file. For differe
 - `"title-orig"` - The original title of episode. Never used in the game, just a hint for translators who prefer edit JSON files directly.
 
 #### LunaScript files
-- "lines" - List of lines with `ShowText` or `ShowVar` commands in the script file and their translations.
+- `"lines"` - List of lines with `ShowText` or `ShowVar` commands in the script file and their translations.
+  - `"i"` - The line number in the script file.
+  - `"src"` - The original text at the script file.
+  - `"src-n"` - The note of developer to translators.
+  - `"tr"` - The translation of the text line at the script.
+  - `"tr-n"` - The note of translator.
