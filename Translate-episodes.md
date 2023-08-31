@@ -19,10 +19,11 @@ You can make the `i18n/XXXX/` (where `XXXX` - should be a language code, for exa
 
 **[THIS SECTION IS INCOMPLETE]**
 
-This is the specification of translaion JSON files that you can use for various purposes like implementing helper tools or just compose them manually. There are two types of translation files: the meta-file (usually ends with `_origin.json`) that contains a lot of extra meta-data such as dialogue chains, translation project settings, various commentaries, preserved stuff, etc.; and the translation file that only contains translated strings and assignment key.
+This is the specification of translaion JSON files that you can use for various purposes like implementing helper tools or just compose them manually. There are two types of translation files: the _meta-file_ (usually ends with `_origin.json`) that contains a lot of extra meta-data such as dialogue chains, translation project settings, various commentaries, preserved stuff, etc.; and the translation file that only contains translated strings and assignment key.
 ## Root
 - `"(space)episode_title"` - the translated title of the episode. Why it must begin with a space? It's a workaround to force it being always first in the file to simplify it's retrieving during the episodes list menu building in the game itself.
 - `"(space)episode_world"` - the filename of the world file - it's used to figure for which of many world map files this translation is related as there is possible to have multiple world maps at the same episode directory.
+- `use-tr-id` - Boolean. Indicate that the whole translation project uses Tr-Id method (i.e. using string keys instead of array indexes). **Meta-file only**.
 - `<filename>` - The sub-section of data related to the same filename as the title of this sub-section.
 
 Note: Replace `(space)` with ` `.
@@ -32,8 +33,24 @@ One of sub-sections that stores translations and setup for one file. For differe
 
 #### Levels
 - `"dialogues"` - **Meta-file only**. A list of dialogue chains (events with a message box that calls each other) - There are helper data built by Moondust Translator to help translators to figure the order of messages shown in the game during various dialogues.
-- `"events"` - List of events and translations for messages shown by events.
+- `"events"` - List of events and translations for messages shown by events. Every entry contains the next fields:
+  - `"i"` - Array index of event entry.
+  - `"msg"` - Message box text of the event.
+  - `"msg-n"` - The note of translator (or the note of developer to translators of it's a meta-file).
+  - `"orig"` - **Translation file only (not meta-data file)**. The copy of original message box text. Never used actually, just a hint for translators who edit the JSON file manually.
+  - `"u"` - Boolean. If presented and true, this is an unfinished translation.
+  - `"v"` - Boolean. If presented and true, this is a vanished translation (an old translation for the removed entry).
+  - `"trig"` - **Meta-file only**. The name of the next event that gets being triggered by this event. Used during dialogues building.
+  - `"by-npc"` - **Meta-file only**. An array of integers: the list of NPC array indexes for NPCs who triggers this event by any way.
+  - `"by-event"` - **Meta-file only**. An array of integers: the list of event array indexes for events that triggers this event.
 - `"npc"` - List of NPCs and translations for talk messages shown by NPC when player talks to them.
+  - `"i"` - Array index of NPC entry.
+  - `"talk"` - The text of the message shown on attempt to talk to this NPC.
+  - `"talk-n"` - The note of translator (or the note of developer to translators of it's a meta-file).
+  - `"orig"` - **Translation file only (not meta-data file)**. The copy of original message box text. Never used actually, just a hint for translators who edit the JSON file manually.
+  - `"u"` - Boolean. If presented and true, this is an unfinished translation.
+  - `"v"` - Boolean. If presented and true, this is a vanished translation (an old translation for the removed entry).
+  - `"trig"` - **Meta-file only**. The name of the event that gets being triggered by this NPC. Used during dialogues building.
 
 #### Worlds
 - `"credits-n"` - Translation of credits section.
