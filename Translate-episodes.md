@@ -62,8 +62,8 @@ One of sub-sections that stores translations and setup for one file. For differe
   - `"note"` - The note that describes the dialogue, usually added by author of translation project as a hint for self and others to understand for what this dialogue is used, or anything also.
   - `"messages"` - The list of specially-formatted strings that lists objects and their string type in order of appearence in the game. The next template is being used: `npc-XXX-talk` and `event-XXXX-msg`. Where is `npc` or `event` - the type of object referred by this message entry; Where is `XXXX` - is an array index in the entry; Where is `talk` or `msg` - the type of the referred string at the referred object.
 - `"events"` - List of events and translations for messages shown by events. **Every entry contains the next fields:**
-  - `"i"` - Array index of event entry. _Is not used when Tr-Id mode is active._
-  - `"tr-id"` - The Translation ID key. _Is only used when Tr-Id mode is active._
+  - `"i"` - Array index of event entry. _Only used when disabling Tr-Id mode._
+  - `"tr-id"` - The Translation ID key. _Only used when enabling Tr-Id mode._
   - `"msg"` - Message box text of the event.
   - `"msg-n"` - The note of translator (or the note of developer to translators of it's a meta-file).
   - `"orig"` - **Translation file only (not meta-data file)**. The copy of original message box text. Never used actually, just a hint for translators who edit the JSON file manually.
@@ -73,8 +73,8 @@ One of sub-sections that stores translations and setup for one file. For differe
   - `"by-npc"` - **Meta-file only**. An array of integers: the list of NPC array indexes for NPCs who triggers this event by any way.
   - `"by-event"` - **Meta-file only**. An array of integers: the list of event array indexes for events that triggers this event.
 - `"npc"` - List of NPCs and translations for talk messages shown by NPC when player talks to them. **Every entry contains the next fields:**
-  - `"i"` - Array index of NPC entry. _Is not used when Tr-Id mode is active._
-  - `"tr-id"` - The Translation ID key. _Is only used when Tr-Id mode is active._
+  - `"i"` - Array index of NPC entry. _Only used when disabling Tr-Id mode._
+  - `"tr-id"` - The Translation ID key. _Only used when enabling Tr-Id mode._
   - `"talk"` - The text of the message shown on attempt to talk to this NPC.
   - `"talk-n"` - The note of translator (or the note of developer to translators of it's a meta-file).
   - `"orig"` - **Translation file only (not meta-data file)**. The copy of original message box text. Never used actually, just a hint for translators who edit the JSON file manually.
@@ -86,8 +86,8 @@ One of sub-sections that stores translations and setup for one file. For differe
 - `"credits-n"` - Translation of credits section.
 - `"credits-orig"` - The copy of original credits section. Never used in the game, just a hint for translators who prefer edit JSON files directly.
 - `"levels"` - List of level start points and translations for their titles. **Every entry contains the next fields:**
-  - `"i"` - Array index of Level Point entry. _Is not used when Tr-Id mode is active._
-  - `"tr-id"` - The Translation ID key. _Is only used when Tr-Id mode is active._
+  - `"i"` - Array index of Level Point entry. _Only used when disabling Tr-Id mode._
+  - `"tr-id"` - The Translation ID key. _Only used when enabling Tr-Id mode._
   - `"tit"` - The translation of level title.
   - `"tit-n"` - The note of translator for the level title translation.
   - `"orig"` - **Translation file only (not meta-data file)**. The copy of original level title text. Never used actually, just a hint for translators who edit the JSON file manually.
@@ -96,8 +96,8 @@ One of sub-sections that stores translations and setup for one file. For differe
 
 #### LunaScript files
 - `"lines"` - List of lines with `ShowText` or `ShowVar` commands in the script file and their translations. **Every entry contains the next fields:**
-  - `"i"` - The line number in the script file. _Is not used when Tr-Id mode is active._
-  - `"tr-id"` - The Translation ID key. _Is only used when Tr-Id mode is active._
+  - `"i"` - The line number in the script file. _Only used when disabling Tr-Id mode._
+  - `"tr-id"` - The Translation ID key. _Only used when enabling Tr-Id mode._
   - `"src"` - The original text at the script file.
   - `"src-n"` - The note of developer to translators.
   - `"tr"` - The translation of the text line at the script.
