@@ -103,6 +103,10 @@ One of sub-sections that stores translations and setup for one file. For differe
   - `"tr"` - The translation of the text line at the script.
   - `"tr-n"` - The note of translator.
 
+#### Note
+
+Depending translation mode usage, `i` for disabling Tr-Id mode, while `tr-id` for enabling Tr-Id mode.
+
 ## Example levels
 [Download example TrId and picture translation level](samples/Translation_TrId_Example.zip)
 
@@ -110,7 +114,7 @@ This is a simple example of single level translation that uses Tr-Id method and 
 
 # Example JSON files
 ## Meta-file for single level example (with "by array Id")
-`i38n/translation_origin.json`
+`i18n/translation_origin.json`
 ```json
 {
     "TrId Demo.lvlx": {
@@ -149,7 +153,7 @@ This is a simple example of single level translation that uses Tr-Id method and 
 ```
 
 ## Translation file for single level example  (with "by array Id")
-`i38n/translation_ru.json`
+`i18n/translation_ru.json`
 ```json
 {
     "TrId Demo.lvlx": {
@@ -178,7 +182,7 @@ This is a simple example of single level translation that uses Tr-Id method and 
 
 
 ## Meta-file for single level example (with TrId)
-`i38n/translation_origin.json`
+`i18n/translation_origin.json`
 ```json
 {
     "use-tr-id" : true,
@@ -218,7 +222,7 @@ This is a simple example of single level translation that uses Tr-Id method and 
 ```
 
 ## Translation file for single level example (with TrId)
-`i38n/translation_ru.json`
+`i18n/translation_ru.json`
 ```json
 {
     "TrId Demo.lvlx": {
