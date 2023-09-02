@@ -55,11 +55,14 @@ This section contains gameplay options.
   - **native** - TheXTech's default behaviour, enables all vanilla bug fixes (except broken and experimental ones).
   - **smbx2** - All vanilla bug fixes except those fixed at SMBX2 will be disabled.
   - **smbx13** - All vanilla bug fixes will be disabled to accurately represent the SMBX 1.3 behaviour.
-- **strict-drop-add** - (`true/false`) **Added in 1.3.6** Lose a life when re-adding a dropped player in level.
 - **no-pause-reconnect** - (`true/false`) **Added in 1.3.6** Don't pause when reconnecting a controller.
 - **enter-cheats-menu-item** - (`true/false`) **Added in 1.3.6** Add a menu item to enter cheats using a controller/touchscreen.
 - **world-map-fast-move** - (`true/false`) **Added in 1.3.6** Enable the fast moving functionality on the world map.
 - **editor-pause-on-death** - (`true/false`) **Added in 1.3.6** Show the pause menu after death of all playable characters.
+
+## Removed
+
+- **strict-drop-add** - (`true/false`) **Added in 1.3.6, REMOVED in 1.3.6.1** Lose a life when re-adding a dropped player in level.
 
 # [speedrun]
 _As of TheXTech 1.3.5.2_
