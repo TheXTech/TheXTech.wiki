@@ -7,9 +7,33 @@ While the engine itself can be translated via [WebLate platform](https://hosted.
 # Translation of texts
 The translation system is non-destructive: you don't even required to edit level, world and LunaScript files (such as `lunadll.txt` and `lunaworld.txt`) in order to translate them: you need to create the `i18n` sub-directory at your episode (or at your level's data directory), and create new JSON file named `translation_XXXX.json` (where `XXXX` - should be a language code, for example: `fr` or with a country code `zh-cn`) that will contain the list of translation strings. Once the **Moondust Translator** program will be released, the whole work will go much easier.
 
-## There are two types of translations supported:
-- **"By item array index"** - Every string will be mapped to the array index of the object in the level or world files. This way allows you to make fully non-destructive translations for existing episodes that not intended to be edited in the future (the big majority of old episodes). However, this method is bad for actively developing episodes which may easily break all mappings of translated strings or confuse them. To use this mode, you should use the `"i"`integer key and don't define any `"tr-id"` keys. You aren't required to provide English translation file here except of cases when original episode's language is not English (for example, French, Spanish, or German).
-- **The Tr-ID** - That means, levels and worlds by theme selves will don't contain actual strings, instead, they will contain a special key strings that will be used to dynamically map the translation string. This method allows you to share the same string between multiple objects in the level or world, and guarantees that you will never break or confuse mappings of translated strings by editing of levels/worlds/scripts. However, until Moondust Editor will be updated, it won't show you actual strings, and will show the TR-ID keys only. To use this mode, you should use the `"tr-id"` string key and don't define any `"i"` keys. You also required to provide the `translation_en.json` file that will contain English strings as a fallback for missing languages.
+## There are two types of translation formats supported:
+### By item array index
+Every string will be mapped to the array index of the object in the level or world files that needs to be translated. This way allows you to make the fully non-destructive translations for existing episodes: you totally aren't required to edit source files at all to translate an episode.
+
+#### Procs
+- The simple way to translate old episodes without of necessary to edit level/world/script files.
+- You aren't required to provide a separated English translation file until the episode's original language is not English (for example, Spanish, French, German, etc.).
+
+#### Cons
+- Very bad method for actively developing levels or episodes as it's easy to break the mapping of translations by adding/removing items from level's/world's arrays.
+- You can't share the same string between multiple objects: you will need to copy the same string to multiple objects.
+
+#### How to use it
+This method works automatically if translation entries do contain the `"i"` integer key and don't contain any `"tr-id"` keys. If you use the Moondust Translator program, it will automatically build all necessary templates and helper meta-data once you open the project for scanning.
+
+### The Tr-ID
+That means, levels and worlds by theme selves will don't contain actual strings, instead, they will contain a special key strings that will be used to dynamically map the translation string. This method allows you to share the same string between multiple objects in the level or world, and guarantees that you will never break or confuse mappings of translated strings by editing of levels/worlds/scripts. To use this mode, you should use the `"tr-id"` string key and don't define any `"i"` keys. You also required to provide the `translation_en.json` file that will contain English strings as a fallback for missing languages.
+
+#### Procs
+- Allows sharing the same string between multiple different objects.
+- The best format for actively developing projects: there is full guarantee that mapping of source and translation will never been broken because of in-array reordering.
+
+#### Cons
+- Until the Moondust Editor will get the necessary support, you can't edit original strings from the Editor itself. You will need to edit these strings at the translation file manually.
+- You are required to provide the English translation file explicitly as episode files won't contain source strings: only translation-id keys.
+- If you going to translate an existing episode by Tr-Id method, you should convert all strings into `translation_en.json` and replace strings at level/world/script files with Tr-Id keys.
+
 
 # Translation of pictures
 You also can provide alternative resources for your language, such as pictures, for example, if they contains a text that you also want to translate.
