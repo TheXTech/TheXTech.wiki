@@ -105,7 +105,7 @@ One of sub-sections that stores translations and setup for one file. For differe
 
 #### Note
 
-Depending translation mode usage, `i` for disabling Tr-Id mode, while `tr-id` for enabling Tr-Id mode.
+Depending on desired translation mode, each translatable field will use the tag `i` for disabling Tr-Id mode, or `tr-id` for enabling Tr-Id mode.
 
 ## Example levels
 [Download example TrId and picture translation level](samples/Translation_TrId_Example.zip)
@@ -114,7 +114,7 @@ This is a simple example of single level translation that uses Tr-Id method and 
 
 # Example JSON files
 ## Meta-file for single level example (with "by array Id")
-`i18n/translation_origin.json`
+`TrId Demo/i18n/translation_origin.json`
 ```json
 {
     "TrId Demo.lvlx": {
@@ -153,7 +153,7 @@ This is a simple example of single level translation that uses Tr-Id method and 
 ```
 
 ## Translation file for single level example  (with "by array Id")
-`i18n/translation_ru.json`
+`TrId Demo/i18n/translation_ru.json`
 ```json
 {
     "TrId Demo.lvlx": {
@@ -182,7 +182,7 @@ This is a simple example of single level translation that uses Tr-Id method and 
 
 
 ## Meta-file for single level example (with TrId)
-`i18n/translation_origin.json`
+`TrId Demo/i18n/translation_origin.json`
 ```json
 {
     "use-tr-id" : true,
@@ -222,7 +222,7 @@ This is a simple example of single level translation that uses Tr-Id method and 
 ```
 
 ## Translation file for single level example (with TrId)
-`i18n/translation_ru.json`
+`TrId Demo/i18n/translation_ru.json`
 ```json
 {
     "TrId Demo.lvlx": {
