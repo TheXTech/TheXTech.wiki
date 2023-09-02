@@ -8,13 +8,21 @@ This section contains the generic settings of the game.
 - **use-native-osk** - (`true/false`) **Added in 1.3.6** (Android only) Use the native text typing dialog with Android's on-screen keyboard.
 - **enable-editor** - (`true/false`) **Added in 1.3.6** Enable an experimental built-in editor.
 - **editor-edge-scroll** - (`true/false`) **Added in 1.3.6** Allow scrolling through scene by pointing/touching edges of the screen.
+- **language** - (`string`) **Added in 1.3.6.1** Specifies the desired language for game translations. If `"auto"`, uses the detected system locale.
 
 # [video]
-_As of TheXTech 1.3.5.2_
-- **render=** - (`sw/hw/vsync`) Allows you to set one of the available rendering modes:
-  - `sw` - Software rendering mode
-  - `hw` - Hardware-accelerated mode (default), automatically falls back into the software rendering mode if not available.
-  - `vsync` - Hardware-accelerated mode with vertical synchronization is enabled.
+_As of TheXTech 1.3.6.1_
+- **render=** - (`sw/hw/opengl/opengles/opengl11/opengles11`) Allows you to set one of the available rendering modes:
+  - `sw` - SDL2 renderer with software rendering mode; has the highest system compatibility but poor performance and few features.
+  - `hw` - SDL2 hardware-accelerated mode (default in 1.3.6.1), automatically falls back into the software rendering mode if not available. Has high performance and compatibility but missing features needed to properly display some `GIF` bitmasks.
+  - `vsync` **[DEPRECATED as of 1.3.6.1]** - SDL2 hardware-accelerated mode with vertical synchronization is enabled (use separate setting below).
+  - `opengl` - Desktop OpenGL renderer using all modern features, in beta as of 1.3.6.1. Has high performance and supports `GIF` bitmasks. Will support additional features in future releases.
+  - `opengles` - Mobile / web OpenGL renderer using all modern features, in beta as of 1.3.6.1. See notes above.
+  - `opengl11` - Desktop OpenGL renderer using only legacy (1997) functionality, in beta as of 1.3.6.1. Has moderate performance and supports `GIF` bitmasks. Supports no other extra features.
+  - `opengles11` - Mobile OpenGL renderer using only legacy functionality, in beta as of 1.3.6.1. See notes above.
+
+  Some modes are not available on all devices.
+- **vsync=** - (`true/false`) **Added in 1.3.6.1** Enables vSync, which attempts to lock the game framerate to the screen's refresh rate. (NOTE: SMBX64 targets 65 FPS, but most screens refresh at 60Hz. This will result in slightly slower gameplay.)
 - **background-work** - (`true/false`) Keep the game running when the window is not focused.
 - **background-controller-input** - (`true/false`) Allow controller inputs when the window is not focused.
 - **frame-skip=** - (`true/false`) Enables frame-skipping, which should help to improve the game speed on slow machines.
@@ -46,7 +54,6 @@ _As of TheXTech 1.3.5.2_
 
 # [gameplay]
 This section contains gameplay options.
-- **ground-pound-by-alt-run=** - (`true/false`) When this flag is enabled, the Purple Yoshi's ground pound will be triggered by the Alt-Run key instead of the Down key. This feature prevents players from accidentally falling into pits while attempting to do duck jumps.
 - **world-map-stars-show-policy** - (`hide/dont-show/collected-only/show/show-all`) _As of TheXTech 1.3.5.2_ Specifies whether to display a level's Star Count on world maps. **Note:** The compat.ini option (or WLDX option) will override this value if different than the `unspecified` value provided.
   - **hide** / **dont-show** - Display nothing. (Vanilla Behavior)
   - **collected-only** - Display collected Stars only. (Default)
@@ -56,13 +63,14 @@ This section contains gameplay options.
   - **smbx2** - All vanilla bug fixes except those fixed at SMBX2 will be disabled.
   - **smbx13** - All vanilla bug fixes will be disabled to accurately represent the SMBX 1.3 behaviour.
 - **no-pause-reconnect** - (`true/false`) **Added in 1.3.6** Don't pause when reconnecting a controller.
-- **enter-cheats-menu-item** - (`true/false`) **Added in 1.3.6** Add a menu item to enter cheats using a controller/touchscreen.
 - **world-map-fast-move** - (`true/false`) **Added in 1.3.6** Enable the fast moving functionality on the world map.
-- **editor-pause-on-death** - (`true/false`) **Added in 1.3.6** Show the pause menu after death of all playable characters.
 
 ## Removed
 
+- **ground-pound-by-alt-run=** - (`true/false`) **REMOVED in 1.3.6.1**, now a per-controller setting changed in the controls option menu. When this flag is enabled, the Purple Yoshi's ground pound will be triggered by the Alt-Run key instead of the Down key. This feature prevents players from accidentally falling into pits while attempting to do duck jumps.
 - **strict-drop-add** - (`true/false`) **Added in 1.3.6, REMOVED in 1.3.6.1** Lose a life when re-adding a dropped player in level.
+- **enter-cheats-menu-item** - (`true/false`) **Added in 1.3.6, REMOVED in 1.3.6.1** Add a menu item to enter cheats using a controller/touchscreen. To access this menu item in 1.3.6.1, enter the following input sequence at the pause menu: "←→ ←→→ ←→→→ ←→→→→".
+- **editor-pause-on-death** - (`true/false`) **Added in 1.3.6, REMOVED in 1.3.6.1** Show the pause menu after death of all playable characters. Now always enabled.
 
 # [speedrun]
 _As of TheXTech 1.3.5.2_
@@ -77,11 +85,6 @@ _As of TheXTech 1.3.5.2_
   - **opaque** - Enable the effect for opaque timer only (disable for semi-transparent)
   - **always** - Enable the effect always (for both opaque and semi-transparent)
   - **never** - Disable the effect completely.
-
-# [joystick]
-This section contains some general joystick-related options.
-- **enable-rumble=** - (`true/false`) Enables the gamepad's rumble.
-- **enable-battery-status=** - (`true/false`) Shows the wireless gamepad battery status if available.
 
 # [sound]
 This section allows you to set up the audio output options.
@@ -106,7 +109,6 @@ These settings got deprecated/replaced/removed since the specified version numbe
 **These parameters got moved into the [video] section as of TheXTech 1.3.5.2**
 - **frame-skip=** - (`true/false`) Enables frame-skipping, which should help to improve the game speed on slow machines.
 - **show-fps=** - (`true/false`) Enables the FPS Counter at the top-left corner. Will display the current framerate with a green font.
-- **record-gameplay=** - (`true/false`) **[Experimental feature] since 1.3.5.3** Enable playthrough recording of every played level and save the special `*.rec` file at the `gameplay-records` directory. These files can be used to replay your walkthrough of the level again. Also can be useful with bug reports.
 
 # [render]
 **REMOVED as of 1.3.5.2. Please use the [video] section instead.**
@@ -116,3 +118,11 @@ This section allows you to set up the video to work.
   - 0 - Software rendering mode
   - 1 - Hardware-accelerated mode (default), automatically falls back into the software rendering mode if not available.
   - 2 - Hardware-accelerated mode with vertical synchronization is enabled.
+
+# [joystick]
+**REMOVED in 1.3.6.1**, these settings are now modified per-profile in the controls options menu. This section contained some general joystick-related options.
+
+## Removed
+
+- **enable-rumble=** - (`true/false`) Enables the gamepad's rumble.
+- **enable-battery-status=** - (`true/false`) Shows the wireless gamepad battery status if available.
