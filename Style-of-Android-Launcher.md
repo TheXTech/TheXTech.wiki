@@ -25,3 +25,5 @@ It may have any size as you want, suggested to use pictures with a width between
 
 ### Icon picture
 Android launcher uses the 128x128 pixels variant of the icon. Assets packs do require the presence of the icon on all platforms, so, you don't need to do anything exclusively for Android.
+
+**Note:** On Android versions older than 10, the game selection menu is unable to show icon, so, you'll see the plain menu without any icons when you run the game on Android 9 and older.
