@@ -110,6 +110,7 @@ This is a simple example of single level translation that uses Tr-Id method and 
 
 # Example JSON files
 ## Meta-file for single level example (with "by array Id")
+`i38n/translation_origin.json`
 ```json
 {
     "TrId Demo.lvlx": {
@@ -148,6 +149,7 @@ This is a simple example of single level translation that uses Tr-Id method and 
 ```
 
 ## Translation file for single level example  (with "by array Id")
+`i38n/translation_ru.json`
 ```json
 {
     "TrId Demo.lvlx": {
@@ -176,6 +178,7 @@ This is a simple example of single level translation that uses Tr-Id method and 
 
 
 ## Meta-file for single level example (with TrId)
+`i38n/translation_origin.json`
 ```json
 {
     "use-tr-id" : true,
@@ -215,6 +218,7 @@ This is a simple example of single level translation that uses Tr-Id method and 
 ```
 
 ## Translation file for single level example (with TrId)
+`i38n/translation_ru.json`
 ```json
 {
     "TrId Demo.lvlx": {
