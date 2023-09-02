@@ -98,3 +98,8 @@ One of sub-sections that stores translations and setup for one file. For differe
   - `"src-n"` - The note of developer to translators.
   - `"tr"` - The translation of the text line at the script.
   - `"tr-n"` - The note of translator.
+
+## Example levels
+[Download example TrId and picture translation level](samples/Translation_TrId_Example.zip)
+
+This is a simple example of single level translation that uses Tr-Id method and showing how translation of pictures works.
