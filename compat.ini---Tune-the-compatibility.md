@@ -382,7 +382,7 @@ allow-level-codes = false
 This is the list of compat.ini fields that got been renamed during updates:
 
 ## 1.3.6
-There are new names introduced, but compatibility aliases were kept. Usage of old names will lead to a set of warning messages in the log of the game.
+There are new names introduced, but compatibility aliases were kept, and will be removed in 1.3.7. Usage of old names will lead to a set of warning messages in the log of the game.
 * `"fix-pokey-collapse"` renamed into `"fix-npc247-collapse"`
 * `"fix-peach-escape-shell-surf"` renamed into `"fix-char3-escape-shell-surf"`
 * `"fix-link-clowncar-fairy"` renamed into `"fix-char5-vehicle-climb"`
