@@ -4,7 +4,7 @@ Since the TheXTech version 1.3.6.1 it's possible to translate episodes and even 
 
 While the engine itself can be translated via [WebLate platform](https://hosted.weblate.org/projects/thextech/), to make translation for levels and episodes, you are required to do all the work locally: the (currently in-development) program called [Moondust Translator](https://github.com/WohlSoft/Moondust-Project/tree/wip-translator) should help you to do the work easier.
 
-**Note:** The Moondust Translator component is under active development and there aren't prebuild binaries available yet. If you want to try it out, you are required to clone the `wip-translator` branch of the Moondust Project repository and compile the whole toolchain by yourself.
+**Important Note:** The Moondust Translator component is under active development and there aren't prebuild binaries available yet. If you want to try it out, you are required to clone the `wip-translator` branch of the Moondust Project repository and compile the whole toolchain by yourself. Otherwise, you can create translation files by yourself just by using a text editor and the specification below as a hint.
 
 # Translation of texts
 The translation system is non-destructive: you don't even required to edit level, world and LunaScript files (such as `lunadll.txt` and `lunaworld.txt`) in order to translate them: you need to create the `i18n` sub-directory at your episode (or at your level's data directory), and create new JSON file named `translation_XXXX.json` (where `XXXX` - should be a language code, for example: `fr` or with a country code `zh-cn`) that will contain the list of translation strings. Once the **Moondust Translator** program will be released, the whole work will go much easier.
