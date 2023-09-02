@@ -103,3 +103,134 @@ One of sub-sections that stores translations and setup for one file. For differe
 [Download example TrId and picture translation level](samples/Translation_TrId_Example.zip)
 
 This is a simple example of single level translation that uses Tr-Id method and showing how translation of pictures works.
+
+# Example JSON files
+## Meta-file for single level example (with "by array Id")
+```json
+{
+    "TrId Demo.lvlx": {
+        "dialogues": [
+            {
+                "messages": [
+                    "npc-0-talk"
+                ],
+                "note": ""
+            }
+        ],
+        "npc": [
+            {
+                "i": -1,
+                "t": -1,
+                "talk": ""
+            },
+            {
+                "i": 0,
+                "t": 151,
+                "talk": "This is a message text at the test sign."
+            }
+        ],
+        "title": "TrId Demo"
+    },
+    "TrId Demo/lunadll.txt": {
+        "lines": [
+            {
+                "i": 2,
+                "src": "Here is nothing!"
+            }
+        ],
+        "title": "TrId Demo/lunadll.txt"
+    }
+}
+```
+
+## Translation file for single level example  (with "by array Id")
+```json
+{
+    "TrId Demo.lvlx": {
+        "npc": [
+            {
+                "i": 0,
+                "orig": "This is a message text at the test sign.",
+                "talk": "Это текст сообщения на тестовом знаке."
+            }
+        ],
+        "title": "Дэмо TrId",
+        "title-orig": "TrId Demo"
+    },
+    "TrId Demo/lunadll.txt": {
+        "lines": [
+            {
+                "i": 2,
+                "orig": "Here is nothing!",
+                "tr": "Тут ничего нет!"
+            }
+        ],
+        "title": ""
+    }
+}
+```
+
+
+## Meta-file for single level example (with TrId)
+```json
+{
+    "use-tr-id" : true,
+    "TrId Demo.lvlx": {
+        "dialogues": [
+            {
+                "messages": [
+                    "npc-0-talk"
+                ],
+                "note": ""
+            }
+        ],
+        "npc": [
+            {
+                "i": -1,
+                "t": -1,
+                "talk": ""
+            },
+            {
+                "i": 0,
+                "t": 151,
+                "talk": "TR_SIGN"
+            }
+        ],
+        "title": "TrId Demo"
+    },
+    "TrId Demo/lunadll.txt": {
+        "lines": [
+            {
+                "i": 2,
+                "src": "TR_NOTHING"
+            }
+        ],
+        "title": "TrId Demo/lunadll.txt"
+    }
+}
+```
+
+## Translation file for single level example (with TrId)
+```json
+{
+    "TrId Demo.lvlx": {
+        "npc": [
+            {
+                "tr-id": "TR_SIGN",
+                "talk": "This is a message text at the test sign."
+            }
+        ],
+        "title": "Дэмо TrId",
+        "title-orig": "TrId Demo"
+    },
+    "TrId Demo/lunadll.txt": {
+        "lines": [
+            {
+                "tr-id": "TR_NOTHING",
+                "tr": "Here is nothing!"
+            }
+        ],
+        "title": ""
+    }
+}
+```
