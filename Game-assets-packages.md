@@ -86,6 +86,6 @@ This is an asset pack that features purely SMAS SMB1 Theme. It was created by Yi
 [Download Beta Version of Nostalgic Paradise asset for TheXTech](http://archive.wohlsoft.ru/_User/Yingchun%20Soul/Fan%20Works/TheXTech%20Asset/thextech-nostalgic-paradise-beta.7z) (34M)
 
 Stable version requires TheXTech 1.3.6 or higher version.<br>
-Beta version requires the latest development build of TheXTech.
+Beta version requires TheXTech 1.3.6.1-Beta or latest development build.
 
 [Official Thread](https://wohlsoft.ru/forum/viewtopic.php?f=109&t=4490)
