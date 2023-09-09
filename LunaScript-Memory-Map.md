@@ -24,7 +24,8 @@ Absolute addresses of the SMBX binary global memory.
 | 0x00B25700     |  numWater        | int32 | Number of physical environment zones placed on the level. | 1.3.6 |
 | 0x00B25724     |  StartLevel      | string | The next level to open after exiting the current level. Can't be accessed through LunaScript. | 1.3.6 |
 | 0x00B25728     |  NoMap           | bool | It's true when it's a hub-based episode without a world map. | 1.3.6 |
-| 0x00B2572A     |  RestartLevel    | bool | If it's true, the level will get restarted after the player fails to play it. | 1.3.6 | 
+| 0x00B2572A     |  RestartLevel    | bool | If it's true, the level will get restarted after the player fails to play it. | 1.3.6 |
+| 0x00B2D740     |  BattleMode      | bool | If it's true, the battle mode game is active. | 1.3.6.1 |
 | 0x00B257A4     |  numTiles        | int32 | Number of terrain tiles placed on the world map. | 1.3.6 |
 | 0x00B257A6     |  numScenes       | int32 | Number of sceneries placed on the world map. | 1.3.6 |
 | 0x00B258E0     |  numWorldPaths   | int32 | Number of path cells placed on the world map. | 1.3.6 |
