@@ -25,7 +25,6 @@ Absolute addresses of the SMBX binary global memory.
 | 0x00B25724     |  StartLevel      | string | The next level to open after exiting the current level. Can't be accessed through LunaScript. | 1.3.6 |
 | 0x00B25728     |  NoMap           | bool | It's true when it's a hub-based episode without a world map. | 1.3.6 |
 | 0x00B2572A     |  RestartLevel    | bool | If it's true, the level will get restarted after the player fails to play it. | 1.3.6 |
-| 0x00B2D740     |  BattleMode      | bool | If it's true, the battle mode game is active. | 1.3.6.1 |
 | 0x00B257A4     |  numTiles        | int32 | Number of terrain tiles placed on the world map. | 1.3.6 |
 | 0x00B257A6     |  numScenes       | int32 | Number of sceneries placed on the world map. | 1.3.6 |
 | 0x00B258E0     |  numWorldPaths   | int32 | Number of path cells placed on the world map. | 1.3.6 |
@@ -79,6 +78,7 @@ Absolute addresses of the SMBX binary global memory.
 | 0x00B2D6D2     |  SharedCursor.Move      | bool | Gets true after the mouse got moved after the previous frame. | 1.3.6 |
 | 0x00B2D710     |  numEvents         | int32 | Number of events added into the current level. | 1.3.6 |
 | 0x00B2D734     |  noSound         | bool | It's true when the sound engine is disabled. | 1.3.6 |
+| 0x00B2D740     |  BattleMode      | bool | If it's true, the battle mode game is active. | 1.3.6.1 |
 
 # Location_t structure
 This is a structure used to hold coordinates and speed values. Used multiple times below. All addresses are relative to the base address of the structure field location at the Player_t or NPC_t.
