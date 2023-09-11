@@ -45,7 +45,7 @@ You can make the `i18n/XXXX/` (where `XXXX` - should be a language code, for exa
 
 **[THIS SECTION IS INCOMPLETE]**
 
-This is the specification of translaion JSON files that you can use for various purposes like implementing helper tools or just compose them manually. There are two types of translation files: the _meta-file_ (usually ends with `_origin.json`) that contains a lot of extra meta-data such as dialogue chains, translation project settings, various commentaries, preserved stuff, etc.; and the translation file that only contains translated strings and assignment key.
+This is the specification of translaion JSON files that you can use for various purposes like implementing helper tools or just compose them manually. There are two types of translation files: the _meta-file_ (usually ends with `_metadata.json`) that contains a lot of extra meta-data such as dialogue chains, translation project settings, various commentaries, preserved stuff, etc.; and the translation file that only contains translated strings and assignment key.
 ## Root
 - `"(space)episode_title"` - the translated title of the episode. Why it must begin with a space? It's a workaround to force it being always first in the file to simplify it's retrieving during the episodes list menu building in the game itself.
 - `"(space)episode_world"` - the filename of the world file - it's used to figure for which of many world map files this translation is related as there is possible to have multiple world maps at the same episode directory.
@@ -114,7 +114,7 @@ This is a simple example of single level translation that uses Tr-Id method and 
 
 # Example JSON files
 ## Meta-file for single level example (with "by array Id")
-`TrId Demo/i18n/translation_origin.json`
+`TrId Demo/i18n/translation_metadata.json`
 ```json
 {
     "TrId Demo.lvlx": {
@@ -182,7 +182,7 @@ This is a simple example of single level translation that uses Tr-Id method and 
 
 
 ## Meta-file for single level example (with TrId)
-`TrId Demo/i18n/translation_origin.json`
+`TrId Demo/i18n/translation_metadata.json`
 ```json
 {
     "use-tr-id" : true,
