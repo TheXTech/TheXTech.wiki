@@ -42,7 +42,24 @@ Absolute addresses of the SMBX binary global memory.
 | 0x00B2C62E     |  PSwitchStop       | int32 | Stopwatch timer | 1.3.6 |
 | 0x00B2C630     |  PSwitchPlayer     | int32 | Player array index who started the P-Switch mechanism. | 1.3.6 |
 | 0x00B2C684     |  FrameSkip         | bool | When it's true, the frame-skipping mechanism will be enabled. | 1.3.6 |
-| 0x00B2C87C     |  Physics.NPCPSwitch   | int32 | Duration of the P-Switch effect in 1/65 of seconds (the duration of one in-game frame). | 1.3.6 |
+| 0x00B2C6DC     |  Physics.PlayerJumpHeight       | int32 | Jump height for playable character. | 1.3.6.1 |
+| 0x00B2C6DE     |  Physics.PlayerBlockJumpHeight  | int32 | Block jump height. | 1.3.6.1 |
+| 0x00B2C6E0     |  Physics.PlayerHeadJumpHeight   | int32 | Player Head Jump Height: Jump height off another players head. | 1.3.6.1 |
+| 0x00B2C6E2     |  Physics.PlayerNPCJumpHeight    | int32 | NPC jump height. | 1.3.6.1 |
+| 0x00B2C6E4     |  Physics.PlayerSpringJumpHeight | int32 | Spring jump height. | 1.3.6.1 |
+| 0x00B2C6E8     |  Physics.PlayerJumpVelocity     | float32 | Jump velocity. | 1.3.6.1 |
+| 0x00B2C6EC     |  Physics.PlayerRunSpeed         | float32 | Run speed. | 1.3.6.1 |
+| 0x00B2C6F0     |  Physics.PlayerWalkSpeed        | float32 | Walk speed. | 1.3.6.1 |
+| 0x00B2C6F4     |  Physics.PlayerTerminalVelocity | int32 | Terminal velocity. | 1.3.6.1 |
+| 0x00B2C6F8     |  Physics.PlayerGravity          | float32 | Gravity of playable character. | 1.3.6.1 |
+| 0x00B2C860     |  Physics.NPCShellSpeed          | float32 | Speed of NPC shell. | 1.3.6.1 |
+| 0x00B2C864     |  Physics.NPCShellSpeedY         | float32 | Y speed of NPC shell. | 1.3.6.1 |
+| 0x00B2C868     |  Physics.NPCWalkingSpeed        | float32 | NPC walking speed. | 1.3.6.1 |
+| 0x00B2C86C     |  Physics.NPCWalkingOnSpeed      | float32 | Speed of NPCs that can be walked on walking speed. | 1.3.6.1 |
+| 0x00B2C870     |  Physics.NPCMushroomSpeed       | float32 | Universal speed for mushroom NPCs. | 1.3.6.1 |
+| 0x00B2C874     |  Physics.NPCGravity             | float32 | The buffer of the current NPC gravity. | 1.3.6.1 |
+| 0x00B2C878     |  Physics.NPCGravityReal         | float32 | The default NPC gravity factor. | 1.3.6.1 |
+| 0x00B2C87C     |  Physics.NPCPSwitch             | int32 | Duration of the P-Switch effect in 1/65 of seconds (the duration of one in-game frame). | 1.3.6 |
 | 0x00B2C880     |  MenuCursor        | int32 | Currently selected main menu item at the main menu. | 1.3.6 |
 | 0x00B2C882     |  MenuMode         | int32 | Current main menu mode identifier. | 1.3.6 |
 | 0x00B2C894     |  BlocksSorted     | bool | Read-only simulation of the `BlocksSorted` variable. Always true. | 1.3.6 |
