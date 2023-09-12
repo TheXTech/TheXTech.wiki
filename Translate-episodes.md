@@ -87,6 +87,7 @@ One of sub-sections that stores translations and setup for one file. For differe
 - `"credits-orig"` - The copy of original credits section. Never used in the game, just a hint for translators who prefer edit JSON files directly.
 - `"levels"` - List of level start points and translations for their titles. **Every entry contains the next fields:**
   - `"i"` - Array index of Level Point entry. _Only used when disabling Tr-Id mode._
+  - `"f"` - Level Filename.
   - `"tr-id"` - The Translation ID key. _Only used when enabling Tr-Id mode._
   - `"tit"` - The translation of level title.
   - `"tit-n"` - The note of translator for the level title translation.
