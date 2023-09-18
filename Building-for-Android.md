@@ -1,4 +1,4 @@
-To build the game for Android, you will need to install the [Android Studio](https://developer.android.com/studio) from the official site.
+To build the game for Android, you will need to install the [Android Studio (Not available in CN!)](https://developer.android.com/studio) from the official site.
 
 Once you will install the Android Studio, you will need to install the next components:
 * Android SDK 30+
