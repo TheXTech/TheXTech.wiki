@@ -32,7 +32,7 @@ That means, levels and worlds by theme selves will don't contain actual strings,
 - The best format for actively developing projects: there is full guarantee that mapping of source and translation will never been broken because of in-array reordering.
 
 #### Cons
-- Until the Moondust Editor will get the necessary support, you can't edit original strings from the Editor itself. You will need to edit these strings at the translation file manually.
+- **Until the Moondust Editor will get the necessary support, you can't edit original strings from the Editor itself. You will need to edit these strings at the translation file manually, by using other text editors.**
 - You are required to provide the English translation file explicitly as episode files won't contain source strings: only translation-id keys.
 - If you going to translate an existing episode by Tr-Id method, you should convert all strings into `translation_en.json` and replace strings at level/world/script files with Tr-Id keys.
 
