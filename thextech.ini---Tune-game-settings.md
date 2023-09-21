@@ -103,7 +103,7 @@ These settings got deprecated/replaced/removed since the specified version numbe
 # [video]
 Deprecated video parameters
 - **render=**
-  - `vsync` **[DEPRECATED as of 1.3.6.1]** - SDL2 hardware-accelerated mode with vertical synchronization is enabled (Put this at `[video]` section instead).
+  - `vsync` **[DEPRECATED as of 1.3.6.1]** - SDL2 hardware-accelerated mode with vertical synchronization is enabled (Use **vsync** at `[video]` section instead).
 - **scale-down-all-textures** - (`true/false`) **[DEPRECATED since 1.3.6]** Ths option is an eqivalent of the `scale-down-textures = all`.
 
 # [render]
@@ -116,9 +116,6 @@ This section allows you to set up the video to work.
   - 2 - Hardware-accelerated mode with vertical synchronization is enabled.
 
 # [gameplay]
-
-## Removed
-
 - **ground-pound-by-alt-run=** - (`true/false`) **REMOVED in 1.3.6.1**, now a per-controller setting changed in the controls option menu. When this flag is enabled, the Purple Yoshi's ground pound will be triggered by the Alt-Run key instead of the Down key. This feature prevents players from accidentally falling into pits while attempting to do duck jumps.
 - **strict-drop-add** - (`true/false`) **Added in 1.3.6, REMOVED in 1.3.6.1** Lose a life when re-adding a dropped player in level.
 - **enter-cheats-menu-item** - (`true/false`) **Added in 1.3.6, REMOVED in 1.3.6.1** Add a menu item to enter cheats using a controller/touchscreen. To access this menu item in 1.3.6.1, enter the following input sequence at the pause menu: "←→ ←→→ ←→→→ ←→→→→".
