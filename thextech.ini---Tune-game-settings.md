@@ -111,7 +111,7 @@ These settings got deprecated/replaced/removed since the specified version numbe
 - **show-fps=** - (`true/false`) Enables the FPS Counter at the top-left corner. Will display the current framerate with a green font.
 
 # [render]
-**REMOVED as of 1.3.5.2. Please use the [video] section instead.**
+**REMOVED as of 1.3.5.2; Please see the [video] section instead.**
 
 This section allows you to set up the video to work.
 - **render=** - (`0/1/2`) Allows you to set one of the available rendering modes:
@@ -120,9 +120,10 @@ This section allows you to set up the video to work.
   - 2 - Hardware-accelerated mode with vertical synchronization is enabled.
 
 # [joystick]
+
 **REMOVED in 1.3.6.1**, these settings are now modified per-profile in the controls options menu. This section contained some general joystick-related options.
 
-## Removed
+## Parameters
 
 - **enable-rumble=** - (`true/false`) Enables the gamepad's rumble.
 - **enable-battery-status=** - (`true/false`) Shows the wireless gamepad battery status if available.
