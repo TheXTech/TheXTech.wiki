@@ -104,7 +104,7 @@ These settings got deprecated/replaced/removed since the specified version numbe
 Deprecated video parameters
 - **render=**
   - `vsync` **[DEPRECATED as of 1.3.6.1]** - SDL2 hardware-accelerated mode with vertical synchronization is enabled (Use **vsync** at [video](#video) section instead).
-- **scale-down-all-textures** - (`true/false`) **[DEPRECATED since 1.3.6]** Ths option is an eqivalent of the `scale-down-textures = all`.
+- **scale-down-all-textures** - (`true/false`) **[DEPRECATED since 1.3.6]** This option is an eqivalent of the `scale-down-textures = all`.
 
 ## [render]
 **REMOVED as of 1.3.5.2; Please see the [video](#video) section instead.**
