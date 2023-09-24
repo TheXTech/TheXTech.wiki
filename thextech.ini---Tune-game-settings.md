@@ -79,7 +79,7 @@ _As of TheXTech 1.3.5.2_
 # [sound]
 This section allows you to set up the audio output options.
 - **sample-rate=** - (`integer`) Allows you to specify the audio output sample rate; 44100 is the default option.
-- **channels=** - (`integer`) Allows you to specify how many audio channels you have: 1 - mono, 2 - stereo, 5 and more - 3D sound.
+- **channels=** - (`integer`) Allows you to specify how many audio channels you have: 1 - mono (Doesn't work for WASAPI), 2 - stereo, 5 and more - 3D sound.
 - **format=** - (`s8 / pcm_s8 / u8 / pcm_u8 / u16 / pcm_u16 / s32 / pcm_s32 / float32 / pcm_f32`) Set the output sample format.
 - **buffer-size=** - (`integer`) The size of the output buffer. Set a smaller value to reduce latency, or a bigger value if you hear a choppy sound output. 512 is the default buffer size.
 - **disable-sound** - (`true/false`) _As of TheXTech 1.3.5.2_. Disable the sound entirely.
