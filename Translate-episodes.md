@@ -63,7 +63,7 @@ One of sub-sections that stores translations and setup for one file. For differe
   - `"note"` - The note that describes the dialogue, usually added by author of translation project as a hint for self and others to understand for what this dialogue is used, or anything also.
   - `"messages"` - The list of specially-formatted strings that lists objects and their string type in order of appearence in the game. The next template is being used: `npc-XXX-talk` and `event-XXXX-msg`. Where is `npc` or `event` - the type of object referred by this message entry; Where is `XXXX` - is an array index in the entry; Where is `talk` or `msg` - the type of the referred string at the referred object.
 - `"events"` - List of events and translations for messages shown by events. **Every entry contains the next fields:**
-  - `"i"` or `"tr-id"` - Array index of event entry, or the Translation ID key. Meta-file may contain both.
+  - `"i"` or `"tr-id"` - Array index of event entry, or the Translation ID key^1. Both can be contained in the meta-file.
   - `"msg"` - Message box text of the event.
   - `"msg-n"` - The note of translator (or the note of developer to translators of it's a meta-file).
   - `"orig"` - **Translation file only (not meta-data file)**. The copy of original message box text. Never used actually, just a hint for translators who edit the JSON file manually.
