@@ -10,6 +10,8 @@ If you want to enable any of the supported environment sound effects, you will n
 
 **Note:** The `sounds.ini` file is also used to replace default sounds with your own. So, if you already have this file to replace default sounds at your episode, you should append the Sound FX settings into this file normally.
 
+**Note 2:** This feature doesn't support for **World Map** currently.
+
 # sounds.ini settings file
 **The sounds.ini file** is a general sound environment setup file that allows you to specify the list of sound files to override default effects, and also, this file allows you to set up the sound environment.
 
