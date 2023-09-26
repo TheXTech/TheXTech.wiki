@@ -119,7 +119,7 @@ This section allows you to set up the video to work.
 - **ground-pound-by-alt-run=** - (`true/false`) **REMOVED in 1.3.6.1**, now a per-controller setting changed in the controls option menu. When this flag is enabled, the Purple Yoshi's ground pound will be triggered by the Alt-Run key instead of the Down key. This feature prevents players from accidentally falling into pits while attempting to do duck jumps.
 - **strict-drop-add** - (`true/false`) **1.3.6 ONLY** Lose a life when re-adding a dropped player in level.
 - **enter-cheats-menu-item** - (`true/false`) **1.3.6 ONLY** Add a menu item to enter cheats using a controller/touchscreen. To access this menu item in 1.3.6.1, enter the following input sequence at the pause menu: "←→ ←→→ ←→→→ ←→→→→".
-- **editor-pause-on-death** - (`true/false`) **1.3.6 ONLY** Show the pause menu after death of all playable characters; Now always enabled.
+- **editor-pause-on-death** - (`true/false`) **1.3.6 ONLY** Show the pause menu after death of all playable characters. Always enabled since 1.3.6.1.
 
 ## [joystick]
 
