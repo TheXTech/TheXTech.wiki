@@ -31,7 +31,7 @@ name4 = "Raocow"
 name5 = "Sheath"
 ```
 
-The file `assets_en.json` of the name overwrites the above parameters.
+The file `assets_xx.json` of the name overwrites the above parameters due to multilingual system.
 
 # `[android]`
 Android launcher specific settings.
