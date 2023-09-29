@@ -31,6 +31,8 @@ name4 = "Raocow"
 name5 = "Sheath"
 ```
 
+The file `assets_en.json` of the name overwrites the above parameters.
+
 # `[android]`
 Android launcher specific settings.
 - **logo** - (string) The relative path to the logo image is shown at the launcher. (Example: `graphics/ui/MenuGFX2.png`)
