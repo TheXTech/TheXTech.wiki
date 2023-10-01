@@ -80,8 +80,8 @@ The Wii has a relatively slow CPU. This is generally not a problem for gameplay 
 ### Pre-converted asset packs
 
 1. Download one of two archives with compatible assets:
-   * [SMBX 1.3 assets](https://builds.wohlsoft.ru/3ds/assets-smbx13-wii.zip)
-   * [Adventures of Demo assets](https://builds.wohlsoft.ru/3ds/assets-aod-wii.zip)
+   * [SMBX 1.3 assets](https://builds.wohlsoft.ru/wii/assets-smbx13-wii.zip)
+   * [Adventures of Demo assets](https://builds.wohlsoft.ru/wii/assets-aod-wii.zip)
 2. Extract the assets archive to `sdmc:/thextech/`. The assets archive may contain a subdirectory; after extraction, directories such as `sdmc:/thextech/graphics` and `sdmc:/thextech/music` should be present. 
 3. Once your game root directory is ready, you can move the built `thextech.dol` file to `sdmc:/homebrew/thextech/boot.dol`. You also can use the Dolphin emulator to verify the work of the game.
 
