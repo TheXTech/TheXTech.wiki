@@ -11,7 +11,7 @@ For example:
 cmake -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Switch.cmake -DCMAKE_INSTALL_PREFIX=$DEVKITPRO/portlibs/switch
 ```
 
-You are required to install the [compatible SDL2](https://github.com/Wohlstand/SDL/tree/switch-sdl2-2.0.14-dev) version (you should NOT install the SDL2 from the DevkitPro's repository because of its audio and touchscreen bugs).
+You are required to install the [compatible SDL2](https://github.com/Wohlstand/SDL/tree/switch-sdl2-2.0.14-dev) version ~~(you should NOT install the SDL2 from the DevkitPro's repository because of its audio and touchscreen bugs)~~ (This problem got been fixed relatively recently: all submitted fixes are been released with recent updates).
 ```bash
 # Cross-compiling SDL2 for Nintendo Switch
 git clone https://github.com/Wohlstand/SDL.git -b switch-sdl2-2.0.14-dev --depth 1 SDL2
