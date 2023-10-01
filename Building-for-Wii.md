@@ -7,11 +7,25 @@ Once devkitPro is installed, you'll be using the CMake parameter `-DCMAKE_TOOLCH
 
 For example:
 ```bash
-# Simplest Nintendo 3DS cross-compilation example
+# Simplest Nintendo Wii cross-compilation example
 cmake -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Wii.cmake
 ```
 
-A patched version of the SDL2 is built as a part of the build process for TheXTech.
+You are required to build and install the [compatible SDL2](https://github.com/Wohlstand/SDL/tree/wii-support) version as DevkitPro doesn't offer any compatible SDL2 for Wii at all.
+
+```bash
+# Cross-compiling SDL2 for Nintendo Wii
+git clone https://github.com/Wohlstand/SDL.git -b wii-support --depth 1 SDL2
+cd SDL2
+cmake -B build-wii -G Ninja \
+    -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Wii.cmake \
+    -DCMAKE_PREFIX_PATH=$DEVKITPRO/portlibs/wii-local \
+    -DCMAKE_PREFIX_PATH=$DEVKITPRO/portlibs/wii-local ..
+cmake --build build-wii --target all -j4
+sudo cmake --build build-wii --target install
+```
+
+**Note:** To avoid possible conflict with installed libraries, we will make our own "wii-local" directory to store our custom library builds.
 
 # Building
 
@@ -40,24 +54,32 @@ A patched version of the SDL2 is built as a part of the build process for TheXTe
    ```bash
    # when you want to use the regular GNU Make
    cmake -DCMAKE_BUILD_TYPE=MinSizeRel \
-            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Wii.cmake ..
+            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Wii.cmake \
+            -DCMAKE_PREFIX_PATH=$DEVKITPRO/portlibs/wii-local \
+            -DCMAKE_INSTALL_PREFIX=$DEVKITPRO/portlibs/wii ..
    ```
    ```bash
    # OR when you want to use Ninja which does better parallel processes management
    cmake -G Ninja -DCMAKE_BUILD_TYPE=MinSizeRel \
-            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Wii.cmake ..
+            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Wii.cmake \
+            -DCMAKE_PREFIX_PATH=$DEVKITPRO/portlibs/wii-local \
+            -DCMAKE_INSTALL_PREFIX=$DEVKITPRO/portlibs/wii ..
    ```
 
    **For a slower, debug build (useful for verbose logging)**
    ```bash
    # when you want to use the regular GNU Make
    cmake -DCMAKE_BUILD_TYPE=Debug \
-            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Wii.cmake ..
+            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Wii.cmake \
+            -DCMAKE_PREFIX_PATH=$DEVKITPRO/portlibs/wii-local \
+            -DCMAKE_INSTALL_PREFIX=$DEVKITPRO/portlibs/wii ..
    ```
    ```bash
    # OR when you want to use Ninja which does better parallel processes management
    cmake -G Ninja -DCMAKE_BUILD_TYPE=Debug \
-            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Wii.cmake ..
+            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Wii.cmake \
+            -DCMAKE_PREFIX_PATH=$DEVKITPRO/portlibs/wii-local \
+            -DCMAKE_INSTALL_PREFIX=$DEVKITPRO/portlibs/wii ..
    ```
 
 5. **Run the build itself:**
