@@ -11,19 +11,12 @@ For example:
 cmake -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Switch.cmake -DCMAKE_INSTALL_PREFIX=$DEVKITPRO/portlibs/switch
 ```
 
-You are required to install the [compatible SDL2](https://github.com/Wohlstand/SDL/tree/switch-sdl2-2.0.14-dev) version ~~(you should NOT install the SDL2 from the DevkitPro's repository because of its audio and touchscreen bugs)~~ (This problem got been fixed relatively recently: all submitted fixes are been released with recent updates).
+You are required to install the **switch-sdl2** package using the `dkp-pacman` utility, for example on Linux and or on macOS:
+
 ```bash
-# Cross-compiling SDL2 for Nintendo Switch
-git clone https://github.com/Wohlstand/SDL.git -b switch-sdl2-2.0.14-dev --depth 1 SDL2
-cd SDL2
-cmake -B build-switch -G Ninja \
-    -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Switch.cmake \
-    -DCMAKE_PREFIX_PATH=$DEVKITPRO/portlibs/switch-local \
-    -DCMAKE_PREFIX_PATH=$DEVKITPRO/portlibs/switch-local ..
-cmake --build build-switch --target all -j4
-sudo cmake --build build-switch --target install
+sudo dkp-pacman -S switch-sdl2
 ```
-**Note:** To avoid possible conflict with installed libraries, we will make our own "switch-local" directory to store our custom library builds.
+
 
 # Building
 
@@ -52,32 +45,24 @@ sudo cmake --build build-switch --target install
    ```bash
    # when you want to use the regular GNU Make
    cmake -DCMAKE_BUILD_TYPE=MinSizeRel \
-            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Switch.cmake \
-            -DCMAKE_PREFIX_PATH=/opt/devkitpro/portlibs/switch-local \
-            -DCMAKE_INSTALL_PREFIX=$DEVKITPRO/portlibs/switch ..
+            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Switch.cmake ..
    ```
    ```bash
    # OR when you want to use Ninja which does better parallel processes management
    cmake -G Ninja -DCMAKE_BUILD_TYPE=MinSizeRel \
-            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Switch.cmake \
-            -DCMAKE_PREFIX_PATH=/opt/devkitpro/portlibs/switch-local \
-            -DCMAKE_INSTALL_PREFIX=$DEVKITPRO/portlibs/switch ..
+            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Switch.cmake ..
    ```
 
    **For a slower, debug build (useful for symbols)**
    ```bash
    # when you want to use the regular GNU Make
    cmake -DCMAKE_BUILD_TYPE=Debug \
-            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Switch.cmake \
-            -DCMAKE_PREFIX_PATH=/opt/devkitpro/portlibs/switch-local \
-            -DCMAKE_INSTALL_PREFIX=$DEVKITPRO/portlibs/switch ..
+            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Switch.cmake ..
    ```
    ```bash
    # OR when you want to use Ninja which does better parallel processes management
    cmake -G Ninja -DCMAKE_BUILD_TYPE=Debug \
-            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Switch.cmake \
-            -DCMAKE_PREFIX_PATH=/opt/devkitpro/portlibs/switch-local \
-            -DCMAKE_INSTALL_PREFIX=$DEVKITPRO/portlibs/switch ..
+            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Switch.cmake ..
    ```
 
 5. **Run the build itself:**
