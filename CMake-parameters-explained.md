@@ -37,6 +37,7 @@ To apply every option from the command line, you need to use the `-D...` prefix,
 * `ENABLE_OLD_CREDITS` - Enforce original Redigit's credits as they were in the original SMBX 1.3 game. Disabled by default.
 * `THEXTECH_ENABLE_AUDIO_FX` - Enable the real-time audio effects system. Enabled by default.
 * `THEXTECH_ENABLE_LUNA_AUTOCODE` - Enable the LunaScript sub-system, the LunaDLL Autocode implementation. Enabled by default.
+* `THEXTECH_ENABLE_DISCORD_RPC` - Enable the Discord RPC support (available on supported platforms only). Enabled by default.
 
 # Engine meta options
 * `THEXTECH_GAME_NAME_TITLE` - Custom game title that is shown in the title bar of the window.
