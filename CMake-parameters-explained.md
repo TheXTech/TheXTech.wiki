@@ -32,7 +32,7 @@ To apply every option from the command line, you need to use the `-D...` prefix,
 
 # Engine feature options
 * `RANGE_ARR_USE_HEAP` - Make use of the heap instead of static arrays to store the internal data such as item arrays (blocks, BGO, NPC, etc.). This option should slightly reduce the size of the final binary. Keep a note that this would slow down the whole performance.
-* `RANGE_ARR_UNSAFE_MODE` - Disable the rest of safety checks at the range array class implementation. Disabled by default. Keep a note that this may lead to a possible SIGSEGV failure when an invalid index got been passed.
+* `RANGE_ARR_UNSAFE_MODE` - Disable the rest of safety checks at the range array class implementation to increase the performance. Disabled by default. Keep a note that this may lead to a possible SIGSEGV failure when an invalid index got been passed.
 * `ENABLE_ANTICHEAT_TRAP` - Makes `redigitiscool` cheat code a trap that will remove the game save and will immediately stop the game with a message box. Disabled by default. Use this option if you really won't make players cheat.
 * `ENABLE_OLD_CREDITS` - Enforce original Redigit's credits as they were in the original SMBX 1.3 game. Disabled by default.
 * `THEXTECH_ENABLE_AUDIO_FX` - Enable the real-time audio effects system. Enabled by default.
