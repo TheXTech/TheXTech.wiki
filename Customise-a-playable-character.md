@@ -6,6 +6,8 @@ You will need to use the Character Calibrator tool from the set of [Moondust Dev
 
 Every INI file should have the same name as the sprite for which the calibration is done. For example, if you trying to adjust frame characteristics for the `toad-1.png` sprite, your INI file will be named `toad-i.ini`.
 
+**You can't customize the animations in TheXTech.**
+
 ## Global setup
 If you making an assets package and you are going to make the custom playable character for it, you can create your INI files at the `graphics/<mario,luigi,peach,toad,link>/` directory. This setup will be used globally by any episode played in the scope of this assets package.
 
