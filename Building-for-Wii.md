@@ -95,19 +95,27 @@ sudo cmake --build build-wii --target install
 ## Running and debugging a build
 The built game will not work until you will prepare the game root. The game root by default for Nintendo Wii is located at `sdmc:/thextech/`. Please create this directory and place your preferred game assets inside that directory before attempting to launch the Nintendo Wii version of the game. For debugging purposes you may simply copy a standard TheXTech asset pack to this directory, but see below for advice to significantly speed up the game.
 
-### Asset conversion
-
+### Preparation of game assets
+#### Asset conversion
 The Wii has a relatively slow CPU. This is generally not a problem for gameplay because TheXTech's internal engine is highly optimized, but can cause problems when decompressing PNG textures during gameplay. A conversion script is provided at `utils/convertkit/gfx-convert-wii.py`, which converts an asset pack archive or a folder containing episodes to Wii-optimized formats. This conversion script is written in Python 3 and requires the ImageMagick `convert` and `ffmpeg` utilities to be present in your PATH.
 
-### Pre-converted asset packs
-
+#### Pre-converted asset packs
 1. Download one of two archives with compatible assets:
    * [SMBX 1.3 assets](https://builds.wohlsoft.ru/wii/assets-smbx13-wii.zip)
    * [Adventures of Demo assets](https://builds.wohlsoft.ru/wii/assets-aod-wii.zip)
-2. Extract the assets archive to `sdmc:/thextech/`. The assets archive may contain a subdirectory; after extraction, directories such as `sdmc:/thextech/graphics` and `sdmc:/thextech/music` should be present. 
-3. Once your game root directory is ready, you can move the built `thextech.dol` file to `sdmc:/homebrew/thextech/boot.dol`. You also can use the Dolphin emulator to verify the work of the game.
+2. Extract the assets archive to `sdmc:/thextech/`. The assets archive may contain a subdirectory; after extraction, directories such as `sdmc:/thextech/graphics` and `sdmc:/thextech/music` should be present.
 
-**Troubleshooting:**
+### Running game on hardware
+Once the game is built and assets directory is ready, you can install the executable itself:
+- Create the directory `sdmc:/apps/thextech-wii/`
+- Find in the build directory files `icon.png`, `meta.xml`, and `thextech.dol`. Copy them into new-made `sdmc:/apps/thextech-wii/` directory.
+- Rename `thextech.dol` into `boot.dol`.
+- Once you done that, you can load the Homebrew Channel, and find the TheXTech game in the list.
+
+### Running game on Dolphin emulator
+You also can run the game on the Dolphin emulator: you can simply open the `thextech.dol` through the emulator directly.
+
+## Troubleshooting
 * Please ensure you have the latest devkitPro installed
 * Please ensure that the `DEVKITPRO` and `DEVKITPPC` environment variables are set OR exported in your `.bashrc` (or similar)
 * Please ensure that your assets are installed at `sdmc:/thextech/`
