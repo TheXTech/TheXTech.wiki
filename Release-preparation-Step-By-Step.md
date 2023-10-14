@@ -24,6 +24,9 @@ Make sure that automated builders do not fail and they can produce valid assembl
 ## Change version number at "version.cmake"
 Get rid of the "-dev" suffix and set the proper version number of the release and wait until CI builds every package.
 
+## Ensure the content of "changelog.txt" is valid
+Verify that "changelog.txt" contains valid version number in the list, and fix if needed.
+
 ## Run the script to download all CI-built packages
 Use the special script `download-all-dev.sh` to download all packages required to make a release. Before, modify the script and set the version number equal to the destination release number.
 
