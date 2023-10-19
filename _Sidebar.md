@@ -15,6 +15,7 @@
 * [Use the game](Running-and-playing-the-game)
 * [Create levels and episodes](Create-levels-and-episodes-for-TheXTech)
 * Tutorials
+  * [Running game assets](Running-game-assets)
   * [Sound FX (Echo/Reverb)](Using-the-Sound-FX-in-your-levels)
   * [Style of Android Launcher](Style-of-Android-Launcher)
   * [Episodes translation](Translate-episodes)
