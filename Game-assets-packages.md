@@ -1,4 +1,17 @@
-There are game assets packages for TheXTech available for download.
+There are game assets packages for TheXTech available for download. These packages contains resources only, they doesn't contain any executables. In order to run one of games below, you should download the <u>plain execitable</u> package from the [official page](https://wohlsoft.ru/projects/TheXTech/#links) or one of [in-development versions](Fresh-devel-builds) if necessary.
+
+Follow [this manual](Running-game-assets) to learn how to run any of these game assets packages on yor hardware.
+
+# Contents
+- [Mainstream assets](#mainstream-assets)
+  - [Super Mario Bros. X](#super-mario-bros-x)
+  - [Adventures of Demo](#adventures-of-demo)
+- [Additional assets](#additional-assets)
+  - [ASMBXT: Prelude To The Stupid](#a-super-mario-bros-x-thing-prelude-to-the-stupid)
+  - [A2XT, Episode 1: Analogue Funk](#a-second-mario-bros-x-thing-episode-1-analog-funk)
+  - [Lowser's Conquest BETA](#lowsers-conquest-beta)
+  - [Super Mario Bros. X Nostalgy](#super-mario-bros-x-nostalgy)
+  - [Nostalgic Paradise](#nostalgic-paradise)
 
 # Mainstream assets
 There are packages used in the build process and used for official TheXTech releases.
