@@ -3,15 +3,15 @@ This article will help you to install the game from the plain assets package, [d
 Note: This article is UNFINISHED yet.
 
 # Content
-- [Windows]()
-- [Linux/xBSD]()
-- [macOS]()
-- [Android]()
-- [3DS]()
-- [Wii]()
-- [Switch]()
-- [Haiku]()
-- [Web-Browser]()
+- [Windows](#run-game-on-windows)
+- [Linux/xBSD](#run-game-on-linuxxbsd)
+- [macOS](#run-game-on-macos)
+- [Android](#run-game-on-android)
+- [3DS](#run-game-on-3ds)
+- [Wii](#run-game-on-wii)
+- [Switch](#run-game-on-switch)
+- [Haiku](#run-game-on-haiku)
+- [Web-Browser](#run-game-in-the-web-browser)
 
 
 # Run game on Windows
