@@ -15,6 +15,7 @@ Note: This article is UNFINISHED yet.
 
 
 # Run game on Windows
+After download the asset, simply extract file to the location of TheXTech plain runtime, then run the game.
 
 # Run game on Linux/xBSD
 
