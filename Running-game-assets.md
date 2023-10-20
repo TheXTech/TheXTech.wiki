@@ -24,7 +24,7 @@ After download the asset, simply extract file to the location of TheXTech plain 
 # Run game on Android
 Running games on Android has a different way than at other systems: you have one globally installed copy of the game engine and there is a menu where you can select one of installed game packages.
 ## Before to start
-- **Ensure you have a file manager with an ability to unpack 7-zip archives** (for example, [Total Commander](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander), [CX Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer), old versions of ES Explorer (New versions are too messy now), or something also).
+- **Ensure you have a file manager with an ability to unpack 7-zip archives** (for example, [Total Commander](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander), [CX Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer), old versions of ES Explorer (New versions are too messy now), File Manager of Huawei, or something also).
 - **Download and install the APK of the game engine itself**, you will need to download the **Plain runtime** edition (the [stable](https://wohlsoft.ru/projects/TheXTech/#links), or the [in-development](https://github.com/Wohlstand/TheXTech/wiki/Fresh-devel-builds#android) version).
 - **Download the [archive of the game assets package itself](Game-assets-packages)**.
 
