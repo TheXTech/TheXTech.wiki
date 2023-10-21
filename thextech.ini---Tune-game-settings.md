@@ -21,7 +21,7 @@ _As of TheXTech 1.3.6.1_
   - `opengles11` - Mobile OpenGL renderer using only legacy functionality, in beta as of 1.3.6.1. See notes above.
 
   Some modes are not available on all devices.
-- **vsync=** - (`true/false`) **Added in 1.3.6.1** Enables vSync, which attempts to lock the game framerate to the screen's refresh rate. (NOTE: SMBX64 targets 65 FPS, but most screens refresh at 60Hz. This will make the game speed multiply by 12/13, which means the game speed slightly slower than normal.)
+- **vsync=** - (`true/false`) **Added in 1.3.6.1** Enables vSync, which attempts to lock the game framerate to the screen's refresh rate. (NOTE: SMBX64 targets 65 FPS, but most screens refresh at 60Hz. This will make the game speed multiply by 12/13, which means slightly slower than normal.)
 - **background-work** - (`true/false`) Keep the game running when the window is not focused.
 - **background-controller-input** - (`true/false`) Allow controller inputs when the window is not focused.
 - **frame-skip=** - (`true/false`) Enables frame-skipping, which should help to improve the game speed on slow machines.
