@@ -49,6 +49,8 @@ They're total of 200 background objects.
 - BGO #18-20 (Slowly animated, they're 4x1, 3x1 and 2x1 respectively)
 - BGO #36 (2x3, rapidly animated)
 - BGO #68 (3x2, rapidly animated, foreground)
+- BGO #66, #134-138, #170-172 (4 frames)
+- BGO #173 (2 frames)
 
 ### One-frame BGO that has Splash Effect
 - BGO #166
