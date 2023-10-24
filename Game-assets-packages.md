@@ -1,6 +1,6 @@
 There are game assets packages for TheXTech available for download. These packages contains resources only, they doesn't contain any executables. In order to run one of games below, you should download the <u>plain execitable</u> package from the [official page](https://wohlsoft.ru/projects/TheXTech/#links) or one of [in-development versions](Fresh-devel-builds) if necessary.
 
-Follow [this manual](Running-game-assets) to learn how to run any of these game assets packages on yor hardware.
+Follow [this manual](Running-game-assets) to learn how to run any of these game assets packages on your hardware.
 
 # Contents
 - [Mainstream assets](#mainstream-assets)
