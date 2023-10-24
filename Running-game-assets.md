@@ -26,7 +26,7 @@ Running games on Android has a different way than at other systems: you have one
 ## Before to start
 - **Ensure you have a file manager with an ability to unpack 7-zip archives** (for example, [Total Commander](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander), [CX Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer), old versions of ES Explorer (New versions are too messy now), File Manager of Huawei, or something also).
 - **Download and install the APK of the game engine itself**, you will need to download the **Plain runtime** edition (the [stable](https://wohlsoft.ru/projects/TheXTech/#links), or the [in-development](https://github.com/Wohlstand/TheXTech/wiki/Fresh-devel-builds#android) version).
-- **Download the [archive of the game assets package itself](Game-assets-packages)**.
+- **Download one of the [archives of the game assets package itself](Game-assets-packages)**.
 
 ## Preparing the game
 - At the root of your phone storage (`/sdcard/` or `/storage/emulated/0/`), create the directory named `TheXTech Games` through your file maneger.
