@@ -1,0 +1,2 @@
+# Run game in the Web-Browser
+In order to run the game package in a browser, you should download the game package and then, follow the [Emscripten build manual](Building-on-Emscripten) to build the browser-runnable game that will include the package that you downloaded.
