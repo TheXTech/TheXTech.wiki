@@ -5,7 +5,7 @@ To run any game on UNIX-like systems like Linux or any xBSD (FreeBSD, OpenBSD, N
 
 # Before to start
 - **You will need to have a 7zip module to unpack 7-zip archives (`p7zip` and/or `p7zip-full` packages)**, however, there is a high chance that your default archive manager will support 7z archives by default without of any other actions.
-- **Download the archive of the game engine itself or build the engine from the source code**: you will need to download the **Plain runtime** edition (the [stable](https://wohlsoft.ru/projects/TheXTech/#links), or the [in-development](Fresh-devel-builds#linux) version). Depending on your processor and type of opeating system, you should download the build compatible with your processor. If there is no available prebuild pacakges for your system, do build the engine from the source code [using this instruction](Building-on-Linux-or-xBSD) and once you reach the "Running and debugging a build" paragraph, stop.
+- **Download the archive of the game engine itself**: you will need to download the **Plain runtime** edition (the [stable](https://wohlsoft.ru/projects/TheXTech/#links), or the [in-development](Fresh-devel-builds#linux) version). Depending on your processor and type of opeating system, you should download the build compatible with your processor. **If there is no available prebuild pacakges for your system, do build the engine from the source code** [using this instruction](Building-on-Linux-or-xBSD) and once you reach the "Running and debugging a build" paragraph, stop.
 - **Download one of the [archives of the game assets package itself](Game-assets-packages)**.
 
 ## Preparing the game
