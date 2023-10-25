@@ -15,6 +15,7 @@ To run any game on Windows, you need to mix content of two archives in the same 
 ## Running the game
 - Once all stuff is ready, to start the game, run the `thextech-win64.exe`, `thextech-win32.exe` or `thextech-arm64.exe` executable (the name depends on what type of build you downloaded).
 - You can create a shortcut or open any [compatible](Level-and-episode-comaptibility) LVL, LVLX, WLD, or WLDX files via the game executable (Use the "Open with..." menu, or drag and dropping the file to the executable of the game through the Explorer) to play them directly.
+- As an icon for your shourtcut, you can use an ICO file from the `graphics/ui/icon` sub-directory at the **game directory**.
 
 ## Extra directories
 During use of the game, there are next directories will be created:
