@@ -1,4 +1,4 @@
-# Running game on Linux or xBSD
+# Running game on Linux, FreeBSD/OpenBSD/NetBSD/etc. and other compatible UNIX-like systems
 To run any game on UNIX-like systems like Linux or any xBSD (FreeBSD, OpenBSD, NetBSD, etc.), there are two ways: 
  - For Linux distributions for i386 and x86_64 architectures, there are prebuild packages available: you need to mix content of two archives in the same directory: the plain engine package for Linux, and the game assets package. In result, you will get a fully portable copy of the game that you can put on your USB stick and take between different computers with the similar environment.
  - For Linux environments for architectures like ARM/MIPS/PowerPC/etc., for FreeBSD/NetBSD/OpenBSD, etc., you will need to build the game executable from the source code [using this instruction](Building-on-Linux-or-xBSD) and once you reach the "Running and debugging a build" paragraph, stop.
