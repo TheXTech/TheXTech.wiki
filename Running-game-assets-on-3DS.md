@@ -25,3 +25,12 @@ You can run a game using a hacked 3DS hardware, or an emulator (such as Citra) t
 
 # Converting game assets into optimised form
 In order to improve the general performance on 3DS, you are required to convert the game assets package (and custom episodes) into the optimized format that 3DS could load quickly. You can follow this manual on [how to convert the game assets package](Building-for-3DS#asset-conversion) into optimized format. You are required to download the TheXTech source code package as it contains necessary helper scripts for the process.
+
+## Extra directories
+During use of the game, there are next directories at **3ds/thextech** directory will be created:
+- **logs** - Debug logs of the game. Once you get any troubles with the game, please attach one of these log files to the bug report.
+- **settings** - Settings of the game:
+  - **[settings/thextech.ini](thextech.ini---Tune-game-settings)** - Setup of the game. You can edit it via notepad to enable or disable some features including the Discord Rich Presence support.
+  - **settings/controls.ini** - Setup of game controls: all key bindings and game controller buttons setup were saved here.
+  - **settings/gamesaves** - The storage of game saves: all saved games appears here. However, if you moved an old episode with game save files presented (such as `save1.sav`, `save2.sav`, `save3.sav`), they will be imported by the game, however, updated gamesaves will appear at the new storage at the **settings/gamesave** directory, keeping the episode directory clear.
+- **gameplay-records** - Recorded gameplays demos: when you enable the recording of gameplay in the settings, every attempt to play a level will create a new replay file that you can open by the game and see the full playthrough. In some cases, these replays can help to reproduce various bugs that happen very rare.
