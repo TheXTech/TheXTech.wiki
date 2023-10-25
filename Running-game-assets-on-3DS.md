@@ -2,7 +2,7 @@
 You can run a game using a hacked 3DS hardware, or an emulator (such as Citra) to play the 3DS version of the game.
 
 # Running on hardware
-- Download both 3DSX (a stable or [in-development](Fresh-devel-builds#nintendo-3ds) version) and the **[game assets packages](Game-assets-packages)**.
+- Download both 3DSX (a [stable](https://wohlsoft.ru/projects/TheXTech/#links) or [in-development](Fresh-devel-builds#nintendo-3ds) version) and the **[game assets packages](Game-assets-packages)**.
 - At root of your SD card, create the **3ds/thextech** directory.
 - Depending on the type of assets (generic or romfs package with content optimized for 3DS), installation methods are different:
   - If it's a non-converted assets, unpack the content of **Assets** archive into the **3ds/thextech** directory.
@@ -11,7 +11,7 @@ You can run a game using a hacked 3DS hardware, or an emulator (such as Citra) t
 - Try to run the game via the **Homebrew Launcher**.
 
 # Running on emulators
-- Download both 3DSX (a stable or [in-development](Fresh-devel-builds#nintendo-3ds) version) and the **[game assets packages](Game-assets-packages)**.
+- Download both 3DSX (a [stable](https://wohlsoft.ru/projects/TheXTech/#links) or [in-development](Fresh-devel-builds#nintendo-3ds) version) and the **[game assets packages](Game-assets-packages)**.
 - At the directory linked as an SD card, create the **3ds/thextech** directory.
 - Depending on the type of assets (generic or romfs package with content optimized for 3DS), installation methods are different:
   - If it's a non-converted assets, unpack the content of **Assets** archive into the **3ds/thextech** directory.
