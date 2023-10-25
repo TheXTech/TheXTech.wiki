@@ -5,7 +5,7 @@ Unlike other platforms like Linux and Windows, there are two ways to run the gam
  - Placing content of the game assets package into the `/TheXTech Games/Debug Assets/` directory: you will be able to run the engine application in as-is form without of the necessary to modifying its content, however, you will be unable to play different games in parallel without replacing content of assets directory.
 
 # Before to start
-- You will need to have a code editor (Text editor that doesn't hurts code files; for example, [VS Code](https://code.visualstudio.com/) or Xcode). The standard "Text Editor" is not suitable for the purposes explained below because of it automatically replaces several characters to typographical analogues which just breaks source code files. That means the "Text Editor" is a document editor, not a code editor at all.
+- You will need to have a code editor (**NEVER use TEXT EDITOR as that damages code files!!** For example, [VS Code](https://code.visualstudio.com/) or Xcode). The standard "Text Editor" is not suitable for the purposes explained below because of it automatically replaces several characters to typographical analogues which just breaks source code files. That means the "Text Editor" is a document editor, not a code editor at all.
 
 # Creating a game application
 - **Download the plain executable package for macOS:** (the [stable](https://wohlsoft.ru/projects/TheXTech/#links) or the [in-development](https://github.com/Wohlstand/TheXTech/wiki/Fresh-devel-builds#macos) version).
