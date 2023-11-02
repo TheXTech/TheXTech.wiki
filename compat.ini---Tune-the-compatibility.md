@@ -383,11 +383,17 @@ This is the list of compat.ini fields that got been renamed during updates:
 
 ## 1.3.6
 There are new names introduced, but compatibility aliases were kept, and will be removed in 1.3.7. Usage of old names will lead to a set of warning messages in the log of the game.
-* `"fix-pokey-collapse"` renamed into `"fix-npc247-collapse"`
-* `"fix-peach-escape-shell-surf"` renamed into `"fix-char3-escape-shell-surf"`
-* `"fix-link-clowncar-fairy"` renamed into `"fix-char5-vehicle-climb"`
-* `"fix-dont-switch-player-by-clowncar"` renamed into `"fix-vehicle-char-switch"`
-* `"enable-multipoints"` renamed into `"fix-vanilla-checkpoints"`
-* `"fix-blooper-stomp-effect"` renamed into `"fix-squid-stomp-effect"`
-* `"fix-pswitch-dragon-coin"` renamed into `"fix-special-coin-switch"`
-* `"fix-swooper-start-while-inactive"` renamed into `"fix-bat-start-while-inactive"`
+
+### To get rid for copyright-referenced names
+
+* `"fix-pokey-collapse"` → `"fix-npc247-collapse"`
+* `"fix-peach-escape-shell-surf"` → `"fix-char3-escape-shell-surf"`
+* `"fix-link-clowncar-fairy"` → `"fix-char5-vehicle-climb"`
+* `"fix-dont-switch-player-by-clowncar"` → `"fix-vehicle-char-switch"`
+* `"fix-blooper-stomp-effect"` → `"fix-squid-stomp-effect"`
+* `"fix-pswitch-dragon-coin"` → `"fix-special-coin-switch"`
+* `"fix-swooper-start-while-inactive"` → `"fix-bat-start-while-inactive"`
+
+### Normal
+
+* `"enable-multipoints"` → `"fix-vanilla-checkpoints"`
