@@ -1,12 +1,10 @@
 # [This article is WIP]
 
-Since the TheXTech version 1.3.3, it's possible to alternate some of playable character characteristics such as hitbox size, offsets of every frame on the sprite, and position of the carrying item. **However, it's impossible yet to alternate the animation.** Any custom animation that you will make via Calibrator tool, can only be used by Calibrator itself to play previews for your own tests.
+Since the TheXTech version 1.3.3, it's possible to alternate some of playable character characteristics such as hitbox size, offsets of every frame on the sprite, and position of the carrying item. **You can't customize the animations or change position of grab (Top/Side) in TheXTech!** So, any custom animation that you will make via Calibrator tool, can only be used by Calibrator itself to play previews for your own tests instead.
 
 You will need to use the Character Calibrator tool from the set of [Moondust Devkit](https://wohlsoft.ru/projects/Moondust/).
 
 Every INI file should have the same name as the sprite for which the calibration is done. For example, if you trying to adjust frame characteristics for the `toad-1.png` sprite, your INI file will be named `toad-i.ini`.
-
-**You can't customize the animations or change position of grab (Top/Side) in TheXTech!**
 
 ## Global setup
 If you making an assets package and you are going to make the custom playable character for it, you can create your INI files at the `graphics/<mario,luigi,peach,toad,link>/` directory. This setup will be used globally by any episode played in the scope of this assets package.
