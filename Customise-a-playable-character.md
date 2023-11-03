@@ -1,6 +1,6 @@
 # [This article is WIP]
 
-Since the TheXTech version 1.3.3, it's possible to alternate some of playable character characteristics such as hitbox size, offsets of every frame on the sprite, and position of the carrying item. **However, it's impossible yet to alternate the animation.** Any custom animation that you will make via Calibrator tool, will be used by Calibrator itself to play previews for your own tests.
+Since the TheXTech version 1.3.3, it's possible to alternate some of playable character characteristics such as hitbox size, offsets of every frame on the sprite, and position of the carrying item. **However, it's impossible yet to alternate the animation.** Any custom animation that you will make via Calibrator tool, can only be used by Calibrator itself to play previews for your own tests.
 
 You will need to use the Character Calibrator tool from the set of [Moondust Devkit](https://wohlsoft.ru/projects/Moondust/).
 
