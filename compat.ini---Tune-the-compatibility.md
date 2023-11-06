@@ -291,7 +291,7 @@ _This section is available since TheXTech 1.3.6_
 The `[fails-counter]` section allows you to set up a counter of how many times a player failed a level during the playthrough.
 
 ## enabled
-Boolean, default `false`. Enables the deaths counter being shown at the left-top corner of the screen. When this option is enabled, there are two values that will be shown: a total number of player deaths on a current level, and a total number of deaths at the current gamesave of this episode.
+Boolean, default `false` in 1.3.6; Since Version 1.3.6.1, default value is defined by gameinfo.ini. Enables the deaths counter being shown at the left-top corner of the screen. When this option is enabled, there are two values that will be shown: a total number of player deaths on a current level, and a total number of deaths at the current gamesave of this episode.
 
 ## title
 String, default empty. Allows overriding game default deaths counter title label ("DEMOS" by default).
