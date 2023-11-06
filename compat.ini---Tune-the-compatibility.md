@@ -311,7 +311,7 @@ Allowed values:
 * `disable` - Force disable the LunaScript engine at this episode or level, the global setting will be ignored.
 
 ## allow-level-codes
-Boolean, default `false`. Enable the handling of built-in level code processing. All of these are code intended to work with the "A Second Mario Bros. X Thing, Episode 1: Analog Funk", and for all other cases, these codes were has no sense, so, they should not been enabled until you play the Analog Funk game.
+Boolean, default `false`, **A2XT Ep.1 Analog Funk** exclusive. Enable the handling of built-in level code processing. All of these are exclusively to work with "A Second Mario Bros. X Thing, Episode 1: Analog Funk", and these codes were has no sense outside that episode; so, they should not been enabled unless you play the Analog Funk game.
 
 
 # Example of the file:
