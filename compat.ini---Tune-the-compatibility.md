@@ -95,13 +95,6 @@ Boolean, default `true`. This option allows Peach to escape the running shell-su
 
 The old name `fix-peach-escape-shell-surf` is deprecated since 1.3.6.
 
-## fix-keyhole-framerate
-**THIS OPTION IS DEPRECATED SINCE THE VERSION 1.3.6.1 AND TAKES NO EFFECT**
-
-Boolean, default `true`. This option makes the key-hole exit waiter work with the same frame-rate controller as all other scenes and modules. The normal workflow runs approximately 65 FPS. When the option is disabled, the key-hole exit waiter will work with 100 FPS that causes all blocks and BGO animations to speed up their animation.
-
-(_Since TheXTech version 1.3.4_)
-
 ## fix-char5-vehicle-climb
 Boolean, default `true`. This option fixes the problem when Link riding on a Clown Car is able to die in an attempt to fly up while fence or vines behind him: that causes him to immediately fly down with lightning speed and die in the pit. 
 
@@ -397,3 +390,11 @@ There are new names introduced, but compatibility aliases were kept, and will be
 ### Normal
 
 * `"enable-multipoints"` → `"fix-vanilla-checkpoints"`
+
+# Version Specific
+
+## fix-keyhole-framerate
+
+Boolean, default `true`. This option makes the key-hole exit waiter work with the same frame-rate controller as all other scenes and modules. The normal workflow runs approximately 65 FPS. When the option is disabled, the key-hole exit waiter will work with 100 FPS that causes all blocks and BGO animations to speed up their animation.
+
+(_TheXTech versions between 1.3.4 to 1.3.6 ONLY_)
