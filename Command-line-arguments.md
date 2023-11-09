@@ -30,7 +30,7 @@ The executable of the TheXTech engine has support for command-line arguments to 
 * `-r <render type>,  --render <render type>` Render mode:
   * `sw` - Software render (used as a fallback when hardware doesn't works).
   * `hw` - Hardware accelerated render (currently SDL2). [Working by default]
-  * `vsync` - Hardware accelerated with the v-sync enabled. [Deprecated]
+  * `vsync` - Deprecated Option; Use `--vsync` instead. Hardware accelerated with the v-sync enabled.
   * `sdl` - Hardware accelerated SDL2 render.
   * `opengl` - Hardware OpenGL 2.1+ render. May be unavailable on some platforms.
   * `opengles` - Hardware accelerated OpenGL ES (mobile) 2.0+ render. May be unavailable on some platforms.
