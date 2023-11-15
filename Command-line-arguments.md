@@ -30,7 +30,6 @@ The executable of the TheXTech engine has support for command-line arguments to 
 * `-r <render type>,  --render <render type>` Render mode:
   * `sw` - Software render (used as a fallback when hardware doesn't works).
   * `hw` - Hardware accelerated render (currently SDL2). [Working by default]
-  * `vsync` - Deprecated Option; Use `--vsync` instead. Hardware accelerated with the v-sync enabled.
   * `sdl` - Hardware accelerated SDL2 render.
   * `opengl` - Hardware OpenGL 2.1+ render. May be unavailable on some platforms.
   * `opengles` - Hardware accelerated OpenGL ES (mobile) 2.0+ render. May be unavailable on some platforms.
@@ -77,7 +76,7 @@ It's a special feature that was added to The X-Tech 1.3.4. It enables the playth
 
 
 ## Level testing
-* <s>`-l <file path>, --leveltest <file path>` - Start a level test on a given level file.</s> OBSOLETE OPTION: now you able to specify the file path without -l or --leveltest argument.
+* `<file path>` - Start a level test on a given level file.
 * `-e,  --editor` - Open a level file in the editor.
 * `-a,  --grab-all` - Enable ability to grab everything while level testing.
 * `-g,  --god-mode` - Enable god mode in level testing.
@@ -105,3 +104,7 @@ It's a special feature that was added to The X-Tech 1.3.4. It enables the playth
 * `--lang-update` - Action to updated all language of assets package: missing lines will be added.
 * `--lang-output <path to directory>` - Set the path to the languages directory that needs to be updated (Works in combination with `--lang-update` only).
 * `--lang-no-blank` - Don't put blank lines into translation files (Works in combination with `--lang-update` only).
+
+## Deprecated
+* `--r vsync` - **Use `--vsync` instead.** Hardware accelerated with the v-sync enabled.
+* <s>`-l <file path>, --leveltest <file path>` - Start a level test on a given level file.</s> OBSOLETE OPTION: now you able to specify the file path without -l or --leveltest argument.
