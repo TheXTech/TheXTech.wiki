@@ -83,12 +83,12 @@ It's a special feature that was added to The X-Tech 1.3.4. It enables the playth
 * `-k,  --magic-hand` - Enable magic hand functionality while level test running (allows you to pick-up, place, and remove elements from a scene while playing a level test).
 * `-n <number 1 or 2>,  --num-players <number 1 or 2>` - Count of players.
 * `-b,  --battle` - Test level in battle mode.
-* `-1 <setup>, --player1 <setup>` - Setup of playable character for player 1 with a given setup string in following format:
+* `-1 <setup>, --player1 "<setup>"` - Setup of playable character for player 1 with a given setup string in following format:
   * `"c1;s2;m0;t0"` - a semicolon separated arguments. **Note: The whole string must be quoted**.
-    * cX - character (where X - is a digit from 1 to 5)
-    * sX - state (where X - is a digit from 1 to 7)
-    * mX - mount (where X - is a digit from 0 to 3)
-    * tX - mount type (where X - is a digit from 0 to 10)
+    * c1-5 - character
+    * s1-7 - state
+    * m0-3 - mount
+    * t0-10 - mount type
 * `-2 <setup>, --player2 <setup>` - Setup of playable character for player 2 with a given setup string (same as for player1).
 
 ## Episode testing
