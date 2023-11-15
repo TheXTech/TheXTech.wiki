@@ -76,7 +76,7 @@ It's a special feature that was added to The X-Tech 1.3.4. It enables the playth
 
 
 ## Level testing
-* `<file path>` - Start a level test on a given level file.
+* `<path to file>` - Path to level file to run the level test.
 * `-e,  --editor` - Open a level file in the editor.
 * `-a,  --grab-all` - Enable ability to grab everything while level testing.
 * `-g,  --god-mode` - Enable god mode in level testing.
@@ -106,5 +106,5 @@ It's a special feature that was added to The X-Tech 1.3.4. It enables the playth
 * `--lang-no-blank` - Don't put blank lines into translation files (Works in combination with `--lang-update` only).
 
 ## Deprecated
-* `--r vsync` - **Use `--vsync` instead.** Hardware accelerated with the v-sync enabled.
+* `--r/--render vsync` - **Use `--vsync` instead.** Hardware accelerated with the v-sync enabled.
 * <s>`-l <file path>, --leveltest <file path>` - Start a level test on a given level file.</s> OBSOLETE OPTION: now you able to specify the file path without -l or --leveltest argument.
