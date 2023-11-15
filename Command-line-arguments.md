@@ -89,7 +89,7 @@ It's a special feature that was added to The X-Tech 1.3.4. It enables the playth
     * s1-7 - state
     * m0-3 - mount
     * t0-10 - mount type
-* `-2 <setup>, --player2 <setup>` - Setup of playable character for player 2 with a given setup string (same as for player1).
+* `-2 <setup>, --player2 "<setup>"` - Setup of playable character for player 2 with a given setup string (same as for `-1`/`--player1`).
 
 ## Episode testing
 * `--save-slot <number from 1 to 3>` - Save slot to use for the world play. If selected save slot is 0, the game will never been saved.
