@@ -106,5 +106,5 @@ It's a special feature that was added to The X-Tech 1.3.4. It enables the playth
 * `--lang-no-blank` - Don't put blank lines into translation files (Works in combination with `--lang-update` only).
 
 ## Deprecated
-* `--r/--render vsync` - **Use `--vsync` instead.** Hardware accelerated with the v-sync enabled.
+* `-r/--render vsync` - **Use `--vsync` instead.** Hardware accelerated with the v-sync enabled.
 * <s>`-l <file path>, --leveltest <file path>` - Start a level test on a given level file.</s> OBSOLETE OPTION: now you able to specify the file path without -l or --leveltest argument.
