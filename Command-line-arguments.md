@@ -90,7 +90,6 @@ It's a special feature that was added to The X-Tech 1.3.4. It enables the playth
     * mX - mount (where X - is a digit from 0 to 3)
     * tX - mount type (where X - is a digit from 0 to 10)
 * `-2 <setup>, --player2 <setup>` - Setup of playable character for player 2 with a given setup string (same as for player1).
-* `<path to file>` - Path to level file to run the test.
 
 ## Episode testing
 * `--save-slot <number from 1 to 3>` - Save slot to use for the world play. If selected save slot is 0, the game will never been saved.
