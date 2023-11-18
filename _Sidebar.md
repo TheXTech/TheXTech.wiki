@@ -42,6 +42,7 @@
   * [Nintendo Switch](Building-for-Nintendo-Switch)
   * [3DS](Building-for-3DS)
   * [Wii](Building-for-Wii)
+  * [Wii U](Building-for-Wii-U)
 * [About repository](About-repository)
 * [Project goals](Project-Goals)
 * [CMake parameters](CMake-parameters-explained)
