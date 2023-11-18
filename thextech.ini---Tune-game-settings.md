@@ -55,6 +55,11 @@ This section contains gameplay options.
   - **hide** / **dont-show** - Display nothing. (Vanilla Behavior)
   - **collected-only** - Display collected Stars only. (Default)
   - **show** / **show-all** - Display collected and available Stars. (Same as Hubworlds, can be inaccurate for Levels with friendly Star NPCs).
+- **medals-show-policy** - (`hide/collected-only/counts-only/show-full`) _As of TheXTech 1.3.7_ Specifies how to display collected medals (sometimes called dragon coins) in the HUD, at warps, and on the world map.
+  - **hide** - Display nothing. (Vanilla Behavior)
+  - **collected-only** - Display the number of collected medals only.
+  - **counts-only** - Display the number of collected medals and the number of medals in level.
+  - **show-full** - Display outlines of the available medals including which ones were gotten. In legacy content, medal order is automatically detected and in rare cases inaccurate.
 - **compatibility-mode** - (`native/smbx2/smbx13`) _As of TheXTech 1.3.5.2_. Specifies the global compatibility level (affecting the general gameplay behaviour and logic).
   - **native** - TheXTech's default behaviour, enables all vanilla bug fixes (except broken and experimental ones).
   - **smbx2** - All vanilla bug fixes except those fixed at SMBX2 will be disabled.
