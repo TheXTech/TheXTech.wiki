@@ -1,4 +1,4 @@
-In December 2022, experimental support for Nintendo Wii U was added to TheXTech.
+In November 2023, experimental support for Nintendo Wii U was added to TheXTech.
 
 # Dependencies
 Building the Nintendo Wii U version of the game requires the homebrew toolchain [devkitPro](https://devkitpro.org/wiki/Getting_Started). devkitPro is supported on Linux, macOS and Windows. Wii builds have primarily been tested on Linux-based operating systems. Please follow your platform's appropriate steps to install the devkitPro, and ensure that the environment variables `DEVKITPRO` and `DEVKITPPC` is set as per the official instructions.
