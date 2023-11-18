@@ -88,7 +88,7 @@ Once the game is built and assets directory is ready, you can install the execut
 - Once you done that, you can open the Homebrew Launcher, and find the TheXTech game in the list.
 
 ### Running game on CEMU emulator
-You also can run the game on the CEMU emulator: you can simply open the `thextech.rpx` through the emulator directly. Highly recommended to run the emulator with the `--force-interpreter` command-line argument because of bugs in the CEMU's recompiler are didn't resolved yet.
+You also can run the game on the CEMU emulator (You need latest development version!): you can simply open the `thextech.rpx` through the emulator directly. Highly recommended to run the emulator with the `--force-interpreter` command-line argument because of bugs in the CEMU's recompiler are didn't resolved yet.
 
 ## Troubleshooting
 * Please ensure you have the latest devkitPro installed
