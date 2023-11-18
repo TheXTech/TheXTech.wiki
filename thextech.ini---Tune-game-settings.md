@@ -104,7 +104,7 @@ These settings got deprecated/replaced/removed since the specified version numbe
 Deprecated video parameters
 - **render=**
   - `vsync` **[DEPRECATED as of 1.3.6.1]** - SDL2 hardware-accelerated mode with vertical synchronization is enabled (Use **vsync** at [video](#video) section instead).
-- **scale-down-all-textures** - (`true/false`) **[DEPRECATED since 1.3.6]** This option is an eqivalent of the `scale-down-textures = all`.
+- **scale-down-all-textures** - (`true/false`) **[DEPRECATED since 1.3.6]**, This option is an eqivalent of the `scale-down-textures = all`.
 
 ## [render]
 **REMOVED as of 1.3.5.2; Please see the [video](#video) section instead.**
@@ -118,8 +118,8 @@ This section allows you to set up the video to work.
 ## [gameplay]
 - **ground-pound-by-alt-run=** - (`true/false`) **REMOVED in 1.3.6.1**, now a per-controller setting changed in the controls option menu. When this flag is enabled, the Purple Yoshi's ground pound will be triggered by the Alt-Run key instead of the Down key. This feature prevents players from accidentally falling into pits while attempting to do duck jumps.
 - **strict-drop-add** - (`true/false`) **1.3.6 ONLY** Lose a life when re-adding a dropped player in level.
-- **enter-cheats-menu-item** - (`true/false`) **1.3.6 ONLY** Add a menu item to enter cheats using a controller/touchscreen. To access this menu item in 1.3.6.1, enter the following input sequence at the pause menu: "←→ ←→→ ←→→→ ←→→→→" (1L, 1R, 1L, 2R, 1L, 3R, 1L, and 4R).
-- **editor-pause-on-death** - (`true/false`) **1.3.6 ONLY** Show the pause menu after death of all playable characters. Always enabled since 1.3.6.1, which means you cannot turn off this option.
+- **enter-cheats-menu-item** - (`true/false`) **1.3.6 ONLY**, now required to enter the buttons: `←→ ←→→ ←→→→ ←→→→→` (1L, 1R, 1L, 2R, 1L, 3R, 1L, and 4R), in the pause menu instead. Add a menu item to enter cheats using a controller/touchscreen.
+- **editor-pause-on-death** - (`true/false`) **1.3.6 ONLY**, this option can't be turned off now, as it ALWAYS on. Show the pause menu after death of all playable characters.
 
 ## [joystick]
 
