@@ -16,6 +16,7 @@ To build it, you need to have the next things:
 * [[Building for Nintendo Switch]] (using DevkitPro SDK)
 * [[Building for 3DS]] (using DevkitPro SDK)
 * [[Building for Wii]] (using DevkitPro SDK)
+* [[Building for Wii U]] (using DevkitPro SDK)
 
 ### Extra
 * [[About repository]] - Explanation of repository's organizing, mainstream branches, and their roles and about the general development workflow.
