@@ -31,10 +31,10 @@ The executable of the TheXTech engine has support for command-line arguments to 
   * `sw` - Software render (used as a fallback when hardware doesn't works).
   * `hw` - Hardware accelerated render (currently SDL2). [Working by default]
   * `sdl` - Hardware accelerated SDL2 render.
-  * `opengl` - Hardware OpenGL 2.1+ render. May be unavailable on some platforms.
-  * `opengles` - Hardware accelerated OpenGL ES (mobile) 2.0+ render. May be unavailable on some platforms.
-  * `opengl11` - Hardware accelerated OpenGL 1.1~2.0 render (legacy). May be unavailable on some platforms.
-  * `opengles11` - Hardware accelerated OpenGL ES 1.1 (legacy). May be unavailable on some platforms.
+  * `opengl`^1 - Hardware OpenGL 2.1+ render.
+  * `opengles`^1 - Hardware accelerated OpenGL ES (mobile) 2.0+ render.
+  * `opengl11`^1 - Hardware accelerated OpenGL 1.1~2.0 render (legacy).
+  * `opengles11`^1 - Hardware accelerated OpenGL ES 1.1 (legacy).
 * `--vsync` - Limit the framerate to the screen refresh rate.
 * `--show-battery-status` - Display the battery status indicator (if available)
   * `0` - Never show (Default)
@@ -48,6 +48,7 @@ The executable of the TheXTech engine has support for command-line arguments to 
 * `-u <directory path>,  --user-directory <directory path>` Specify the different writable user directory to store settings, gamesaves, logs, screenshots, etc.
 * `--game-dirname <directory name>` - Specify the game directory name for default locations.
 
+^1: Maybe unavailable on some platforms.
 
 ## Gameplay
 * `--compat-level` - Enforce the specific gameplay compatibility level
