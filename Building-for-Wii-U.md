@@ -79,7 +79,7 @@ sudo dkp-pacman -S wiiu-sdl2
    ```
 
 ## Running and debugging a build
-The built game will not work until you will prepare the game root. The game root by default for Nintendo Wii U is located at `sd:/thextech/`. Please create this directory and place your preferred game assets inside that directory before attempting to launch the Nintendo Wii U version of the game. For debugging purposes you may simply copy a standard TheXTech asset pack to this directory, but see below for advice to significantly speed up the game.
+The built game will not work until you will prepare the game root. The game root by default for Nintendo Wii U is located at `sd:/wiiu/thextech/`. Please create this directory and place your preferred game assets inside that directory before attempting to launch the Nintendo Wii U version of the game. For debugging purposes you may simply copy a standard TheXTech asset pack to this directory, but see below for advice to significantly speed up the game.
 
 ### Running game on hardware
 Once the game is built and assets directory is ready, you can install the executable itself:
@@ -93,4 +93,4 @@ You also can run the game on the CEMU emulator (You need latest development vers
 ## Troubleshooting
 * Please ensure you have the latest devkitPro installed
 * Please ensure that the `DEVKITPRO` and `DEVKITPPC` environment variables are set OR exported in your `.bashrc` (or similar)
-* Please ensure that your assets are installed at `sd:/thextech/`
+* Please ensure that your assets are installed at `sd:/wiiu/thextech/`
