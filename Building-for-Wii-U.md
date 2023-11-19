@@ -115,7 +115,14 @@ All that you need:
 - Unpack an assets pacakge into any convenient directory, but, keep it clean and don't put any other files into it: only content of archive.
 - Open the terminal, and run the next command to generate the WUHB package:
 ```
-wuhbtool <path-to-thextech.rpx-file> <path-to-the-game.wuhb-file> --content="<path-to-assets-directory>" --name="<Name-of-the-game>" --short-name="<NoTG>" --icon=<path-to-icon-file> --author="Put-the-name-of-game-creator"
+wuhbtool \
+    <path-to-thextech.rpx-file> \
+    <path-to-the-game.wuhb-file> \
+    --content="<path-to-assets-directory>" \
+    --name="<Name-of-the-game>" \
+    --short-name="<NoTG>" \
+    --icon=<path-to-icon-file> \
+    --author="Put-the-name-of-game-creator"
 ```
 Example:
 ```
