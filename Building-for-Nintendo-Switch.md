@@ -83,7 +83,7 @@ The built game will not work until you will prepare the game root. Please prepar
    * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-adventure-of-demo-assets-full.7z)
 2. Unpack the content of the archive into your `sdmc:/TheXTech/` directory
 3. Make in the `sdmc:/TheXTech/` directory the "worlds" folder and put any compatible episodes you have (all episodes made for an original SMBX 1.3 and earlier will work here). Optionally you can make the "battle" folder and put a bunch of level files which will be used for battle arena purposes.
-4. Once your game root directory is ready, you can move the built `thextech.nro` file to the `sdmc:/switch/` directory and run it through the homebrew launcher. You also can use the [Yuzu](https://yuzu-emu.org/) emulator to verify the work of the game.
+4. Once your game root directory is ready, you can move the built `thextech.nro` file to the `sdmc:/switch/` directory and run it through the homebrew launcher. You also can use the [Yuzu](https://yuzu-emu.org/) emulator (You need latest version of Win10 or use Win11 in order to work! Old version of Win10 are not supported!) to verify the work of the game.
 
 **Troubleshooting:**
 * Please ensure you have the latest DevkitPro installed
