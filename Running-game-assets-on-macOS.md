@@ -15,7 +15,7 @@ Unlike other platforms like Linux and Windows, there are two ways to run the gam
 - Browse inside the bundle to the `Content/Resources/assets` directory.
 - Move all content of the recently unpacked **game assets package** into the opened `Content/Resources/assets` directory.
 - Copy the `Content/Resources/assets/graphics/ui/icon/thextech.icns` file into the `Content/Resources/` directory and replace the previous. This makes your bundle to get native game's icon rather than default engine's icon.
-- And now, open the `Content/info.plist` file via the **code editor** (don't use **Text Editor** for this purpose!), find the `<key>CFBundleName</key>`, and then, at the line below, put the name of the game between `<string> </string>` tags, for example, `<string>The User's Adventures</string>`. This makes your bundle to show the name of the game in the task manager while running.
+- And now, open the `Content/info.plist` file via the **code editor** (don't use **Text Editor** for this purpose! if you did this mistake, you have to redownload the package or replace original file, then open via Code Editors!), find the `<key>CFBundleName</key>`, and then, at the line below, put the name of the game between `<string> </string>` tags, for example, `<string>The User's Adventures</string>`. This makes your bundle to show the name of the game in the task manager while running.
 - After all, rename the bundle itself into the name of the game (for example `The User's Adventures.app`).
 - Try to launch the bundle, it should work now.
 
