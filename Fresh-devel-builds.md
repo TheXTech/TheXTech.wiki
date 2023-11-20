@@ -56,6 +56,10 @@ The game will not work until you prepare the game root on your SD card. You shou
 
 You need to prepare the root on your SD Card in order to run, you should create `wiiu/thextech` folder and place one of your asset pack. In order to play with CEMU, you need latest development version. Right now running with CEMU is buggy, and strongly recommended to attach with the `--force-interpreter` command.
 
+## Note
+
+Consoles (such as Wii, 3DS, etc) are required to be hacked for run.
+
 ***
 
 # Adventures of Demo game
