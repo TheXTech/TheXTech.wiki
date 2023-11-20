@@ -44,7 +44,7 @@ The game will not work until you prepare the game root on your SD card. You shou
 ## Nintendo Switch
 * [The engine package for Nintendo Switch](https://builds.wohlsoft.ru/switch/thextech-switch-main.zip)
 
-The game will not work until you prepare the game root on your SD card. Please read the "README.md" file (which you can find inside the downloaded archive) on how to prepare the game root and run the game. This game also can be played on the [Yuzu emulator](https://yuzu-emu.org/) as a homebrew application (which means, it doesn't require you to have the `prod.keys` file).
+The game will not work until you prepare the game root on your SD card. Please read the "README.md" file (which you can find inside the downloaded archive) on how to prepare the game root and run the game. This game also can be played on the [Yuzu emulator](https://yuzu-emu.org/) as a homebrew application (which means, it doesn't require you to have the `prod.keys` file; A newer version of Win10 is required to run the emulator).
 
 ## Nintendo 3DS
 * [The engine package for Nintendo 3DS](https://builds.wohlsoft.ru/3ds/thextech-3ds-main.zip)
