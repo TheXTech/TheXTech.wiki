@@ -1,13 +1,14 @@
 # [This article is WIP]
 
 # Content
-- Introduction
-- Translation of texts
-  - By item array index
-  - The Tr-ID
-- Translation of pictures
-- Specification of translation JSON files
-- Examples
+- [Introduction](#introduction)
+- [Translation of texts](#translation-of-texts)
+  - [By item array index](#by-item-array-index)
+  - [The Tr-ID](#the-tr-id)
+  - [Extra: Macros](#extra-macros)
+- [Translation of pictures](#translation-of-pictures)
+- [Specification of translation JSON files](#specification-of-translation-json-files)
+- [Examples](#examples)
 
 # Introduction
 Since the TheXTech version 1.3.6.1 it's possible to translate episodes and even single levels into other languages! As well, as game itself can be translated into multiple languages!
@@ -45,6 +46,42 @@ That means, levels and worlds by theme selves will don't contain actual strings,
 - **Until the Moondust Editor will get the necessary support, you can't edit original strings from the Editor itself. You will need to use 3rd party text editors to edit these strings at the translation file manually.**
 - You are required to provide the English translation file explicitly as episode files won't contain source strings: only translation-id keys.
 - If you going to translate an existing episode by Tr-Id method, you should convert all strings into `translation_en.json` and replace strings at level/world/script files with Tr-Id keys.
+
+## Extra: Macros
+In addition to the translation system, TheXTech also introduces the preprocessor of message boxes: this is a special feature that allows to show different content of the same message box according to various factors. Since the TheXTech version 1.3.6.1, there is only one `player()` condition supported yet. It's possible to use macros in the original messages inside of level files as well as in translations.
+
+How it works: If anything triggers a message box (for example, player talks to an NPC, or causes a chain of events that triggers message boxes, etc.), it gets alternated accodring to various factors. For example of this message:
+```c
+#if player(1)
+Hello, Demo, how are you?
+#elif player(2)
+Hi, Iris, are you okay?
+#elif player(3)
+Kood? You? Where are you from?
+#elif player(4)
+Oh, Raocow, I'm gald you came back!
+#elif player(5)
+Huh? I didn't saw you before... Are you Sheath?
+#else
+Welcome, stranger, I don't know, who are you?
+#endif
+```
+If current playable character is Demo (her number is 1), so, the talked NPC will say `Hello, Demo, how are you?`, or when playing as Raocow (his number is 4), the shown message box will contain `Oh, Raocow, I'm gald you came back!`.
+
+### The syntax is pretty simple:
+```c
+Something before condition
+#if <condition>
+Message one
+#elif <another condition>
+Message two
+#else
+Message three
+#endif
+Something after condition
+```
+Where `<condition>` it's possible to use:
+- `player(x)` or `player(x,y,z,...,n)` - When current playable character's number is equal to `x`, or one of multiple. For example, `player(3)` will match when current playable character is 3, or `player(1,2,5)` will match when playable character is 1, 2, or 5.
 
 
 # Translation of pictures
