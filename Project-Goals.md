@@ -21,6 +21,14 @@ In summary, our main focus is on preservation and accessibility of the existing 
 
 **If a feature request for any goal creates a conflict with a higher-ranking priority, it will be rejected.**
 
+## Considerations for contributors
+
+We're glad you're interested in the project! Well-implemented PRs that improve TheXTech's compatibility with SMBX64 or add/improve our ports are always welcome. We are also very interested in PRs that add quality-of-life features to base SMBX64 content.
+
+We are being very careful in how we create the TheXTech content standard, and we are generally hesitant to accept PRs that add new content to the standard.
+
+An important note: TheXTech is based on the SMBX64 standard, and it also aims for limited compatibility with the other SMBX branches. However, issues or PRs whose purpose is to make the base TheXTech engine imitate any non-SMBX games will be rejected as out-of-scope.
+
 # Moondust: A Home for New Projects without Limitations
 <img align="right" width="128" height="128" src="https://raw.githubusercontent.com/WohlSoft/Moondust-Project/master/Engine/_resources/icon/cat_256.png">
 
