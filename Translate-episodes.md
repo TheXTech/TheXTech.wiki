@@ -15,7 +15,16 @@ Since the TheXTech version 1.3.6.1 it's possible to translate episodes and even 
 
 While the engine itself can be translated via [WebLate platform](https://hosted.weblate.org/projects/thextech/), to make translation for levels and episodes, you are required to do all the work locally: the (currently in-development) program called [Moondust Translator](https://github.com/WohlSoft/Moondust-Project/tree/wip-translator) should help you to do the work easier.
 
-**Important Note:** The Moondust Translator component is under active development and there aren't prebuild binaries available yet. If you want to try it out, you are required to clone the `wip-translator` branch of the Moondust Project repository and compile the whole toolchain by yourself. Otherwise, you can create translation files by yourself just by using a text editor and the specification below as a hint.
+**Important Note:** As the **Moondust Translator** component is under active development, there are only experimental builds available that you can use for the work:
+- [Moondust Translator Alpha For Windows x64](https://builds.wohlsoft.ru/win32/bin-w64/_packed/pge-translator-wip-translator-win64.zip)
+- [Moondust Translator Alpha For Windows 32-bit](https://builds.wohlsoft.ru/win32/bin-w32/_packed/pge-translator-wip-translator-win32.zip)
+Otherwise, you can create translation files by yourself just by using a text editor and the specification below as a hint.
+- [Moondust Devkit with Translator for macOS Intel x64](https://builds.wohlsoft.ru/macosx/pge-project-wip-translator-macosx.dmg)
+- [Moondust Devkit with Translator for Linux x64, built on Ubuntu 18.04](https://builds.wohlsoft.ru/ubuntu-18-04/pge_project-linux-wip-translator-64.tar.bz2)
+
+Please report any bugs in the official Discord chat or make an issue on the Moondust Project repository.
+
+If something doesn't work properly on your platform, you may want to build the Moondust Devkit from the source code after clonning of the Moondust Project repository on the `wip-translator` branch.
 
 # Translation of texts
 The translation system is non-destructive: you don't even required to edit level, world and LunaScript files (such as `lunadll.txt` and `lunaworld.txt`) in order to translate them: you need to create the `i18n` sub-directory at your episode (or at your level's data directory), and create new JSON file named `translation_XXXX.json` (where `XXXX` - should be a language code, for example: `fr` or with a country code `zh-cn`) that will contain the list of translation strings. Once the **Moondust Translator** program will be released, the whole work will go much easier.
@@ -50,7 +59,7 @@ That means, levels and worlds by theme selves will don't contain actual strings,
 ## Extra: Macros
 In addition to the translation system, TheXTech also introduces the preprocessor of message boxes: this is a special feature that allows to show different content of the same message box according to various factors. Since the TheXTech version 1.3.6.1, there is only one `player()` condition supported yet. It's possible to use macros in the original messages inside of level files as well as in translations. The main purpose of the preprocessor feature is allowing to use the correct phrasing depending on different playalbe characters as that language requires (for example, to respect proper grammar gender or use proper prefixes/suffixes according to the status/profession of a character, or something also).
 
-How it works: If anything triggers a message box (for example, player talks to an NPC, or causes a chain of events that triggers message boxes, etc.), it gets alternated accodring to various factors. For example of this message:
+**How it works:** If anything triggers a message box (for example, player talks to an NPC, or causes a chain of events that triggers message boxes, etc.), it gets alternated accodring to various factors. For example of this message:
 ```c
 #if player(1)
 Hello, Demo, how are you?
@@ -82,6 +91,8 @@ Something after condition
 ```
 Where `<condition>` it's possible to use:
 - `player(x)` or `player(x,y,z,...,n)` - When current playable character's number is equal to `x`, or one of multiple. For example, `player(3)` will match when current playable character is 3, or `player(1,2,5)` will match when playable character is 1, 2, or 5.
+
+Remember, you always can verify the work of the message box preprocessor through the preview widget of the **Moondust Translator** program.
 
 
 # Translation of pictures
