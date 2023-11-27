@@ -27,7 +27,7 @@ We're glad you're interested in the project! Well-implemented PRs that improve T
 
 We are being very careful in how we create the TheXTech content standard, and we are generally hesitant to accept PRs that add new content to the standard.
 
-An important note: TheXTech is based on the SMBX64 standard, and it also aims for limited compatibility with the other SMBX branches. However, issues or PRs whose purpose is to make the base TheXTech engine imitate any non-SMBX games will be rejected as out-of-scope.
+An important note: TheXTech is based on the SMBX64 standard, and it also aims for limited compatibility with the other SMBX branches. However, issues or PRs whose purpose is to make the base TheXTech engine imitate any non-SMBX games (NOT asset packs, as they're per-user maintained!) will be rejected as out-of-scope.
 
 # Moondust: A Home for New Projects without Limitations
 <img align="right" width="128" height="128" src="https://raw.githubusercontent.com/WohlSoft/Moondust-Project/master/Engine/_resources/icon/cat_256.png">
