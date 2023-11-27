@@ -1,5 +1,15 @@
 # [This article is WIP]
 
+# Content
+- Introduction
+- Translation of texts
+  - By item array index
+  - The Tr-ID
+- Translation of pictures
+- Specification of translation JSON files
+- Examples
+
+# Introduction
 Since the TheXTech version 1.3.6.1 it's possible to translate episodes and even single levels into other languages! As well, as game itself can be translated into multiple languages!
 
 While the engine itself can be translated via [WebLate platform](https://hosted.weblate.org/projects/thextech/), to make translation for levels and episodes, you are required to do all the work locally: the (currently in-development) program called [Moondust Translator](https://github.com/WohlSoft/Moondust-Project/tree/wip-translator) should help you to do the work easier.
@@ -105,13 +115,15 @@ One of sub-sections that stores translations and setup for one file. For differe
 
 ^1: Depending on desired translation mode, each translatable field will use the tag `i` for disabling Tr-Id mode, or `tr-id` for enabling Tr-Id mode.
 
+# Examples
+
 ## Example levels
 [Download example TrId and picture translation level](samples/Translation_TrId_Example.zip)
 
 This is a simple example of single level translation that uses Tr-Id method and showing how translation of pictures works.
 
-# Example JSON files
-## Meta-file for single level example (with "by array Id")
+## Example JSON files
+### Meta-file for single level example (with "by array Id")
 `TrId Demo/i18n/translation_metadata.json`
 ```json
 {
@@ -150,7 +162,7 @@ This is a simple example of single level translation that uses Tr-Id method and 
 }
 ```
 
-## Translation file for single level example  (with "by array Id")
+### Translation file for single level example  (with "by array Id")
 `TrId Demo/i18n/translation_ru.json`
 ```json
 {
@@ -179,7 +191,7 @@ This is a simple example of single level translation that uses Tr-Id method and 
 ```
 
 
-## Meta-file for single level example (with TrId)
+### Meta-file for single level example (with TrId)
 `TrId Demo/i18n/translation_metadata.json`
 ```json
 {
@@ -219,7 +231,7 @@ This is a simple example of single level translation that uses Tr-Id method and 
 }
 ```
 
-## Translation file for single level example (with TrId)
+### Translation file for single level example (with TrId)
 `TrId Demo/i18n/translation_ru.json`
 ```json
 {
