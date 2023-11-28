@@ -31,6 +31,8 @@
 * [gameinfo.ini: Customize the game](gameinfo.ini)
 
 ## Hacking
+* [About repository](About-repository)
+* [Considerations for Contributors](Considerations-for-Contributors)
 * [Build the game](Building-the-game)
   * [Linux or xBSD](Building-on-Linux-or-xBSD)
   * [Windows](Building-on-Windows)
@@ -43,7 +45,6 @@
   * [3DS](Building-for-3DS)
   * [Wii](Building-for-Wii)
   * [Wii U](Building-for-Wii-U)
-* [About repository](About-repository)
-* [Project goals](Project-Goals)
+* [Porting](Porting)
 * [CMake parameters](CMake-parameters-explained)
 * [IPC protocol](IPC-protocol)
