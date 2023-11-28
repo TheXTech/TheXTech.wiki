@@ -1,0 +1,18 @@
+We're glad you're interested in the project! Well-implemented PRs that improve TheXTech's compatibility with SMBX64 or add/improve our ports are always welcome. We are also very interested in PRs that add quality-of-life features to base SMBX64 content.
+
+### Project Roadmap
+
+This space will be updated soon.
+
+### TheXTech content standard
+We are in the process of developing a content standard for TheXTech, including new engine features such as multistars, more flexible warps, and world map sections. We are also developing a scripting layer including TheXTech-specific Lua and GLSL ES APIs.
+
+We are being very careful in how we create the TheXTech standard, and we are generally hesitant to accept PRs that add new content to the standard. We intend to maintain indefinite compatibility with all content created for TheXTech 1.3.7+, and this makes it difficult to remove or refactor features once added.
+
+### Ports and limitations
+
+This space will be updated soon.
+
+### An important note
+
+TheXTech is based on the SMBX64 standard, and it also aims for limited compatibility with the other SMBX branches. However, issues or PRs whose purpose is to make the base TheXTech engine imitate any non-SMBX games will be rejected as out-of-scope. It may be possible for user-made asset packs to do similar things once scripting is available.
