@@ -21,7 +21,7 @@ In summary, our main focus is on preservation and accessibility of the existing 
 
 See also:
 - [Considerations for Contributors](https://github.com/Wohlstand/TheXTech/wiki/Considerations-for-Contributors)
-- [Moondust: A Home for New Projects without Limitations](https://github.com/WohlSoft/Moondust-Project/wiki)
+- [Moondust: A Home for New Projects without Limitations (Note: Engine is still in the Alpha stage!)](https://github.com/WohlSoft/Moondust-Project/wiki)
 
 **If a feature request for any goal creates a conflict with a higher-ranking priority, it will be rejected.**
 
