@@ -31,3 +31,13 @@ If an issue is more appropriate for the Moondust project, it will be moved to th
 
 <img alt="The Many Versions of Super Mario Bros. X" src="https://wohlsoft.ru/wiki/images/b/b7/SMBX-Tree-By-Olhi-2020.png">
 
+<!---
+# Moondust: A Home for New Projects without Limitations
+<img align="right" width="128" height="128" src="https://raw.githubusercontent.com/WohlSoft/Moondust-Project/master/Engine/_resources/icon/cat_256.png">
+
+The lead developer of TheXTech, Wohlstand, is also developing the Moondust Project, a modern game engine designed from the bottom up to create new 2D Platformers. Currently it's a work-in-progress. If your project needs a home that allows for more customization than TheXTech, we invite you to share your ideas and wishes here:
+
+https://github.com/WohlSoft/Moondust-Project
+
+GitHub Issues that are deemed unfit for TheXTech but appropriate for Moondust will be moved to its repository.
+--->
