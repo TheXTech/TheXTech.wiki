@@ -69,7 +69,17 @@ They're total of 200 background objects.
 - Block #459-487 (4 frames, 472-487 are slopes)
 
 ## Effects
-WIP
+- Player Death: 3,5,129,130, and 134 (Bidirection)
 
 ## NPC's
 WIP
+
+# Map Objects
+
+## Terrain Tiles
+Most terrain tiles are 32x32 size (1x1), however there're exceptions:
+
+- Terrain #14 and #241: Animated
+- Terrain #27: Animated, 4x4
+- Terrain #8, #12, and #325: 2x2
+- Terrain #9 and #13: 3x3
