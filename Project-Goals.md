@@ -19,24 +19,13 @@ This page seeks to clarify the aims and guidelines for TheXTech's development. T
 ## Summary
 In summary, our main focus is on preservation and accessibility of the existing content standards, while the addition of new gameplay features is more of an optional sidequest. Our team is not trying to introduce further fragmentation into the community. We welcome new content for TheXTech, but Content Creators will have to understand the limitations entailed by the above.
 
+See also:
+- [Considerations for Contributors](https://github.com/Wohlstand/TheXTech/wiki/Considerations-for-Contributors)
+- [Moondust: A Home for New Projects without Limitations](https://github.com/WohlSoft/Moondust-Project/wiki)
+
 **If a feature request for any goal creates a conflict with a higher-ranking priority, it will be rejected.**
 
-## Considerations for contributors
-
-We're glad you're interested in the project! Well-implemented PRs that improve TheXTech's compatibility with SMBX64 or add/improve our ports are always welcome. We are also very interested in PRs that add quality-of-life features to base SMBX64 content.
-
-We are being very careful in how we create the TheXTech content standard, and we are generally hesitant to accept PRs that add new content to the standard.
-
-An important note: TheXTech is based on the SMBX64 standard, and it also aims for limited compatibility with the other SMBX branches. However, issues or PRs whose purpose is to make the base TheXTech engine imitate any non-SMBX games (NOT asset packs, as they're per-user maintained!) will be rejected as out-of-scope.
-
-# Moondust: A Home for New Projects without Limitations
-<img align="right" width="128" height="128" src="https://raw.githubusercontent.com/WohlSoft/Moondust-Project/master/Engine/_resources/icon/cat_256.png">
-
-The lead developer of TheXTech, Wohlstand, is also developing the Moondust Project, a modern game engine designed from the bottom up to create new 2D Platformers. Currently it's a work-in-progress. If your project needs a home that allows for more customization than TheXTech, we invite you to share your ideas and wishes here:
-
-https://github.com/WohlSoft/Moondust-Project
-
-GitHub Issues that are deemed unfit for TheXTech but appropriate for Moondust will be moved to its repository.
+If an issue is more appropriate for the Moondust project, it will be moved to the Moondust repository.
 
 ----
 
