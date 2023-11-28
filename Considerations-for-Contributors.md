@@ -8,7 +8,7 @@ A broad overview of the goals for the project in the next few versions:
 * In-game configuration system
 * Shared-screen and split-screen >2P multiplayer
 * Initial Lua scripting and GLSL ES shader API
-* NetPlay system
+* NetPlay (aka Online Play) system
 
 Please see the Issues that developers have endorsed for a fine-grained list of the development tasks and targets we are currently considering.
 
@@ -26,3 +26,7 @@ We are being very careful in how we create the TheXTech standard, and we are gen
 We maintain ports for a wide variety of systems, and you should take care when developing new features to ensure that the appropriate ports of the game will continue to run with our minimum system requirements (16 MB of RAM and 200 MHz CPU).
 
 If you are interested in contributing new ports to any such systems, please see [[Porting]].
+
+# For non-SMBX64 asset packs
+
+If your asset pack doesn't follow SMBX64 Standard, mark some SMBX64 objects as "Unused".
