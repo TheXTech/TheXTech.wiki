@@ -2,7 +2,15 @@ We're glad you're interested in the project! Well-implemented PRs that improve T
 
 # Project Roadmap
 
-This space will be updated soon.
+A broad overview of the goals for the project in the next few versions:
+
+* Multiple resolution system to play game at non-800x600 resolutions (See #328)
+* In-game configuration system
+* Shared-screen and split-screen >2P multiplayer
+* Initial Lua scripting and GLSL ES shader API
+* NetPlay system
+
+Please see the Issues that developers have endorsed for a fine-grained list of the development tasks and targets we are currently considering.
 
 ## An important note
 
@@ -15,4 +23,6 @@ We are being very careful in how we create the TheXTech standard, and we are gen
 
 # Ports and limitations
 
-This space will be updated soon.
+We maintain ports for a wide variety of systems, and you should take care when developing new features to ensure that the appropriate ports of the game will continue to run with our minimum system requirements (16 MB of RAM and 200 MHz CPU).
+
+If you are interested in contributing new ports to any such systems, please see [[Porting]].
