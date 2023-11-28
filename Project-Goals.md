@@ -1,6 +1,16 @@
 # What TheXTech is and what it is not
 <img align="right" src="https://github.com/Wohlstand/TheXTech/blob/master/resources/icon/thextech_128.png">
 
+<!--
+====================================================================================
+  PLEASE, DON'T EDIT THIS PAGE WITHOUT TALKING TO Wohlstand, 0lhi, and ds-sloth.
+  ANY CHANGES INCLUDING SMALL FIXES MUST BE DISCUSSED WITH MAINTAINERS.
+====================================================================================
+  请不要在没有与 Wohlstand、0lhi 和 ds-sloth 交谈的情况下编辑此页面。 
+  任何更改（包括小修复）都必须与维护人员讨论。
+====================================================================================
+-->
+
 This page seeks to clarify the aims and guidelines for TheXTech's development. This is done to prevent scope bloat, give the developer team orientation on which tasks to focus on, give prospective new developers an understanding of the project's culture, and give Community Members an idea on which feature requests are a good fit for this project.    
 
 ## The central project mission:
