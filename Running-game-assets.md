@@ -7,6 +7,7 @@ This article will help you to install the game from the plain assets package, [d
 - [Running games on Android](Running-game-assets-on-Android)
 - [Running games on 3DS](Running-game-assets-on-3DS)
 - [Running games on Wii](Running-game-assets-on-Wii)
+- [Running games on Wii U](Running-game-assets-on-Wii-U)
 - [Running games on Switch](Running-game-assets-on-Switch)
 - [Running games on Haiku](Running-game-assets-on-Haiku)
 - [Running games in Web-Browser](Running-game-assets-in-Web-Browser)
