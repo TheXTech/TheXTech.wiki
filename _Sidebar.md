@@ -14,6 +14,7 @@
 ## Using
 * [Use the game](Running-and-playing-the-game)
 * [Create levels and episodes](Create-levels-and-episodes-for-TheXTech)
+* [Create asset packs](Create-an-Asset-Pack)
 * Tutorials
   * [Running game assets](Running-game-assets)
   * [Sound FX (Echo/Reverb)](Using-the-Sound-FX-in-your-levels)
