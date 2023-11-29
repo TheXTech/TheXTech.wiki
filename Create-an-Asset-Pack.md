@@ -1,4 +1,4 @@
-**Note: This page is a WIP Draft.**
+# [This page is working in progress]
 
 Asset Packs are Graphics, Musics, sound, or anything-related media files for TheXTech.
 
@@ -37,6 +37,14 @@ Asset Packs are Graphics, Musics, sound, or anything-related media files for The
 ## Backgrounds
 They're total of 58 backgrounds. Backgrounds #40,#49,#50,#51,#52 and #56 scrolls different speed at the certain Y position.
 
+- Animated Backgrounds: #18, #30, #42, #55
+- Slow Animated Backgrounds: #29, #58
+- Double Row Backgrounds: #1, #3, #22 (Attach with Background #2); #35, #37 (Attach with Background #36); 
+- Dual-layer Backgrounds: #9 (Layer 1, slow speed), #10 (Layer 2, constant vertical scroll)
+- Vertical Loop: #5, #25
+
+Animated Backgrounds are 4 frames in SMBX64 Standard.
+
 ## Background Objects
 They're total of 200 background objects.
 
@@ -58,7 +66,7 @@ They're total of 200 background objects.
 - BGO #166
 
 ## Blocks
-
+They're total of 700 blocks.
 ### Lava / Burning
 - Block #30 (4 frames)
 - Block #371 (8 frames)
@@ -67,6 +75,40 @@ They're total of 200 background objects.
 - Block #406
 - Block #420
 - Block #459-487 (4 frames, 472-487 are slopes)
+
+### Special Blocks
+- Block #4 (4 frames, breakable; Transforms to NPC #10 by Timed Switch)
+- Block #5 (4 frames)
+- Block #60 (Breakable, spawns Effect #21; Transforms to Block #192 after hit with item inside; Transforms to NPC #88 by Timed Switch)
+- Block #88 (4 frames, transforms to Block #89 after hit with item inside)
+- Block #89 (4 frames; Transforms to NPC #33 by Timed Switch)
+- Block #90 (spawns Effect #82 for a period after hit without items; Transforms to Block #89 after hit with item inside)
+- Block #188 (Same as Block #60 but spawns Effect #51 instead)
+- Block #193 (4 frames; Transforms to Block #192 after hit)
+- Block #526 (Spawns Effect #107)
+
+Unless stated, According SMBX64 Standard, all blocks with item inside will transform to Block #2 after hit.
+
+### Bumpable Blocks
+- Block #159
+- Block #281
+- Block #615 (2x1)
+
+### Solid Top
+- Block #8
+- Block #69
+- Block #121
+- Block #122
+- Block #123
+- Block #168
+- Block #289
+- Block #290
+- Block #372-375
+- Block #379-382 (4 Frames, slow)
+- Block #389, #391 and #392 (4 Frames)
+- Block #446-448
+- Block #506, #572 (2x2)
+- Block #507, #508 (2x1)
 
 ## Effects
 - Player Death: 3,5,129,130, and 134 (Bidirection)
@@ -77,9 +119,18 @@ WIP
 # Map Objects
 
 ## Terrain Tiles
-Most terrain tiles are 32x32 size (1x1), however there're exceptions:
+Most terrain tiles are 32x32 size (1x1), however there're some exceptions:
 
 - Terrain #14 and #241: Animated
 - Terrain #27: Animated, 4x4
 - Terrain #8, #12, and #325: 2x2
 - Terrain #9 and #13: 3x3
+
+## Sceneries
+WIP
+
+## Path Tiles
+WIP
+
+## Level Tiles
+WIP
