@@ -26,7 +26,7 @@ Please report any bugs in the official Discord chat or make an issue on the Moon
 
 If something doesn't work properly on your platform, you may want to build the Moondust Devkit from the source code after clonning of the Moondust Project repository on the `wip-translator` branch.
 
-**Note 2:** For asset-customized strings, both Asset-specific and Engine General, you have to edit them by using 3rd party text editors.
+**Note 2:** For asset-customized strings, in both Asset-specific and Engine General, you have to edit them by using 3rd party text editors.
 
 # Translation of texts
 The translation system is non-destructive: you don't even required to edit level, world and LunaScript files (such as `lunadll.txt` and `lunaworld.txt`) in order to translate them: you need to create the `i18n` sub-directory at your episode (or at your level's data directory), and create new JSON file named `translation_XXXX.json` (where `XXXX` - should be a language code, for example: `fr` or with a country code `zh-cn`) that will contain the list of translation strings. Once the **Moondust Translator** program will be released, the whole work will go much easier.
