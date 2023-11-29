@@ -4,7 +4,7 @@ We're glad you're interested in the project! Well-implemented PRs that improve T
 
 A broad overview of the goals for the project in the next few versions:
 
-* Multiple resolution system to play game at non-800x600 resolutions (See #328)
+* [Multiple resolution system to play game at non-800x600 resolutions](https://github.com/Wohlstand/TheXTech/pull/328)
 * In-game configuration system
 * Shared-screen and split-screen >2P multiplayer
 * Initial Lua scripting and GLSL ES shader API
