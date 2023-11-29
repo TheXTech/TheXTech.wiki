@@ -2,7 +2,7 @@
 
 Asset Packs are Graphics, Musics, sound, or anything-related media files for TheXTech.
 
-**NOTE: For non-SMBX64 asset packs, you can mark some of the objects as "Unused".**
+**NOTE: TheXTech is a SMBX64-hybrid engine. for non-SMBX64 asset packs, you can mark some of the objects as "Unused".**
 
 # Structure
 
