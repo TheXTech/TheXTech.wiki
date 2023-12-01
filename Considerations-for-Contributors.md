@@ -14,7 +14,7 @@ Please see the Issues that developers have endorsed for a fine-grained list of t
 
 ## An important note
 
-TheXTech is based on the SMBX64 standard, and it also aims for limited compatibility with the other SMBX branches. Therefore, it's a **SMBX64-Hybrid Engine**; So issues or PRs whose purpose is to make the base TheXTech engine imitate any non-SMBX games, will be rejected as **out-of-scope**. However, it may be possible for user-made (or non-SMBX64) asset packs to do similar things once LUA script system is available.
+TheXTech is based on the SMBX64 standard, and it also aims for limited compatibility with the other SMBX branches. Therefore, it's a **SMBX64-Hybrid Engine**; So issues or PRs whose purpose is to make the base TheXTech engine imitate any non-SMBX games, will be rejected as **out-of-scope**. However, it may be possible for user-made asset packs to do similar things once LUA script system is available.
 
 # TheXTech content standard
 We are in the process of developing a content standard for TheXTech, including new engine features such as multistars, more flexible warps, and world map sections. We are also developing a scripting layer including TheXTech-specific Lua and GLSL ES APIs.
