@@ -14,7 +14,7 @@ See our [[Project Goals]] for an explanation of the development goals for the pr
 ## Using
 * [[Use the game|Running and playing the game]] - The explanation of the basic use of the game and its abilities and features.
 * [[Create levels and episodes|Create levels and episodes for TheXTech]] - The manual on how to set up the Moondust (PGE Project) development kit to create levels and episodes targetted to TheXTech engine exclusively.
-* [[Create Asset Packs]] - Guide for creating game asset packs for TheXTech.
+* [[Create an Asset Pack|Create asset packs]] - Guide for creating game asset packs for TheXTech.
 
 ## Advanced use
 * [[Command-line arguments|Command-line-arguments]] - Run the game with various options usually unavailable from the in-game menu.
