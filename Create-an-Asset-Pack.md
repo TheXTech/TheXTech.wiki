@@ -7,20 +7,22 @@ Asset Packs are Graphics, Musics, sound, or anything-related media files for The
 
 # Structure
 
-## Level
+## graphics
+
+### Level
 - Backgrounds (a.k.a. BGP) (background2)
 - Background Objects (a.k.a. Decoration) (background)
 - Blocks (block)
 - Effects (effect)
 - NPC's (Includes Enemies, Objects and NPC's) (npc)
 
-## World Map
+### World Map
 - Terrain Tiles (tile)
 - Sceneries (scene)
 - Path Tiles (path)
 - Level Tiles (level)
 
-## Characters
+### Characters
 - Number 1 (mario)
 - Number 2 (luigi)
 - Number 3 (peach)
@@ -29,9 +31,27 @@ Asset Packs are Graphics, Musics, sound, or anything-related media files for The
 - Mount (yoshi)
 - Map (player)
 
-## Others
+### Others
 - User Interface (ui)
 - Touch Screen Icons (touchscreen)
+
+## fonts
+Font files (Bitmap and TTF) and it's config.
+
+## languages
+Language files. You can also change partial strings to fit the current asset.
+
+## music
+There're 56 musics SMBX64 Standard. More game musics can be added.
+
+## sound
+There're currently 103 (Totally 104) sound effects in TheXTech engine. New sound effects maybe able to put in after Lua system support.
+
+## worlds
+Episodes that need to put in this folder.
+
+## battle
+Levels that exclusive to 2-Player Battle Game.
 
 # Level Objects
 
