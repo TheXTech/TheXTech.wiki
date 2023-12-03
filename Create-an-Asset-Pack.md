@@ -46,6 +46,8 @@ They're total of 58 backgrounds. Backgrounds #40,#49,#50,#51,#52 and #56 scrolls
 
 Animated Backgrounds are 4 frames in SMBX64 Standard.
 
+**Note: Max width is 2048 for low-end device.**
+
 ## Background Objects
 They're total of 200 background objects.
 
