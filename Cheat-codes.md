@@ -22,4 +22,4 @@ There are many ways to type them:
 ## Global cheat codes
 | Cheat    | Description | Min. version |
 |:--------:|:------------|:-----------:|
-| redigitiscool | Enables back the ability to save the game after previous uses of any cheat codes. May work as a trap in some builds of games (when game was built with the `-DENABLE_ANTICHEAT_TRAP=ON` CMake option) | 1.3 |
+| `redigitiscool` | Enables back the ability to save the game after previous uses of any cheat codes. May work as a trap in some builds of games (when game was built with the `-DENABLE_ANTICHEAT_TRAP=ON` CMake option) | 1.3 |
