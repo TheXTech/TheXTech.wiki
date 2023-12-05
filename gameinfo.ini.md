@@ -102,6 +102,8 @@ Example:
 illparkwhereiwant = iridetractor
 ```
 
+See [list of available cheats](Cheat-codes) that can have aliases.
+
 # `[cheats-world-renames]`
 __(since TheXTech 1.3.6)__
 Renames existing cheat codes on the world map only. Every key in this section should contain the original name of the cheat code and the value as a new name of the cheat. The original name of the cheat code will not work.
@@ -111,6 +113,9 @@ Example:
 [cheats-world-renames]
 illparkwhereiwant = pickupbyufo
 ```
+
+See [list of available cheats](Cheat-codes) that can be renamed.
+
 
 # `[cheats-level-aliases]`
 __(since TheXTech 1.3.6)__
@@ -122,6 +127,8 @@ Example:
 donttypethis = destroytheworld
 ```
 
+See [list of available cheats](Cheat-codes) that can have aliases.
+
 # `[cheats-level-renames]`
 __(since TheXTech 1.3.6)__
 Renames existing cheat codes on levels only. Every key in this section should contain the original name of the cheat code and the value as a new name of the cheat. The original name of the cheat code will not work.
@@ -131,3 +138,5 @@ Example:
 [cheats-level-renames]
 needashell = whereismystone
 ```
+
+See [list of available cheats](Cheat-codes) that can be renamed.
