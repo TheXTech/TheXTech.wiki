@@ -8,15 +8,35 @@ There are many ways to type them:
 | Cheat    | Description | Min. version |
 |:--------:|:------------|:-----------:|
 | `needashell` | Adds a green shell into the reserve slot of a player. | 1.3 |
+| `fairymagic` | Turns player into a fairy. | 1.3 |
+| `iceage` | Freezes all surrounding enemies. | 1.3 |
+| `istillplaywithlegos` | Resets all Blocks/Tiles in the level. | 1.3 |
+| `itsrainingmen` | Causes rain if 1UPs. | 1.3 |
+| `donttypethis` | Causes rain of bombs. | 1.3 |
+| `wetwater` | The level you're in becomes a water level, meaning you can swim everywhere. | 1.3 |
+| `needaredshell` | Adds a red shell into the reserve slot of a player. | 1.3 |
+| `needablueshell` | Adds a blue shell into the reserve slot of a player. | 1.3 |
+| `needayellowshell` | Adds a yellow shell into the reserve slot of a player. | 1.3 |
+| `needaturnip` | Adds a turnip into the reserve slot of a player. | 1.3 |
+| `needa1up` | Adds an 1UP into the reserve slot of a player. | 1.3 |
+| `needatanookisuit` | Adds a tanooki suit into the reserve slot of a player. | 1.3 |
+| `needahammersuit` | Adds a hammer suit into the reserve slot of a player. | 1.3 |
+| `hammertime` | Alias to `needahammersuit`. | 1.3.4 |
+| `needamushroom` | Adds a mushroom into the reserve slot of a player. | 1.3 |
+| `needaflower` | Adds a fire flower into the reserve slot of a player. | 1.3 |
+| `niceflower` | Adds an ice flower into the reserve slot of a player (Originally `needaniceflower`, still being compatible). | 1.3 |
+| `needaleaf` | Adds a leaf into the reserve slot of a player. | 1.3 |
+| `needanegg` | Adds an egg into the reserve slot of a player. | 1.3 |
+| `needaplant` | Adds an Toothie into the reserve slot of a player. | 1.3 |
 
 ## World-map-only cheat codes
 | Cheat    | Description | Min. version |
 |:--------:|:------------|:-----------:|
 | `imtiredofallthiswalking` | Open all paths on the world map. | 1.3 |
-| `moonwalk` | Alias to `imtiredofallthiswalking`. | - |
-| `skywalk` | Alias to `imtiredofallthiswalking`. | - |
+| `moonwalk` | Alias to `imtiredofallthiswalking`. | 1.3.4 |
+| `skywalk` | Alias to `imtiredofallthiswalking`. | 1.3.4 |
 | `illparkwhereiwant` | Allows player to walk on the world map outside any paths. | 1.3 |
-| `parkinglot` | Alias to `illparkwhereiwant`. | - |
+| `parkinglot` | Alias to `illparkwhereiwant`. | 1.3.4 |
 | `opensesame` | Opens all exists of the currently standing level. | 1.3 |
 
 ## Global cheat codes
