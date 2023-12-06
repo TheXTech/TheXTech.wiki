@@ -8,10 +8,10 @@ This is a full list of available cheat codes in the TheXTech engine. All cheat c
 | Cheat    | Description | Min. version |
 |:--------:|:------------|:-----------:|
 | `needashell` | Adds a green shell into the reserve slot of a player. | 1.3 |
-| `fairymagic` | Turns player into a fairy. | 1.3 |
+| `fairymagic` | Turns player into fairy (NPC #254). | 1.3 |
 | `iceage` | Freezes all surrounding enemies. | 1.3 |
 | `istillplaywithlegos` | Resets all Blocks/Tiles in the level. | 1.3 |
-| `itsrainingmen` | Causes rain if 1UPs. | 1.3 |
+| `itsrainingmen` | Causes rain of 1-ups (NPC #90). | 1.3 |
 | `donttypethis` | Causes rain of bombs. | 1.3 |
 | `wetwater` | The level you're in becomes a water level, meaning you can swim everywhere. | 1.3 |
 | `needaredshell` | Adds a red shell into the reserve slot of a player. | 1.3 |
