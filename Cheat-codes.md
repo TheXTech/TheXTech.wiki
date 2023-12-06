@@ -28,6 +28,78 @@ There are many ways to type them:
 | `needaleaf` | Adds a leaf into the reserve slot of a player. | 1.3 |
 | `needanegg` | Adds an egg into the reserve slot of a player. | 1.3 |
 | `needaplant` | Adds an Toothie into the reserve slot of a player. | 1.3 |
+| `needagun` | Adds an Gun into the reserve slot of a player. | 1.3 |
+| `needaswitch` | Adds a P switch into the reserve slot of a player. | 1.3 |
+| `needaclock` | Adds a green stopwatch into the reserve slot of a player. | 1.3 |
+| `needabomb` | Adds a bomb into the reserve slot of a player. | 1.3 |
+| `needashoe` | Adds a green shoe into the reserve slot of a player. | 1.3 |
+| `redshoe` | Adds a red shoe into the reserve slot of a player (Originally `needaredshoe`, still being compatible). | 1.3 |
+| `blueshoe` | Adds a red shoe into the reserve slot of a player (Originally `needablueshoe`, still being compatible). | 1.3 |
+| `shadowstar` | Makes player texture being fully black and allows going through walls in this state. | 1.3 |
+| `ibakedacakeforyou` | Turns playable character ID into 3. | 1.3 |
+| `itsamepeach` | Alias to `ibakedacakeforyou`. | 1.3.4 |
+| `anothercastle` | Turns playable character ID into 4. | 1.3 |
+| `itsametoad` | Alias to `anothercastle`. | 1.3.4 |
+| `iamerror` | Turns playable character ID into 5. | 1.3 |
+| `itsamelink` | Alias to `iamerror`. | 1.3.4 |
+| `itsamemario` | Turns playable character ID into 1. | 1.3 |
+| `plumberboy` | Alias to `itsamemario`. | 1.3.4 |
+| `moustacheman` | Alias to `itsamemario`. | 1.3.4 |
+| `itsameluigi` | Turns playable character ID into 2. | 1.3 |
+| `greenmario` | Alias to `itsameluigi`. | 1.3.4 |
+| `supermario200` | Spawns 200 playable characters. | 1.3.6.1 |
+| `supermario128` | Spawns 128 playable characters. | 1.3 |
+| `supermario64` | Spawns 64 playable characters. | 1.3 |
+| `supermario32` | Spawns 32 playable characters. | 1.3 |
+| `supermario16` | Spawns 16 playable characters. | 1.3 |
+| `supermario8` | Spawns 8 playable characters. | 1.3 |
+| `supermario4` | Spawns 4 playable characters. | 1.3 |
+| `supermario2` | Spawns 2 playable characters. | 1.3 |
+| `1player` | Switch to single player (removes the second player or all other spawned playable characters). | 1.3 |
+| `2player` | Switch to two-player mode (adds the second player). | 1.3 |
+| `wariotime` | Turn all enemies on the screen into coins. | 1.3 |
+| `carkeys` | Spawns a key in hands of player (Originally `wherearemycarkeys`, still being compatible). | 1.3 |
+| `boingyboing` | Spawns a springboard in hands of player. | 1.3 |
+| `bombsaway` | Spawns a bomb in hands of player. | 1.3 |
+| `firemissiles` | Spawns a bullet in hands of player. | 1.3 |
+| `burnthehousedown` | Spawns a Flamethrower in hands of player. | 1.3 |
+| `hellfire` | Alias to `burnthehousedown`. | 1.3.4 |
+| `upandout` | Spawns a Propeller Block in hands of player. | 1.3 |
+| `powhammer` | Spawns a POW in hands of player. | 1.3 |
+| `hammerinmypants` | Spawns a Hammer Brother in hands of player. | 1.3 |
+| `rainbowrider` | Spawns a rainbow shell in hands of player. | 1.3 |
+| `greenegg` | Spawns a green egg in hands of player. | 1.3 |
+| `blueegg` | Spawns a blue egg in hands of player. | 1.3 |
+| `yellowegg` | Spawns a yellow egg in hands of player. | 1.3 |
+| `redegg` | Spawns a red egg in hands of player. | 1.3 |
+| `blackegg` | Spawns a black egg in hands of player. | 1.3 |
+| `purpleegg` | Spawns a purple egg in hands of player. | 1.3 |
+| `pinkegg` | Spawns a pink egg in hands of player. | 1.3 |
+| `coldegg` | Spawns a cyan egg in hands of player. | 1.3 |
+| `stophittingme` | Damages health of player for one point, or kills them if health is too low. | 1.3 |
+| `uncle` | Alias to `stophittingme`. | 1.3.4 |
+| `stickyfingers` | Enables/Disables the "Grab all" mode. Player will be able to grab absolutely any NPC. | 1.3 |
+| `captainn` | Allows player to stop time by pressing the pause button (Does not work if "Pause" is set on the "Esc" key). | 1.3 |
+| `flamethrower` | Fire Flower, Ice Flower and Hammer Bro Suit shoot much faster. | 1.3 |
+| `moneytree` | Coins could go up very quickly, giving you a lot of 1-UPs. | 1.3 |
+| `donthurtme` | Enables god mode. Doesn't protects from the falling into the pit. | 1.3 |
+| `godmode` | Alias to `donthurtme`. | 1.3.4 |
+| `wingman` | Makes flying power-ups works without limits. | 1.3 |
+| `tooslow` | Disables maximum speed limit. Player will be able to run extremely fast (Originally `sonicstooslow`, but still compatible). | 1.3 |
+| `ahippinandahoppin` | Unlimited jumping, player will be able to jump in the air. | 1.3 |
+| `jumpman` | Alias to `ahippinandahoppin`. | 1.3.4 |
+| `framerate` | Shows your framerate on the top-left part of the game's screen. **This doesn't turn off the ability to save.** | 1.3 |
+| `speeddemon` | Turns the maximum framerate mode. The game would go extremely fast on powerful systems with fast video cards. | 1.3 |
+| `getmeouttahere` | Quits the level when card roulette exit process went soft-locked. | 1.3.6.1 |
+| `newleaf` | Disables the majority of cheat effects that got been previously enabled. | 1.3.6.1 |
+| `holytrinity` | Enables shadow mode, God mode, and unlimited jump at once, or disables these effects back. | 1.3.6.1 |
+| `passerby` | Alias to `holytrinity`. | 1.3.6.1 |
+| `essentials` | Enables super-speed, shadow mode, god mode and unlimited jump at once, or disables these effects back. | 1.3.6.1 |
+| `holyfour` | Alias to `essentials`. | 1.3.6.1 |
+| `foundmycarkey` | Triggers a keyhole exit. | 1.3.6.1 |
+| `lifegoals` | Triggers a goal tape exit. | 1.3.6.1 |
+| `mysteryball` | Triggers a mystery ball exit. | 1.3.6.1 |
+| `itsvegas` | Triggers a card rouletter exit. | 1.3.6.1 |
 
 ## World-map-only cheat codes
 | Cheat    | Description | Min. version |
