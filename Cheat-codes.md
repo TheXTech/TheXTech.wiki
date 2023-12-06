@@ -90,16 +90,16 @@ This is a full list of available cheat codes in the TheXTech engine. All cheat c
 | `jumpman` | Alias to `ahippinandahoppin`. | 1.3.4 |
 | `framerate` | Shows your framerate on the top-left part of the game's screen. **This doesn't turn off the ability to save.** | 1.3 |
 | `speeddemon` | Turns the maximum framerate mode. The game would go extremely fast on powerful systems with fast video cards. | 1.3 |
-| `getmeouttahere` | Quits the level when card roulette exit process went soft-locked. | 1.3.6.1 |
+| `getmeouttahere` | Quits the level when card roulette exit (Code 1) process went soft-locked. | 1.3.6.1 |
 | `newleaf` | Disables the majority of cheat effects that got been previously enabled. | 1.3.6.1 |
 | `holytrinity` | Enables shadow mode, God mode, and unlimited jump at once, or disables these effects back. | 1.3.6.1 |
 | `passerby` | Alias to `holytrinity`. | 1.3.6.1 |
 | `essentials` | Enables super-speed, shadow mode, god mode and unlimited jump at once, or disables these effects back. | 1.3.6.1 |
 | `holyfour` | Alias to `essentials`. | 1.3.6.1 |
-| `foundmycarkey` | Triggers a keyhole exit. | 1.3.6.1 |
-| `lifegoals` | Triggers a goal tape exit. | 1.3.6.1 |
+| `foundmycarkey` | Triggers a keyhole exit (Code 4). | 1.3.6.1 |
+| `lifegoals` | Triggers a goal tape exit (Code 8). | 1.3.6.1 |
 | `mysteryball` | Triggers a mystery ball exit. | 1.3.6.1 |
-| `itsvegas` | Triggers a card rouletter exit. | 1.3.6.1 |
+| `itsvegas` | Triggers a card rouletter exit (Code 1). | 1.3.6.1 |
 
 ## World-map-only cheat codes
 | Cheat    | Description | Min. version |
