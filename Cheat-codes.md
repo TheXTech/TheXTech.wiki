@@ -1,6 +1,6 @@
 This is a full list of available cheat codes in the TheXTech engine. All cheat codes of the original SMBX Engine do still work. **However**, if you want to make an alias or rename them via `gameinfo.ini` file, you may need to verify this table to ensure that your alias will work. Otherwise, you may get an issue [like this](https://github.com/Wohlstand/TheXTech/issues/656) one.
 
-There are many ways to type them:
+**There are many ways to type them:**
 - **By keyboard:** just press letter buttons in order to type desired cheat code. No special terminals needed, just type during the game work. You may want to open the pause menu to suspend the work of the game.
 - **By input dialogue:** on mobile devices or consoles, or anywhere also, when you configure the gamepad button in the controller profile setup to show the cheat input dialogue, it's possible to type a cheat code using the pop-up dialogue using a game controller or a touchscreen.
 
