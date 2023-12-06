@@ -109,7 +109,7 @@ This is a full list of available cheat codes in the TheXTech engine. All cheat c
 | `skywalk` | Alias to `imtiredofallthiswalking`. | 1.3.4 |
 | `illparkwhereiwant` | Allows player to walk on the world map outside any paths. | 1.3 |
 | `parkinglot` | Alias to `illparkwhereiwant`. | 1.3.4 |
-| `opensesame` | Opens all exists of the currently standing level. | 1.3 |
+| `opensesame` | Opens all exists of the currently standing level. | 1.3.7 |
 
 ## Global cheat codes
 | Cheat    | Description | Min. version |
