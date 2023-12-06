@@ -35,7 +35,7 @@ The executable of the TheXTech engine has support for command-line arguments to 
   * `opengles`^1 - Hardware accelerated OpenGL ES (mobile) 2.0+ render.
   * `opengl11`^1 - Hardware accelerated OpenGL 1.1~2.0 render (legacy).
   * `opengles11`^1 - Hardware accelerated OpenGL ES 1.1 (legacy).
-* `--vsync` - Limit the framerate to the screen refresh rate.
+* `--vsync` - Limit the framerate to the screen refresh rate. Therefore, game speed is 12/13 multiplier due to the framerate of SMBX64 is 65 FPS.
 * `--show-battery-status` - Display the battery status indicator (if available)
   * `0` - Never show (Default)
   * `1` - Show on fullscreen only when the battery low
