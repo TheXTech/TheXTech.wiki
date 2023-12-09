@@ -39,7 +39,7 @@ Asset Packs are Graphics, Musics, sound, or anything-related media files for The
 Font files (Bitmap and TTF) and it's config.
 
 ## languages
-Language files. You can also change partial strings to fit the current asset.
+Language files. You can also change partial strings (Includes general strings) to fit the current asset.
 
 ## music
 There're 56 musics SMBX64 Standard. More game musics can be added.
