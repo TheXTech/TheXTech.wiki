@@ -48,7 +48,7 @@ You can save your level and world maps in modern LVLX and WLDX formats as they a
 * World maps have their own directory (by the same method as levels) that allows you to avoid the episode root directory being filled by the world map resources.
 
 ## Using a modern development kit
-You need to simply download the [standalone Moondust Devkit (former PGE Project Devkit)](https://wohlsoft.ru/projects/Moondust/#downloads) (You will need the **laboratory** version!) and take the [latest "TheXTech SDK" configuration package](https://github.com/Wohlstand/TheXTech-SDK). 
+You need to simply download the **laboratory** version of [standalone Moondust Devkit (former PGE Project Devkit)](https://wohlsoft.ru/projects/Moondust/_laboratory/) and take the [latest "TheXTech SDK" configuration package](https://github.com/Wohlstand/TheXTech-SDK). 
 
 ### How to prepare the development kit
 * [Download](https://wohlsoft.ru/projects/Moondust/_laboratory/) the latest **laboratory** version of the Moondust Project kit for your platform
