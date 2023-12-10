@@ -77,16 +77,14 @@ Usually, the level testing should work out of box without the necessary to re-co
 This editor is introduced in the TheXTech version 1.3.6. Its main purpose is to be used on portable and mobile devices, or as a tiny alternative on the desktop. However, it doesn't handle all features of TheXTech. This editor is based on the code of the default editor of SMBX 1.3.
 
 ### Using the classic development kit of SMBX 1.3
-You can use the same tools as you used to develop episodes for the original SMBX 1.3 (including the classic built-in editor of the old game). The new engine doesn't include its editor (until TheXTech 1.3.6), instead, you have two options to get the editor for this engine:
-* Do use the vanilla Editor and have all limits as SMBX 1.3
-* Do development in the modern Moondust Editor that will allow you to use brand-new features of the engine that were inaccessible from the old editor
+You also can use the same tools as you used to develop episodes for the original SMBX 1.3 (including the classic built-in editor of the old game), the result thing should just work on TheXTech normally.
 
 ### Or even using SMBX-38A Editor to make TheXTech episode
 You also can use the SMBX-38A editor to develop episodes for TheXTech normally as the game can read SMBX-38A files. However, you should pay attention that there are not all functions of SMBX-38A supported by TheXTech:
 
 **Important note:** Due to several critical bugs that prevent normal work of some SMBX-38A levels, highly recommend targeting your episode to the TheXTech 1.3.6 and higher.
 
-**Important note 2:** Until to claim episode is compatible with TheXTech, please carefully test it on this engine and make sure there is no unexpected behaviour happening here.
+**Important note 2:** Until to claim that episode is compatible with TheXTech, please carefully test it on this engine and make sure there is no unexpected behaviour happening here.
 
 ### Unique features of SMBX-38A supported by TheXTech
 - **Levels**
