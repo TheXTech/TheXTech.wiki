@@ -8,6 +8,17 @@ Asset Packs are Graphics, Musics, sound, or anything-related media files for The
 
 # Structure
 
+## Game Asset Settings
+
+- .nomedia - Prevent to detect media files in the game asset
+- editor.ini - Game Editor Settings / Arrangements
+- [[gameinfo.ini]] - Game Asset Settings
+- Intro/Title Level ["introset" folder, or intro.lvl(x)]
+- Outro/Credits Level [outro.lvl(x)]
+- thextech.ini - A special file that need to be forced portable.
+- music.ini - Asset-global Music List
+- sounds.ini - Asset-global Sound Effect List; More SFX should be controlled via Lua script system in the future, instead of this file.
+
 ## graphics
 
 ### Level
