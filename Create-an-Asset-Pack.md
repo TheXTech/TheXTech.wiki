@@ -2,7 +2,7 @@
 
 Asset Packs are Graphics, Musics, sound, or anything-related media files for TheXTech.
 
-**NOTE: TheXTech is a SMBX64-hybrid engine, and it's used by researching of Moondust Project. For non-SMBX64 (advanced) asset packs, you can mark some of the objects as "Unused".**<br>
+**NOTE: TheXTech is a SMBX64-hybrid engine. It's also a project that used by researching of Moondust Project. For non-SMBX64 (advanced) asset packs, you can mark some of the objects as "Unused".**<br>
 **NOTE 2: New features that doesn't belong to TheXTech core engine, should go to Asset Pack instead. Might be doable after Lua script system support.**<br>
 **NOTE 3: This page might need to be rewritten after Lua script system support.**
 
