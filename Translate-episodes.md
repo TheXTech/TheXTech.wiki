@@ -150,7 +150,7 @@ One of sub-sections that stores translations and setup for one file. For differe
   - `"tit"` - The translation of level title.
   - `"tit-n"` - The note of translator for the level title translation.
   - `"orig"` - **Translation file only (not meta-data file)**. The copy of original level title text. Never used actually, just a hint for translators who edit the JSON file manually.
-- `"title"` - The translated title of episode. It must be equal to the title at the root of the translation (`"(space)episode_title"` field).
+- `"title"` - This field must be same as `"(space)episode_title"` in the [Root](#Root) section.
 - `"title-orig"` - The original title of episode. Never used in the game, just a hint for translators who prefer edit JSON files directly.
 
 #### LunaScript files
