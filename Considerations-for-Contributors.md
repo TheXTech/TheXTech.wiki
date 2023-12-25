@@ -7,7 +7,7 @@ A broad overview of the goals for the project in the next few versions:
 * [Multiple resolution system to play game at non-800x600 resolutions](https://github.com/Wohlstand/TheXTech/pull/328)
 * In-game configuration system
 * Shared-screen and split-screen >2P multiplayer
-* Initial Lua scripting and GLSL ES shader API
+* [Initial Lua scripting](https://github.com/Wohlstand/TheXTech/issues/472) and GLSL ES shader API
 * NetPlay (aka Online Play) system
 
 Please see the Issues that developers have endorsed for a fine-grained list of the development tasks and targets we are currently considering.
