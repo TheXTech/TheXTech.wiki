@@ -18,7 +18,7 @@ Asset Packs are Graphics, Musics, sound, or anything-related media files for The
 - Outro/Credits Level [outro.lvl(x)]
 - thextech.ini - A special file that need to be forced portable.
 - music.ini - Asset-global Music List
-- sounds.ini - Asset-global Sound Effect List; More SFX should be controlled via Lua script system in the future, instead of this file.
+- sounds.ini - Asset-global Sound Effect List; More SFX should be controlled via Lua script system in the future, instead of this file. Affects load time.
 
 ## graphics
 
