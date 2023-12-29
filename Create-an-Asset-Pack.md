@@ -18,7 +18,7 @@ Asset Packs are Graphics, Musics, sound, or anything-related media files for The
 - Outro/Credits Level [outro.lvl(x)]
 - thextech.ini - A special file that need to be forced portable.
 - music.ini - Asset-global Music List
-- sounds.ini - Asset-global Sound Effect List; More SFX should be controlled via Lua script system in the future, instead of this file. Affects load time.
+- sounds.ini - Asset-global Pre-load Sound Effect List; More SFX should be controlled via Lua script system in the future, instead of this file. Affects load time.
 
 ## graphics
 
@@ -60,7 +60,7 @@ Language files. You can also change partial strings (Includes general strings) t
 There're 56 musics SMBX64 Standard. More game musics can be added.
 
 ## sound
-There're currently 103 (Totally 104) sound effects in TheXTech engine. New sound effects maybe able to put in after Lua system support.
+There're currently 103 (Totally 104) sound effects to be pre-loaded in TheXTech engine. New sound effects maybe able to put in after Lua system support.
 
 ## worlds
 Episodes that need to put in this folder.
