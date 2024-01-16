@@ -10,6 +10,18 @@ This section contains the generic settings of the game.
 - **editor-edge-scroll** - (`true/false`) **Added in 1.3.6** Allow scrolling through scene by pointing/touching edges of the screen.
 - **language** - (`string`) **Added in 1.3.6.1** Specifies the desired language for game translations. If `"auto"`, uses the detected system locale.
 
+# [logging]
+This section allows you to setup the logging of game's workflow.
+- **log-path** - (`string`) An absolute path to the custom logging directory. If empty, log files will be saved in the default location (i.e. the `logs` sub-directory at the user-side game directory).
+- **max-log-count** - (`integer`) The number of log files being kept in the logs directory. Oldest log files will be removed automatically. Default is 10.
+- **log-level** - (`disabled/fatal/critical/warning/info/debug`) - Specify the level of the logging:
+  - `disabled` (also `nolog`, or `off`) - Completely disables the logging into files.
+  - `fatal` - Only fatal errors will be logged.
+  - `critical` - Only critical and fatal errors will be logged.
+  - `warning` - In additional to critical and fatal errors, warning messages also will be logged.
+  - `info` - (_As of TheXTech 1.3.6.3_) In additional to warnings, critical and fatal errors, there are special info messages will be logged. Default in release builds of TheXTech since 1.3.6.3.
+  - `debug` - Do log everything, including detailed description of the internal workflow. Do use this level if you want to figure for the possible failure, or you want to send a detailed bug report. Default in debug builds and in TheXTech of 1.3.6.2 and older. **Note:** If you set this log level, you may notice some performance problems on devices with a slow storage access speed (some mobile devices, computers with slow or overloaded HDDs, and consoles like 3DS, Wii, Wii U, etc.).
+
 # [video]
 _As of TheXTech 1.3.6.1_
 - **render=** - (`sw/hw/opengl/opengles/opengl11/opengles11`) Allows you to set one of the available rendering modes:
