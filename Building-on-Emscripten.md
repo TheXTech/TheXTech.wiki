@@ -37,6 +37,10 @@ The build of this on Linux or macOS is suggested. Windows didn't test but should
        -DTHEXTECH_GAME_NAME_TITLE="Super Mario Bros. X - Web Edition" \
        -DTHEXTECH_CREDITS_URL="www.SuperMarioBrosX.org" \
        -DTHEXTECH_CREDITS_TITLE="Super Mario Bros. X" \
+       -DTHEXTECH_MANIFEST_NAME="SMBX on TheXTech" \
+       -DTHEXTECH_MANIFEST_DESC="Play Super Mario Bros. X on TheXTech v1.3.x" \
+       -DTHEXTECH_MANIFEST_ID="smbx-thextech" \
+       -DTHEXTECH_DEPLOY_URL="https://yourdomain.net/smbx-on-web/" \
        -DPGE_PRELOAD_ENVIRONMENT="/path/to/your/assets/directory"
    ```
    * Where `-DPGE_PRELOAD_ENVIRONMENT=` - the full path to the directory that contains all game assets (In simple words, the directory of SMBX game content: graphics, music, sounds, episodes, battle levels, intro/outro levels, and no executables and DLLs).
@@ -45,6 +49,10 @@ The build of this on Linux or macOS is suggested. Windows didn't test but should
    * Where `-DTHEXTECH_GAME_NAME_TITLE=` - the title of the game.
    * Where `-DTHEXTECH_CREDITS_URL=` - the homepage URL that will be shown at the credits screen.
    * Where `-DTHEXTECH_CREDITS_TITLE=` - the game title that appears at the credits screen.
+   * Where `-DTHEXTECH_MANIFEST_NAME=` - the short name that will be used if your game is installed as a web app.
+   * Where `-DTHEXTECH_MANIFEST_DESC=` - a longer description that will be used if your game is installed as a web app.
+   * Where `-DTHEXTECH_MANIFEST_ID=` - a unique identifier for the game; no more than one installation on your server should use this
+   * Where `-DTHEXTECH_DEPLOY_URL=` - the URL prefix where your game will be deployed. This must be an https URL except for local debug testing, where `http://localhost:8000/` or `http://localhost:8080/` are acceptable with the correct browser config.
 
 
 3. Run building
