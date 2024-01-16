@@ -1,0 +1,1 @@
+In order to run game pacakges on Haiku, please follow the [build manual for Haiku](Building-on-Haiku).
