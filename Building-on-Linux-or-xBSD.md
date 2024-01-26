@@ -22,25 +22,27 @@ sudo yum install gcc gcc-c++ git cmake ninja-build SDL2-devel libpng-devel openj
 
 ## Building
 
-1. **Clone repository:**
+These instructions should work regardless of your experience, but they don't include all the explanations of how systems like git submodules or the CMake configure/build process work. Please look these up if you have any confusion as you are building.
+
+1. **Clone repository and submodules:**
    ```bash
-   git clone https://github.com/Wohlstand/TheXTech.git
+   git clone --recurse-submodules https://github.com/Wohlstand/TheXTech.git
+   cd TheXTech
    ```
 
-2. **Make sure all submodules were pulled, otherwise, it won't build:**
+   If your version of git doesn't support `--recurse-submodules`, you cloned without it, or a new submodule has been added to the repository since you cloned: manually initialize and update all submodules. **Otherwise, it won't build.**
    ```bash
-   cd TheXTech
    git submodule init
    git submodule update
    ```
 
-3. **Make the building directory:**
+2. **Make the building directory:**
    ```bash
    mkdir build
    cd build
    ```
 
-4. **Run a CMake configuring:**
+3. **Run a CMake configuring:**
 
    **For the local debugging**
    ```bash
@@ -52,7 +54,7 @@ sudo yum install gcc gcc-c++ git cmake ninja-build SDL2-devel libpng-devel openj
    cmake -G Ninja -DCMAKE_BUILD_TYPE=Debug ..
    ```
 
-   **To produce the release build you plan to share with others**
+   **To produce the release build you plan to share with others (this example uses Ninja)**
    ```bash
    cmake -G Ninja \
        -DCMAKE_BUILD_TYPE=MinSizeRel \
@@ -65,7 +67,7 @@ sudo yum install gcc gcc-c++ git cmake ninja-build SDL2-devel libpng-devel openj
 
    **A note for ppc64xx builds:** Please add the `-DUSE_FREEIMAGE_SYSTEM_LIBS=ON` flag to use PNG and JPEG libraries from the system if the project gets unbuildable.
 
-5. **Run the build itself:**
+4. **Run the build itself:**
 
    If you generated regular GNU Makefiles in the last step:
    ```bash
@@ -73,7 +75,7 @@ sudo yum install gcc gcc-c++ git cmake ninja-build SDL2-devel libpng-devel openj
    make -j 4
    ```
 
-   If you generated `build.ninja` files (using `cmake -G Ninja ...`) in the last step:
+   If you generated `build.ninja` files (using `cmake -G Ninja ...`, such as in the release example) in the last step:
    ```bash
    # Or run a Ninja build
    ninja
