@@ -66,14 +66,20 @@ sudo yum install gcc gcc-c++ git cmake ninja-build SDL2-devel libpng-devel openj
    **A note for ppc64xx builds:** Please add the `-DUSE_FREEIMAGE_SYSTEM_LIBS=ON` flag to use PNG and JPEG libraries from the system if the project gets unbuildable.
 
 5. **Run the build itself:**
+
+   If you generated regular GNU Makefiles in the last step:
    ```bash
    # Run regular GNU Make build with 4 parallel tasks (suggested on 4-core CPU, if you have more cores, use a different number than 4)
    make -j 4
    ```
+
+   If you generated `build.ninja` files (using `cmake -G Ninja ...`) in the last step:
    ```bash
    # Or run a Ninja build
    ninja
    ```
+
+   Now, you should be able to find your binaries in `output/bin`. See the next section for how to run them!
 
 ## Running and debugging a build
 The built game will not work until you will prepare the game root. Please prepare the game root until you will be able to run a game. The game root by default is located in your home directory and you can have multiple builds with different configurations and modes, all will use the same game root directory at your home directory.
