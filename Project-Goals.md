@@ -1,5 +1,5 @@
 # What TheXTech is and what it is not
-<img align="right" src="https://github.com/Wohlstand/TheXTech/blob/master/resources/icon/thextech_128.png">
+<img align="right" src="https://raw.githubusercontent.com/Wohlstand/TheXTech/main/resources/icon/thextech_128.png">
 
 <!--
 ====================================================================================
