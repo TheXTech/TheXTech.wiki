@@ -19,7 +19,7 @@ This manual will help you to convert the packed game into TheXTech-compatible fo
    * On macOS, open the terminal, change the directory into game root (type `cd`, then type a Space, and then, drag and drop the directory of the game into the terminal. Then, hit Enter), and then, paste into terminal the `bash gfx-convert-lin.sh`, and hit Enter.
 4. **The script will ask you, whether is need to remove all old GIFs while the conversion process or keep them?**:
    * Press the Y key to remove all old GIFs after conversion. If you choose this, you will be unable to run the game using your old executable.
-   * Or oress N to keep these old GIFs after conversion.
+   * Or press N to keep these old GIFs after conversion.
    * Once the conversion process will finish, you will see the message in the terminal that tells about finishing the conversion process. Simply press any key, and close the terminal.
 5. **Download the compatible executable of TheXTech to run the game:**
    * Open [THIS page](https://wohlsoft.ru/projects/TheXTech/#links) if you want to use the **stable version of TheXTech**, or [THIS page](Fresh-devel-builds) if you want to use the **development version** (if you want to test new features before the next stable release).
