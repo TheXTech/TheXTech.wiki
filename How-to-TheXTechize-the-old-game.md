@@ -46,4 +46,4 @@ You can turn the packed game into the full-featured TheXTech assets package, the
 - Create a nicer animated background for the Android launcher: You can select any picture as the launcher background, and you can make it animated: your picture should contain set o frames in vertical sequence.
 - You can quickly pack the game assets without unnecessary files (game saves, logs, settings, executables) if you run one of two scripts:
   - Bash script `create_package.sh` to pack the game into the tar.gz or 7z format.
-  - CMD script for Windows `create_package.cmd` to pack the game into the 7z archive. You are required to install the 7-zip on your computer and make sure the `7z.exe` is available in the PATH environment.
+  - CMD script for Windows `create_package.cmd` to pack the game into the 7z archive. You are required to install the [7-zip](https://www.7-zip.org/) on your computer and make sure the `7z.exe` is available in the PATH environment.
