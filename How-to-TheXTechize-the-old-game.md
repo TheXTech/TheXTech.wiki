@@ -9,7 +9,7 @@ This manual will help you to convert the packed game into TheXTech-compatible fo
 **Important note: There are only games based on the SMBX 1.3 supported. Games based on the SMBX2 or SMBX-38A are NOT supported.**
 
 1. **Download the conversion kit archive and mix the content with the packed game's root:**
-   * Download and unpack the archive of desired SMBX-based game at any convenient directory.
+   * Download and unpack the archive of desired SMBX-based game at any convenient directory. If you already have it, just use it as-is.
    * [Download](https://wohlsoft.ru/projects/TheXTech/_downloads/thextech-convert-kit.zip) the conversion kit arcive by the link from above.
    * Unpack ALL the content of the conversion kit archive (thextech-convert-kit.zip) into the root of the SMBX-based game that you want to convert. Every file inside is important. **Keep an eye on your antivirus, it may steal some of these files into its quarantine, so, be careful.**
 2. M**ake sure the old game executable is named "smbx.exe"** (or "asmbxt.exe" and "a2mbxt.exe"), otherwise, you will be not able to convert hardcoded resources into the compatible format. If the main game's executable has a different name, please rename it to "smbx.exe" by yourself.
