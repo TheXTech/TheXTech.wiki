@@ -23,11 +23,11 @@ This manual will help you to convert the packed game into TheXTech-compatible fo
    * Once the conversion process will finish, you will see the message in the terminal that tells about finishing the conversion process. Simply press any key, and close the terminal.
 5. **Download the compatible executable of TheXTech to run the game:**
    * Open [THIS page](https://wohlsoft.ru/projects/TheXTech/#links) if you want to use the **stable version of TheXTech**, or [THIS page](Fresh-devel-builds) if you want to use the **development version** (if you want to test new features before the next stable release).
-   * Find the "Plain engine" section and take the version that is compatible with your platform.
+   * Find the "Plain engine" (or "Plain runtime") section and take the version that is compatible with your platform. If there is no pre-built executables for your platform, you may want to [compile it from the source code](Building-the-game) following the manual.
    * Open the archive, and the sub-directory isnide (if presented), take all its content:
       * **For Linux:** It will be a `thextech` at Linux archives. Places it into the game's root directory among other files.
       * **For Windows:** It will be the `thextech.exe` and multiple DLL files. Unpack all these files into the game root directory. They should be placed among other files in that directlry.
-      * **For macOS:** It will be an app bundle named `TheXTech.app`. You should follow [THIS manual](Running-game-assets-on-macOS) to make the game work. Treat your recently-converted game as an assets pack, menuoned in the manual.
+      * **For macOS:** It will be an app bundle named `TheXTech.app`. You should follow [THIS manual](Running-game-assets-on-macOS) to make the game work. Treat your recently-converted game as an assets pack, mentioned in the manual.
    * P.S. You can use the Andriod version of TheXTech to run the game (You can put all the content of your game into the phone's storage, but any without executables), and then, select the directory of the game via the launcher screen of the game.
 6. Try to launch the "thextech" application, the game should work now.
 7. Optionally, edit the "[gameinfo.ini](gameinfo.ini)" file and change the game title and character names for consistency, overlook, and other options.
