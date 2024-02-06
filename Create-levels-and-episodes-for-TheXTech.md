@@ -52,7 +52,7 @@ You need to simply download the **laboratory** version of [standalone Moondust D
 
 ### How to prepare the development kit
 * [Download](https://wohlsoft.ru/projects/Moondust/_laboratory/) the latest **laboratory** version of the Moondust Project kit for your platform
-* [Download](https://github.com/Wohlstand/TheXTech-SDK/archive/refs/heads/main.zip) the content of the "TheXTech SDK" repository and install it:
+* [Download](https://github.com/Wohlstand/TheXTech-SDK/archive/refs/heads/stable-1.3.6.x.zip) the content of the "TheXTech SDK" repository and install it:
   * **Note: If you install the Moondust Project on Windows using Online Installer, you can skip this step.**
   * Find the directory for configuration packages of the Moondust Project
     * On Windows, if you downloaded the portable package, the configuration packages directory is the "configs" at the same directory as executables
