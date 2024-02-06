@@ -5,11 +5,11 @@ This engine has full compatibility with almost all old episodes developed for SM
 
 ## Content
 * [New features of TheXTech engine](#new-features-of-thextech-engine)
-* [Using a modern development kit](#using-a-modern-development-kit)
+* [Using a modern development kit (RECOMMENDED)](#using-a-modern-development-kit)
 * [Alternative ways to develop episodes for TheXTech](#alternative-ways-to-develop-episodes-for-thextech)
   * [Using the built-in experimental editor](#using-built-in-experimental-editor)
-  * [Using the classic development kit of SMBX 1.3](#using-the-classic-development-kit-of-smbx-13)
-  * [Or even using SMBX-38A Editor to make TheXTech episode](#or-even-using-smbx-38a-editor-to-make-thextech-episode)
+  * [Using the classic development kit of SMBX 1.3 (NOT RECOMMENDED)](#using-the-classic-development-kit-of-smbx-13)
+  * [Or even using SMBX-38A Editor to make TheXTech episode (NOT RECOMMENDED)](#or-even-using-smbx-38a-editor-to-make-thextech-episode)
 
 ## New features of TheXTech engine
 Together with the full compatibility with episodes of the old format, TheXTech gives you a lot of new features you can use in your episodes.
