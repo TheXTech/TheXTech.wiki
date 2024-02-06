@@ -48,6 +48,8 @@ You can save your level and world maps in modern LVLX and WLDX formats as they a
 * World maps have their own directory (by the same method as levels) that allows you to avoid the episode root directory being filled by the world map resources.
 
 ## Using a modern development kit
+**This is an officially RECOMMENDED way of levels and episode development ways.**
+
 You need to simply download the **laboratory** version of [standalone Moondust Devkit (former PGE Project Devkit)](https://wohlsoft.ru/projects/Moondust/_laboratory/) and take the [latest "TheXTech SDK" configuration package](https://github.com/Wohlstand/TheXTech-SDK). 
 
 ### How to prepare the development kit
@@ -77,7 +79,7 @@ Usually, the level testing should work out of box without the necessary to re-co
 This editor is introduced in the TheXTech version 1.3.6. Its main purpose is to be used on portable and mobile devices, or as a tiny alternative on the desktop. However, it doesn't handle all features of TheXTech. This editor is based on the code of the default editor of SMBX 1.3.
 
 ### Using the classic development kit of SMBX 1.3
-You also can use the same tools as you used to develop episodes for the original SMBX 1.3 (including the classic built-in editor of the old game), the result thing should just work on TheXTech normally.
+You also can use the same tools as you used to develop episodes for the original SMBX 1.3 (including the classic built-in editor of the old game), the result thing should just work on TheXTech normally. **This way is NOT recommended as you will don't have any access to any new functionality of TheXTech.**
 
 ### Or even using SMBX-38A Editor to make TheXTech episode
 You also can use the SMBX-38A editor to develop episodes for TheXTech normally as the game can read SMBX-38A files. However, you should pay attention that there are not all functions of SMBX-38A supported by TheXTech:
