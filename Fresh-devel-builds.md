@@ -1,4 +1,11 @@
-There are links to all in-development and experimental versions for TheXTech engine and games built with it:
+There are links to all in-development and experimental versions for TheXTech engine and games built with it. There are automatical builds based on the latest state of the `main` branch. These builds may contain very new features and bugfixes ~~as well, as contain even more of new bugs of course, otherwise these builds aren't exeprimental~~.
+
+**Important note:** Any brand new functions that can be found in these builds, may be alternated in any time and can be incompatible until they gets standardized.
+
+# Variants of download:
+- [Plain runtime engine](#plain-runtime) - Engine only, without resources.
+- [Engine + "Adventures of Demo" resources](#adventures-of-demo-game) - A spin-off game from the A2XT universe by [Talkhaus](https://talkhaus.raocow.com).
+- [Engine + "Super Mario Bros. X" resources](#super-mario-bros-x-game) - The fan game about Mario, direct continuation of the original SMBX 1.3.
 
 ***
 
