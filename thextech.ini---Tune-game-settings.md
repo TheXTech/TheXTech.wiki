@@ -28,7 +28,7 @@ _As of TheXTech 1.3.6.1_
   - `hw` - Auto-select the renderer.
   - `sw` - SDL2 renderer with software rendering mode; has the highest system compatibility but poor performance and few features.
   - `sdl2` - SDL2 hardware-accelerated mode, automatically falls back into the software rendering mode if not available. Has high performance and compatibility but missing features needed to properly display some `GIF` bitmasks.
-  - `opengl` - Default Render for since 1.3.6.4. Desktop OpenGL renderer using all modern features, in beta as of 1.3.6.1. Has high performance and supports `GIF` bitmasks. Will support additional features in future releases.
+  - `opengl` - Default Render since 1.3.6.4. Desktop OpenGL renderer using all modern features, in beta as of 1.3.6.1. Has high performance and supports `GIF` bitmasks. Will support additional features in future releases.
   - `opengles` - Mobile / web OpenGL renderer using all modern features, in beta as of 1.3.6.1. See notes above.
   - `opengl11` - Desktop OpenGL renderer using only legacy (1997) functionality, in beta as of 1.3.6.1. Has moderate performance and supports `GIF` bitmasks. Supports no other extra features.
   - `opengles11` - Mobile OpenGL renderer using only legacy functionality, in beta as of 1.3.6.1. See notes above.
@@ -55,8 +55,8 @@ _As of TheXTech 1.3.6.1_
   - **off** - Don't show episode title (default)
   - **on** - Show episode title with an opaque text.
   - **transparent** - Show the episode with the half-opacity text.
-- internal-width = Width of Game Window Size (1.3.7+)
-- internal-height = Height of Game Window Size (1.3.7+)
+- **internal-width** = Width of Game Window Size (1.3.7+)
+- **internal-height** = Height of Game Window Size (1.3.7+)
 
 # [recent]
 **Added in 1.3.5.3** This section tracks recently opened episodes to highlight them in the menu
