@@ -59,7 +59,7 @@ Outro (credits) scene behaviour customization.
 
 # `[credits]`
 Tune the credits list.
-- **font** - (integer) The built-in font type number used to print the text. Default 4.
+- **font** - (integer) The built-in font type number used to print the text. Default 5 since 1.3.6.4, and 4 before 1.3.6.3.
 - **homepage** - (string) The last line is shown at the credits. Usually the home page is shown. Can be replaced with a phrase such as "Thanks for playing our game!", etc.
 - **game-credit-X** - (string) Additional credits lines. The "X" is the counter of additional lines. You should start it with 1, and for every new line, increase the value. Lines will continue until the next number will not be specified in the section.
 
