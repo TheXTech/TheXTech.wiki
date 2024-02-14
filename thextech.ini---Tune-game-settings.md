@@ -7,7 +7,6 @@ This section contains the generic settings of the game.
 - **record-gameplay** - (`true/false`) **Added in 1.3.6** Enable recording of special demo files which can be played by engine in the future. You may send these demos with the level file to give a bug reproduction example.
 - **use-native-osk** - (`true/false`) **Added in 1.3.6** (Android only) Use the native text typing dialog with Android's on-screen keyboard.
 - **enable-editor** - (`true/false`) **Added in 1.3.6** Enable an experimental built-in editor.
-- **editor-edge-scroll** - (`true/false`) **Added in 1.3.6** Allow scrolling through scene by pointing/touching edges of the screen.
 - **language** - (`string`) **Added in 1.3.6.1** Specifies the desired language for game translations. If `"auto"`, uses the detected system locale.
 
 # [logging]
@@ -50,7 +49,6 @@ _As of TheXTech 1.3.6.1_
   - **low** - Show when power is beneath 35%.
   - **fullscreen** - At fullscreen, show always.
   - **on** - Show always.
-- **osk-fill-screen** - (`true/false`) **Added in 1.3.6** Show built-in on-screen keyboard in fullscreen. Use this option if the on-screen keyboard looks too small on your hardware.
 - **show-episode-title** - (`off/on/transparent`) **Added in 1.3.6** Show an episode title during normal gameplay.
   - **off** - Don't show episode title (default)
   - **on** - Show episode title with an opaque text.
@@ -119,12 +117,14 @@ These settings got deprecated/replaced/removed since the specified version numbe
 **These parameters got moved into the [video] section as of TheXTech 1.3.5.2**
 - **frame-skip=** - (`true/false`) Enables frame-skipping, which should help to improve the game speed on slow machines.
 - **show-fps=** - (`true/false`) Enables the FPS Counter at the top-left corner. Will display the current framerate with a green font.
+- **editor-edge-scroll** - (`true/false`) **1.3.6 to 1.3.6.3 ONLY** Allow scrolling through scene by pointing/touching edges of the screen.
 
 ## [video]
 Deprecated video parameters
 - **render=**
   - `vsync` **[DEPRECATED as of 1.3.6.1]** - SDL2 hardware-accelerated mode with vertical synchronization is enabled (Use **vsync** at [video](#video) section instead).
 - **scale-down-all-textures** - (`true/false`) **[DEPRECATED since 1.3.6]**, This option is an eqivalent of the `scale-down-textures = all`.
+- **osk-fill-screen** - (`true/false`) **1.3.6 to 1.3.6.3 ONLY** Show built-in on-screen keyboard in fullscreen. Use this option if the on-screen keyboard looks too small on your hardware.
 
 ## [render]
 **REMOVED as of 1.3.5.2; Please see the [video](#video) section instead.**
