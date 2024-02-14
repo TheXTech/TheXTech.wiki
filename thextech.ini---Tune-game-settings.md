@@ -54,6 +54,8 @@ _As of TheXTech 1.3.6.1_
   - **off** - Don't show episode title (default)
   - **on** - Show episode title with an opaque text.
   - **transparent** - Show the episode with the half-opacity text.
+- internal-width = Width of Game Window Size (1.3.7+)
+- internal-height = Height of Game Window Size (1.3.7+)
 
 # [recent]
 **Added in 1.3.5.3** This section tracks recently opened episodes to highlight them in the menu
