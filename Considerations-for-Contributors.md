@@ -12,9 +12,17 @@ A broad overview of the goals for the project in the next few versions:
 
 Please see the Issues that developers have endorsed for a fine-grained list of the development tasks and targets we are currently considering.
 
-## An important note
+## An important note on the scope of TheXTech
 
 TheXTech is based on the SMBX64 standard, and it also aims for limited compatibility with the other SMBX branches. Therefore, it's a **SMBX64-Hybrid Engine**; So issues or PRs whose purpose is to make the base TheXTech engine imitate any non-SMBX games, will be rejected as **out-of-scope**, and such discussions will be categorized as "TheXTech Game Asset Pack" topic. See [[Asset Pack tutorial|Create-an-Asset-Pack]] for more details.
+
+## A note on "bugfixes"
+
+TheXTech is a faithful reproduction of the SMBX 1.3 engine, so a number of things that may appear to be bugs to a user or contributor may actually be TheXTech reproducing SMBX 1.3 logic intended. Please see [Types of Bugs](https://github.com/Wohlstand/TheXTech/wiki/Types-of-bugs) for a categorization of types of bugs.
+
+PRs fixing native bugs and critical vanilla bugs are always welcome (but you may be asked to justify that the bug in question is indeed critical).
+
+Fixes for other vanilla bugs are not a good first contribution to the engine, due to the considerations we need to employ when faced with these. You are welcome to file an issue for any vanilla peculiarities you discover, but we are unlikely to fix them.
 
 # TheXTech content standard
 We are in the process of developing a content standard for TheXTech, including new engine features such as multistars, more flexible warps, and world map sections. We are also developing a scripting layer including TheXTech-specific Lua and GLSL ES APIs.
