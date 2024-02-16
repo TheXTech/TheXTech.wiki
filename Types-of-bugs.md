@@ -8,7 +8,7 @@ The TheXTech project is known as a direct continuation of the original SMBX engi
 
 * **Vanilla bug**: it's a bug that got inherited from the original SMBX 1.3 engine and still gets reproduced in the TheXTech. Vanilla bugs have the next sub-categories:
   * **Peculiarity** - a case that doesn't act as expected, but doesn't really hurt the player. We usually don't change these, but they are very useful to document. Speedrunners may use these.
-  * **Bug** - a case that could hurt the player's situation. We usually fix these, but the fixes are often only enabled in Modern Mode.
-  * **Critical bug** - a case that leads to an unfair death, a softlock, or an engine crash. We always fix these, and enable the fix in all modes except strict SMBX 1.3 compatibility mode.
+  * **Bug** - a case that could hurt the player's situation. We often fix these, but the fixes are often only enabled in Modern Mode.
+  * **Critical bug** - a case that leads to an unfair death, a softlock, or an engine crash. We almost always fix these, and enable the fix in all modes except strict SMBX 1.3 compatibility mode.
 
 To identify is the reported bug vanilla or native, you should use [this version of the VB6-SMBX](https://github.com/Wohlstand/smbx-experiments/releases) to verify the behaviour to ensure. It's a modified build of VB6-SMBX based on its original source code and has been extended to simplify its usage during verification process. It also allows you to record GIF demos using the F11 key.
