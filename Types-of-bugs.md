@@ -1,4 +1,4 @@
-# [This article is a draft]
+(This article is a work in progress)
 
 The TheXTech project is known as a direct continuation of the original SMBX engine of version 1.3 which was ported from VB6 into C++. The resulting port is very accurate, so, along with SMBX 1.3's physics behaviour and features, it inherits a large number of the original engine's bugs. And therefore, all reported bugs gets assigned to specific type:
 
