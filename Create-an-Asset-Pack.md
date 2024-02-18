@@ -30,7 +30,7 @@ force-portable = true
 - Backgrounds (a.k.a. BGP) (background2) - Total 58
 - Background Objects (a.k.a. Decoration) (background) - Total 200
 - Blocks (block) - Total 700
-- Effects (effect) - Total 161
+- Effects (effect) - Total 148
 - NPC's (Includes Enemies, Objects and NPC's) (npc) - Total 300
 
 ### World Map
@@ -156,7 +156,7 @@ Unless stated, According SMBX64 Standard, all blocks with item inside will trans
 - Player Death: 3,5,129,130, and 134 (Bidirection)
 
 ## NPC's
-WIP
+- NPC's 293-300 are currently unusable.
 
 # Map Objects
 
