@@ -27,17 +27,17 @@ force-portable = true
 ## graphics
 
 ### Level
-- Backgrounds (a.k.a. BGP) (background2)
-- Background Objects (a.k.a. Decoration) (background)
-- Blocks (block)
-- Effects (effect)
-- NPC's (Includes Enemies, Objects and NPC's) (npc)
+- Backgrounds (a.k.a. BGP) (background2) - Total 58
+- Background Objects (a.k.a. Decoration) (background) - Total 200
+- Blocks (block) - Total 700
+- Effects (effect) - Total 161
+- NPC's (Includes Enemies, Objects and NPC's) (npc) - Total 300
 
 ### World Map
-- Terrain Tiles (tile)
-- Sceneries (scene)
-- Path Tiles (path)
-- Level Tiles (level)
+- Terrain Tiles (tile) - Total 400
+- Sceneries (scene) - Total 100
+- Path Tiles (path) - Total 100
+- Level Tiles (level) - Total 100
 
 ### Characters
 - Number 1 (mario)
