@@ -3,7 +3,7 @@
 - [Build the game](build-the-game)
 - [Running and debugging a build](#running-and-debugging-a-build)
 
-## Intro
+# Intro
 
 The game should work with MinGW-w64 (both 32 and 64-bit), Clang, or with MSVC at least 2015 on your choice. A compiler must support the C++11 standard. With the MSVC 2019 and CMake, you also can produce the ARM64 build.
 
@@ -11,19 +11,34 @@ The game should work with MinGW-w64 (both 32 and 64-bit), Clang, or with MSVC at
 
 After you will install compiler toolchains, [CMake](https://cmake.org/download/), [Git](https://git-scm.com/download/win), and (optionally) a [Ninja-Build](https://github.com/ninja-build/ninja/releases) (You need to put an EXE file into any folder available in PATH environment, for example, the same place where your compiler executables are placed), you can run the build!
 
-- **Clone repository:**
-   ```cmd
-   git clone https://github.com/TheXTech/TheXTech.git
-   ```
-   **CAUTION:** If you met the "path too long" errors during the cloning process, you can switch to another directory where you want to clone the repository, making sure the path is shorter (for example `C:\Repos`, or `E:\myproj`) to avoid the "path too long" error while cloning some of the dependencies.
 
-- **Make sure all submodules were pulled, otherwise, it won't build:**
-   ```cmd
-   cd TheXTech
-   git submodule init
-   git submodule update
-   ```
-   Keep a note that these commands usually print nothing.
+# Preparing to build
+Before to start the build, you should obtain the source code for TheXTech. You can use the stable version as well as the latest in-development to test out any new experimental features and receive any further bugfixes earlier.
+
+### Stable version
+If you want to build the stable version, you can simply download the source code archive from the official site or from GitHub releases:
+- Download the source code archive from the [TheXTech's official page](https://wohlsoft.ru/projects/TheXTech/#links-src).
+- Or download the source code archive from one of [GitHub releases pages](https://github.com/TheXTech/TheXTech/releases).
+
+And then, unpack the archive and open the terminal at the just-now unpacked directory that contains the source code for TheXTech.
+
+**Important note:** Please **never** use the "Source code" links at Github releases: **they are broken**. Instead, download the **thextech-full-src-v`*.*.*`.tar.gz** or **thextech-full-src-v`*.*.*`.tar.bz2** or **thextech-full-src-v`*.*.*`.zip** archive.
+
+This project uses submodules and GitHub is unable to create source code packages that includes submodules too.
+
+### Development version
+If you want to build the latest in-development version, then, instead of downloading the archive, you can clone the repository itself by running this in a terminal (please open the terminal at the directory where you want to put the clonned repository, so, you will know where it is):
+```bat
+git clone https://github.com/TheXTech/TheXTech.git
+```
+Then, Make sure all submodules have been pulled, otherwise, **it won't build**:
+```bat
+cd TheXTech
+git submodule init
+git submodule update
+```
+Keep a note that these commands usually print nothing.
+
 
 # Build the game
 
@@ -42,20 +57,20 @@ This is the simplest way to build the project on Windows.
 1. Run the MSYS2 installer as per [https://www.msys2.org#installation](https://www.msys2.org/#installation) steps 1 to 4.
 2. Run "MSYS2 MinGW 64-bit" from the start menu, to open an MSYS2 command line. (To be clear, you really want to run the "MinGW 64-bit" version, not any of the other MSYS2 options).
 3. Run the following command to install the required programs (git, gcc, cmake, ninja) in MSYS2:
-   ```
+   ```bash
    pacman --noconfirm --needed -S git mingw-w64-x86_64-toolchain mingw-w64-x86_64-cmake mingw-w64-x86_64-ninja
    ```
 
-### Download the project
-4. Run the following command to get TheXTech via Git, including all submodules, though not including unnecessary history:
+### Open the project directory
+4. Run the following command to change the current directory to the TheXTech's source code directory:
+   ```bash
+   cd /c/path/to/TheXTech/
    ```
-   git clone --depth 1 --recurse-submodules --shallow-submodules https://github.com/TheXTech/TheXTech.git
-   ```
+   **Pro tip:** You can just type the `cd ` (with a space at end), and then, drag and drop the TheXTech source code directory to the terminal window, and then, the full path will be pasted, and then you can hit the Enter to change the directory.
 
 ### Running the build
-5. Enter the TheXTech directory that was just created, and build it by running the following commands one by one:
-   ```
-   cd TheXTech
+5. At the TheXTech directory, create the build directory and build the project itself by running the following commands one by one:
+   ```bash
    mkdir build
    cd build
    cmake -G Ninja -DCMAKE_BUILD_TYPE=Debug ..
@@ -64,7 +79,7 @@ This is the simplest way to build the project on Windows.
    (For a release build, which may run faster, replace "Debug" with "MinSizeRel")
 
 6. If all worked correctly, you will now have a build of the program in the subdirectory output/bin. You can open the directory in Windows Explorer with the following command to take a look:
-   ```
+   ```bash
    explorer $(cygpath -w $(realpath output/bin))
    ```
    At this point, you need a game root directory to actually be running it. This is a matter of downloading the game assets and making a "worlds" folder. See ["Running and debugging a build"](#running-and-debugging-a-build) for more details.
@@ -76,30 +91,32 @@ Use this method only condition when you really don't want to use the MSYS enviro
 1. Before starting the work, you should install the [MinGW-w64](https://www.mingw-w64.org/) toolchain into your system and make sure the "bin" directory is listed in the `PATH` environment. Also, you will need to install the [CMake](https://cmake.org/) and (optionally) [Ninja build](https://ninja-build.org/) (To install it, simply unpack the downloaded executable into MinGW's bin directory). Once your build environment is ready, open the command line at the repository's directory and follow the next step.
 
 2. **Make the building directory:**
-   ```cmd
+   ```bat
    md build
    cd build
    ```
 
 3. **Run a CMake configuring from a command line:**
    If you going to use the MinGW toolchain, be sure the "bin" folder of the necessary toolchain is available in the PATH environment!
-   ```cmd
-   # when you want to use the regular GNU Make
+   ```bat
+   rem when you want to use the regular GNU Make
    cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Debug ..
    ```
-   ```cmd
-   # OR when you want to use Ninja which does better parallel processes management
+   ```bat
+   ren OR when you want to use Ninja which does better parallel processes management
    cmake -G Ninja -DCMAKE_BUILD_TYPE=Debug ..
    ```
    **A note:** if you going to deploy a release build, the "MinSizeRel" configuration is suggested.
 
 4. **Run the build itself:**
-   ```cmd
-   # Run regular GNU Make build with 4 parallel tasks (suggested on 4-core CPU, if you have more cores, use a different number than 4)
+   ```bat
+   rem Run regular GNU Make build with 4 parallel tasks
+   rem (suggested on 4-core CPU, if you have more cores, use a different number than 4)
    mingw32-make -j 4
    ```
-   ```cmd
-   # Or run a Ninja build
+   If you generated `build.ninja` files (using `cmake -G Ninja ...`, such as in the release example) in the last step:
+   ```bat
+   rem Or run a Ninja build
    ninja
    ```
 

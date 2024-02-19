@@ -20,29 +20,45 @@ sudo dnf install gcc gcc-c++ git cmake ninja-build SDL2-devel libpng-devel openj
 sudo yum install gcc gcc-c++ git cmake ninja-build SDL2-devel libpng-devel openjpeg-devel alsa-lib-devel
 ```
 
-## Building
-
+# Build
 These instructions should work regardless of your experience, but they don't include all the explanations of how systems like git submodules or the CMake configure/build process work. Please look these up if you have any confusion as you are building.
 
-1. **Clone repository and submodules:**
-   ```bash
-   git clone --recurse-submodules https://github.com/TheXTech/TheXTech.git
-   cd TheXTech
-   ```
+## Preparing to build
+Before to start the build, you should obtain the source code for TheXTech. You can use the stable version as well as the latest in-development to test out any new experimental features and receive any further bugfixes earlier.
 
-   If your version of git doesn't support `--recurse-submodules`, you cloned without it, or a new submodule has been added to the repository since you cloned: manually initialize and update all submodules. **Otherwise, it won't build.**
-   ```bash
-   git submodule init
-   git submodule update
-   ```
+### Stable version
+If you want to build the stable version, you can simply download the source code archive from the official site or from GitHub releases:
+- Download the source code archive from the [TheXTech's official page](https://wohlsoft.ru/projects/TheXTech/#links-src).
+- Or download the source code archive from one of [GitHub releases pages](https://github.com/TheXTech/TheXTech/releases).
 
-2. **Make the building directory:**
+And then, unpack the archive and open the terminal at the just-now unpacked directory that contains the source code for TheXTech.
+
+**Important note:** Please **never** use the "Source code" links at Github releases: **they are broken**. Instead, download the **thextech-full-src-v`*.*.*`.tar.gz** or **thextech-full-src-v`*.*.*`.tar.bz2** or **thextech-full-src-v`*.*.*`.zip** archive.
+
+This project uses submodules and GitHub is unable to create source code packages that includes submodules too.
+
+### Development version
+If you want to build the latest in-development version, then, instead of downloading the archive, you can clone the repository itself by running this in a terminal (please open the terminal at the directory where you want to put the clonned repository, so, you will know where it is):
+```bash
+git clone --recurse-submodules https://github.com/TheXTech/TheXTech.git
+```
+If your version of git doesn't support `--recurse-submodules`, you cloned without it, or a new submodule has been added to the repository since you cloned: manually initialize and update all submodules. **Otherwise, it won't build.**
+```bash
+git submodule init
+git submodule update
+```
+
+
+## Building
+At the TheXTech's source code directory, run next commands in the terminal:
+
+1. **Make the building directory:**
    ```bash
    mkdir build
    cd build
    ```
 
-3. **Run a CMake configuring:**
+2. **Run a CMake configuring:**
 
    **For the local debugging**
    ```bash
@@ -65,23 +81,24 @@ These instructions should work regardless of your experience, but they don't inc
    ..
    ```
 
-   **A note for ppc64xx builds:** Please add the `-DUSE_FREEIMAGE_SYSTEM_LIBS=ON` flag to use PNG and JPEG libraries from the system if the project gets unbuildable.
+   **A note for ppc64xx builds:** If build fails on your systems with PNG build errors, please add the `-DUSE_FREEIMAGE_SYSTEM_LIBS=ON` flag to use PNG and JPEG libraries from the system if the project gets unbuildable.
 
-4. **Run the build itself:**
+3. **Run the build itself:**
 
    If you generated regular GNU Makefiles in the last step:
    ```bash
-   # Run regular GNU Make build with 4 parallel tasks (suggested on 4-core CPU, if you have more cores, use a different number than 4)
+   # Run regular GNU Make build with 4 parallel tasks
+   # (suggested on 4-core CPU, if you have more cores, use a different number than 4)
    make -j 4
    ```
 
    If you generated `build.ninja` files (using `cmake -G Ninja ...`, such as in the release example) in the last step:
    ```bash
-   # Or run a Ninja build
    ninja
    ```
 
    Now, you should be able to find your binaries in `output/bin`. See the next section for how to run them!
+
 
 ## Running and debugging a build
 The built game will not work until you will prepare the game root. Please prepare the game root until you will be able to run a game. The game root by default is located in your home directory and you can have multiple builds with different configurations and modes, all will use the same game root directory at your home directory.

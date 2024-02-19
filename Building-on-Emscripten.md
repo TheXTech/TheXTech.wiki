@@ -2,6 +2,33 @@ Emscripten build process is most similar to building on Linux, with one note: yo
 
 Before beginning work, installation of the Emscripten toolchain is required (this manual suggested: https://emscripten.org/docs/getting_started/downloads.html).
 
+
+## Preparing to build
+Before to start the build, you should obtain the source code for TheXTech. You can use the stable version as well as the latest in-development to test out any new experimental features and receive any further bugfixes earlier.
+
+### Stable version
+If you want to build the stable version, you can simply download the source code archive from the official site or from GitHub releases:
+- Download the source code archive from the [TheXTech's official page](https://wohlsoft.ru/projects/TheXTech/#links-src).
+- Or download the source code archive from one of [GitHub releases pages](https://github.com/TheXTech/TheXTech/releases).
+
+And then, unpack the archive and open the terminal at the just-now unpacked directory that contains the source code for TheXTech.
+
+**Important note:** Please **never** use the "Source code" links at Github releases: **they are broken**. Instead, download the **thextech-full-src-v`*.*.*`.tar.gz** or **thextech-full-src-v`*.*.*`.tar.bz2** or **thextech-full-src-v`*.*.*`.zip** archive.
+
+This project uses submodules and GitHub is unable to create source code packages that includes submodules too.
+
+### Development version
+If you want to build the latest in-development version, then, instead of downloading the archive, you can clone the repository itself by running this in a terminal (please open the terminal at the directory where you want to put the clonned repository, so, you will know where it is):
+```bash
+git clone https://github.com/TheXTech/TheXTech.git
+```
+Then, Make sure all submodules have been pulled, otherwise, **it won't build**:
+```bash
+cd TheXTech
+git submodule init
+git submodule update
+```
+
 ## Prepare assets folder which will be packed
 To make your game work, you need to prepare an assets folder that will be embedded in your final build.
 1. First off, create a directory in any convenient place.
@@ -9,9 +36,10 @@ To make your game work, you need to prepare an assets folder that will be embedd
    * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-smbx13-assets-full.7z)
    * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-adventure-of-demo-assets-full.7z)
 3. After unpacking an archive, make "worlds" and "battle" folders and put your episode(s) and battle levels you want to include with your build of a game. Modify the content of stuff you would customize, etc.
-4. Be sure no junk and old game saves are left in your episodes (save*.sav files). Examples of junk files were `Thumbs.db` and siblings, "Desktop.ini", ".DS_Store" on macOS, etc.
+4. Be sure no junk and old game saves are left in your episodes (`save*.sav` files). Examples of junk files were `Thumbs.db` and siblings, `desktop.ini`, `.DS_Store` on macOS, etc.
 
-## Building the stuff
+
+## Building
 The build of this on Linux or macOS is suggested. Windows didn't test but should be possible.
 
 1. Open a terminal in the root of the Emscripten toolchain, and execute the next command:
@@ -71,3 +99,4 @@ The build of this on Linux or macOS is suggested. Windows didn't test but should
    python3 -m http.server
    ```
    And then, you can open in your browser the `http://127.0.0.1:8000/thextech.html` and try a game in action.
+

@@ -8,7 +8,10 @@ Once DevkitPro is installed, you'll be using the CMake parameter `-DCMAKE_TOOLCH
 For example:
 ```bash
 # Simplest Nintendo Switch cross-compilation example
-cmake -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Switch.cmake -DCMAKE_INSTALL_PREFIX=$DEVKITPRO/portlibs/switch
+cmake \
+   -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Switch.cmake \
+   -DCMAKE_INSTALL_PREFIX=$DEVKITPRO/portlibs/switch
+   ..
 ```
 
 You are required to install the **switch-sdl2** package using the `dkp-pacman` utility, for example on Linux and or on macOS:
@@ -17,57 +20,72 @@ You are required to install the **switch-sdl2** package using the `dkp-pacman` u
 sudo dkp-pacman -S switch-sdl2
 ```
 
+## Preparing to build
+Before to start the build, you should obtain the source code for TheXTech. You can use the stable version as well as the latest in-development to test out any new experimental features and receive any further bugfixes earlier.
+
+### Stable version
+If you want to build the stable version, you can simply download the source code archive from the official site or from GitHub releases:
+- Download the source code archive from the [TheXTech's official page](https://wohlsoft.ru/projects/TheXTech/#links-src).
+- Or download the source code archive from one of [GitHub releases pages](https://github.com/TheXTech/TheXTech/releases).
+
+And then, unpack the archive and open the terminal at the just-now unpacked directory that contains the source code for TheXTech.
+
+**Important note:** Please **never** use the "Source code" links at Github releases: **they are broken**. Instead, download the **thextech-full-src-v`*.*.*`.tar.gz** or **thextech-full-src-v`*.*.*`.tar.bz2** or **thextech-full-src-v`*.*.*`.zip** archive.
+
+This project uses submodules and GitHub is unable to create source code packages that includes submodules too.
+
+### Development version
+If you want to build the latest in-development version, then, instead of downloading the archive, you can clone the repository itself by running this in a terminal (please open the terminal at the directory where you want to put the clonned repository, so, you will know where it is):
+```bash
+git clone https://github.com/TheXTech/TheXTech.git
+```
+Then, Make sure all submodules have been pulled, otherwise, **it won't build**:
+```bash
+cd TheXTech
+git submodule init
+git submodule update
+```
+
 
 # Building
+At the TheXTech's source code directory, run next commands in the terminal:
 
-1. **Clone repository:**
-   ```bash
-   # Clone TheXTech repo
-   git clone https://github.com/TheXTech/TheXTech.git
-   ```
-
-2. **Make sure all submodules have been pulled, otherwise, it won't build:**
-   ```bash
-   cd TheXTech
-   git submodule init
-   git submodule update
-   ```
-
-3. **Make the building directory:**
+1. **Make the building directory:**
    ```bash
    mkdir build-switch
    cd build-switch
    ```
 
-4. **Run CMake configuration:**
+2. **Run CMake configuration:**
 
    **For the optimized, fast build**
    ```bash
    # when you want to use the regular GNU Make
    cmake -DCMAKE_BUILD_TYPE=MinSizeRel \
-            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Switch.cmake ..
+         -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Switch.cmake ..
    ```
    ```bash
    # OR when you want to use Ninja which does better parallel processes management
    cmake -G Ninja -DCMAKE_BUILD_TYPE=MinSizeRel \
-            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Switch.cmake ..
+         -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Switch.cmake ..
    ```
 
    **For a slower, debug build (useful for symbols)**
    ```bash
    # when you want to use the regular GNU Make
    cmake -DCMAKE_BUILD_TYPE=Debug \
-            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Switch.cmake ..
+         -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Switch.cmake ..
    ```
    ```bash
    # OR when you want to use Ninja which does better parallel processes management
    cmake -G Ninja -DCMAKE_BUILD_TYPE=Debug \
-            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Switch.cmake ..
+         -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/Switch.cmake ..
    ```
 
-5. **Run the build itself:**
+3. **Run the build itself:**
    ```bash
-   # Run regular GNU Make build with 4 parallel tasks (suggested on 4-core CPU, if you have more cores, use a different number than 4)
+   # Run regular GNU Make build with 4 parallel tasks
+   # (suggested on 4-core CPU, if you have more cores, use a different number than 4)
    make -j 4
    ```
    ```bash

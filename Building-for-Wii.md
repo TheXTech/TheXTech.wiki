@@ -27,28 +27,43 @@ sudo cmake --build build-wii --target install
 
 **Note:** To avoid possible conflict with installed libraries, we will make our own "wii-local" directory to store our custom library builds.
 
-# Building
 
-1. **Clone repository:**
-   ```bash
-   # Clone TheXTech repo
-   git clone https://github.com/TheXTech/TheXTech.git
-   ```
+## Preparing to build
+Before to start the build, you should obtain the source code for TheXTech. You can use the stable version as well as the latest in-development to test out any new experimental features and receive any further bugfixes earlier.
 
-2. **Make sure all submodules have been pulled, otherwise, it won't build:**
-   ```bash
-   cd TheXTech
-   git submodule init
-   git submodule update
-   ```
+### Stable version
+If you want to build the stable version, you can simply download the source code archive from the official site or from GitHub releases:
+- Download the source code archive from the [TheXTech's official page](https://wohlsoft.ru/projects/TheXTech/#links-src).
+- Or download the source code archive from one of [GitHub releases pages](https://github.com/TheXTech/TheXTech/releases).
 
-3. **Make the building directory:**
+And then, unpack the archive and open the terminal at the just-now unpacked directory that contains the source code for TheXTech.
+
+**Important note:** Please **never** use the "Source code" links at Github releases: **they are broken**. Instead, download the **thextech-full-src-v`*.*.*`.tar.gz** or **thextech-full-src-v`*.*.*`.tar.bz2** or **thextech-full-src-v`*.*.*`.zip** archive.
+
+This project uses submodules and GitHub is unable to create source code packages that includes submodules too.
+
+### Development version
+If you want to build the latest in-development version, then, instead of downloading the archive, you can clone the repository itself by running this in a terminal (please open the terminal at the directory where you want to put the clonned repository, so, you will know where it is):
+```bash
+git clone https://github.com/TheXTech/TheXTech.git
+```
+Then, Make sure all submodules have been pulled, otherwise, **it won't build**:
+```bash
+cd TheXTech
+git submodule init
+git submodule update
+```
+
+## Building
+At the TheXTech's source code directory, run next commands in the terminal:
+
+1. **Make the building directory:**
    ```bash
    mkdir build-wii
    cd build-wii
    ```
 
-4. **Run CMake configuration:**
+2. **Run CMake configuration:**
 
    **For the optimized, fast build**
    ```bash
@@ -82,9 +97,10 @@ sudo cmake --build build-wii --target install
             -DCMAKE_INSTALL_PREFIX=$DEVKITPRO/portlibs/wii ..
    ```
 
-5. **Run the build itself:**
+3. **Run the build itself:**
    ```bash
-   # Run regular GNU Make build with 4 parallel tasks (suggested on 4-core CPU, if you have more cores, use a different number than 4)
+   # Run regular GNU Make build with 4 parallel tasks
+   # (suggested on 4-core CPU, if you have more cores, use a different number than 4)
    make -j 4
    ```
    ```bash

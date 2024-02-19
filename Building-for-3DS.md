@@ -13,62 +13,82 @@ cmake -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/3DS.cmake
 
 A patched version of the SDL2 is built as a part of the build process for TheXTech.
 
-# Building
+## Preparing to build
+Before to start the build, you should obtain the source code for TheXTech. You can use the stable version as well as the latest in-development to test out any new experimental features and receive any further bugfixes earlier.
 
-1. **Clone repository:**
-   ```bash
-   # Clone TheXTech repo
-   git clone https://github.com/TheXTech/TheXTech.git
-   ```
+### Stable version
+If you want to build the stable version, you can simply download the source code archive from the official site or from GitHub releases:
+- Download the source code archive from the [TheXTech's official page](https://wohlsoft.ru/projects/TheXTech/#links-src).
+- Or download the source code archive from one of [GitHub releases pages](https://github.com/TheXTech/TheXTech/releases).
 
-2. **Make sure all submodules have been pulled, otherwise, it won't build:**
-   ```bash
-   cd TheXTech
-   git submodule init
-   git submodule update
-   ```
+And then, unpack the archive and open the terminal at the just-now unpacked directory that contains the source code for TheXTech.
 
-3. **Make the building directory:**
+**Important note:** Please **never** use the "Source code" links at Github releases: **they are broken**. Instead, download the **thextech-full-src-v`*.*.*`.tar.gz** or **thextech-full-src-v`*.*.*`.tar.bz2** or **thextech-full-src-v`*.*.*`.zip** archive.
+
+This project uses submodules and GitHub is unable to create source code packages that includes submodules too.
+
+### Development version
+If you want to build the latest in-development version, then, instead of downloading the archive, you can clone the repository itself by running this in a terminal (please open the terminal at the directory where you want to put the clonned repository, so, you will know where it is):
+```bash
+git clone https://github.com/TheXTech/TheXTech.git
+```
+Then, Make sure all submodules have been pulled, otherwise, **it won't build**:
+```bash
+cd TheXTech
+git submodule init
+git submodule update
+```
+
+## Building
+At the TheXTech's source code directory, run next commands in the terminal:
+
+1. **Make the building directory:**
    ```bash
    mkdir build-3ds
    cd build-3ds
    ```
 
-4. **Run CMake configuration:**
+2. **Run CMake configuration:**
 
    **For the optimized, fast build**
    ```bash
    # when you want to use the regular GNU Make
    cmake -DCMAKE_BUILD_TYPE=MinSizeRel \
-            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/3DS.cmake ..
+         -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/3DS.cmake ..
    ```
    ```bash
    # OR when you want to use Ninja which does better parallel processes management
    cmake -G Ninja -DCMAKE_BUILD_TYPE=MinSizeRel \
-            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/3DS.cmake ..
+         -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/3DS.cmake ..
    ```
 
-   **For a slower, debug build (useful for verbose logging)**
+   **For a slower, debug build (useful for verbose logging and detailed crash reports)**
    ```bash
    # when you want to use the regular GNU Make
    cmake -DCMAKE_BUILD_TYPE=Debug \
-            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/3DS.cmake ..
+         -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/3DS.cmake ..
    ```
    ```bash
    # OR when you want to use Ninja which does better parallel processes management
    cmake -G Ninja -DCMAKE_BUILD_TYPE=Debug \
-            -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/3DS.cmake ..
+         -DCMAKE_TOOLCHAIN_FILE=$DEVKITPRO/cmake/3DS.cmake ..
    ```
 
-5. **Run the build itself:**
+3. **Run the build itself:**
+   If you generated regular GNU Makefiles in the last step:
    ```bash
-   # Run regular GNU Make build with 4 parallel tasks (suggested on 4-core CPU, if you have more cores, use a different number than 4)
+   # Run regular GNU Make build with 4 parallel tasks
+   # (suggested on 4-core CPU, if you have more cores, use a different number than 4)
    make -j 4
    ```
+   If you generated `build.ninja` files (using `cmake -G Ninja ...`, such as in the release example) in the last step:
    ```bash
    # Or run a Ninja build
    ninja
    ```
+
+   Now, you should be able to find your binaries in the build directory (the file named `thextech.3dsx`). See the next section for how to run them!
+
 
 ## Running and debugging a build
 The built game will not work until you will prepare the game root. The game root by default for Nintendo 3DS is located at `sdmc:/3DS/thextech/`. Please create this directory and place your preferred game assets inside that directory before attempting to launch the Nintendo 3DS version of the game. For debugging purposes you may simply copy a standard TheXTech asset pack to this directory, but see below for advice to significantly speed up the game.
