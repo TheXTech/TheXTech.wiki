@@ -13,7 +13,7 @@ After you will install compiler toolchains, [CMake](https://cmake.org/download/)
 
 - **Clone repository:**
    ```cmd
-   git clone https://github.com/Wohlstand/TheXTech.git
+   git clone https://github.com/TheXTech/TheXTech.git
    ```
    **CAUTION:** If you met the "path too long" errors during the cloning process, you can switch to another directory where you want to clone the repository, making sure the path is shorter (for example `C:\Repos`, or `E:\myproj`) to avoid the "path too long" error while cloning some of the dependencies.
 
@@ -49,7 +49,7 @@ This is the simplest way to build the project on Windows.
 ### Download the project
 4. Run the following command to get TheXTech via Git, including all submodules, though not including unnecessary history:
    ```
-   git clone --depth 1 --recurse-submodules --shallow-submodules https://github.com/Wohlstand/TheXTech.git
+   git clone --depth 1 --recurse-submodules --shallow-submodules https://github.com/TheXTech/TheXTech.git
    ```
 
 ### Running the build

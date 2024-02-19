@@ -30,7 +30,7 @@ This page seeks to clarify the aims and guidelines for TheXTech's development. T
 In summary, our main focus is on preservation and accessibility of the existing content standards, while the addition of new gameplay features is more of an optional sidequest. Our team is not trying to introduce further fragmentation into the community. We welcome new content for TheXTech, but Content Creators will have to understand the limitations entailed by the above.
 
 See also:
-- [Considerations for Contributors](https://github.com/Wohlstand/TheXTech/wiki/Considerations-for-Contributors)
+- [Considerations for Contributors](https://github.com/TheXTech/TheXTech/wiki/Considerations-for-Contributors)
 - [Moondust: A Home for New Projects without Limitations](https://github.com/WohlSoft/Moondust-Project/wiki) **Note: Engine project is still in development**
 
 **If a feature request for any goal creates a conflict with a higher-ranking priority, it will be rejected.**

@@ -6,7 +6,7 @@
 ## Links and Downloads
 * [🦊 Official Wohlsoft.ru Thread](https://wohlsoft.ru/f/t3677)
 * [💬 Our Discord](https://discord.gg/qPBsvMy)
-* [Stable releases at GitHub](https://github.com/Wohlstand/TheXTech/releases)
+* [Stable releases at GitHub](https://github.com/TheXTech/TheXTech/releases)
 * [Fresh devel builds](Fresh-devel-builds)
 * [Game assets packages](Game-assets-packages)
 

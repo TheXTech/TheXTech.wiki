@@ -8,7 +8,7 @@ Unlike other platforms like Linux and Windows, there are two ways to run the gam
 - You will need to have a proper code editor (For example, the [VS Code](https://code.visualstudio.com/), or Xcode). The standard "Text Editor" is UNUSABLE as it DAMAGES code files: it automatically replaces several characters to typographical analogues which just **breaks source code files**. That means, the "Text Editor" is just a document editor, <u>not a code editor at all</u>!
 
 # Creating a game application
-- **Download the plain executable package for macOS:** (the [stable](https://wohlsoft.ru/projects/TheXTech/#links) or the [in-development](https://github.com/Wohlstand/TheXTech/wiki/Fresh-devel-builds#macos) version).
+- **Download the plain executable package for macOS:** (the [stable](https://wohlsoft.ru/projects/TheXTech/#links) or the [in-development](https://github.com/TheXTech/TheXTech/wiki/Fresh-devel-builds#macos) version).
 - **Download one of the [archives of the game assets package itself](Game-assets-packages)**.
 - Unpack both archives by double-clicking each of them.
 - Open the context menu over `TheXTech.app` bundle, and select `Show Content` menu item.

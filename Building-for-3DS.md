@@ -18,7 +18,7 @@ A patched version of the SDL2 is built as a part of the build process for TheXTe
 1. **Clone repository:**
    ```bash
    # Clone TheXTech repo
-   git clone https://github.com/Wohlstand/TheXTech.git
+   git clone https://github.com/TheXTech/TheXTech.git
    ```
 
 2. **Make sure all submodules have been pulled, otherwise, it won't build:**

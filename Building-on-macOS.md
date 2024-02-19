@@ -6,7 +6,7 @@ If you want to make the build for Apple Silicon (ARM64) architecture, you will n
 
 1. **Clone repository:**
    ```bash
-   git clone https://github.com/Wohlstand/TheXTech.git
+   git clone https://github.com/TheXTech/TheXTech.git
    ```
 
 2. **Make sure all submodules were pulled, otherwise, it won't build:**

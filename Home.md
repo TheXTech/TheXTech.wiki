@@ -34,7 +34,7 @@ See our [[Project Goals]] for an explanation of the development goals for the pr
 
 ## Downloads and links
 * [Official discussion and stable release downloads](https://wohlsoft.ru/forum/viewtopic.php?f=5&t=3677)
-* [Stable release downloads at GitHub](https://github.com/Wohlstand/TheXTech/releases)
+* [Stable release downloads at GitHub](https://github.com/TheXTech/TheXTech/releases)
 * [[Fresh development builds links|Fresh-devel-builds]]
 * [[Game assets packages|Game-assets-packages]] - The list of additional assets pacakges you can download and play using TheXTech plain executable for your platform.
 * [Join our Discord community](https://discord.gg/qPBsvMy) - The official Discord server for the Moondust Project, also an official place for TheXTech.

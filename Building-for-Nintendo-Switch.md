@@ -23,7 +23,7 @@ sudo dkp-pacman -S switch-sdl2
 1. **Clone repository:**
    ```bash
    # Clone TheXTech repo
-   git clone https://github.com/Wohlstand/TheXTech.git
+   git clone https://github.com/TheXTech/TheXTech.git
    ```
 
 2. **Make sure all submodules have been pulled, otherwise, it won't build:**

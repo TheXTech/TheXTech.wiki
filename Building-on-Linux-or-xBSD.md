@@ -26,7 +26,7 @@ These instructions should work regardless of your experience, but they don't inc
 
 1. **Clone repository and submodules:**
    ```bash
-   git clone --recurse-submodules https://github.com/Wohlstand/TheXTech.git
+   git clone --recurse-submodules https://github.com/TheXTech/TheXTech.git
    cd TheXTech
    ```
 

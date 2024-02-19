@@ -50,11 +50,11 @@ You can save your level and world maps in modern LVLX and WLDX formats as they a
 ## Using a modern development kit
 **This is an officially RECOMMENDED way of levels and episode development ways.**
 
-You need to simply download the **laboratory** version of [standalone Moondust Devkit (former PGE Project Devkit)](https://wohlsoft.ru/projects/Moondust/_laboratory/) and take the [latest "TheXTech SDK" configuration package](https://github.com/Wohlstand/TheXTech-SDK). 
+You need to simply download the **laboratory** version of [standalone Moondust Devkit (former PGE Project Devkit)](https://wohlsoft.ru/projects/Moondust/_laboratory/) and take the [latest "TheXTech SDK" configuration package](https://github.com/TheXTech/TheXTech-SDK). 
 
 ### How to prepare the development kit
 * [Download](https://wohlsoft.ru/projects/Moondust/_laboratory/) the latest **laboratory** version of the Moondust Project kit for your platform
-* [Download](https://github.com/Wohlstand/TheXTech-SDK/archive/refs/heads/stable-1.3.6.x.zip) the content of the "TheXTech SDK" repository and install it:
+* [Download](https://github.com/TheXTech/TheXTech-SDK/archive/refs/heads/stable-1.3.6.x.zip) the content of the "TheXTech SDK" repository and install it:
   * **Note: If you install the Moondust Project on Windows using Online Installer, you can skip this step.**
   * Find the directory for configuration packages of the Moondust Project
     * On Windows, if you downloaded the portable package, the configuration packages directory is the "configs" at the same directory as executables

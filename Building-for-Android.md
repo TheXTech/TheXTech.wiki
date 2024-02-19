@@ -9,7 +9,7 @@ Once you will install the Android Studio, you will need to install the next comp
 ## Preparing to build
 1. First off, clone the repository:
 ```bash
-git clone https://github.com/Wohlstand/TheXTech.git
+git clone https://github.com/TheXTech/TheXTech.git
 ```
 
 2. Make sure all submodules were pulled, otherwise, it won't build:

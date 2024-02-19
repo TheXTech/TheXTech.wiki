@@ -41,7 +41,7 @@ To start using this version you are required to download an assets archive to yo
 ## PS Vita
 * [The engine package for PS Vita](https://builds.wohlsoft.ru/vita/thextech-vita-main.zip)
 
-The game will not work until you will prepare the game root. Please prepare the game root until you will be able to run a game. The game root by default for PS Vita is located at `ux0:data/TheXTech/`. Please create this directory and place your preferred game assets inside that directory before attempting to launch the PS Vita version of the game. See [the installation guide here](https://github.com/Wohlstand/TheXTech/wiki/Building-for-PS-Vita#running-and-debugging-a-build).
+The game will not work until you will prepare the game root. Please prepare the game root until you will be able to run a game. The game root by default for PS Vita is located at `ux0:data/TheXTech/`. Please create this directory and place your preferred game assets inside that directory before attempting to launch the PS Vita version of the game. See [the installation guide here](https://github.com/TheXTech/TheXTech/wiki/Building-for-PS-Vita#running-and-debugging-a-build).
 
 ## Nintendo Wii
 * [The engine package for Nintendo Wii](https://builds.wohlsoft.ru/wii/thextech-wii-main.zip)

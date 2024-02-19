@@ -110,14 +110,14 @@ Boolean, default `true`. Prevents players to switch the playable character while
 The old name `fix-dont-switch-player-by-clowncar` is deprecated since 1.3.6.
 
 ## fix-vanilla-checkpoints
-Boolean, default `true`. Allows using the checkpoint (NPC-192) multiple times at the same level. Some levels require this option to be disabled. For example, at the "It's Wonderful Demo" level in the "ASMBXT: Prelude to the Stupid" episode ([See details](https://github.com/Wohlstand/TheXTech/issues/52)). 
+Boolean, default `true`. Allows using the checkpoint (NPC-192) multiple times at the same level. Some levels require this option to be disabled. For example, at the "It's Wonderful Demo" level in the "ASMBXT: Prelude to the Stupid" episode ([See details](https://github.com/TheXTech/TheXTech/issues/52)). 
 
 (_Since TheXTech version 1.3.5_)
 
 The old name `enable-multipoints` is deprecated since 1.3.6.
 
 ## fix-autoscroll-speed
-Boolean, default `false` (since 1.3.5.2 because of [bug](https://github.com/Wohlstand/TheXTech/issues/65) that breaks SMBX64 compatibility). (Default `true` at 1.3.5.1 and below). Allows the proper section auto-scroll setup by events for any section than first. ([See details](https://github.com/Wohlstand/TheXTech/issues/44)). You can use the modern Auto-Scroll settings for your new levels instead of this legacy option.
+Boolean, default `false` (since 1.3.5.2 because of [bug](https://github.com/TheXTech/TheXTech/issues/65) that breaks SMBX64 compatibility). (Default `true` at 1.3.5.1 and below). Allows the proper section auto-scroll setup by events for any section than first. ([See details](https://github.com/TheXTech/TheXTech/issues/44)). You can use the modern Auto-Scroll settings for your new levels instead of this legacy option.
 
 (_Since TheXTech version 1.3.5_)
 
@@ -235,7 +235,7 @@ Boolean, default `true`. Allows entering instant warps while performing the grou
 
 
 ## fix-held-item-cancel
-Boolean, default `true`. Enables the fix of problem when held item won't kill an enemy NPC while it touches any other safe item. ([Read details](https://github.com/Wohlstand/TheXTech/issues/330))
+Boolean, default `true`. Enables the fix of problem when held item won't kill an enemy NPC while it touches any other safe item. ([Read details](https://github.com/TheXTech/TheXTech/issues/330))
 
 (_Since TheXTech version 1.3.6.1_)
 

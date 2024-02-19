@@ -4,10 +4,10 @@ We're glad you're interested in the project! Well-implemented PRs that improve T
 
 A broad overview of the goals for the project in the next few versions:
 
-* [Multiple resolution system to play game at non-800x600 resolutions](https://github.com/Wohlstand/TheXTech/pull/328)
+* [Multiple resolution system to play game at non-800x600 resolutions](https://github.com/TheXTech/TheXTech/pull/328)
 * In-game configuration system
 * Shared-screen and split-screen >2P multiplayer
-* [Initial Lua scripting](https://github.com/Wohlstand/TheXTech/issues/472) and GLSL ES shader API
+* [Initial Lua scripting](https://github.com/TheXTech/TheXTech/issues/472) and GLSL ES shader API
 * NetPlay (aka Online Play) system
 
 Please see the Issues that developers have endorsed for a fine-grained list of the development tasks and targets we are currently considering.
@@ -18,7 +18,7 @@ TheXTech is based on the SMBX64 standard, and it also aims for limited compatibi
 
 ## A note on "bugfixes"
 
-TheXTech is a faithful reproduction of the SMBX 1.3 engine, so a number of things that may appear to be bugs to a user or contributor may actually be TheXTech reproducing SMBX 1.3 logic intended. Please see [Types of Bugs](https://github.com/Wohlstand/TheXTech/wiki/Types-of-bugs) for a categorization of types of bugs.
+TheXTech is a faithful reproduction of the SMBX 1.3 engine, so a number of things that may appear to be bugs to a user or contributor may actually be TheXTech reproducing SMBX 1.3 logic intended. Please see [Types of Bugs](https://github.com/TheXTech/TheXTech/wiki/Types-of-bugs) for a categorization of types of bugs.
 
 PRs fixing native bugs and critical vanilla bugs are always welcome (but you may be asked to justify that the bug in question is indeed critical).
 

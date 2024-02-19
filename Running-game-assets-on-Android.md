@@ -2,7 +2,7 @@
 Running games on Android has a different way than at other systems: you have one globally installed copy of the game engine and there is a menu where you can select one of installed game packages.
 ## Before to start
 - **Ensure you have a file manager with an ability to unpack 7-zip archives** (for example, [Total Commander](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander), [CX Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer), old versions of ES Explorer (New versions are too messy now), File Manager of Huawei, or something also).
-- **Download and install the APK of the game engine itself**, you will need to download the **Plain runtime** edition (the [stable](https://wohlsoft.ru/projects/TheXTech/#links), or the [in-development](https://github.com/Wohlstand/TheXTech/wiki/Fresh-devel-builds#android) version).
+- **Download and install the APK of the game engine itself**, you will need to download the **Plain runtime** edition (the [stable](https://wohlsoft.ru/projects/TheXTech/#links), or the [in-development](https://github.com/TheXTech/TheXTech/wiki/Fresh-devel-builds#android) version).
 - **Download one of the [archives of the game assets package itself](Game-assets-packages)**.
 
 ## Preparing the game
@@ -26,4 +26,4 @@ You can have multiple different games on the same device, you can add them throu
 ## In-Game settings
 Once you launched the game, you may want to adjust some settings:
 - At the **Options** menu, you may find the **Controls** setup where you can adjust settings for the touchscreen settings (such as size of controls to make them convenient for your fingers, enable/disable and fine tune settings of the feedback or the rubmle).
-- On modern devices, you also can change the Renderer into **OpenGL ES 2** if you want to enable the proper bitmask render of old episodes, or enable certain extra graphical features. Keep in a mind, this is an experimental feature, so, please [report us](https://github.com/Wohlstand/TheXTech/issues) any render bugs that you will find.
+- On modern devices, you also can change the Renderer into **OpenGL ES 2** if you want to enable the proper bitmask render of old episodes, or enable certain extra graphical features. Keep in a mind, this is an experimental feature, so, please [report us](https://github.com/TheXTech/TheXTech/issues) any render bugs that you will find.

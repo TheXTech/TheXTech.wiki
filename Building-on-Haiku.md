@@ -8,7 +8,7 @@ This build is very similar to Linux/xBSD build, however, it has some differences
 
 2. **Clone repository:**
    ```bash
-   git clone https://github.com/Wohlstand/TheXTech.git
+   git clone https://github.com/TheXTech/TheXTech.git
    ```
 
 3. **Make sure all submodules were pulled, otherwise, it won't build:**
