@@ -1,30 +1,30 @@
 # What TheXTech is and what it is not
-<img align="right" src="https://raw.githubusercontent.com/Wohlstand/TheXTech/main/resources/icon/thextech_128.png">
+<img align="right" src="images/thextech_128.png">
 
 <!--
 ====================================================================================
   PLEASE, DON'T EDIT THIS PAGE WITHOUT TALKING TO Wohlstand, 0lhi, and ds-sloth.
   ANY CHANGES INCLUDING SMALL FIXES MUST BE DISCUSSED WITH MAINTAINERS.
 ====================================================================================
-  请不要在没有与 Wohlstand、0lhi 和 ds-sloth 交谈的情况下编辑此页面。 
+  请不要在没有与 Wohlstand、0lhi 和 ds-sloth 交谈的情况下编辑此页面。
   任何更改（包括小修复）都必须与维护人员讨论。
 ====================================================================================
 -->
 
-This page seeks to clarify the aims and guidelines for TheXTech's development. This is done to prevent scope bloat, give the developer team orientation on which tasks to focus on, give prospective new developers an understanding of the project's culture, and give Community Members an idea on which feature requests are a good fit for this project.    
+This page seeks to clarify the aims and guidelines for TheXTech's development. This is done to prevent scope bloat, give the developer team orientation on which tasks to focus on, give prospective new developers an understanding of the project's culture, and give Community Members an idea on which feature requests are a good fit for this project.
 
 ## The central project mission:
 
-* Preserve the precise logic of the SMBX64 standard.    
-* Create a learning environment for the development of the Moondust Engine.    
-* Maintain hardware-architecture independence to ensure accessibility.    
+* Preserve the precise logic of the SMBX64 standard.
+* Create a learning environment for the development of the Moondust Engine.
+* Maintain hardware-architecture independence to ensure accessibility.
 
 ## Additional goals, sorted by priority:
 
-1) Enhance the experience with quality-of-life features like Console Ports, Multires, Performance Boosts, & Netplay.    
-2) Create a Scripting Environment that allows for (but isn't restricted to) the preservation of Autocode + X2 Content.    
-3) Add minimal 38A compatibility by hardcoding its NPCs & BGOs. Adapt additional 38A features where convenient.    
-4) Make it easy and convenient to create new Asset Packs for TheXTech.    
+1) Enhance the experience with quality-of-life features like Console Ports, Multires, Performance Boosts, & Netplay.
+2) Create a Scripting Environment that allows for (but isn't restricted to) the preservation of Autocode + X2 Content.
+3) Add minimal 38A compatibility by hardcoding its NPCs & BGOs. Adapt additional 38A features where convenient.
+4) Make it easy and convenient to create new Asset Packs for TheXTech.
 
 ## Summary
 In summary, our main focus is on preservation and accessibility of the existing content standards, while the addition of new gameplay features is more of an optional sidequest. Our team is not trying to introduce further fragmentation into the community. We welcome new content for TheXTech, but Content Creators will have to understand the limitations entailed by the above.
@@ -39,7 +39,7 @@ If an issue is more appropriate for the Moondust project, it will be moved to th
 
 ----
 
-<img alt="The Many Versions of Super Mario Bros. X" src="https://wohlsoft.ru/wiki/images/b/b7/SMBX-Tree-By-Olhi-2020.png">
+<img alt="The Many Versions of Super Mario Bros. X" src="images/project-goals/branches-of-smbx.png">
 
 <!---
 # Moondust: A Home for New Projects without Limitations
