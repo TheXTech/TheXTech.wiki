@@ -5,7 +5,7 @@ We're glad you're interested in the project! Well-implemented PRs that improve T
 A broad overview of the goals for the project in the next few versions:
 
 * [Multiple resolution system to play game at non-800x600 resolutions](https://github.com/TheXTech/TheXTech/pull/328)
-* In-game configuration system
+* [In-game configuration system](https://github.com/TheXTech/TheXTech/pull/734)
 * Shared-screen and split-screen >2P multiplayer
 * [Initial Lua scripting](https://github.com/TheXTech/TheXTech/issues/472) and GLSL ES shader API
 * NetPlay (aka Online Play) system
