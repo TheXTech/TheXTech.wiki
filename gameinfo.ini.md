@@ -5,6 +5,8 @@ General game properties.
 - **title** - (string) The game title is shown at the window title and at the credits.
 - **disable-two-player** - (`false/true`) Block the ability to use two-player mode. Please use this for packed games developed for single-player only.
 - **disable-battle-mode** - (`false/true`) Block the ability to use battle mode. Use this for packed games that don't ship any battle levels.
+- **id** - (string) Game Asset Pack ID (1.3.7+)
+- **version** - (string) Version under same ID of Game Asset Pack (1.3.7+)
 
 # `[fails-counter]`
 __(since TheXTech 1.3.6)__
