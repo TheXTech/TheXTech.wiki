@@ -117,7 +117,7 @@ Boolean, default `true`. Allows using the checkpoint (NPC-192) multiple times at
 The old name `enable-multipoints` is deprecated since 1.3.6.
 
 ## fix-autoscroll-speed
-Boolean, default `false` (since 1.3.5.2 because of [bug](https://github.com/TheXTech/TheXTech/issues/65) that breaks SMBX64 compatibility). (Default `true` at 1.3.5.1 and below). Allows the proper section auto-scroll setup by events for any section than first. ([See details](https://github.com/TheXTech/TheXTech/issues/44)). You can use the modern Auto-Scroll settings for your new levels instead of this legacy option.
+Boolean, default `false` (since 1.3.5.2 because of [bug](https://github.com/TheXTech/TheXTech/issues/65) that breaks SMBX64 compatibility). (Default `true` at 1.3.5.1 and below). Allows the proper section auto-scroll setup by events for any section than first. ([See details](https://github.com/TheXTech/TheXTech/issues/44)). This option is deprecated for your newly-created levels (instead of old SMBX 1.3 Levels); Use the modern Auto-Scroll settings instead.
 
 (_Since TheXTech version 1.3.5_)
 
