@@ -24,7 +24,7 @@ This is a table that lists all features and bugfixes are available/enabled by de
 | Fix: Effect for Squid Stomp | :white_check_mark:  | :x:  | :x:  |  |
 | Fix: Timed Switch for NPC-274 | :white_check_mark:  | :x:  | :x:  |  |
 | Fix: NPC-271 starting when inactive | :white_check_mark:  | :x:  | :x:  |  |
-| NPC don't reset during Time-Stop (Experimental) | :x:  | :x:  | :x:  |  |
+| NPC don't reset during Time-Stop (Experimental) | :x:  | :x:  | :x:  | Disabled by default as this feature is experimental and works unstable. |
 | Fix: NPC Event "Activate" Loop Bug | :white_check_mark:  | :x:  | :x:  |  |
 | Pause Game after disconnecting controllers | :white_check_mark:  | :x:  | :x:  |  |
 | Allow change players during gameplay | :white_check_mark:  | :x:  | :x:  |  |
@@ -37,7 +37,7 @@ This is a table that lists all features and bugfixes are available/enabled by de
 | Fix: Held Item Cancel | :white_check_mark:  | :x:  | :x:  |  |
 | Modern Section Change | :white_check_mark:  | :x:  | :x:  |  |
 | Fix: NPC Despawn on frame perfect | :white_check_mark:  | :x:  | :x:  |  |
-| Ground Pound Button | Alt-Run  | Down  | Down  |  |
+| Ground Pound Button | Alt-Run  | Down  | Down  | Since the 1.3.6.3 this option can no longer be altered by settings nor by compat.ini files. [See release notes](https://github.com/TheXTech/TheXTech/releases/tag/v1.3.6.3). |
 | Infinite Lives (1.3.7+) | :white_check_mark:  | :x:  | :x:  |  |
 
 etc...
