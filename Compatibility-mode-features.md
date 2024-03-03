@@ -20,6 +20,6 @@ This is a table that lists all features and bugfixes are available/enabled by de
 | Fix: Character 3 can't escape shell surf | :white_check_mark:  | :x:  | :x:  |  |
 | Fix: Character 5 may die on vehicle touches climbable surface | :white_check_mark:  | :x:  | :x:  |  |
 | Allowed multiple checkpoints | :white_check_mark:  | :x:  | :x:  |  |
-| Fix: Autoscroll speed set by events | :x:  | :x:  | :x:  | Disabled by default during major break of old content. |
+| Fix: Autoscroll speed set by events | :x:  | :x:  | :x:  | Disabled by default during major break of old content.<br>Use modern Autoscroll Settings instead for your new works. |
 
 etc...
