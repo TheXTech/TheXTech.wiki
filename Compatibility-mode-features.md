@@ -4,7 +4,7 @@ This is a table that lists all features and bugfixes are available/enabled by de
 
 | Feature | Modern mode | Classic mode | Vanilla mode | Comment |
 |:-------------:|:-------------------:|:---------:|:--------------:|:---------------|
-| Fix: Restored block's unexpected move | :white_check_mark:  | :x:  | :x:  |  |
+| Fix: Restored block's unexpected move | :white_check_mark:  | :x:  | :x:  | Because of this bug, the block with a bonus inside that gets restored after being hit (via show "Destroyed blocks" event trigger), the restored block gets an unexpected one pixel offset. |
 | Fix: Player slope speed  | :white_check_mark:  | :x:  | :x:  |  |
 | Resume at recent warp at the hub | :white_check_mark:  | :x:  | :x:  | This feature allows player to resume the game at recently entered warp at the main hub instead of the starting the hub at its usual startup position. Without this feature it's usually a problem to find the recently played level at the large "castle" of doors and many rooms around. |
 | Fix: Platforms acceleration | :white_check_mark:  | :x:  | :x:  | This bug gets caused by any player's effects like power-up transforning or getting hurt. Any moving platforms and layers gets suspended during such effects to avoid unfair deaths. This bug doesn't affects platforms attached to rails. However, there are free-falling platforms (they aren't attached to any rails) that receive continuous acceleration while being suspended, and once player's effect finishes, they start to fall with a significantly increased speed causing serious collapse of the built machine based on falling platforms which may lead a soft lock or an unfair death in such levels. |
