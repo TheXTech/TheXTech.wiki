@@ -116,11 +116,6 @@ Boolean, default `true`. Allows using the checkpoint (NPC-192) multiple times at
 
 The old name `enable-multipoints` is deprecated since 1.3.6.
 
-## fix-autoscroll-speed
-Boolean, default `false` (since 1.3.5.2 because of [bug](https://github.com/TheXTech/TheXTech/issues/65) that breaks SMBX64 compatibility). (Default `true` at 1.3.5.1 and below). Allows the proper section auto-scroll setup by events for any section than first. ([See details](https://github.com/TheXTech/TheXTech/issues/44)). This option is deprecated for your newly-created levels (instead of old SMBX 1.3 Levels); Use the modern Auto-Scroll settings instead.
-
-(_Since TheXTech version 1.3.5_)
-
 ## fix-squid-stomp-effect
 Boolean, default `true`. Fixes the squid NPC death effect when get stomped (in a condition when the `jumphurt` option is disabled). 
 
@@ -398,3 +393,10 @@ There are new names introduced, but compatibility aliases were kept, and will be
 Boolean, default `true`. This option makes the key-hole exit waiter work with the same frame-rate controller as all other scenes and modules. The normal workflow runs approximately 65 FPS. When the option is disabled, the key-hole exit waiter will work with 100 FPS that causes all blocks and BGO animations to speed up their animation.
 
 (_TheXTech versions between 1.3.4 to 1.3.6 ONLY_)
+
+# Deprecated Fields for new works
+## [compatibility]
+### fix-autoscroll-speed
+Boolean, default `false` (`true` in 1.3.5), because of a [bug](https://github.com/TheXTech/TheXTech/issues/65) that breaks SMBX64 compatibility ([See details](https://github.com/TheXTech/TheXTech/issues/44)). Use the modern Auto-Scroll settings instead.
+
+(_Since TheXTech version 1.3.5_)
