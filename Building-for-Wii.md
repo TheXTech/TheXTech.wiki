@@ -115,6 +115,17 @@ The built game will not work until you will prepare the game root. The game root
 #### Asset conversion
 The Wii has a relatively slow CPU. This is generally not a problem for gameplay because TheXTech's internal engine is highly optimized, but can cause problems when decompressing PNG textures during gameplay. A conversion script is provided at `utils/convertkit/gfx-convert-wii.py`, which converts an asset pack archive or a folder containing episodes to Wii-optimized formats. This conversion script is written in Python 3 and requires the ImageMagick `convert` and `ffmpeg` utilities to be present in your PATH.
 
+**Important note:** To resolve an inability to convert some of large pictures (which will appear in the Analogue Funk), you should open the `/etc/ImageMagick-6/policy.xml` file in a text editor, find next lines:
+```xml
+  <policy domain="resource" name="width" value="16KP"/>
+  <policy domain="resource" name="height" value="16KP"/>
+```
+And replace with:
+```xml
+  <policy domain="resource" name="width" value="32KP"/>
+  <policy domain="resource" name="height" value="32KP"/>
+```
+
 #### Pre-converted asset packs
 1. Download one of two archives with compatible assets:
    * [SMBX 1.3 assets](https://builds.wohlsoft.ru/wii/assets-smbx13-wii.zip)
