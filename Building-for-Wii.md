@@ -122,8 +122,8 @@ The Wii has a relatively slow CPU. This is generally not a problem for gameplay 
 ```
 And replace with:
 ```xml
-  <policy domain="resource" name="width" value="32KP"/>
-  <policy domain="resource" name="height" value="32KP"/>
+  <policy domain="resource" name="width" value="33KP"/>
+  <policy domain="resource" name="height" value="33KP"/>
 ```
 
 #### Pre-converted asset packs
