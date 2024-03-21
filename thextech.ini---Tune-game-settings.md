@@ -141,7 +141,7 @@ This section allows you to set up the video to work.
 - **ground-pound-by-alt-run=** - (`true/false`) **REMOVED in 1.3.6.1**, From 1.3.6.3, this is defined by play mode, instead of player: Alt-Run for Modern, Down for Classic and Vanilla.
 - **strict-drop-add** - (`true/false`) **1.3.6 ONLY** Lose a life when re-adding a dropped player in level.
 - **enter-cheats-menu-item** - (`true/false`) **1.3.6 ONLY**, now required to enter the buttons: `←→ ←→→ ←→→→ ←→→→→` (1L, 1R, 1L, 2R, 1L, 3R, 1L, and 4R), in the pause menu instead. Add a menu item to enter cheats using a controller/touchscreen.
-- **editor-pause-on-death** - (`true/false`) **1.3.6 ONLY**, this option can't be turned off now, as the menu ALWAYS show. Show the pause menu after death of all playable characters.
+- **editor-pause-on-death** - (`true/false`) **1.3.6 ONLY**, this option can't be turned off now, as the menu ALWAYS show. Show the pause menu after death of all playable characters, and ending level test.
 
 ## [joystick]
 
