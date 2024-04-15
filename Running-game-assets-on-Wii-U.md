@@ -1,4 +1,4 @@
-# Running game on Wii
+# Running game on Wii U
 You can run a game using a hacked Wii U hardware, or an emulator (such as CEMU) to play the Wii U version of the game.
 
 # Running on hardware
