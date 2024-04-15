@@ -28,7 +28,7 @@ _As of TheXTech 1.3.6.1_
 - **render=** - (`sw/hw/opengl/opengles/opengl11/opengles11`) Allows you to set one of the available rendering modes:
   - `hw` - Auto-select the renderer.
   - `sw` - SDL2 renderer with software rendering mode; has the highest system compatibility but poor performance and few features.
-  - `sdl2` - SDL2 hardware-accelerated mode, automatically falls back into the software rendering mode if not available. Has high performance and compatibility but missing features needed to properly display some `GIF` bitmasks.
+  - `sdl` - SDL2 hardware-accelerated mode, automatically falls back into the software rendering mode if not available. Has high performance and compatibility but missing features needed to properly display some `GIF` bitmasks.
   - `opengl` - Default Render since 1.3.6.4. Desktop OpenGL renderer using all modern features, in beta as of 1.3.6.1. Has high performance and supports `GIF` bitmasks. Will support additional features in future releases.
   - `opengles` - Mobile / web OpenGL renderer using all modern features, in beta as of 1.3.6.1. See notes above.
   - `opengl11` - Desktop OpenGL renderer using only legacy (1997) functionality, in beta as of 1.3.6.1. Has moderate performance and supports `GIF` bitmasks. Supports no other extra features.
