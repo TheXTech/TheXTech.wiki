@@ -10,7 +10,7 @@ You can run a game using a hacked 3DS hardware, or an emulator (such as Citra) t
 - Place the **3DSX** file into the 3ds directory at your SD card root.
 - Try to run the game via the **Homebrew Launcher**.
 
-**Note:** If you want to play another game, you should place a different game assets package into the same directory: currently 3DS port of TheXTech doesn't support ability to run different games like Android port has.
+**Note:** If you want to play another game, you should place a different game assets package into the same directory: currently Wii port of TheXTech doesn't support ability to run different games like Android port has. That's will be possible from the version 1.3.7.
 
 # Running on emulators
 - Download both 3DSX (a [stable](https://wohlsoft.ru/projects/TheXTech/#links) or [in-development](Fresh-devel-builds#nintendo-3ds) version) and the **[game assets packages](Game-assets-packages)**.
