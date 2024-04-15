@@ -22,7 +22,7 @@ You can run a game using a hacked Wii U hardware, or an emulator (such as CEMU) 
 **Note:** If you want to play another game, you should place a different game assets package into the same directory: currently Wii U port of TheXTech doesn't support ability to run different games like Android port has. That's will be possible from the version 1.3.7.
 
 # Running on emulators
-- Download both Wii U runtime (a [stable](https://wohlsoft.ru/projects/TheXTech/#links) or [in-development](Fresh-devel-builds#nintendo-wii) version) and the **[game assets packages](Game-assets-packages)**.
+- Download both Wii U runtime (a [stable](https://wohlsoft.ru/projects/TheXTech/#links) or [in-development](Fresh-devel-builds#nintendo-wii-u) version) and the **[game assets packages](Game-assets-packages)**.
 - At the directory linked as an SD card, create the **wiiu/thextech** directory.
 - Unpack the content of **Assets** archive into the **wiiu/thextech** directory.
 - Unpack the **Wii U runtime** into any convenient directory.
