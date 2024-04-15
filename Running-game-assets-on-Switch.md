@@ -1,5 +1,5 @@
 # Running game on Switch
-You can run a game using a hacked Switch hardware, or an emulator (such as Yuzu, etc.) to play the Switch version of the game.
+You can run a game using a hacked Switch hardware, or an emulator (such as Suyu, etc.) to play the Switch version of the game.
 
 # Running on hardware
 - Download both NRO (a [stable](https://wohlsoft.ru/projects/TheXTech/#links) or [in-development](Fresh-devel-builds#nintendo-switch) version) and the **[game assets packages](Game-assets-packages)**.
@@ -17,7 +17,7 @@ You can run a game using a hacked Switch hardware, or an emulator (such as Yuzu,
 - Put the **NRO** into any convenient directory.
 - Try to open the **NRO** file via the emulator.
 
-**Note:** If you want to play another game, you should place a different game assets package into the same directory: currently Switch port of TheXTech doesn't support ability to run different games like Android port has. You will also need to use the latest Win10 in order to run (for example: Yuzu).
+**Note:** If you want to play another game, you should place a different game assets package into the same directory: currently Switch port of TheXTech doesn't support ability to run different games like Android port has. You will also need to use the latest OS (Latest build of Win10 for example) in order to run.
 
 # Extra directories
 During use of the game, there are next directories at **/thextech** directory will be created:
