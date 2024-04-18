@@ -42,7 +42,7 @@ This is a table that lists all features and bugfixes are available/enabled by de
 | Fix: Held Item Cancel | :white_check_mark:  | :x:  | :x:  |  |
 | Modern Section Change | :white_check_mark:  | :x:  | :x:  |  |
 | Fix: NPC Despawn on frame perfect | :white_check_mark:  | :x:  | :x:  |  |
-| Ground Pound Button | Alt-Run  | Down  | Down  | Since the 1.3.6.3 this option can no longer be altered by settings nor by compat.ini files. [See release notes](https://github.com/TheXTech/TheXTech/releases/tag/v1.3.6.3). |
+| Ground Pound Button | Alt-Run  | Down  | Down  | Since 1.3.6.3, this option is depending by play mode, and cannot be changed by players (e.g. Settings, compat.ini, etc.). [See release notes](https://github.com/TheXTech/TheXTech/releases/tag/v1.3.6.3). |
 | Infinite Lives (1.3.7+) | :white_check_mark:  | :x:  | :x:  |  |
 
 
