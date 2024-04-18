@@ -26,7 +26,7 @@ This is a table that lists all features and bugfixes are available/enabled by de
 | Allowed multiple checkpoints | :white_check_mark:  | :x:  | :x:  | This feature fixes the problem of legacy checkpoints that can't be used mulitple times. And so, with this feature, checkpoints can be used for multiple times by default. |
 | Fix: Autoscroll speed set by events **(Deprecated)** | :x:  | :x:  | :x:  | Disabled by default during major break of old content. Use modern Autoscroll Settings instead for your new works. |
 | Fix: Incorrect placement of the splash effect | :white_check_mark:  | :x:  | :x:  | Because of this bug, a water splash effect may appear at the incorrect place. |
-| Fix: Effect for Squid Stomp | :white_check_mark:  | :x:  | :x:  | Because of this bug, a Squid NPC shows a wrong death effect. |
+| Fix: Effect for Squid Stomp (NPC-231 and 235) | :white_check_mark:  | :x:  | :x:  | Because of this bug, a Squid NPC shows a wrong death effect. |
 | Fix: Timed Switch for NPC-274 | :white_check_mark:  | :x:  | :x:  | Because of this bug, an NPC-274 gets transformed into the brick when it should not. |
 | Fix: NPC-271 starting when inactive | :white_check_mark:  | :x:  | :x:  | Because of this bug, NPC-271 unexpectedly triggers a start function while being inactive. |
 | NPC don't reset during Time-Stop | :x:  | :x:  | :x:  | Disabled by default as **this feature is experimental** and works unstable. |
