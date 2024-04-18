@@ -14,7 +14,7 @@ Please see the Issues that developers have endorsed for a fine-grained list of t
 
 ## An important note on the scope of TheXTech
 
-TheXTech is based on the SMBX64 standard, and it also aims for limited compatibility with the other SMBX branches. Therefore, issues or PRs whose purpose is to make the base TheXTech engine imitate any non-SMBX games, will be rejected as **out-of-scope**, and such discussions will be categorized as falling under the "TheXTech Game Asset Pack" topic (instead of affecting the engine itself). See [[Asset Pack tutorial|Create-an-Asset-Pack]] for more details.
+TheXTech is based on the SMBX64 standard, and it also aims for limited compatibility with the other SMBX branches. Therefore, issues or PRs whose purpose is to make the base TheXTech engine imitate any non-SMBX games, featuring gameplay changes, or adding new SFX's, will be rejected as **out-of-scope**, and such discussions will be categorized as falling under the "TheXTech Game Asset Pack" topic (instead of affecting the engine itself). See [[Asset Pack tutorial|Create-an-Asset-Pack]] for more details.
 
 ## A note on "bugfixes"
 
