@@ -101,7 +101,7 @@ It developed with a collaborative effort by Wohlstand, vitzie629, and P-Tux7 (ak
 ## Nostalgic Paradise
 This is an asset pack that features purely SMAS SMB1 Theme. It was created by Yingchun Soul.
 
-[Download Nostalgic Paradise asset for TheXTech](http://archive.wohlsoft.ru/_User/Yingchun%20Soul/Fan%20Works/TheXTech%20Asset/nostalgic-paradise-stable.7z) (33M)<br>
+[Download Nostalgic Paradise asset for TheXTech](https://gitea.wohlsoft.ru/Games-for-TheXTech/nostalgic-paradise/releases/tag/0.2.4a) (33M)<br>
 
 Requires 1.3.6.1 stable version or later of TheXTech.
 
