@@ -30,7 +30,7 @@ Asset Packs are Graphics, Musics, Sound Effects, or anything-related object file
 force-portable = true
 ```
 - music.ini - Asset-global Music List
-- sounds.ini - Pre-load Asset-global Sound Effect List. This affects load time and RAM, so more Asset-global SFX should be handled via Lua script system in the future.
+- sounds.ini - Asset-global Sound Effect List to be pre-loaded. This affects load time and RAM, so more Asset-global SFX should be handled via Lua script system in the future.
 
 ## graphics
 
@@ -72,7 +72,7 @@ Language files. Original strings should be translated by using Weblate platform,
 There're 56 musics SMBX64 Standard. More game musics can be added.
 
 ## sound
-Asset-global Sound Effects, can either be pre-loaded or not.<br>There're currently 103 (Totally 104) sound effects to be pre-loaded in TheXTech engine. New sound effects maybe able to put in after Lua system support.
+Asset-global Sound Effects, can either be pre-loaded or not.<br>There're 104 (102 on Main SMBX Asset) sound effects to be pre-loaded in TheXTech engine. New sound effects maybe able to put in after Lua system support.
 
 ## worlds
 Episodes that need to put in this folder.
