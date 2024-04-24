@@ -1,6 +1,6 @@
 # [This page is working in progress]
 
-Asset Packs are Graphics, Musics, sound, or anything-related media files for TheXTech.
+Asset Packs are Graphics, Musics, Sound Effects, or anything-related object files (includes scripts in the future) for TheXTech.
 
 # Notes
 
@@ -48,12 +48,12 @@ force-portable = true
 - Level Tiles (level) - Total 100
 
 ### Characters
-- Number 1 (mario)
-- Number 2 (luigi)
-- Number 3 (peach)
-- Number 4 (toad)
-- Number 5 (link)
-- Mount (yoshi)
+- Number 1 (mario) - Effect #3 for death
+- Number 2 (luigi) - Effect #5 for death
+- Number 3 (peach) - Effect #129 for death
+- Number 4 (toad) - Effect #130 for death
+- Number 5 (link) - Effect #134 for death (Bidirectional)
+- Horse Vehicle (yoshi) - 8 colours
 - Map (player)
 
 Supports player caliboration files since 1.3.3. You cannot customize the animation or change grab position, so please think carefully with custom characters. Any character that require custom animations cannot be used.
@@ -130,12 +130,14 @@ They're total of 700 blocks.
 - Block #4 (4 frames, breakable; Transforms to NPC #10 by Timed Switch)
 - Block #5 (4 frames)
 - Block #60 (Breakable, spawns Effect #21; Transforms to Block #192 after hit with item inside; Transforms to NPC #88 by Timed Switch)
-- Block #88 (4 frames, transforms to Block #89 after hit with item inside)
+- Block #88 (4 frames; transforms to Block #89 after hit with item inside)
 - Block #89 (4 frames; Transforms to NPC #33 by Timed Switch)
 - Block #90 (spawns Effect #82 for a period after hit without items; Transforms to Block #89 after hit with item inside)
 - Block #188 (Same as Block #60 but spawns Effect #51 instead)
 - Block #193 (4 frames; Transforms to Block #192 after hit)
-- Block #526 (Spawns Effect #107)
+- Block #224 (Size 64x64; transforms to Block #225 after hit with item inside)
+- Block #226 (Size 64x64, breakable; transforms to Block #225 after hit with item inside)
+- Block #526 (Breakable, Spawns Effect #107)
 
 Unless stated, According SMBX64 Standard, all blocks with item inside will transform to Block #2 after hit.
 
@@ -161,26 +163,94 @@ Unless stated, According SMBX64 Standard, all blocks with item inside will trans
 - Block #507, #508 (2x1)
 
 ## Effects
-- Player Death: 3,5,129,130, and 134 (Bidirection)
+- The size of default effects are SMBX64 based, instead of image.
 
 ## NPC's
 - NPC's 293-300 are currently unusable.
+- You can attach npc-n.txt ("n" means Number) into the "npc" folder.
 
 # Map Objects
 
 ## Terrain Tiles
-Most terrain tiles are 32x32 size (1x1), however there're some exceptions:
+Most terrain tiles are in size 32x32 (1x1 Tile), however there're some exceptions:
 
 - Terrain #14 and #241: Animated
-- Terrain #27: Animated, 4x4
-- Terrain #8, #12, and #325: 2x2
-- Terrain #9 and #13: 3x3
+- Terrain #27: Animated, 4x4 Tiles
+- Terrain #8, #12, and #325: 2x2 Tiles
+- Terrain #9 and #13: 3x3 Tiles
 
 ## Sceneries
-WIP
+Most scenery objects are in size 32x32, however there're some exceptions:
+
+### Animated Sceneries
+Frames are 4 unless stated.
+
+- Scenery #1
+- Scenery #4-6
+- Scenery #9, #10
+- Scenery #12
+- Scenery #27, #28 (Size 48x16, with 12 frames)
+- Scenery #29, #30 (Size 64x16, with 12 frames)
+- Scenery #33, #34 (Size 14x14, with 14 frames)
+- Scenery #51-53
+- Scenery #54, #55 (Size 30x24)
+- Scenery #62 (8 frames)
+- Scenery #63 (Size 16x16, 8 Frames)
+
+### 16x16 Static Sceneries
+- Scenery #15-18
+- Scenery #21
+- Scenery #24
+- Scenery #35-39
+- Scenery #58, #59
+
+### Other sizes of Static Sceneries
+- Scenery #20, #57 (Size 64x64)
+- Scenery #44 (Size 62x32)
+- Scenery #50 (Size 64x48)
+- Scenery #60 (Size 48x48)
+- Scenery #61 (Size 64x76)
 
 ## Path Tiles
-WIP
+All path tiles are in size 32x32. Can always passable regardless clearing when overlaiding with Level Tiles.
 
 ## Level Tiles
-WIP
+Most level tiles are in size 32x32, however there're some exceptions:
+
+### Animated, 6 Frames
+- Level Tile #2
+- Level Tile #9
+- Level Tile #13-15
+- Level Tile #31, #32
+
+### Animated, 4 Frames
+- Level Tile #8
+- Level Tile #25-26
+
+### Animated, 2 Frames
+- Level Tile #12
+
+### Other sizes of Static Level Tiles
+- Level Tile #21, #24 (Size 32x48)
+- Level Tile #22 (Size 64x64)
+- Level Tile #23 (Size 96x96)
+- Level Tile #28 (Size 32x44)
+
+### Special Level Tiles
+- Level Tile #0: Path Background
+- Level Tile #29: Big Background
+
+# Mount
+
+## Horse
+Horse Objects are paired with image "yoshib-n" (Horse Body) and "yoshit-n" (Horse Head).
+
+## Shoe
+Shoes are paired with images as following:
+
+- NPC #35 and the UI image "Boot1"
+- NPC #191 and the UI image "Boot2" (Immune Lava)
+- NPC #193 and the UI image "Boot3" (Flying)
+
+## Large Ship
+Large Ship object is paired with images "Mount" (in "ui" folder) and "NPC #56".
