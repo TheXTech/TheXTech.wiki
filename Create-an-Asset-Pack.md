@@ -116,7 +116,8 @@ They're total of 200 background objects.
 - BGO #166
 
 ## Blocks
-They're total of 700 blocks.
+They're total of 700 blocks.<br>
+If block size isn't same as SMBX64 Standard, they're consider as "hacked blocks".
 ### Lava / Burning
 - Block #30 (4 frames)
 - Block #371 (8 frames)
