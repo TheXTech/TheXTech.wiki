@@ -15,6 +15,7 @@ Asset Packs are Graphics, Musics, Sound Effects, or anything-related object file
 - You can use dummy slots as well, but it's better to use them after Lua script system support in the future.
 - End of Line Characters should be LF in .ini files. CRLF can be used as well.
 - TheXTech engine is currently made for playing episodes and levels that created with legacy SMBX 1.3, instead of a "creative" type engine.
+- It's NOT recommended to use LunaScript Codes for creation.
 
 # Structure
 
