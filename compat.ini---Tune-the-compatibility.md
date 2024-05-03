@@ -388,12 +388,12 @@ Boolean, default `false` (`true` in 1.3.5), because of a [bug](https://github.co
 
 # Removed
 
-# `[effects]` section
+## `[effects]` section
 _This section is for TheXTech versions between 1.3.5.3 and 1.3.6.x_
 
 The `[effects]` section allows configuring the behaviour of some non-gameplay (sound or graphical) effects at an episode or individual level. There are the next parameters supported:
 
-# sfx-player-grow-with-got-item
+## sfx-player-grow-with-got-item
 Enumeration, default `unspecified`. Enables playing of the player growing sound together with the got item to represent the Super Mario World behaviour.
 
 Allowed values:
