@@ -109,7 +109,6 @@ This section allows you to enable or disable certain graphical effects
 - **enable-bowser-iiird-screen-shake=** - (`true/false`) Enables the screen shaking effect when SMB3 Bowser does a ground pound.
 - **enable-thwomp-screen-shake=** - (`true/false`) Enables the screen shaking effect when a Thwomp falls down to the ground.
 - **enable-yoshi-ground-pound-screen-shake=** - (`true/false`) Enables the screen shaking effect when the Purple Yoshi does a ground pound.
-- **sfx-player-grow-with-got-item** - (`true/false`) **Added in 1.3.5.3** Enables the playing of the "player grow" sound together with the "got item" to represent the Super Mario World behaviour. **Note:** This option gets ignored if compat.ini at the target episode sets the enforcing.
 - **enable-inter-level-fade-effect**- (`true/false`) **Added in 1.3.5.3** Enables the inter-level screen fade effects.
 
 # Deprecated settings
@@ -151,3 +150,7 @@ This section allows you to set up the video to work.
 
 - **enable-rumble=** - (`true/false`) Enables the gamepad's rumble.
 - **enable-battery-status=** - (`true/false`) Shows the wireless gamepad battery status if available.
+
+## [effects]
+
+- **sfx-player-grow-with-got-item** - (`true/false`) **1.3.5.3-1.3.6.x ONLY.** Enables the playing of the "player grow" sound together with the "got item" to represent the Super Mario World behaviour. **Note:** This option gets ignored if compat.ini at the target episode sets the enforcing.
