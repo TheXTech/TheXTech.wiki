@@ -17,7 +17,7 @@ The counter of playable character deaths and display the counter at the left-top
 # `[luna-script]`
 __(since TheXTech 1.3.6)__
 The built-in implementation of LunaDLL Autocode scripting system which works on TheXTech at all supported platforms.
-- **enable-engine** - (`true/false`) Enable the LunaScript engine globally for all episodes. When you disable it, episodes will be unable to use the LunaScript engine. **It's NOT recommended to use it for creation, NOR enable it in creative-type game assets!** Enabled by default.
+- **enable-engine** - (`true/false`) Enable the LunaScript engine globally for all episodes. When you disable it, episodes will be unable to use the LunaScript engine. **It's NOT recommended to use it for creation, NOR enable it for creative-type game assets!** Enabled by default.
 
 # `[characters]`
 List of character names.
