@@ -5,7 +5,7 @@ Asset Packs are Graphics, Musics, Sound Effects, or anything-related object file
 # Notes
 
 - This page might need to be rewritten after Lua script system support.
-- New gameplay features should being to Asset Pack instead of the core engine, but it's unknown that is it doable with Lua Script System or not, therefore it's not advised to make conjectruals. For more issues about Lua, see [Here](https://github.com/TheXTech/TheXTech/issues/472).
+- New gameplay features should being to Asset Pack instead of the core engine, but it's unknown that is it doable with Lua Script System or not, therefore it's not advised to make conjectruals. You have to use other tools/engines, such as SMBX2, LÖVE, etc. for Lua experiments. For more issues about Lua, see [Here](https://github.com/TheXTech/TheXTech/issues/472).
 
 # Read Before Creating
 
