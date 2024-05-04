@@ -153,4 +153,4 @@ This section allows you to set up the video to work.
 
 ## [effects]
 
-- **sfx-player-grow-with-got-item** - (`true/false`) **1.3.5.3-1.3.6.x ONLY.** Enables the playing of the "player grow" sound together with the "got item" to represent the Super Mario World behaviour. **Note:** This option gets ignored if compat.ini at the target episode sets the enforcing.
+- **sfx-player-grow-with-got-item** - (`true/false`) **1.3.5.3-1.3.6.x ONLY.** (Will be removed since 1.3.7) Enables the playing of the "player grow" sound together with the "got item" to represent the Super Mario World behaviour. **Note:** This option gets ignored if compat.ini at the target episode sets the enforcing.
