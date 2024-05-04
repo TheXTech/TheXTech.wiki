@@ -386,7 +386,7 @@ Boolean, default `false` (`true` in 1.3.5), because of a [bug](https://github.co
 
 (_Since TheXTech version 1.3.5_)
 
-# Removed
+# Will be removed since 1.3.7
 
 ## `[effects]` section
 _This section is for TheXTech versions between 1.3.5.3 and 1.3.6.x_
