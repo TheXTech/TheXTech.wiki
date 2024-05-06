@@ -166,7 +166,7 @@ Unless stated, According SMBX64 Standard, all blocks with item inside will trans
 - Block #507, #508 (2x1)
 
 ## Effects
-- The size of default effects are SMBX64 based, instead of image.
+- The size of default effects are SMBX64 based, instead of image. So it won't display correctly for custom-sized images, but most effects in custom asset does.
 
 ## NPC's
 - NPC's 293-300 are currently unusable.
