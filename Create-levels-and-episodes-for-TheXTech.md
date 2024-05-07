@@ -3,7 +3,7 @@ This engine has full compatibility with almost all old episodes developed for SM
     You should give a note that your episode requires SMBX on the TheXTech engine 
     for the work of your episode when you do publish it.
 
-TheXTech is currently made for **playing past works**. You can create your own works as well, but it's not intended for right now.
+**Note:** TheXTech is currently intended for **playing past works**, but you can create your own works.
 
 ## Content
 * [New features of TheXTech engine](#new-features-of-thextech-engine)
