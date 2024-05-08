@@ -43,7 +43,7 @@
 
 This scripting language is only supported in order to bring old levels and episodes originally made with LunaDLL Autocode to work on the TheXTech engine even on a different processor architecture. The LunaScript was introduced in TheXTech version 1.3.6. 
 
-We don't recommend you use this scripting language for new projects, but you still can use it. There are plans to introduce the Lua-based scripting API which is easier to maintain and has more scalability and functionality power. See the [issue](https://github.com/TheXTech/TheXTech/issues/472) for more details.
+We don't recommend you use this scripting language for your creations (but you still can use it). There are plans to introduce the Lua-based scripting API which is easier to maintain and has more scalability and functionality power. See the [issue](https://github.com/TheXTech/TheXTech/issues/472) for more details.
 
 # Difference between LunaScript compared to LunaDLL Autocode
 * The sub-system is called "LunaScript version 9" at TheXTech.
