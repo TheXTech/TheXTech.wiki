@@ -62,7 +62,7 @@ Supports player caliboration files since 1.3.3. You cannot customize the animati
 
 ### Graphical User Interface
 - User Interface (ui)
-- Touch Screen Icons (touchscreen)
+- On-screen Controls (touchscreen)
 
 ## fonts
 Font files (Bitmap and TTF) and it's config.
