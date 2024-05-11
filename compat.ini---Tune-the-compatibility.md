@@ -382,7 +382,7 @@ Boolean, default `true`. This option makes the key-hole exit waiter work with th
 # Deprecated Fields for creation
 ## [compatibility]
 ### fix-autoscroll-speed
-Boolean, default `false` (`true` in 1.3.5), because of a [bug](https://github.com/TheXTech/TheXTech/issues/65) that breaks SMBX64 compatibility ([See details](https://github.com/TheXTech/TheXTech/issues/44)). Use the modern per-section Auto-Scroll settings instead, which is more flexible.
+Boolean, default `false` (`true` in 1.3.5), because of a [bug](https://github.com/TheXTech/TheXTech/issues/65) that breaks past contents ([See details](https://github.com/TheXTech/TheXTech/issues/44)). Use the modern per-section Auto-Scroll settings instead, which is more flexible.
 
 (_Since TheXTech version 1.3.5_)
 
