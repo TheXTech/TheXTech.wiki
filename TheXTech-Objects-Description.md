@@ -5,6 +5,8 @@ Description of each object for TheXTech. For in-depth info, see the respective S
 # Level Objects
 
 ## Backgrounds
+**Note: This section will be an overhaul after parallax BGP support.**
+
 They're total of 58 backgrounds. Backgrounds #40,#49,#50,#51,#52 and #56 scrolls different speed at the certain Y position.
 
 - Animated Backgrounds: #18, #30, #42, #55
@@ -15,7 +17,7 @@ They're total of 58 backgrounds. Backgrounds #40,#49,#50,#51,#52 and #56 scrolls
 
 Animated Backgrounds are 4 frames in SMBX64 Standard.
 
-**Note: Max width is 2048 for low-end device.**
+**Note: Max width is 2048 and max height is 6144.**
 
 ## Background Objects
 They're total of 200 background objects.
