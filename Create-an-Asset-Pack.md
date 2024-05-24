@@ -68,7 +68,7 @@ Supports player caliboration files since 1.3.3. You cannot customize the animati
 Font files (Bitmap and TTF) and it's config.
 
 ## languages
-Language files. Original strings should be translated by using Weblate platform, but you can also change partial strings (Includes general strings) to fit the current asset.
+Language files, named as "assets_langcode.json" for asset-specific, and "thextech_langcode.json" for general strings. Original strings should be translated by using Weblate platform, but you can also change partial strings (Includes general strings) to fit the current asset.
 
 ## music
 There're 56 musics SMBX64 Standard. More game musics can be added.
