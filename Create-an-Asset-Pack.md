@@ -67,11 +67,11 @@ Supports player caliboration files since 1.3.3. You cannot customize the animati
 ## fonts
 Font files (Bitmap and TTF) and it's config.
 ### Font Type
-- 1: Status Bar Font: Number only
-- 2: Black Font: For World Map
-- 3: Outlined Uppercase Font: For Menu
-- 4: White Font: For Message and Pause Menu
-- 5: Outlined Font: For UI
+- 1: Status Bar (Number only)
+- 2: World Map
+- 3: Main Menu
+- 4: Message and Pause Menu
+- 5: UI
 
 ## languages
 Language files, named as "assets_langcode.json" for asset-specific, and "thextech_langcode.json" for general strings. Original strings should be translated by using Weblate platform, but you can also change partial strings (Includes general strings) to fit the current asset.
