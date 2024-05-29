@@ -327,7 +327,7 @@ At LunaScript, you can access these fields using the next commands:
 | 0x118     |  NPC_t::Special6         | double |  |
 | 0x120     |  NPC_t::TurnAround         | bool |  |
 | 0x122     |  NPC_t::Killed         | int32 |  |
-| 0x124     |  NPC_t::Active         | bool |  |
+| 0x124     |  NPC_t::Active         | bool | Is this NPC on-screen?<br>Also an experiment of TheXTech-style checkment for X2. |
 | 0x12a     |  NPC_t::TimeLeft         | int32 |  |
 | 0x12c     |  NPC_t::HoldingPlayer         | int32 |  |
 | 0x12e     |  NPC_t::CantHurt         | int32 |  |
