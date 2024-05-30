@@ -7,7 +7,7 @@ Asset Packs are Graphics, Musics, Sound Effects, or anything-related object file
 
 - This page might need to be rewritten after Lua script system support.
 - TheXTech engine is intended for **playing past works** (e.g. Episodes and Levels that created with legacy SMBX 1.3). Despite this, you can still create sandbox game asset packs, but they can only be simple cosmetic changes of SMBX64 objects (e.g. Graphics, Music, SFX, etc.) at the present.
-- New gameplay features should being to Asset Pack instead of the core engine, but it's unknown that is it doable with Lua Script System or not, therefore it's not advised to make conjectruals. You have to use other tools/engines, such as SMBX2, LÖVE, etc. for Lua experiments. You should run with on-screen NPC's for the experiments (Only run codes when NPC+0x124, on-screen flag, is false). For more issues about Lua, see [Here](https://github.com/TheXTech/TheXTech/issues/472). For the development roadmap, see [[Here|Considerations for Contributors]].
+- New gameplay features should being to Asset Pack instead of the core engine, but it's unknown that is it doable with Lua Script System or not, therefore it's not advised to make conjectruals. You have to use other tools/engines, such as SMBX2, LÖVE, etc. for Lua experiments. You should run with on-screen NPC's for the experiments (Only run codes **when NPC+0x124, on-screen flag, is true**). For more issues about Lua, see [Here](https://github.com/TheXTech/TheXTech/issues/472). For the development roadmap, see [[Here|Considerations for Contributors]].
 
 # Read Before Creating
 
