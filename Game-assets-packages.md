@@ -7,11 +7,12 @@ Follow [this manual](Running-game-assets) to learn how to run any of these game 
   - [Super Mario Bros. X](#super-mario-bros-x)
   - [Adventures of Demo](#adventures-of-demo)
 - [Additional assets](#additional-assets)
+  - [Super Mario Bros. X Nostalgy](#super-mario-bros-x-nostalgy)
+  - [Nostalgic Paradise](#nostalgic-paradise)
+- [Packed Games](#packed-games)
   - [ASMBXT: Prelude To The Stupid](#a-super-mario-bros-x-thing-prelude-to-the-stupid)
   - [A2XT, Episode 1: Analogue Funk](#a-second-mario-bros-x-thing-episode-1-analog-funk)
   - [Lowser's Conquest BETA](#lowsers-conquest-beta)
-  - [Super Mario Bros. X Nostalgy](#super-mario-bros-x-nostalgy)
-  - [Nostalgic Paradise](#nostalgic-paradise)
 
 # Mainstream assets
 There are packages used in the build process and used for official TheXTech releases.
@@ -38,6 +39,38 @@ It's a small game based on the TheXTech engine with the A2XT content pack made b
 
 # Additional assets
 There are additional game assets packages developed separately.
+
+## Super Mario Bros. X Nostalgy
+This is the recreation of the original assets that came from early SMBX versions (from 1.0.0 to 1.1.x). 
+
+It developed with a collaborative effort by Wohlstand, vitzie629, and P-Tux7 (aka FanofSMBX).
+
+[Download SMBX Nostalgy assets for TheXTech](https://wohlsoft.ru/projects/TheXTech/_downloads/thextech-smbx-nostaligic-assets-full.7z) (30.6 MB)
+
+### Differences to SMBX 1.3 assets
+- Three mushroom sizable blocks from Super Mario World were painted with an SMA2 palette (they were brighter than blocks used in SMBX 1.3).
+- Most of the music used NES OST, SMBX 1.3 used mostly SNES music instead.
+- Switch blocks had different colours than SMBX 1.3 has.
+- Title theme was the same as the "Super Mario 64 title screen".
+- The "Ghost house" theme was the "Haunted House" theme from "Super Mario 64".
+- The "Lost woods" theme was the "Forest of Mystery" from the "The Legend of Zelda: A Link Between Worlds" 3DS game while SMBX 1.3 used the "Forest of Mystery" theme from the "The Legend of Zelda: A Link to the past" SNES game.
+
+### There are three legendary episodes included
+- **The Invasion** - the original episode made by Redigit and included with the first release of Super Mario Bros. X made in the 2009 year.
+- **The Princess Cliche** - another episode made by Redigit which was packaged together with the SMBX 1.1.
+- **The Great Castle Adventure** - the third major episode made by Zephyr was packaged together with the SMBX 1.1.
+
+## Nostalgic Paradise
+This is an asset pack that features purely SMAS SMB1 Theme. It was created by Yingchun Soul.
+
+[Download Nostalgic Paradise asset for TheXTech](https://archive.wohlsoft.ru/_User/Yingchun%20Soul/Fan%20Works/TheXTech%20Asset/nostalgic-paradise-stable.7z) (33M)<br>
+
+Requires 1.3.6.1 stable version or later of TheXTech.
+
+[Official Thread](https://wohlsoft.ru/forum/viewtopic.php?f=109&t=4490)
+
+# Packed Games
+These are packed games that based on SMBX 1.3, instead of standalone game asset packs.
 
 ## A Super Mario Bros. X Thing: Prelude To The Stupid
 The big game was released by the Talkhaus community in the 2013'th year. It's fully functional game with a note that TheXTech version 1.3.6 and higher is required to play this game. During playthrough of the game, you may obtain various "passwords", see the note below to get details.
@@ -77,32 +110,3 @@ The big adventure game made by Sednaiur. This is the special adaptation of his w
 [Download Lowser's Conquest BETA assets for TheXTech](https://wohlsoft.ru/TheXTech/_downloads/thextech-lowser-s-conquest-beta-assets-full.7z) (~200 MB)
 
 [Visit the official discussion topic for the project](https://www.supermariobrosx.org/forums/viewtopic.php?f=90&t=16513)
-
-## Super Mario Bros. X Nostalgy
-This is the recreation of the original assets that came from early SMBX versions (from 1.0.0 to 1.1.x). 
-
-It developed with a collaborative effort by Wohlstand, vitzie629, and P-Tux7 (aka FanofSMBX).
-
-[Download SMBX Nostalgy assets for TheXTech](https://wohlsoft.ru/projects/TheXTech/_downloads/thextech-smbx-nostaligic-assets-full.7z) (30.6 MB)
-
-### Differences to SMBX 1.3 assets
-- Three mushroom sizable blocks from Super Mario World were painted with an SMA2 palette (they were brighter than blocks used in SMBX 1.3).
-- Most of the music used NES OST, SMBX 1.3 used mostly SNES music instead.
-- Switch blocks had different colours than SMBX 1.3 has.
-- Title theme was the same as the "Super Mario 64 title screen".
-- The "Ghost house" theme was the "Haunted House" theme from "Super Mario 64".
-- The "Lost woods" theme was the "Forest of Mystery" from the "The Legend of Zelda: A Link Between Worlds" 3DS game while SMBX 1.3 used the "Forest of Mystery" theme from the "The Legend of Zelda: A Link to the past" SNES game.
-
-### There are three legendary episodes included
-- **The Invasion** - the original episode made by Redigit and included with the first release of Super Mario Bros. X made in the 2009 year.
-- **The Princess Cliche** - another episode made by Redigit which was packaged together with the SMBX 1.1.
-- **The Great Castle Adventure** - the third major episode made by Zephyr was packaged together with the SMBX 1.1.
-
-## Nostalgic Paradise
-This is an asset pack that features purely SMAS SMB1 Theme. It was created by Yingchun Soul.
-
-[Download Nostalgic Paradise asset for TheXTech](https://archive.wohlsoft.ru/_User/Yingchun%20Soul/Fan%20Works/TheXTech%20Asset/nostalgic-paradise-stable.7z) (33M)<br>
-
-Requires 1.3.6.1 stable version or later of TheXTech.
-
-[Official Thread](https://wohlsoft.ru/forum/viewtopic.php?f=109&t=4490)
