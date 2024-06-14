@@ -78,7 +78,20 @@ Font files (Bitmap and TTF) and it's config.
 Language files, named as "assets_langcode.json" for asset-specific, and "thextech_langcode.json" for general strings. Original strings should be translated by using Weblate platform, but you can also change partial strings (Includes general strings) to fit the current asset.
 
 ## music
-There're 56 musics SMBX64 Standard. More game musics can be added.
+Music Files. There're 16 world map musics, 3 special musics, and 56 level musics in SMBX64 Standard.
+
+**When set to legacy boss, music will change:**
+- Changes to Music #6 for NPC #15;
+- Changes to Music #15 for NPC #39;
+- Changes to Music #21 for NPC #86.
+
+**Default custom music slots:**
+- World Map for TheXTech engine: 17
+- Level: 24 (as in SMBX64 Standard)
+
+More game musics can be added into the asset, without limits.
+
+**NOTE:** Multiple Custom Musics in same section can be used by placing **music.ini** in your level folder.
 
 ## sound
 Asset-global Sound Effects, can either be pre-loaded or not.<br>There're 104 (102 on Main SMBX Asset) sound effects to be pre-loaded in TheXTech engine. New sound effects maybe able to put in after Lua system support.
