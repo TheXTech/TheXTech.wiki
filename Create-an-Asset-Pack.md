@@ -65,6 +65,8 @@ Supports player caliboration files since 1.3.3. You cannot customize the animati
 - User Interface (ui)
 - On-screen Controls (touchscreen)
 
+See the [simple description](TheXTech-Objects-Description) of each object of TheXTech.
+
 ## fonts
 Font files (Bitmap and TTF) and it's config.
 ### Font Type
@@ -101,5 +103,3 @@ Episodes that need to put in this folder.
 
 ## battle
 Levels that exclusive to 2-Player Battle Game.
-
-See the [simple description](TheXTech-Objects-Description) of each object of TheXTech.
