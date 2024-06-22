@@ -24,7 +24,7 @@ This is a table that lists all features and bugfixes are available/enabled by de
 | Fix: Character 5 may die on vehicle touches climbable surface | :white_check_mark:  | :x:  | :x:  | Because of this bug, when player as a Character #5 rides on a vehicle and attempts to fly around any climbable surface, it gets unexpectedly dropped down with a lightning speed and oftenly leas an unfair death. |
 | Fix: Glitchy character switch by a vehicle | :white_check_mark:  | :x:  | :x:  | Because of this bug, attempt to switch a playable character while riding a vehicle, leads to various unexpected glitches. |
 | Allowed multiple checkpoints | :white_check_mark:  | :x:  | :x:  | This feature fixes the problem of legacy checkpoints that can't be used mulitple times. And so, with this feature, checkpoints can be used for multiple times by default. |
-| Fix: Autoscroll speed set by events **(Deprecated)** | :x:  | :x:  | :x:  | Disabled by default during major break of past contents. Use modern Autoscroll Settings instead for your creations. |
+| Fix: Autoscroll speed set by events **(Deprecated)** | :x:  | :x:  | :x:  | Disabled by default during major break of past works. Use modern Autoscroll Settings instead for your creations. |
 | Fix: Incorrect placement of the splash effect | :white_check_mark:  | :x:  | :x:  | Because of this bug, a water splash effect may appear at the incorrect place. |
 | Fix: Effect for Squid Stomp (NPC-231 and 235) | :white_check_mark:  | :x:  | :x:  | Because of this bug, a Squid NPC shows a wrong death effect. |
 | Fix: Timed Switch for NPC-274 | :white_check_mark:  | :x:  | :x:  | Because of this bug, an NPC-274 gets transformed into the brick when it should not. |
