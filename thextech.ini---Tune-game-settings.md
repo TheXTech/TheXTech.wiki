@@ -1,4 +1,4 @@
-NOTE: This will be a part of "Config Update" in the future of 1.3.7.
+NOTE: This is a part of "Config Update" in the future of 1.3.7 release.
 
 **thextech.ini** is the settings file of TheXTech. It will appear in the "*settings*" subdirectory once you start the game for the first time. Here you can easily configure the game options to your liking.
 
