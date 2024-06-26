@@ -280,7 +280,7 @@ At LunaScript, you can access these fields using the next commands:
 | 0x01e     |  NPC_t::Settings         | int32 |  |
 | 0x020     |  NPC_t::NoLavaSplash         | bool |  |
 | 0x022     |  NPC_t::Slope         | int32 |  |
-| 0x024     |  NPC_t::Multiplier         | int32 |  |
+| 0x024     |  NPC_t::Multiplier         | int32 | NPC Kill Combo, for increasing score. |
 | 0x026     |  NPC_t::TailCD         | int32 |  |
 | 0x028     |  NPC_t::Shadow         | bool |  |
 | 0x02c     |  NPC_t::TriggerActivate         | string | On-Activate event to trigger. Can't be accessed through LunaScript. |
