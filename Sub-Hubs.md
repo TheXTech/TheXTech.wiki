@@ -1,6 +1,6 @@
 # [This article is WIP]
 
-Sub-hubs is a feature introduced in the TheXTech since the version 1.3.6.5 and allows episode makers to mark multiple levels where player of their episode will be able to save the game even the fact episode uses a world map.
+Sub-hubs is a feature (introduced in the TheXTech since the version 1.3.6.5) that allows episode makers to mark multiple levels where player of their episode will be able to save the game even the fact episode uses a world map.
 
 **A small note that this feature doesn't work by default:** all existing episodes will behave same as before as this feature is for new-developed episodes where episode maker can fill a list of sub-hubs where player can save.
 
