@@ -1,4 +1,7 @@
+***
 **IMPORTANT NOTE: Please read this article CAREFULLY, it's important to do NOT make a mistake. Every word in this article is important to PROPERLY convert SMBX-based games into TheXTech-compatible format.**
+***
+
 
 What there are **packed games**? There are several projects such as "[Sarasaland Adventure](https://rpgmaker.net/games/5438/)", "[Super Talking Time Brothers](https://rpgmaker.net/games/4043/)", "[Yoshi's Archipelago](https://rpgmaker.net/games/4256/)", etc. that get shipped with the modified game assets and have their own SMBX game executable, modded in most cases.
 
