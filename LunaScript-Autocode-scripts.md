@@ -39,7 +39,7 @@
 
 
 # About LunaScript
-**LunaScript** - is the built-in scripting system of TheXTech engine. It's a minor and backwards-compatible dialect of the [LunaDLL Autocode](https://wohlsoft.ru/pgewiki/LunaDLL_Autocode), the assembly-like script language used in the LunaDLL extension hack for the Super Mario Bros. X 1.3 game made in 2013 and maintained until 2015 when it got turned into [LunaLua](https://wohlsoft.ru/pgewiki/LunaLua) after adding the Lua script language support.
+**LunaScript** - is the built-in scripting system of TheXTech engine. It's a minor and backwards-compatible dialect of the [LunaDLL Autocode](https://wohlsoft.ru/pgewiki/LunaDLL_Autocode), the assembly-like script language used in the LunaDLL extension hack for the Super Mario Bros. X 1.3 game made in 2013 and maintained until 2015 when it got turned into [LunaLua](https://wohlsoft.ru/pgewiki/LunaLua) after adding the Lua script language support (which now is a core of SMBX2).
 
 This scripting language is only supported in order to bring old levels and episodes originally made with LunaDLL Autocode to work on the TheXTech engine even on a different processor architecture. The LunaScript was introduced in TheXTech version 1.3.6. 
 
