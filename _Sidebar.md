@@ -24,6 +24,7 @@
   * [Playable characters](Customise-a-playable-character)
   * [LunaScript Autocode](LunaScript-Autocode-scripts)
   * [LunaScript Memory Map](LunaScript-Memory-Map)
+  * [Sub-Hubs](Sub-Hubs)
 
 ## Advanced use
 * [Command-line arguments](Command-line-arguments)
