@@ -384,7 +384,7 @@ Boolean, default `true`. This option makes the key-hole exit waiter work with th
 # Deprecated Fields
 ## [compatibility]
 ### fix-autoscroll-speed
-Boolean, default `false` (`true` in 1.3.5). Deprecated, because of a [bug](https://github.com/TheXTech/TheXTech/issues/65) that breaks past contents ([See details](https://github.com/TheXTech/TheXTech/issues/44)). Originally, they're invalid data set, and if you try to enable it, will cause unexpected results. Use the modern Autoscroll settings instead.
+Boolean, default `false` (`true` in 1.3.5). Deprecated, because of a [bug](https://github.com/TheXTech/TheXTech/issues/65) that breaks past contents ([See details](https://github.com/TheXTech/TheXTech/issues/44)). Originally, they're invalid data set, and if you try to enable it, might will cause unexpected results. Use the modern Autoscroll settings instead.
 
 (_Since TheXTech version 1.3.5_)
 
