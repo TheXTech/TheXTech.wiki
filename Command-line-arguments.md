@@ -29,7 +29,7 @@ The executable of the TheXTech engine has support for command-line arguments to 
 * `-p,  --never-pause` - Keep game always active even window have no focus (useful for debugging and testing).
 * `-r <render type>,  --render <render type>` Render mode:
   * `sw` - Software render (used as a fallback when hardware doesn't works).
-  * `hw` - Hardware accelerated render (currently SDL2). [Working by default]
+  * `hw` - Auto select the render (currently OpenGL for PC, and OpenGL ES for mobile). [Working by default]
   * `sdl` - Hardware accelerated SDL2 render.
   * `opengl`^1 - Hardware OpenGL 2.1+ render.
   * `opengles`^1 - Hardware accelerated OpenGL ES (mobile) 2.0+ render.
