@@ -22,7 +22,7 @@ Asset Packs are Graphics, Musics, Sound Effects, or anything-related object file
 
 ## Game Asset Settings
 
-- .nomedia - Prevent to detect media files in the game asset. Without this file, on Android, the gallery will be flooded by in-game graphics.
+- .nomedia - Prevent to detect media files in the game asset. Without this file, on Android, the gallery will be flooded by in-game graphics; Music and sounds are vice versa.
 - editor.ini - Game Editor Settings / Arrangements
 - [[gameinfo.ini]] - Game Asset Settings
 - Intro/Title Level ["introset" folder that contains many different levels inside (level will be selected randomly), or one intro.lvl(x) at the game root]
