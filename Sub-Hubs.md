@@ -24,5 +24,5 @@ In order to avoid further confusions, here is a list of actions that may happen 
 - When player fails on the sub-hub level, they return to the world map or the main hub.
 
 If you want to fully control the route of player's going between sub-hubs and ordinary levels, there are next tips:
-- Use the warp exit only (with destination sub-hub and the warp index) to let player exit level or go to another place. For such purposes you can use warp of next types: Doors, Pipes, or Portals, but not the "Instant" type as it doesn't allow to go between levels at all.
+- Use the warp exit only (with destination sub-hub and the warp index) to let player exit level or go to another place. For such purposes you can use warp of next types: Doors, Pipes, or Portals, but not the "Instant" type as it doesn't allow to go between levels at all (According SMBX64 standard).
 - Enable the "restart on failure" option to prevent going of player into the unexpected place.
