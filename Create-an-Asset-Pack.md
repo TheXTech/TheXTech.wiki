@@ -32,7 +32,7 @@ Asset Packs are Graphics, Musics, Sound Effects, or anything-related object file
 [Main]
 force-portable = true
 ```
-- music.ini - Asset-global Music List
+- music.ini - Asset-global Music List. Can be added without limits.
 - sounds.ini - Asset-global Sound Effect List to be pre-loaded. This affects load time and RAM, so more Asset-global SFX should be handled via Lua script system in the future. Adding more sounds into this file is not advised.
 
 ## graphics
