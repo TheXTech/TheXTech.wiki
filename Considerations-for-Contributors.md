@@ -14,7 +14,7 @@ Please see the [Issues](https://github.com/TheXTech/TheXTech/issues) and [milest
 
 ## An important note on the scope of TheXTech
 
-TheXTech is based on the SMBX64 standard, and it also aims for limited compatibility with the other SMBX branches. Therefore, issues or PRs whose purpose is to make the base TheXTech engine with the following situations:
+TheXTech is based on the [SMBX64](https://wohlsoft.ru/pgewiki/SMBX64) standard, and it also aims for limited compatibility with the other SMBX branches. Therefore, issues or PRs whose purpose is to make the base TheXTech engine with the following situations:
 
 1. Imitate any non-SMBX games
 2. Featuring gameplay changes
