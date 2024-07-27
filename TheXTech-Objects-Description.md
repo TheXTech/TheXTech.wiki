@@ -1,6 +1,6 @@
 # [This page is working in progress]
 
-Description of each object for TheXTech. For in-depth info, see the respective SMBX64 Documents.
+Description of each object for TheXTech. For in-depth info, see the respective [SMBX64 Documents](https://wohlsoft.ru/pgewiki/SMBX64).
 
 # Level Objects
 
