@@ -11,7 +11,7 @@ Asset Packs are Graphics, Musics, Sound Effects, or anything-related object file
 
 # Read Before Creating
 
-- TheXTech is a SMBX64-hybrid engine, see their respective documentation for more info. It's also a project that used by researching of Moondust Project.
+- TheXTech is a SMBX64-hybrid engine, see their [respective documentation](https://wohlsoft.ru/pgewiki/SMBX64) for more info. It's also a project that used by researching of Moondust Project.
 - For non-SMBX64 (unique) asset packs, you can mark some of the objects as "Unused".
 - Due to TheXTech feature limitation, it's impossible to create a unique asset pack with complete gameplay features right now. Since Moondust Engine is in WIP stage, you are required to use other engines instead for non-SMBX64 custom objects, but they're level/episode specific.
 - You can use dummy slots as well, but it's better to use them after Lua script system support in the future.
