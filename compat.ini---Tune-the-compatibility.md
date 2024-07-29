@@ -138,7 +138,7 @@ Boolean, default `true`. Prevent the Swoooer (NPC-271) being activated while ina
 THe old name `fix-swooper-start-while-inactive` is deprecated since 1.3.6.
 
 ## fix-FreezeNPCs-no-reset
-Boolean, default `false`. Avoid frozen NPC (using stopwatch or green P-Switch) being de-spawned after player gone away and came back again. The fix is **very experimental and works unstable**, kept disabled by default. 
+Boolean, default `false`. Avoid frozen NPC (using stopwatch or green P-Switch) being de-spawned after player gone away and came back again. The fix is **very experimental and works unstable**, kept disabled by default, and it's NOT recommended to enable this option for your projects.
 
 (_Since TheXTech version 1.3.5.2_)
 
