@@ -96,7 +96,7 @@ More game musics can be added into the asset, without limits.
 **NOTE:** Multiple Custom Musics in same section can be used by placing **music.ini** in your level folder.
 
 ## sound
-Asset-global Sound Effects, can either be pre-loaded or not.<br>There're 104 (102 on Main SMBX Asset) sound effects to be pre-loaded in TheXTech engine. New sound effects maybe able to put in after Lua system support.
+Asset-global Sound Effects, can be either pre-loaded or not.<br>There're 104 (102 on Main SMBX Asset) sound effects to be pre-loaded in TheXTech engine. New sound effects maybe able to put in after **Lua script system support**.
 
 ## worlds
 Episodes that need to put in this folder.
