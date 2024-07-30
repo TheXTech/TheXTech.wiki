@@ -46,7 +46,7 @@ Every string will be mapped to the array index of the object in the level or wor
 #### How to use it
 This method works automatically if translation entries do contain the `"i"` integer key and don't contain any `"tr-id"` keys. If you use the Moondust Translator program, it will automatically build all necessary templates and helper meta-data once you open the project for scanning.
 
-### The Tr-ID (Suggested for creating new works)
+### The Tr-ID (Creation Mode)
 That means, levels and worlds by theme selves will don't contain actual strings, instead, they will contain a special key strings that will be used to dynamically map the translation string. This method allows you to share the same string between multiple objects in the level or world, and guarantees that you will never break or confuse mappings of translated strings by editing of levels/worlds/scripts. To use this mode, you should use the `"tr-id"` string key and don't define any `"i"` keys. You also required to provide the `translation_en.json` file that will contain English strings as a fallback for missing languages.
 
 #### Procs
@@ -54,7 +54,7 @@ That means, levels and worlds by theme selves will don't contain actual strings,
 - The best format for actively developing projects: there is full guarantee that mapping of source and translation will never been broken because of in-array reordering.
 
 #### Cons
-- **Until the Moondust Editor will get the necessary support, you can't edit original strings from the Editor itself. You will need to use 3rd party text editors to edit these strings at the translation file manually.**
+- **IMPORTANT: Until the Moondust Editor will get the necessary support, you can't edit original strings from the Editor itself. You will required to use 3rd party text editors (e.g. SciTE) to edit these strings at the translation file manually.**
 - You are required to provide the English translation file explicitly as episode files won't contain source strings: only translation-id keys.
 - If you going to translate an existing episode by Tr-Id method, you should convert all strings into `translation_en.json` and replace strings at level/world/script files with Tr-Id keys.
 
