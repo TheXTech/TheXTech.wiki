@@ -17,7 +17,7 @@ cmake \
 You are required to install the **switch-sdl2** package using the `dkp-pacman` utility, for example on Linux and or on macOS:
 
 ```bash
-sudo dkp-pacman -S switch-sdl2
+sudo dkp-pacman -S switch-sdl2 switch-libjpeg-turbo switch-libpng switch-zlib
 ```
 
 ## Preparing to build
