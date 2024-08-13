@@ -20,6 +20,12 @@ You are required to install the **switch-sdl2** package using the `dkp-pacman` u
 sudo dkp-pacman -S switch-sdl2 switch-libjpeg-turbo switch-libpng switch-zlib
 ```
 
+On Windows, if you use the installation package rather than pre-installed MSys environment, you don't need to run the `sudo`, and the `pacman` can be ran without the `dkp-` prefix:
+
+```bash
+pacman -S switch-sdl2 switch-libjpeg-turbo switch-libpng switch-zlib
+```
+
 ## Preparing to build
 Before to start the build, you should obtain the source code for TheXTech. You can use the stable version as well as the latest in-development to test out any new experimental features and receive any further bugfixes earlier.
 
