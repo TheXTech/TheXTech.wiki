@@ -1,7 +1,7 @@
 In September 2022, support for Nintendo Switch was added to TheXTech.
 
 # Dependencies
-Building the Nintendo Switch version of the game requires the homebrew [DevkitPro](https://devkitpro.org/wiki/Getting_Started). DevkitPro is supported on Linux, macOS and Windows. Switch builds have primarily been tested on Linux-based operating systems. Please follow your platform's appropriate steps to install the DevkitPro, and ensure that the environment variables `DEVKITPRO` and `DEVKITA64` is set as per the official instructions.
+Building the Nintendo Switch version of the game requires the homebrew [DevkitPro](https://devkitpro.org/wiki/Getting_Started). DevkitPro is supported on Linux, macOS. Switch builds have primarily been tested on Linux-based operating systems. On Windows, right now the **build will fail in any way** because of the build-system side bugs exclusively on the Windows (a conflicting between MSyS, GNU Make, Ninja, and Windows itself that results an invalid build scripts). So, you may want to run a VM with any Linux distro installed, or use the WSL environment (however, it has other problems that might occur on your end, pay attention on this). Please follow your platform's appropriate steps to install the DevkitPro, and ensure that the environment variables `DEVKITPRO` and `DEVKITA64` is set as per the official instructions.
 
 Once DevkitPro is installed, you'll be using the CMake parameter `-DCMAKE_TOOLCHAIN_FILE` to tell CMake what parameters, compilers, and arguments it should use to cross-compile for Nintendo Switch.
 
@@ -19,9 +19,6 @@ You are required to install the **switch-sdl2** package using the `dkp-pacman` u
 ```bash
 sudo dkp-pacman -S switch-sdl2 switch-libjpeg-turbo switch-libpng switch-zlib switch-glad
 ```
-
-## Why can't build on Windows?
-On Windows, right now the build will fail in any way because of the build-system side bugs exclusively on the Windows. So, you may want to run a VM with any Linux distro or use the WSL (however, it has other problems that might occur on your end, pay attention on this).
 
 ## Preparing to build
 Before to start the build, you should obtain the source code for TheXTech. You can use the stable version as well as the latest in-development to test out any new experimental features and receive any further bugfixes earlier.
