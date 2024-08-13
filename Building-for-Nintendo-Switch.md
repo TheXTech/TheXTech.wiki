@@ -17,14 +17,10 @@ cmake \
 You are required to install the **switch-sdl2** package using the `dkp-pacman` utility, for example on Linux and or on macOS:
 
 ```bash
-sudo dkp-pacman -S switch-sdl2 switch-libjpeg-turbo switch-libpng switch-zlib
+sudo dkp-pacman -S switch-sdl2 switch-libjpeg-turbo switch-libpng switch-zlib switch-glad
 ```
 
-On Windows, if you use the installation package rather than pre-installed MSys environment, you don't need to run the `sudo`, and the `pacman` can be ran without the `dkp-` prefix:
-
-```bash
-pacman -S switch-sdl2 switch-libjpeg-turbo switch-libpng switch-zlib
-```
+On Windows, right now the build will fail in any way because of the build-system side bugs exclusively on the Windows. So, you may want to run a VM with any Linux distro or use the WSL (however, it has other problems that might occur on your end, pay attention on this).
 
 ## Preparing to build
 Before to start the build, you should obtain the source code for TheXTech. You can use the stable version as well as the latest in-development to test out any new experimental features and receive any further bugfixes earlier.
