@@ -20,6 +20,7 @@ You are required to install the **switch-sdl2** package using the `dkp-pacman` u
 sudo dkp-pacman -S switch-sdl2 switch-libjpeg-turbo switch-libpng switch-zlib switch-glad
 ```
 
+## Why can't build on Windows?
 On Windows, right now the build will fail in any way because of the build-system side bugs exclusively on the Windows. So, you may want to run a VM with any Linux distro or use the WSL (however, it has other problems that might occur on your end, pay attention on this).
 
 ## Preparing to build
