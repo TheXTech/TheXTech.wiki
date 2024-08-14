@@ -280,7 +280,7 @@ String, default empty. Allows overriding game default deaths counter title label
 # `[luna-script]` section
 _This section is available since TheXTech 1.3.6_
 
-The `[luna-script]` section allows you to set up properties of the LunaScript engine (custom implementation of LunaDLL AutoCode). **It's NOT recommended to use it for creation!**
+The `[luna-script]` section allows you to set up properties of the LunaScript engine (custom implementation of LunaDLL AutoCode). **It's NOT advised to use it for creation!**
 
 ## enable-engine
 Enumeration, default `unspecified`. Enable or disable the work of the LunaScript engine at this episode.
