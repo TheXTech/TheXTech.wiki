@@ -29,7 +29,7 @@ This is a table that lists all features and bugfixes are available/enabled by de
 | Fix: Effect for Squid Stomp (NPC-231 and 235) | :white_check_mark:  | :x:  | :x:  | Because of this bug, a Squid NPC shows a wrong death effect. |
 | Fix: Timed Switch for NPC-274 | :white_check_mark:  | :x:  | :x:  | Because of this bug, an NPC-274 gets transformed into the brick when it should not. |
 | Fix: NPC-271 starting when inactive | :white_check_mark:  | :x:  | :x:  | Because of this bug, NPC-271 unexpectedly triggers a start function while being inactive. |
-| NPC don't reset during Time-Stop | :x:  | :x:  | :x:  | Disabled by default as **this feature is experimental** and works unstable. |
+| NPC don't reset during Time-Stop<br>**(Experimental! NOT recommended to enable)** | :x:  | :x:  | :x:  | Disabled by default as **this feature is experimental** and works unstable. |
 | Fix: NPC Event "Activate" Loop Bug | :white_check_mark:  | :x:  | :x:  |  |
 | Pause Game after disconnecting controllers | :white_check_mark:  | :x:  | :x:  |  |
 | Allow change players during gameplay | :white_check_mark:  | :x:  | :x:  |  |
