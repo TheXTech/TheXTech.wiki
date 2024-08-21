@@ -194,7 +194,7 @@ Boolean, default `true`. Enable the fix of the bug when Link could stuck in a pi
 
 
 ## world-map-fast-move
-Boolean, default `false`. Enable the fast move feature on the world map: the player will automatically walk through the selected path until reaches the crossing or the level entry point.
+Boolean, default `false` in 1.3.6.x, and `true` since 1.3.7. Enable the fast move feature on the world map: the player will automatically walk through the selected path until reaches the crossing or the level entry point.
 
 (_Since TheXTech version 1.3.6_)
 
