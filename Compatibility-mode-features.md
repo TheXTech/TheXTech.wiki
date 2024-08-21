@@ -46,5 +46,6 @@ This is a table that lists all features and bugfixes are available/enabled by de
 | Infinite Lives (1.3.7+) | :white_check_mark:  | :white_check_mark:  | :x:  |  |
 | LunaScript **(Deprecated)** | :white_check_mark:  | :white_check_mark:  | :x:  | Enables deprecated LunaScript for support of LunaDLL episode/level. |
 | Screen Size | Dynamic | 800x600 | 800x600| |
+| Player Fast Move on World Map | :white_check_mark: <br>(1.3.7+)  | :x:  | :x:  |  |
 
 etc...
