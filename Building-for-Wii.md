@@ -27,6 +27,8 @@ sudo cmake --build build-wii --target install
 
 **Note:** To avoid possible conflict with installed libraries, we will make our own "wii-local" directory to store our custom library builds.
 
+**Warning:** devkitPro now offers an SDL2 package, but devkitPro's SDL2 assumes that it has exclusive control over the Wiimote hardware, which causes crashes when a Wiimote is connected. You must (at least temporarily) remove devkitPro's SDL2 package via `dkp-pacman -Rc wii-sdl2` before building TheXTech. We are sorry for any inconvenience.
+
 
 ## Preparing to build
 Before to start the build, you should obtain the source code for TheXTech. You can use the stable version as well as the latest in-development to test out any new experimental features and receive any further bugfixes earlier.
