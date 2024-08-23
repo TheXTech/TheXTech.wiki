@@ -17,7 +17,7 @@ They're total of 58 backgrounds. Backgrounds #40,#49,#50,#51,#52 and #56 scrolls
 
 Animated Backgrounds are 4 frames in SMBX64 Standard.
 
-**Note: Max width is 2048 and max height is 6144. Total pixels in the all of BG layers should be limited to 4M Pixels for performance reasons.**
+**Note: Max width is 2048 and max height is 6144 in low-end devices. Total pixels in the all of BG layers should be limited to 4M Pixels for performance reasons.**
 
 ## Background Objects
 They're total of 200 background objects.
