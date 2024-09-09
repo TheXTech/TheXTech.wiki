@@ -18,7 +18,7 @@ TheXTech is based on the [SMBX64](https://wohlsoft.ru/pgewiki/SMBX64) standard, 
 
 1. Imitate any non-SMBX games
 2. Featuring gameplay changes
-3. Affecting Low-end (LE in short) Device
+3. Affecting Low-end (LE in short) Device (The goal is to target LE devices)
 4. Breaks legacy SMBX64 logic
 5. Affecting past works
 
