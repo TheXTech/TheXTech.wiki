@@ -3,11 +3,11 @@
 
 <!--
 ====================================================================================
-  PLEASE, DON'T EDIT THIS PAGE WITHOUT TALKING TO Wohlstand, 0lhi, and ds-sloth.
+  IMPORTANT: PLEASE, DON'T EDIT THIS PAGE WITHOUT TALKING TO Wohlstand, 0lhi, and ds-sloth.
   ANY CHANGES INCLUDING SMALL FIXES MUST BE DISCUSSED WITH MAINTAINERS.
 ====================================================================================
-  注意：请勿在未与 Wohlstand、0lhi 和 ds-sloth 讨论的前提下编辑本页面！
-  在编辑本页面（包括小修复）之前，请务必与维护人员讨论！
+  注意：请勿在未与 Wohlstand、0lhi 和 ds-sloth 协商的前提下编辑本页面！
+  在编辑本页面（包括小修复）之前，请务必与维护人员协商！
 ====================================================================================
 -->
 
