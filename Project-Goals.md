@@ -6,8 +6,8 @@
   PLEASE, DON'T EDIT THIS PAGE WITHOUT TALKING TO Wohlstand, 0lhi, and ds-sloth.
   ANY CHANGES INCLUDING SMALL FIXES MUST BE DISCUSSED WITH MAINTAINERS.
 ====================================================================================
-  请不要在没有与 Wohlstand、0lhi 和 ds-sloth 交谈的情况下编辑此页面。
-  任何更改（包括小修复）都必须与维护人员讨论。
+  注意：请勿在未与 Wohlstand、0lhi 和 ds-sloth 讨论的前提下编辑本页面！
+  在编辑本页面（包括小修复）之前，请务必与维护人员讨论！
 ====================================================================================
 -->
 
