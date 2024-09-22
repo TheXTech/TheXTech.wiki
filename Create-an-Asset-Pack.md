@@ -102,5 +102,7 @@ Asset-global Sound Effects, can be either pre-loaded or not.<br>There're 104 (10
 ## worlds
 Episodes that need to put in this folder.
 
+**Note:** It's advised to create a demo episode to show how does the game asset pack works.
+
 ## battle
 Levels that exclusive to 2-Player Battle Game.
