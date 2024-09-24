@@ -246,6 +246,35 @@ Boolean, default `true`. Enables the fix of the unexpected NPC despawn once it g
 
 (_Since TheXTech version 1.3.6.1_)
 
+## fix-npc-emerge-size
+Boolean, default `true`. Enables the fix of the bug where the logical size of an NPC emerging downwards from a block.
+
+(_Since TheXTech version 1.3.6.5_)
+
+## fix-visual-bugs
+Boolean, default `true`. Enables fixes for the bunch of visual bugs that was inherited from the original engine. If disable this, the rest of old visual bugs will appear again.
+
+(_Since TheXTech version 1.3.6.5_)
+
+## fix-switched-block-clipping
+Boolean, default `true`. Enables the fix of the problem where blocks could become intangible to NPCs after a coin switch was used.
+
+(_Since TheXTech version 1.3.6.5_)
+
+## fix-vehicle-altjump-bug
+Boolean, default `true`. Enables the fix of the problem where vehicle could be vulnerable if player entered it during AltJump.
+
+(_Since TheXTech version 1.3.6.6_)
+
+## fix-vehicle-altjump-lock
+Boolean, default `true`. Enables the fix of the problem where vehicle could not be exited if player entered it while holding AltJump key.
+
+(_Since TheXTech version 1.3.6.6_)
+
+## fix-player-stuck-on-dirt
+Boolean, default `true`. Enables the fix of the problem where player can get soft-locked if hit by a grabbable NPC while digging dirt.
+
+(_Since TheXTech version 1.3.6.6_)
 
 
 # `[speedrun]` section
@@ -334,6 +363,12 @@ fix-pound-skip-warp = true
 fix-held-item-cancel = true
 modern-section-change = true
 fix-frame-perfect-despawn = true
+fix-visual-bugs = true
+fix-npc-emerge-size = true
+fix-switched-block-clipping = true
+fix-vehicle-altjump-bug = true
+fix-vehicle-altjump-lock = true
+fix-player-stuck-on-dirt = true
 
 [speedrun]
 stop-timer-by = event
