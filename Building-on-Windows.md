@@ -22,7 +22,11 @@ If you want to build the stable version, you can simply download the source code
 
 And then, unpack the archive and open the terminal at the just-now unpacked directory that contains the source code for TheXTech.
 
-**Important note:** Please **never** use the "Source code" links at Github releases: **they are broken**. Instead, download the **thextech-full-src-v`*.*.*`.tar.gz** or **thextech-full-src-v`*.*.*`.tar.bz2** or **thextech-full-src-v`*.*.*`.zip** archive.
+**Important note:** Please **never** use the "Source code" links at Github releases: **they are broken**. Download one of the following files instead:
+
+- **thextech-full-src-v`*.*.*`.tar.gz**
+- **thextech-full-src-v`*.*.*`.tar.bz2**
+- **thextech-full-src-v`*.*.*`.zip**
 
 This project uses submodules and GitHub is unable to create source code packages that includes submodules too.
 
