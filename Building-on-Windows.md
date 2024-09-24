@@ -22,7 +22,7 @@ If you want to build the stable version, you can simply download the source code
 
 And then, unpack the archive and open the terminal at the just-now unpacked directory that contains the source code for TheXTech.
 
-**Important note:** Please **never** use the "Source code" links at Github releases: **they are broken**. Download one of the following files instead:
+**Important note:** Please **never** click the "Source code" links at Github releases: **they are broken** ^1. Download one of the following files instead:
 
 - **thextech-full-src-v`*.*.*`.tar.gz**
 - **thextech-full-src-v`*.*.*`.tar.bz2**
@@ -30,7 +30,7 @@ And then, unpack the archive and open the terminal at the just-now unpacked dire
 
 ![NoteXTech1](https://github.com/user-attachments/assets/35bc712f-bb41-4ccd-9e31-54ba34fc1d14)
 
-This project uses submodules and GitHub is unable to create source code packages that includes submodules too.
+^1: This project uses submodules and GitHub is unable to create source code packages that includes submodules too.
 
 ### Development version
 If you want to build the latest in-development version, then, instead of downloading the archive, you can clone the repository itself by running this in a terminal (please open the terminal at the directory where you want to put the clonned repository, so, you will know where it is):
