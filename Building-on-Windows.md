@@ -28,7 +28,7 @@ And then, unpack the archive and open the terminal at the just-now unpacked dire
 - **thextech-full-src-v`*.*.*`.tar.bz2**
 - **thextech-full-src-v`*.*.*`.zip**
 
-![NoteXTech1](https://github.com/user-attachments/assets/35bc712f-bb41-4ccd-9e31-54ba34fc1d14)
+![NoteXTech1](images/build-game-note/build-game-note.png)
 
 ^1: This project uses submodules and GitHub is unable to create source code packages that includes submodules too.
 
