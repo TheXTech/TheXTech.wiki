@@ -64,9 +64,9 @@ Supports player caliboration files since 1.3.3. You cannot customize the animati
 
 ### Graphical User Interface
 - User Interface (ui)
-- On-screen Controls (touchscreen)
+- [On-screen Controls (touchscreen)](https://wohlsoft.ru/pgewiki/Touchscreen_Image_List)
 
-See the [simple description](TheXTech-Objects-Description) of each object of TheXTech.
+See the [simple description](TheXTech-Objects-Description) of each object of TheXTech for more info.
 
 ## fonts
 Font files (Bitmap and TTF) and it's config.
