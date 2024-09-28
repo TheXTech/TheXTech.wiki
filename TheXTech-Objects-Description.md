@@ -329,7 +329,7 @@ Large Ship object is paired with images "Mount" (in "ui" folder) and "NPC #56".
 
 # UI Images
 
-Most images can be found in the "Hardcoded Image List of SMBX Engine" in the moondust wiki, but there're some extras:
+Most images can be found [here](https://wohlsoft.ru/pgewiki/Hardcoded_Image_List_of_SMBX_Engine), but there're some extras:
 
 | Filename                 | Description                                                                            |
 |--------------------------|----------------------------------------------------------------------------------------|
