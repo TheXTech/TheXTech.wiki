@@ -14,7 +14,7 @@ Asset Packs are Graphics, Musics, Sound Effects, or anything-related object file
 
 - TheXTech is a SMBX64-hybrid engine, see their [respective documentation](https://wohlsoft.ru/pgewiki/SMBX64) for more info. It's also a project that used by researching of Moondust Project.
 - For non-SMBX64 (unique) asset packs, you can mark some of the objects as "Unused".
-- Due to the feature limitation of current version of TheXTech, it's impossible to create a full-featured game asset pack. Since Moondust Engine is in WIP stage, you are required to use other engines instead for non-SMBX64 custom objects, but they're level/episode specific.
+- Due to the feature limitation of current version of TheXTech, it's impossible to create a unique full-featured game asset pack. Since Moondust Engine is in WIP stage, you are required to use other engines instead for non-SMBX64 custom objects, but they're level/episode specific.
 - You can use dummy slots as well, but it's better to use them after Lua script system support in the future.
 - End of Line Characters should be LF in .ini files. CRLF can be used as well.
 - It's NOT advised to enable LunaScript engine for sandbox game asset packs.
