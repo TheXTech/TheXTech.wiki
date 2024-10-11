@@ -109,6 +109,7 @@ This is the specification of translaion JSON files that you can use for various 
 ## Root
 - `"(space)episode_title"` - The translated title of the episode.
   - Why it must begin with a space? It's a workaround to force it being always first in the file to simplify it's retrieving during the episodes list menu building in the game itself.
+  - Note: This field and "title" field in the world section must be same content!
 - `"(space)episode_world"` - The filename of the world file - it's used to figure for which of many world map files this translation is related as there is possible to have multiple world maps at the same episode directory.
 - `use-tr-id` - **Meta-file only**. Boolean. Indicate that the whole translation project uses Tr-Id method (i.e. using string keys instead of array indexes).
 - `<filename>` - The sub-section of data related to the same filename as the title of this sub-section.
