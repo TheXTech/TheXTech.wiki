@@ -7,7 +7,7 @@ Follow [this manual](Running-game-assets) to learn how to run any of these game 
   - [Super Mario Bros. X](#super-mario-bros-x)
   - [Adventures of Demo](#adventures-of-demo)
 - [Additional assets](#additional-assets)
-  - [Super Mario Bros. X Nostalgy](#super-mario-bros-x-nostalgy)
+  - [Super Mario Bros. X Nostalgie](#super-mario-bros-x-nostalgie)
   - [Nostalgic Paradise](#nostalgic-paradise)
 - [Packed Games](#packed-games)
   - [ASMBXT: Prelude To The Stupid](#a-super-mario-bros-x-thing-prelude-to-the-stupid)
@@ -40,12 +40,12 @@ It's a small game based on the TheXTech engine with the A2XT content pack made b
 # Additional assets
 There are additional game assets packages developed separately.
 
-## Super Mario Bros. X Nostalgy
+## Super Mario Bros. X Nostalgie
 This is the recreation of the original assets that came from early SMBX versions (from 1.0.0 to 1.1.x). 
 
 It developed with a collaborative effort by Wohlstand, vitzie629, and P-Tux7 (aka FanofSMBX).
 
-[Download SMBX Nostalgy assets for TheXTech](https://wohlsoft.ru/projects/TheXTech/_downloads/thextech-smbx-nostaligic-assets-full.7z) (30.6 MB)
+[Download SMBX Nostalgie assets for TheXTech](https://wohlsoft.ru/projects/TheXTech/_downloads/thextech-smbx-nostaligic-assets-full.7z) (30.6 MB)
 
 ### Differences to SMBX 1.3 assets
 - Three mushroom sizable blocks from Super Mario World were painted with an SMA2 palette (they were brighter than blocks used in SMBX 1.3).
