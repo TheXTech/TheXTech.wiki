@@ -53,7 +53,7 @@ It developed with a collaborative effort by Wohlstand, vitzie629, and P-Tux7 (ak
 - Switch blocks had different colours than SMBX 1.3 has.
 - Title theme was the same as the "Super Mario 64 title screen".
 - The "Ghost house" theme was the "Haunted House" theme from "Super Mario 64".
-- The "Lost woods" theme was the "Forest of Mystery" from the "The Legend of Zelda: A Link Between Worlds" 3DS game while SMBX 1.3 used the "Forest of Mystery" theme from the "The Legend of Zelda: A Link to the past" SNES game.
+- The "Lost woods" theme was the [orchestrated remake](https://www.youtube.com/watch?v=AomWE8j_4gE) published on YouTube by ZeldaBetaStuffs while SMBX 1.3 used the original "Lost Woods" theme from the "The Legend of Zelda: A Link to the past" SNES game.
 
 ### There are three legendary episodes included
 - **The Invasion** - the original episode made by Redigit and included with the first release of Super Mario Bros. X made in the 2009 year.
