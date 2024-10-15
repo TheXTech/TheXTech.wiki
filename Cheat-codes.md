@@ -57,6 +57,8 @@ This is a full list of available cheat codes in the TheXTech engine. All cheat c
 | `supermario2` | Spawns 2 playable characters. | 1.3 |
 | `1player` | Switch to single player (removes the second player or all other spawned playable characters). | 1.3 |
 | `2player` | Switch to two-player mode (adds the second player). | 1.3 |
+| `4split` | Switch to experimental four-player mode with split screen method. | 1.3.7 |
+| `4shared` | Switch to experimental four-player mode with shared screen method. | 1.3.7 |
 | `wariotime` | Turn all enemies on the screen into coins. | 1.3 |
 | `carkeys` | Spawns a key in hands of player (Originally `wherearemycarkeys`, still being compatible). | 1.3 |
 | `boingyboing` | Spawns a springboard in hands of player. | 1.3 |
@@ -116,7 +118,9 @@ This is a full list of available cheat codes in the TheXTech engine. All cheat c
 |:--------:|:------------|:-----------:|
 | `redigitiscool` | Enables back the ability to save the game after previous uses of any cheat codes. May work as a trap in some builds of games (when game was built with the `-DENABLE_ANTICHEAT_TRAP=ON` CMake option) | 1.3 |
 | `customview` | Change screen size. **This doesn't turn off the ability to save.** | 1.3.7 |
-| `debugview` | Alias to **customview**. **This doesn't turn off the ability to save.** | 1.3.7 |
+| `debugview` | Alias to `customview`. **This doesn't turn off the ability to save.** | 1.3.7 |
 | `(resolutiontype)view` | Change screen size with correspond resolution type. The resolution type can be: hd, snes, smbx, gba, dyn, nds, 3ds, gameboy, hello, aod, classic. **This doesn't turn off the ability to save.** | 1.3.7 |
-| `superbdemoadvance` | Alias to **gbaview**. **This doesn't turn off the ability to save.** | 1.3.7 |
-| `edityourfriends` | Change compatibiilty settings for this game ONLY. | 1.3.7 |
+| `superbdemoadvance` | Alias to `gbaview`. **This doesn't turn off the ability to save.** | 1.3.7 |
+| `edityourfriends` | Change compatibiilty settings for this game ONLY. **This doesn't turn off the ability to save.** | 1.3.7 |
+| `logicscreen` | Shows player camera. **This doesn't turn off the ability to save.** | 1.3.7 |
+| `gifs2png` | Starts GIFS2PNG emulator. **This doesn't turn off the ability to save.** | 1.3.7 |
