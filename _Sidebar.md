@@ -14,7 +14,7 @@
 ## Using
 * [Use the game](Running-and-playing-the-game)
 * [Create levels and episodes](Create-levels-and-episodes-for-TheXTech)
-* [Create asset packs](Create-an-Asset-Pack)
+* [Create game asset packs](Create-an-Asset-Pack)
   * [Objects Description](TheXTech-Objects-Description)
 * Tutorials
   * [Running game assets](Running-game-assets)
