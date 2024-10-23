@@ -61,7 +61,7 @@ It developed with a collaborative effort by Wohlstand, vitzie629, and P-Tux7 (ak
 - **The Great Castle Adventure** - the third major episode made by Zephyr was packaged together with the SMBX 1.1.
 
 ## Nostalgic Paradise
-This is an asset pack that features purely SMAS SMB1 Theme. It was created by Yingchun Soul.
+This is a game asset pack that features entirely SMAS SMB1 Theme. It was created by Yingchun Soul.
 
 [Download Nostalgic Paradise asset for TheXTech](https://archive.wohlsoft.ru/_User/Yingchun%20Soul/Fan%20Works/TheXTech%20Asset/nostalgic-paradise-stable.7z) (33M)<br>
 
