@@ -1,6 +1,6 @@
 There are links to all in-development and experimental versions for TheXTech engine and games built with it. There are automatical builds based on the latest state of the `main` branch. These builds may contain very new features and bugfixes. Since they are not fully tested, they may also include new bugs. Please report any bugs you notice to us as a GitHub Issue or on one of the Moondust forums or chats.
 
-**Important note:** any new functions that can be found in these builds may be altered at any time; we only attempt to maintain long-term compatibility with content targeting a stable release. **DO NOT DISTRIBUTE (OR RELEASE) EPISODES OR ASSET PACKS REQUIRING A DEVEL BUILD!!**
+**Important note:** any new functions that can be found in these builds may be altered at any time; we only attempt to maintain long-term compatibility with content targeting a stable release. **DO NOT DISTRIBUTE (OR RELEASE) EPISODES OR GAME ASSET PACKS REQUIRING A DEVEL BUILD!!**
 
 # Variants of download:
 - [Plain runtime engine](#plain-runtime) - Engine only, without resources.
