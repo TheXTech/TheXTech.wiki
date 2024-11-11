@@ -48,6 +48,7 @@ You can save your level and world maps in modern LVLX and WLDX formats as they a
 * On world maps, there are more than 5 credit lines available.
 * The ability to set up the custom music file provided.
 * World maps have their own directory (by the same method as levels) that allows you to avoid the episode root directory being filled by the world map resources.
+* Since the 1.3.6.5 it's possible to have more than one hub level where player can save the game, even episode uses the world map.
 
 ## Using a modern development kit
 **This is an officially RECOMMENDED way of levels and episode development ways.**
