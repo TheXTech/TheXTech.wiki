@@ -204,21 +204,25 @@ cmake --build . --config Debug --parallel 3
 Next: [Running and debugging a build](#running-and-debugging-a-build)
 
 ## Running and debugging a build
-The built game will not work until you will prepare the game root. Please prepare the game root until you will be able to run a game. The game root by default is located in your home directory and you can have multiple builds with different configurations and modes, all will use the same game root directory at your home directory.
+The built game will not work until you will prepare the game root. Please prepare the game root so that you will be able to run a game. The game root by default is located in your home directory and you can have multiple builds with different configurations and modes, all will use the same game root directory at your home directory.
 
-1. Make a folder in your home directory:
-   ```cmd
-   md %UserProfile%\.PGE_Project
-   md %UserProfile%\.PGE_Project\thextech
-   ```
+1. Launch your built game to initialize your game userdata directory.
 
-   **Note:** Where `%UserProfile%` is an environment variable that contains a path to your user directory, for example, `C:\Users\Wohlstand`.
+   There should be a new folder at `%AppData%\TheXTech\` (typically `C:\Users\<your user name>\AppData\Roaming\TheXTech\` on Windows Vista+).
 
-   **Tip:** Instead of manual directory making, try to run the game executable: it will span an error of missing UI assets, and will automatically create the tree of directories!
+   **Note:** previous versions of the engine (pre-v1.3.7) stored data at `%UserProfile%\.PGE_Project\thextech` and you may continue to use that path as your userdata directory.
 
 2. Download one of two archives with compatible assets:
    * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-smbx13-assets-full.7z)
    * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-adventure-of-demo-assets-full.7z)
-3. Unpack the content of an archive into your `%UserProfile%\.PGE_Project\thextech` directory
-4. Make in the `%UserProfile%\.PGE_Project\thextech` directory the "worlds" folder and put any compatible episodes you have (all episodes made for an original SMBX 1.3 and earlier will work here). Optionally you can make the "battle" folder and put a bunch of level fils which will be used for battle arena purposes.
+
+3. Unpack the content of an archive into your `%AppData%\TheXTech\assets\<pack-id>` directory (you can choose `<pack-id>`)
+
+4. Confirm that `%AppData%\TheXTech\assets\<pack-id>\gameinfo.ini` exists. The game will look for it.
+
 5. Once your game root directory is ready, feel free to run the `output\bin\thextech.exe` binary (or the "Run"/"Debug" button at your IDE) to start a game.
+
+6. To install your own episodes, open the `%AppData%\TheXTech\worlds\<pack-id>\` directory after running the engine once. (`<pack-id>` might be different from the name of your assets folder. It is determined by `gameinfo.ini`.) Put any compatible episodes you have into this folder (all episodes made for an original SMBX 1.3 and earlier will work here).
+
+7. Optionally, install your own battle levels into `%AppData%\TheXTech\battle\pack-id>\`. These will be used for battle arena purposes.
+
