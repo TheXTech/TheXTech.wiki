@@ -6,11 +6,18 @@ Unlike other platforms like Linux and Windows, there are two ways to run the gam
 
 # Before to start
 - You will need to have a proper code editor (For example, the [VS Code](https://code.visualstudio.com/), or Xcode). The standard "Text Editor" is UNUSABLE as it DAMAGES code files: it automatically replaces several characters to typographical analogues which just **breaks source code files**. That means, the "Text Editor" is just a document editor, <u>not a code editor at all</u>!
-
-# Creating a game application
 - **Download the plain executable package for macOS:** (the [stable](https://wohlsoft.ru/projects/TheXTech/#links) or the [in-development](https://github.com/TheXTech/TheXTech/wiki/Fresh-devel-builds#macos) version).
 - **Download one of the [archives of the game assets package itself](Game-assets-packages)**.
 - Unpack both archives by double-clicking each of them.
+
+# Using the generic runtime (v1.3.7+)
+- Run `TheXTech.app` to initialize TheXTech's user data.
+- A folder should be present at `~/TheXTech Games/TheXTech/assets/`.
+- Copy your game assets directory to `~/TheXTech Games/TheXTech/assets/<pack-id>` (you can choose `<pack-id>`).
+- Verify that `~/TheXTech Games/TheXTech/assets/<pack-id>/gameinfo.ini` exists. The game will look for it.
+- Run the game! If you have multiple asset packs installed, you will be prompted to pick one on game start.
+
+# Creating a game application (pre-v1.3.7)
 - Open the context menu over `TheXTech.app` bundle, and select `Show Content` menu item.
 - Browse inside the bundle to the `Content/Resources/assets` directory.
 - Move all content of the recently unpacked **game assets package** into the opened `Content/Resources/assets` directory.
@@ -18,6 +25,10 @@ Unlike other platforms like Linux and Windows, there are two ways to run the gam
 - And now, open the `Content/info.plist` file via the **code editor** (don't use **Text Editor** for this purpose! if you did this mistake, you have to redownload the package or replace original file, then open via Code Editors!), find the `<key>CFBundleName</key>`, and then, at the line below, put the name of the game between `<string> </string>` tags, for example, `<string>The User's Adventures</string>`. This makes your bundle to show the name of the game in the task manager while running.
 - After all, rename the bundle itself into the name of the game (for example `The User's Adventures.app`).
 - Try to launch the bundle, it should work now.
+
+# Allowing the application to run
+- On some versions of macOS, unsigned applications are not allowed to run by default. Since TheXTech is not a commercial product we cannot afford a signing key.
+- If you are prompted to move the application to trash when you try to run it, go to Settings -> Privacy / Security. There should be an option to allow the application to run.
 
 # Extra directories
 On the first launch, the next directories will be created:
