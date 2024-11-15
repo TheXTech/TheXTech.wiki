@@ -8,8 +8,9 @@ To run any game on Windows, you need to mix content of two archives in the same 
 - **Download one of the [archives of the game assets package itself](Game-assets-packages)**.
 
 ## Preparing the game
-- Create an empty directory at any convenient place (for example, `C:\Games\<Name of game>\`, later refered as **game directory**).
-- Unpack content of the **game assets arichve** into the **game directory**.
+- Create an empty directory at any convenient place (for example, `C:\Games\<Name of game>\`, later referred as **game directory**).
+- Unpack content of the **game assets archive** into the **game directory**.
+- Note: for an installation with multiple asset packs, you may unpack each of them into its own subdirectory of `<game directory>\assets\`. Then you can choose an asset pack when starting a game, and your system settings will be shared between asset packs.
 - Open the **engine archive** and unpack all content of the `thextech-bin` sub-directory inside the archive into the **game directory**. It's possible that some text files may conflict: you can easily rename them.
 
 ## Running the game
