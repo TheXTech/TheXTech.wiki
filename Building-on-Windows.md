@@ -224,5 +224,5 @@ The built game will not work until you will prepare the game root. Please prepar
 
 6. To install your own episodes, open the `%AppData%\TheXTech\worlds\<pack-id>\` directory after running the engine once. (`<pack-id>` might be different from the name of your assets folder. It is determined by `gameinfo.ini`.) Put any compatible episodes you have into this folder (all episodes made for an original SMBX 1.3 and earlier will work here).
 
-7. Optionally, install your own battle levels into `%AppData%\TheXTech\battle\pack-id>\`. These will be used for battle arena purposes.
+7. Optionally, install your own battle levels into `%AppData%\TheXTech\battle\<pack-id>\`. These will be used for battle arena purposes.
 
