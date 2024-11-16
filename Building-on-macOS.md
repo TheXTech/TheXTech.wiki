@@ -76,14 +76,14 @@ After the build will be complete, you can run the game. Before that, you need to
 ## Running and debugging a build
 The built game will not work until you will prepare the game root. Please prepare the game root until you will be able to run a game. The game root by default is located in your home directory and you can have multiple builds with different configurations and modes, all will use the same game root directory at your home directory.
 
-1. Make a folder in your home directory:
-   ```bash
-   mkdir -p ~/TheXTech Games/Debug Assets/
-   ```
 
-2. Download one of two archives with compatible assets:
+1. Run `TheXTech.app` to initialize TheXTech's user data. It will complain that it cannot find any game assets.
+2. A folder should be present at `~/TheXTech Games/TheXTech/assets/`.
+3. Download and extract one of two archives with compatible assets:
    * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-smbx13-assets-full.7z)
    * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-adventure-of-demo-assets-full.7z)
-3. Unpack the content of the archive into your `~/TheXTech Games/Debug Assets/` directory
-4. Find the "worlds" directory inside and put any compatible episodes you have (all episodes made for an original SMBX 1.3 and earlier will work here, also episodes designed for TheXTech exclusively). Optionally you can make the "battle" folder and put a bunch of level files that will be used for battle arena purposes.
-5. Once your game root directory is ready, feel free to run the `bin/TheXTech.app` executable bundle to start a game.
+4. Copy your game assets directory to `~/TheXTech Games/TheXTech/assets/<pack-id>` (you can choose `<pack-id>`).
+5. Verify that `~/TheXTech Games/TheXTech/assets/<pack-id>/gameinfo.ini` exists. The game will look for it.
+6. Run the game! If you have multiple asset packs installed, you will be prompted to pick one on game start.
+7. Find the "worlds" directory for your asset pack at `~/TheXTech Games/TheXTech/worlds/<pack-id>/`. (`<pack-id>` might be different from the name of your assets folder. It is determined by `gameinfo.ini`.) Put any compatible episodes you have here (all episodes made for an original SMBX 1.3 and earlier will work here, also episodes designed for TheXTech exclusively).
+7. Optionally, install your own battle levels into `~/TheXTech Games/TheXTech/battle/<pack-id>/`. These will be used for battle arena purposes.
