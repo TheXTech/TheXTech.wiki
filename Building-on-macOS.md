@@ -80,8 +80,8 @@ The built game will not work until you will prepare the game root. Please prepar
 1. Run `TheXTech.app` to initialize TheXTech's user data. It will complain that it cannot find any game assets.
 2. A folder should be present at `~/TheXTech Games/TheXTech/assets/`.
 3. Download and extract one of two archives with compatible assets:
-   * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-smbx13-assets-full.7z)
-   * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-adventure-of-demo-assets-full.7z)
+   * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-smbx13-assets-full.7z)
+   * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-adventure-of-demo-assets-full.7z)
 4. Copy your game assets directory to `~/TheXTech Games/TheXTech/assets/<pack-id>` (you can choose `<pack-id>`).
 5. Verify that `~/TheXTech Games/TheXTech/assets/<pack-id>/gameinfo.ini` exists. The game will look for it.
 6. Run the game! If you have multiple asset packs installed, you will be prompted to pick one on game start.
