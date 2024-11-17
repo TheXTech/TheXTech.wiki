@@ -111,8 +111,8 @@ mkdir -p ~/.local/share/TheXTech/
 (**Note:** in older versions of the game, `~/.PGE_Project/thextech` was used.)
 
 2. Download one of two archives with compatible assets:
-   * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-smbx13-assets-full.7z)
-   * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-adventure-of-demo-assets-full.7z)
+   * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-smbx13-assets-full.7z)
+   * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-adventure-of-demo-assets-full.7z)
 3. Unpack the content of the archive into a `~/.local/share/TheXTech/assets/<pack-id>/` directory (you can choose `<pack-id>` here)
 4. Verify that `~/.local/share/TheXTech/assets/<pack-id>/gameinfo.ini` exists. The game will look for it.
 5. Once your game root directory is ready, feel free to run the `output/bin/thextech` binary (or the "Run"/"Debug" button at your IDE) to start a game.
