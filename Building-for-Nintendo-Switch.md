@@ -97,8 +97,8 @@ At the TheXTech's source code directory, run next commands in the terminal:
 The built game will not work until you will prepare the game root. Please prepare the game root until you will be able to run a game. The game root by default for Nintendo Switch is located at `sdmc:/TheXTech/`. Please create this directory and place your preferred game assets inside that directory before attempting to launch the Nintendo Switch version of the game.
 
 1. Download one of two archives with compatible assets:
-   * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-smbx13-assets-full.7z)
-   * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-adventure-of-demo-assets-full.7z)
+   * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-smbx13-assets-full.7z)
+   * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-adventure-of-demo-assets-full.7z)
 2. Unpack the content of the archive into your `sdmc:/TheXTech/` directory
 3. Make in the `sdmc:/TheXTech/` directory the "worlds" folder and put any compatible episodes you have (all episodes made for an original SMBX 1.3 and earlier will work here). Optionally you can make the "battle" folder and put a bunch of level files which will be used for battle arena purposes.
 4. Once your game root directory is ready, you can move the built `thextech.nro` file to the `sdmc:/switch/` directory and run it through the homebrew launcher. You also can use the [Suyu emulator](https://suyu.dev/) (You need latest version of OS, such as later Win10, Win11, etc., in order to work! Old OS, such as earlier build of Win10, are not supported!) to verify the work of the game.
