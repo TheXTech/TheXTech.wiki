@@ -73,8 +73,9 @@ The built game will not work until you will prepare the game root. Please prepar
 
 1. Make a folder in your home directory:
    ```bash
-   mkdir -p "~/PGE Project/thextech/"
+   mkdir -p "~/config/settings/TheXTech/"
    ```
+(**Note:** When using build version older than 1.3.7, the `~/PGE_Project/thextech` path should be used instead.)
 
 2. Download one of two archives with compatible assets:
    * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-smbx13-assets-full.7z)
