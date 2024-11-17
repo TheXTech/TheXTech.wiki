@@ -33,8 +33,8 @@ git submodule update
 To make your game work, you need to prepare an assets folder that will be embedded in your final build.
 1. First off, create a directory in any convenient place.
 2. Download one of two archives with compatible assets:
-   * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-smbx13-assets-full.7z)
-   * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-adventure-of-demo-assets-full.7z)
+   * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-smbx13-assets-full.7z)
+   * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-adventure-of-demo-assets-full.7z)
 3. After unpacking an archive, make "worlds" and "battle" folders and put your episode(s) and battle levels you want to include with your build of a game. Modify the content of stuff you would customize, etc.
 4. Be sure no junk and old game saves are left in your episodes (`save*.sav` files). Examples of junk files were `Thumbs.db` and siblings, `desktop.ini`, `.DS_Store` on macOS, etc.
 
