@@ -213,8 +213,8 @@ The built game will not work until you will prepare the game root. Please prepar
    **Note:** previous versions of the engine (pre-v1.3.7) stored data at `%UserProfile%\.PGE_Project\thextech` and you may continue to use that path as your userdata directory.
 
 2. Download one of two archives with compatible assets:
-   * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-smbx13-assets-full.7z)
-   * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/thextech-adventure-of-demo-assets-full.7z)
+   * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-smbx13-assets-full.7z)
+   * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-adventure-of-demo-assets-full.7z)
 
 3. Unpack the content of an archive into your `%AppData%\TheXTech\assets\<pack-id>` directory (you can choose `<pack-id>`)
 
