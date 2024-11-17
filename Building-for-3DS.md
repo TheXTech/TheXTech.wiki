@@ -104,8 +104,8 @@ The 3DS (especially the Old 3DS) has a slow CPU. This is generally not a problem
 ### Pre-converted asset packs
 
 1. Download one of two archives with compatible assets:
-   * [SMBX 1.3 assets](https://builds.wohlsoft.ru/3ds/assets-smbx13-3ds.zip)
-   * [Adventures of Demo assets](https://builds.wohlsoft.ru/3ds/assets-aod-3ds.zip)
+   * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-smbx13-assets-full.7z)
+   * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-adventure-of-demo-assets-full.7z)
 2. Rename the `romfs` archive to `sdmc:/3DS/thextech/assets.romfs`
 3. Once your game root directory is ready, you can move the built `thextech.3ds` file to the `sdmc:/3ds/` directory (or any path of your preference) and run it through the Homebrew Launcher. You also can use the Citra emulator to verify the work of the game.
 
