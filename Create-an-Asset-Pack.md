@@ -1,6 +1,8 @@
 # [This page is working in progress]
 [[Moondust Wiki Mirror|https://wohlsoft.ru/pgewiki/TheXTech_Game_Asset_Pack_Guide]]
 
+This tutorial guides you how to create a TheXTech Game Asset Pack from scratch.
+
 Asset Packs are Graphics, Musics, Sound Effects, or anything-related object files (includes scripts in the future) for TheXTech.
 
 # Notes
