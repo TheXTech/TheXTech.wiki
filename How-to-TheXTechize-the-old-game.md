@@ -1,5 +1,5 @@
 ***
-**IMPORTANT NOTE: Please read this article CAREFULLY, it's important to do NOT make a mistake. Every word in this article is important to PROPERLY convert SMBX-based games into TheXTech-compatible format.**
+**IMPORTANT NOTE: Please read this article CAREFULLY, it's important to do NOT make a mistake. Every word in this article is important to PROPERLY convert SMBX 1.3-based games into TheXTech-compatible format.**
 ***
 
 
