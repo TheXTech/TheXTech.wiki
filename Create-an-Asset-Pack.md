@@ -113,5 +113,9 @@ Worlds, commonly called "Episodes", which need to put in this folder. Can be 1-4
 
 **Note:** It's advised to create a demo episode to show how does the game asset pack works.
 
+[[Explanation|Create-levels-and-episodes-for-TheXTech]]
+
 ## battle
 Battle Levels should be put in this folder. These levels are exclusive to 2-4 Player Battle Game.
+
+If disabling battle game, this folder is nonsense.
