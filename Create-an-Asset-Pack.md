@@ -109,9 +109,9 @@ Asset-global Sound Effects, can be either pre-loaded or not.<br>There're 104 (10
 [Configuration](https://wohlsoft.ru/pgewiki/Sounds.ini_(Config_pack))
 
 ## worlds
-Episodes that need to put in this folder. Can be 1-4 players.
+Worlds, commonly called "Episodes", which need to put in this folder. Can be 1-4 players.
 
 **Note:** It's advised to create a demo episode to show how does the game asset pack works.
 
 ## battle
-Levels that exclusive to 2-4 Player Battle Game.
+Battle Levels should be put in this folder. These levels are exclusive to 2-4 Player Battle Game.
