@@ -8,7 +8,7 @@ Asset Packs are Graphics, Musics, Sound Effects, or anything-related object file
 # Notes
 
 - This page might need to be rewritten after Lua script system support.
-- This guide will be made for vanilla TheXTech, so there will be **compatible features** only. Since vanilla TheXTech will be a **low-level creation engine**, If you want advanced gameplay features (even with Lua Script System), you should create a unique fork for that purpose. You will also have to research the codebase and learn C/C++ step-by-step for that purpose. This will be explained in later. For more issues about Lua, see [Here](https://github.com/TheXTech/TheXTech/issues/472). For the development milestone, see [here](https://github.com/TheXTech/TheXTech/milestones).
+- This guide will be made for vanilla TheXTech, so there will be **compatible features** only. Since vanilla TheXTech will be a **low-level creation engine**, If you want advanced gameplay features (even with Lua Script System), you might need create a unique fork for that purpose. You will also have to research the codebase and learn C/C++ step-by-step for that purpose. This will be explained in later. For more issues about Lua, see [Here](https://github.com/TheXTech/TheXTech/issues/472). For the development milestone, see [here](https://github.com/TheXTech/TheXTech/milestones).
 - TheXTech engine is currently intended for **playing past works** (e.g. Episodes and Levels that created with legacy SMBX 1.3). Despite this, you can still create sandbox game asset packs, but they can only be simple cosmetic changes of SMBX64 Legacy objects (e.g. Graphics, Music, SFX, etc.) at the present. You may want to try SMBX2 or SMBX-38A instead.
 - GLSL is in progress, so it's not advised to use it.
 
