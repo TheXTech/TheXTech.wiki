@@ -8,8 +8,8 @@ Asset Packs are Graphics, Musics, Sound Effects, or anything-related object file
 # Notes
 
 - This page might need to be rewritten after Lua script system support.
+- This guide will be made for vanilla TheXTech (Compatible features only). Since vanilla TheXTech will be a **low-level creation engine**, If you want advanced gameplay features (even with Lua Script System), you should create a unique fork for that purpose. You will also have to research the codebase and learn C/C++ step-by-step for that purpose. This will will be explained in later. For more issues about Lua, see [Here](https://github.com/TheXTech/TheXTech/issues/472). For the development milestone, see [here](https://github.com/TheXTech/TheXTech/milestones).
 - TheXTech engine is currently intended for **playing past works** (e.g. Episodes and Levels that created with legacy SMBX 1.3). Despite this, you can still create sandbox game asset packs, but they can only be simple cosmetic changes of SMBX64 Legacy objects (e.g. Graphics, Music, SFX, etc.) at the present. You may want to try SMBX2 or SMBX-38A instead.
-- New gameplay features should being to **Asset Pack** instead of the core engine. Since TheXTech will be a **low-level creation engine**, some maybe not doable on the **Vanilla** Engine (even with Lua Script System). You have to fork it and understand **both C and C++ program languages** for that purpose (as your own **Chocolate** Engine; That will be a separate guide after Lua script system support). Other tools/engines, such as SMBX2, LÖVE, etc. are required for Lua experiments by present. You should run with on-screen NPC's for the experiments (Only run codes **when NPC+0x124, on-screen flag, is true**). For more issues about Lua, see [Here](https://github.com/TheXTech/TheXTech/issues/472). For the development milestone, see [here](https://github.com/TheXTech/TheXTech/milestones).
 - GLSL is in progress, so it's not advised to use it.
 
 # Read Before Creating
