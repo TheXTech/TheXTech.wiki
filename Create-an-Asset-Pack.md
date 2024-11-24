@@ -27,7 +27,7 @@ Asset Packs are Graphics, Musics, Sound Effects, or anything-related object file
 ## Game Asset Settings
 
 - .nomedia - Prevent to detect media files in the game asset. Without this file, on Android, the gallery will be flooded by in-game graphics; Music and sounds are vice versa.
-- editor.ini - Game Editor Settings / Arrangements
+- [[editor.ini|https://wohlsoft.ru/pgewiki/Editor.ini]] - Game Editor Settings / Arrangements
 - [[gameinfo.ini]] - Game Asset Settings
 - Intro/Title Level ["introset" folder that contains many different levels inside (level will be selected randomly), or one intro.lvl(x) at the game root]
 - Outro/Credits Level [outro.lvl(x)]
@@ -42,17 +42,17 @@ force-portable = true
 ## graphics
 
 ### Level
-- Backgrounds (a.k.a. BGP) (background2) - Total 58
-- Background Objects (a.k.a. Decoration) (background) - Total 200
-- Blocks (block) - Total 700
+- [[Backgrounds (a.k.a. BGP) (background2)|https://wohlsoft.ru/pgewiki/SMBX64_Backgrounds_list]] - Total 58
+- [[Background Objects|https://wohlsoft.ru/pgewiki/SMBX64_Background_objects_list]] (a.k.a. Decoration) (background) - Total 200
+- [[Blocks (block)|https://wohlsoft.ru/pgewiki/SMBX64_Blocks_list]] - Total 700
 - Effects (effect) - Total 148
-- NPC's (Includes Enemies, Objects and NPC's) (npc) - Total 300
+- [[NPC's (Includes Enemies, Objects and NPC's) (npc)|https://wohlsoft.ru/pgewiki/SMBX64_Non-Playable_Characters_list]] - Total 300
 
 ### World Map
-- Terrain Tiles (tile) - Total 400
-- Sceneries (scene) - Total 100
-- Path Tiles (path) - Total 100
-- Level Tiles (level) - Total 100
+- [[Terrain Tiles (tile)|https://wohlsoft.ru/pgewiki/Terrain_tiles_list_(SMBX64)]] - Total 400
+- [[Sceneries (scene)|https://wohlsoft.ru/pgewiki/Sceneries_list_(SMBX64)]] - Total 100
+- [[Path Tiles (path)|https://wohlsoft.ru/pgewiki/Paths_list_(SMBX64)]] - Total 100
+- [[Level Tiles (level)|https://wohlsoft.ru/pgewiki/Level_entrances_list_(SMBX64)]] - Total 100
 
 ### Characters
 - Number 1 (mario) - Effect #3 for death
