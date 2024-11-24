@@ -55,6 +55,8 @@ force-portable = true
 - [[Level Tiles (level)|https://wohlsoft.ru/pgewiki/Level_entrances_list_(SMBX64)]] - Total 100
 
 ### Characters
+[SMBX64 Playable Character List](https://wohlsoft.ru/pgewiki/SMBX64_Playable_characters)
+
 - Number 1 (mario) - Effect #3 for death
 - Number 2 (luigi) - Effect #5 for death
 - Number 3 (peach) - Effect #129 for death
@@ -65,8 +67,10 @@ force-portable = true
 
 Supports player caliboration files since 1.3.3. You cannot customize the animation or change grab position (Top/Side), so please think carefully with custom characters. Any character that require custom animations cannot be used.
 
+For more details, see [[here|Customise-a-playable-character]].
+
 ### Graphical User Interface
-- User Interface (ui)
+- [User Interface (ui)](https://wohlsoft.ru/pgewiki/Hardcoded_Image_List_of_SMBX_Engine)
 - [On-screen Controls (touchscreen)](https://wohlsoft.ru/pgewiki/Touchscreen_Image_List)
 
 See the [simple description](TheXTech-Objects-Description) of each object of TheXTech for more info.
