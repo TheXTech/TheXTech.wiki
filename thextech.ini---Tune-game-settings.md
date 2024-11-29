@@ -110,7 +110,7 @@ This section allows you to set up the audio output options.
 This section allows you to enable or disable certain graphical effects
 - **enable-bowser-iiird-screen-shake=** - (`true/false`) Enables the screen shaking effect when SMB3 Bowser does a ground pound.
 - **enable-thwomp-screen-shake=** - (`true/false`) Enables the screen shaking effect when a Thwomp falls down to the ground.
-- **enable-yoshi-ground-pound-screen-shake=** - (`true/false`) Enables the screen shaking effect when the Purple Yoshi does a ground pound.
+- **enable-yoshi-ground-pound-screen-shake=** - (`true/false`) Enables the screen shaking effect when the Purple Pet does a ground pound.
 - **enable-inter-level-fade-effect**- (`true/false`) **Added in 1.3.5.3** Enables the inter-level screen fade effects.
 
 # Deprecated settings
