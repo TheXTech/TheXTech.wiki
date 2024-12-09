@@ -14,7 +14,7 @@ Please see the [Issues](https://github.com/TheXTech/TheXTech/issues) and [milest
 
 ## An important note on the scope of TheXTech
 
-TheXTech is based on the [SMBX64](https://wohlsoft.ru/pgewiki/SMBX64) standard, and it also aims for limited compatibility with the other SMBX branches. Therefore, issues or PRs whose purpose is to make the base TheXTech engine with the following situations:
+TheXTech is based on the [SMBX64](https://wohlsoft.ru/pgewiki/SMBX64) standard, and it also aims for limited compatibility with the other SMBX branches. Therefore, issues or PRs whose purpose is to make the base TheXTech engine with one of the following situations, will be rejected as **out-of-scope**:
 
 1. Imitate any non-SMBX games
 2. Featuring gameplay changes
@@ -22,7 +22,7 @@ TheXTech is based on the [SMBX64](https://wohlsoft.ru/pgewiki/SMBX64) standard, 
 4. Breaks legacy SMBX64 logic
 5. Affecting past works
 
-Will be rejected as **out-of-scope**, and such discussions will be categorized as falling under the "TheXTech Game Asset Pack" topic (instead of affecting the engine itself). See [[Asset Pack tutorial|Create-an-Asset-Pack]] for more details.
+Such of discussions will be categorized as falling under the "TheXTech Game Asset Pack" topic (instead of affecting the engine itself) as well. See [[Asset Pack tutorial|Create-an-Asset-Pack]] for more details.
 
 ## A note on "bugfixes"
 
