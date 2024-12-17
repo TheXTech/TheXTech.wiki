@@ -40,7 +40,7 @@ To apply every option from the command line, you need to use the `-D...` prefix,
 * `THEXTECH_ENABLE_DISCORD_RPC` - Enable the Discord RPC support. Enabled by default. **Available only on Windows x86 and x86_64, on macOS x86_64 and ARM64, and on Linux x86_64.**
 
 # Engine meta options
-* `THEXTECH_GAME_NAME_TITLE` - Custom game title that is shown in the title bar of the window.
+* <s>`THEXTECH_GAME_NAME_TITLE` - Custom game title that is shown in the title bar of the window.</s> REMOVED: Define `title=` in the `[game]` section of the **gameinfo.ini** file instead!
 * `THEXTECH_CREDITS_URL` - Custom URL that is shown on the outro screen.
 * `THEXTECH_CREDITS_TITLE` - Custom game title that is shown on the outro screen.
 
