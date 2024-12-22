@@ -42,6 +42,8 @@ Android launcher specific settings.
 - **background-frames** - (integer) The number of animation frames on the background picture. Frames are going sequentially by vertical direction from up to down. The count of frames will split the full image into 4 pieces vertically. Every piece will be shown after the delay. Default 1 (i.e. no animation specified).
 - **background-delay** - (integer) The millisecond delay between background animation frames. Default 125.
 
+Will be deprecated and removed in 1.3.7.x at below two sections
+
 # `[intro]`
 Intro scene behaviour customization.
 - **enable-activity** - (`true/false`) Enables player activity on the intro scene. If disabled, no players will walk on the scene, the camera will stay fixed on the same position, visible NPCs will work.
