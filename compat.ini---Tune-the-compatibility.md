@@ -386,6 +386,25 @@ enable-engine = unspecified
 allow-level-codes = false
 ```
 
+# `[activity-setup]` section
+
+Since 1.3.7
+
+## Both Intro and Outro
+
+- **enable-activity** - (`true/false`) Enables player activity on the intro scene. If disabled, no players will walk on the scene, the camera will stay fixed on the same position, visible NPCs will work.
+- **max-players-count** - (integer) Specify the number of playable characters that will walk on the intro scene. The default is 6. If set to 0, it's equal to `enable-activity = false`
+- **characters** - (comma-separated integer list) Specify which playable characters are seen. Default `1,2,3,4,5`. To keep Mario and Peach only, specify `1,3`.
+
+## Outro Only
+
+- **states** - (comma-separated integer list) Specify which states playable characters will have.
+- **mounts** - (comma-separated integer list) Specify which mounts playable characters will use.
+- **auto-jump** - (`true/false`) Enable the automatic jump when players pass by a cliff. It may glitch sometimes while enabled.
+- **walk-direction** - (`left/idle/right`) Specify the walk direction for all characters.
+- **initial-directions** - (comma-separated integer list) Specify which direction playable characters will have while set to idle: -1 left, 1 right, 0 random.
+
+
 # Renamed fields
 This is the list of compat.ini fields that got been renamed during updates:
 
