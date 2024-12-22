@@ -42,15 +42,15 @@ Android launcher specific settings.
 - **background-frames** - (integer) The number of animation frames on the background picture. Frames are going sequentially by vertical direction from up to down. The count of frames will split the full image into 4 pieces vertically. Every piece will be shown after the delay. Default 1 (i.e. no animation specified).
 - **background-delay** - (integer) The millisecond delay between background animation frames. Default 125.
 
-Will be deprecated and removed in 1.3.7.x at below two sections
+# Will be deprecated and removed in 1.3.7.x at below two sections
 
-# `[intro]`
+## `[intro]`
 Intro scene behaviour customization.
 - **enable-activity** - (`true/false`) Enables player activity on the intro scene. If disabled, no players will walk on the scene, the camera will stay fixed on the same position, visible NPCs will work.
 - **max-players-count** - (integer) Specify the number of playable characters that will walk on the intro scene. The default is 6. If set to 0, it's equal to `enable-activity = false`
 - **characters** - (comma-separated integer list) Specify which playable characters are seen. Default `1,2,3,4,5`. To keep Mario and Peach only, specify `1,3`.
 
-# `[outro]`
+## `[outro]`
 Outro (credits) scene behaviour customization.
 - **enable-activity** - (`true/false`) Enables player activity on the outro scene. If disabled, no players will walk on the scene, the camera will stay fixed in the same position (where you will place your player start points), and visible NPCs will work.
 - **max-players-count** - (integer) Specify the number of playable characters that will walk on the outro scene. Default is 5. If set to 0, it's equal to `enable-activity = false`
@@ -60,6 +60,8 @@ Outro (credits) scene behaviour customization.
 - **auto-jump** - (`true/false`) Enable the automatic jump when players pass by a cliff. It may glitch sometimes while enabled.
 - **walk-direction** - (`left/idle/right`) Specify the walk direction for all characters.
 - **initial-directions** - (comma-separated integer list) Specify which direction playable characters will have while set to idle: -1 left, 1 right, 0 random.
+
+End of will be deprecated Section
 
 # `[credits]`
 Tune the credits list.
