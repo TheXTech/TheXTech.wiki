@@ -107,7 +107,7 @@ The 3DS (especially the Old 3DS) has a slow CPU. This is generally not a problem
    * [SMBX 1.3 assets](https://builds.wohlsoft.ru/3ds/assets-smbx13-3ds.zip)
    * [Adventures of Demo assets](https://builds.wohlsoft.ru/3ds/assets-aod-3ds.zip)
 2. Rename the `romfs` archive to `sdmc:/3DS/thextech/assets.romfs`
-3. Once your game root directory is ready, you can move the built `thextech.3ds` file to the `sdmc:/3ds/` directory (or any path of your preference) and run it through the Homebrew Launcher. You also can use the Citra emulator to verify the work of the game.
+3. Once your game root directory is ready, you can move the built `thextech.3ds` file to the `sdmc:/3ds/` directory (or any path of your preference) and run it through the Homebrew Launcher. <s>You also can use the Citra emulator to verify the work of the game.</s> Now taken down.
 
 **Troubleshooting:**
 * Please ensure you have the latest devkitPro installed
