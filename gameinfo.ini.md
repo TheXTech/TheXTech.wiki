@@ -44,6 +44,8 @@ Android launcher specific settings.
 
 # Will be deprecated and removed in 1.3.7.x at below two sections
 
+See [[here|compat.ini---Tune-the-compatibility#activity-setup-section]].
+
 ## `[intro]`
 Intro scene behaviour customization.
 - **enable-activity** - (`true/false`) Enables player activity on the intro scene. If disabled, no players will walk on the scene, the camera will stay fixed on the same position, visible NPCs will work.
