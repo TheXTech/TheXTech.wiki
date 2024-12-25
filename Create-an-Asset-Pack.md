@@ -29,8 +29,8 @@ Asset Packs are Graphics, Musics, Sound Effects, or anything-related object file
 - .nomedia - Prevent to detect media files in the game asset in the Android System. Without it, the gallery will be flooded by in-game graphics, and the ringtone will be flooded by in-game music and sounds, etc.
 - [[editor.ini|https://wohlsoft.ru/pgewiki/Editor.ini]] - Game Editor Settings / Arrangements
 - [[gameinfo.ini]] - Game Asset Settings
-- Intro/Title Level ["introset" folder that contains many different levels inside (level will be selected randomly), or one intro.lvl(x) at the game root]
-- Outro/Credits Level [outro.lvl(x)]
+- Intro/Title Level ["introset" folder that contains many different levels inside (level will be selected randomly), or one intro.lvl(x) at the game root]^1
+- Outro/Credits Level [outro.lvl(x)]^1
 - thextech.ini - A special file that need to be forced portable. It should contain next text:
 ```ini
 [Main]
@@ -38,6 +38,8 @@ force-portable = true
 ```
 - [music.ini](https://wohlsoft.ru/pgewiki/Music.ini_(Config_pack)) - Asset-global Music List. Can be added without limits.
 - [sounds.ini](https://wohlsoft.ru/pgewiki/Sounds.ini_(Config_pack)) - Asset-global Sound Effect List. Unlike **music.ini**, this one affects load time and RAM; So adding more Asset-global sounds into this file is not advised, and that's why they should be handled via **Lua script system** in the future.
+
+^1: Supports compat.ini for intro/outro activity setup since 1.3.7.
 
 ## graphics
 
