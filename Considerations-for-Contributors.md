@@ -4,16 +4,22 @@ We're glad you're interested in the project! Well-implemented PRs that improve T
 
 A broad overview of the goals for the project in the next few versions:
 
-## 1.3.7.x
+## 1.3.7 (released)
 
 * [Multiple resolution system to play game at non-800x600 resolutions](https://github.com/TheXTech/TheXTech/pull/328)
 * [In-game configuration system](https://github.com/TheXTech/TheXTech/pull/734)
 * Shared-screen and split-screen >2P multiplayer
+
+## 1.3.7.x
+
+* Compressed archive support for episodes and asset packs (`.xte` / `.xta`)
+* Updated file formats system
 * NetPlay (aka Online Play) system
 
 ## 1.(3.)8
 
-* [Initial Lua scripting](https://github.com/TheXTech/TheXTech/issues/472) and GLSL ES shader API
+* [Initial Lua scripting](https://github.com/TheXTech/TheXTech/issues/472)
+* GLSL ES shader API
 
 Please see the [Issues](https://github.com/TheXTech/TheXTech/issues) and [milestones](https://github.com/TheXTech/TheXTech/milestones) that developers have endorsed for a fine-grained list of the development tasks and targets we are currently considering.
 
@@ -22,12 +28,13 @@ Please see the [Issues](https://github.com/TheXTech/TheXTech/issues) and [milest
 TheXTech is based on the [SMBX64](https://wohlsoft.ru/pgewiki/SMBX64) standard, and it also aims for limited compatibility with the other SMBX branches. Therefore, issues or PRs whose purpose is to make the base TheXTech engine with one of the following situations, will be rejected as **out-of-scope**:
 
 1. Imitate any non-SMBX games
-2. Featuring gameplay changes
-3. Affecting Low-end (LE in short) Device support
+2. Featuring major gameplay changes
+3. Affecting low-end device support
+  - We monitor code size, static and dynamic memory usage, and CPU performance
 4. Breaks legacy SMBX64 logic
-5. Affecting past works
+5. Affects past works
 
-Such of discussions will be categorized as falling under the "TheXTech Game Asset Pack" topic (instead of affecting the engine itself) as well. See [[Asset Pack tutorial|Create-an-Asset-Pack]] for more details.
+Some discussions will be categorized as falling under the "TheXTech Game Asset Pack" topic (instead of affecting the engine itself) as well. See [[Asset Pack tutorial|Create-an-Asset-Pack]] for more details.
 
 ## A note on "bugfixes"
 
