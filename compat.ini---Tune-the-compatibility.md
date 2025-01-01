@@ -6,7 +6,7 @@
 Each file should contain the `[compatibility]` section. There are the next parameters supported:
 
 ## enable-last-warp-hub-resume
-Boolean, default `true`. Allows the player to resume the last entered level warp when loading the saved game of the HUB-based episode. If you disable this feature, the player will start the main hub level from its entrance.
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. Allows the player to resume the last entered level warp when loading the saved game of the HUB-based episode. If you disable this feature, the player will start the main hub level from its entrance.
 
 <details>
 <summary>Demo result when 'true'</summary>
@@ -26,7 +26,7 @@ Boolean, default `true`. This option enables the fix of the glitch that makes fr
 * Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-platform-acceleration-false.gif).
 
 ## fix-npc247-collapse
-Boolean, default `true`. This option enables the fix of the case when Pokey collapses while passing slopes.
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. This option enables the fix of the case when Pokey collapses while passing slopes.
 
 * Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/fix-pokey-collapse-true.gif).
 * Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-pokey-collapse-false.gif).
@@ -58,19 +58,19 @@ Boolean, Default `false`. This option allows NPC-55 (Legacy variant of the Blue 
 * Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-npc55-kick-ice-blocks-false.gif).
 
 ## fix-climb-invisible-fences
-Boolean, default `true`. This option prevents the unexpected ability to climb any fence BGO while they on a hidden layer.
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. This option prevents the unexpected ability to climb any fence BGO while they on a hidden layer.
 
 * Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/fix-climb-invisible-fences-true.gif).
 * Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-climb-invisible-fences-false.gif).
 
 ## fix-climb-bgo-speed-adding
-Boolean, default `true`. This option enables the fix of the glitch caused an unexpected speed-adding at idling climbable BGOs after the player had to stand any other moving layer.
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. This option enables the fix of the glitch caused an unexpected speed-adding at idling climbable BGOs after the player was standing on a moving layer.
 
 * Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/fix-climb-bgo-speed-adding-true.gif).
 * Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-climb-bgo-speed-adding-false.gif).
 
 ## enable-climb-bgo-layer-move
-Boolean, default `true`. This option allows players to move together with a climbable BGO at the moving layer as vine NPC does.
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. This option allows players to move together with a climbable BGO on a moving layer as they do on moving vine NPCs.
 
 * Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/enable-climb-bgo-layer-move-true.gif).
 * Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/enable-climb-bgo-layer-move-false.gif).
@@ -82,65 +82,82 @@ Boolean, default `true`. This option allows players to jump at standing on NPC a
 * Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-player-clip-wall-at-npc-false.gif).
 
 ## fix-skull-raft
-Boolean, default `true`. This option makes a skull raft being not squished during the work, and also, makes it to don't work like a conveyor.
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. This option makes a skull raft being not squished during the work, and also, makes it to don't work like a conveyor.
 
 * Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/fix-skull-raft-true.gif).
 * Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-skull-raft-false.gif).
 
+## fix-plant-wobble
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. This option causes plants to smoothly resize instead of appearing to change size / position. Was mistakenly always enabled before TheXTech v1.3.6.1.
+
+(_Since TheXTech version 1.3.4_)
+
+## fix-powerup-lava-bug
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. This option fixes a vanilla bug where powerups might survive on lava depending on the state of the NPC array. (Note that this situation could cause a crash in SMBX 1.3.) Was mistakenly always enabled before TheXTech v1.3.6.1.
+
+(_Since TheXTech version 1.3.4_)
+
 ## fix-char3-escape-shell-surf
-Boolean, default `true`. This option allows Peach to escape the running shell-surf by the alt-jump key. Without this fix, Peach can only escape the shell-surf with a tanooki suit power-up by turning into the statue.
+Boolean, default `true`. This option allows Character 3 to escape the running shell-surf by the alt-jump key. Without this fix, Character 3 can only escape the shell-surf with a stone suit power-up by turning into the statue.
 
 * Demo result when 'true': [Preview true](https://wohlsoft.ru/TheXTech/images/compat/fix-peach-escape-shell-surf-true.gif).
 * Demo result when 'false': [Preview false](https://wohlsoft.ru/TheXTech/images/compat/fix-peach-escape-shell-surf-false.gif).
 
-The old name `fix-peach-escape-shell-surf` is deprecated since 1.3.6.
+The old name `fix-peach-escape-shell-surf` is deprecated since 1.3.6 and removed since 1.3.7.
 
 ## fix-char5-vehicle-climb
-Boolean, default `true`. This option fixes the problem when Link riding on a Clown Car is able to die in an attempt to fly up while fence or vines behind him: that causes him to immediately fly down with lightning speed and die in the pit. 
+Boolean, default `true`. This option fixes the problem when Character 5 riding on a Vehicle is able to die in an attempt to fly up while fence or vines behind them: that causes them to immediately fly down with lightning speed and die in the pit. 
 
 (_Since TheXTech version 1.3.5_)
 
 The old name `fix-link-clowncar-fairy` is deprecated since 1.3.6.
 
 ## fix-vehicle-char-switch
-Boolean, default `true`. Prevents players to switch the playable character while riding on a Clown Car by stomping any player blocks at their top. This should avoid several glitches that may happen when the playable character gets switched with the Clown Car removal. 
+Boolean, default `true`. Prevents players to switch the playable character while riding on a Vehicle by stomping any player blocks at their top. This should avoid several glitches that may happen when the playable character gets switched with the Clown Car removal. 
 
 (_Since TheXTech version 1.3.5_)
 
-The old name `fix-dont-switch-player-by-clowncar` is deprecated since 1.3.6.
+The old name `fix-dont-switch-player-by-clowncar` is deprecated since 1.3.6 and removed since 1.3.7.
 
 ## fix-vanilla-checkpoints
-Boolean, default `true`. Allows using the checkpoint (NPC-192) multiple times at the same level. Some levels require this option to be disabled. For example, at the "It's Wonderful Demo" level in the "ASMBXT: Prelude to the Stupid" episode ([See details](https://github.com/TheXTech/TheXTech/issues/52)). 
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. Allows using the checkpoint (NPC-192) multiple times at the same level. Some levels require this option to be disabled. For example, at the "It's Wonderful Demo" level in the "ASMBXT: Prelude to the Stupid" episode ([See details](https://github.com/TheXTech/TheXTech/issues/52)). 
 
 (_Since TheXTech version 1.3.5_)
 
-The old name `enable-multipoints` is deprecated since 1.3.6.
+The old name `enable-multipoints` is deprecated since 1.3.6 and removed since 1.3.7.
+
+## fix-submerged-splash-effect
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. Fixes a vanilla bug where an item already underwater could trigger a splash effect.
+
+(_Since TheXTech version 1.3.5_)
 
 ## fix-squid-stomp-effect
-Boolean, default `true`. Fixes the squid NPC death effect when get stomped (in a condition when the `jumphurt` option is disabled). 
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. Fixes the squid NPC death effect when get stomped (in a condition when the `jumphurt` option is disabled). 
 
 (_Since TheXTech version 1.3.5.1_)
 
-The old name `fix-blooper-stomp-effect` is deprecated since 1.3.6.
+The old name `fix-blooper-stomp-effect` is deprecated since 1.3.6 and removed since 1.3.7.
 
 ## fix-special-coin-switch
-Boolean, default `true`. Avoids the dragon coins (NPC-274) being transformed into the block by the P-Switch activation. 
+Boolean, default `true`. Avoids the medals (NPC-274) being transformed into the block by the Coin Switch activation. 
 
 (_Since TheXTech version 1.3.5.1_)
 
-The old name `fix-pswitch-dragon-coin` is deprecated since 1.3.6.
+The old name `fix-pswitch-dragon-coin` is deprecated since 1.3.6 and removed since 1.3.7.
 
 ## fix-bat-start-while-inactive
-Boolean, default `true`. Prevent the Swoooer (NPC-271) being activated while inactive. If disabled, the On-Activation event and flight start sound will be played when swooper is inactive: flight away off the screen and re-appeared back into the visible area where NPC won't re-spawn until player get off the area. 
+Boolean, default `true`. Prevent the flying bat (NPC-271) being activated while inactive. If disabled, the On-Activation event and flight start sound will be played when the bat is inactive: flight away off the screen and re-appeared back into the visible area where NPC won't re-spawn until player get off the area. 
 
 (_Since TheXTech version 1.3.5.2_)
 
-THe old name `fix-swooper-start-while-inactive` is deprecated since 1.3.6.
+THe old name `fix-swooper-start-while-inactive` is deprecated since 1.3.6 and removed since 1.3.7.
 
+<!--
 ## fix-FreezeNPCs-no-reset
 Boolean, default `false`. Avoid frozen NPC (using stopwatch or green P-Switch) being de-spawned after player gone away and came back again. The fix is **very experimental and works unstable**, kept disabled by default, and it's NOT recommended to enable this option for your projects.
 
-(_Since TheXTech version 1.3.5.2_)
+(_Since TheXTech version 1.3.5.2, until 1.3.7_)
+-->
 
 ## world-map-stars-show-policy
 Enumeration, default `unspecified`. Select the policy of the per-level stars amount on the world map. **Note:** The WLDX-side option has higher priority over this value. This value at compat.ini has higher priority over global game settings.
@@ -164,49 +181,51 @@ Boolean, default `false`. Makes all warps require players to stand on the ground
 -->
 
 ## fix-npc-activation-event-loop-bug
-Boolean, default `true`. Fixes the possible deadlock caused by recursive activation of NPCs with an event that spawns the message box and hides the layer with it.
+Boolean, default `true`. Fixes the possible deadlock caused by recursive activation of NPCs with an event that spawns the message box and hides the layer with it. This flag may be replaced by a flag `emulate-vanilla-crashes` in the future.
 
 (_Since TheXTech version 1.3.5.3_)
 
 
+<!--
 ## pause-on-disconnect
 Boolean, default `true`. Pause and enter the drop/add menu when a controller is disconnected.
 
-(_Since TheXTech version 1.3.6_)
+(_TheXTech version 1.3.6 to TheXTech version 1.3.6.6_)
+-->
 
 
 ## allow-drop-add
-Boolean, default `true`. Allow players to be dropped/added from a pause menu item during gameplay.
+Boolean, default `true`. Allow players to be dropped/added from a pause menu item during gameplay. Since v1.3.7, also controls whether the player setup screen gets shown when a controller is disconnected.
 
-(_Since TheXTech version 1.3.6_)
+(_Since TheXTech version 1.3.6 to TheXTech version 1.3.6.6. Still internally supported in v1.3.7 but no longer settable via `compat.ini`._)
 
 
 ## multiplayer-pause-controls
-Boolean, default `true`. Allows players other than P1 to pause the game and control the pause menu.
+Boolean, default `true`. Allows players other than P1 to pause the game and control the pause menu. Since v1.3.7, also controls some fixes for the camera logic during multiplayer.
 
-(_Since TheXTech version 1.3.6_)
+(_Since TheXTech version 1.3.6 to TheXTech version 1.3.6.6. Still internally supported in v1.3.7 but no longer settable via `compat.ini`._)
 
 
 ## fix-fairy-stuck-in-pipe
-Boolean, default `true`. Enable the fix of the bug when Link could stuck in a pipe when entering it while a fairy form, leading to the deadlock of gameplay.
+Boolean, default `true`. Enable the fix of the bug when Char 5 could stuck in a pipe when entering it while a fairy form, leading to the deadlock of gameplay.
 
 (_Since TheXTech version 1.3.6_)
 
 
 ## world-map-fast-move
-Boolean, default `false` in 1.3.6.x, and `true` since 1.3.7. Enable the fast move feature on the world map: the player will automatically walk through the selected path until reaches the crossing or the level entry point.
+Boolean, default `false` in Classic Mode and in 1.3.6.x, and `true` in Modern Mode since 1.3.7. Enable the fast move feature on the world map: the player will automatically walk through the selected path until reaches the crossing or the level entry point.
 
 (_Since TheXTech version 1.3.6_)
 
 
 ## fix-framethrower-gravity
-Boolean, default `true`. Enables the fix of the gravity logic of the frame thrower propeller block.
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. Enables the fix of the gravity logic of the frame thrower propeller block.
 
 (_Since TheXTech version 1.3.6_)
 
 
 ## fix-npc-ceiling-speed
-Boolean, default `true`. Enables the fix of the problem of NPC being stuck in a ceiling after jump up or being thrown up and hit a ceiling. (Disabling this emulates an SMBX 1.3 bug that uses the speed of the moving block at the bottom of the column, slowing down performance.)
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. Enables the fix of the problem of NPC being stuck in a ceiling after jump up or being thrown up and hit a ceiling. (Disabling this emulates an SMBX 1.3 bug that uses the speed of the moving block at the bottom of the column, slowing down performance.)
 
 (_Since TheXTech version 1.3.6.1_)
 
@@ -218,7 +237,7 @@ Boolean, default `false`. Enables the simulation of old blocks order behaviour f
 
 
 ## fix-player-crush-death
-Boolean, default `true`. Enables the fix of the unfair death of playable character because of moving sloped cellings.
+Boolean, default `true`. Enables the fix of the unfair death of playable character because of moving sloped ceilings.
 
 (_Since TheXTech version 1.3.6.1_)
 
@@ -230,7 +249,7 @@ Boolean, default `true`. Allows entering instant warps while performing the grou
 
 
 ## fix-held-item-cancel
-Boolean, default `true`. Enables the fix of problem when held item won't kill an enemy NPC while it touches any other safe item. ([Read details](https://github.com/TheXTech/TheXTech/issues/330))
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. Enables the fix of problem when held item won't kill an enemy NPC while it touches any other safe item. ([Read details](https://github.com/TheXTech/TheXTech/issues/330))
 
 (_Since TheXTech version 1.3.6.1_)
 
@@ -242,22 +261,22 @@ Boolean, default `true`. Enables the usage of the new section changing algorithm
 
 
 ## fix-frame-perfect-despawn
-Boolean, default `true`. Enables the fix of the unexpected NPC despawn once it got caught by player's camera on the final tick that matches the deactivation moment.
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. Enables the fix of the unexpected NPC despawn once it got caught by player's camera on the final tick that matches the deactivation moment.
 
 (_Since TheXTech version 1.3.6.1_)
 
 ## fix-npc-emerge-size
-Boolean, default `true`. Enables the fix of the bug where the logical size of an NPC emerging downwards from a block.
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. Enables the fix of the bug where the logical size of an NPC emerging downwards from a block.
 
 (_Since TheXTech version 1.3.6.5_)
 
 ## fix-visual-bugs
-Boolean, default `true`. Enables fixes for the bunch of visual bugs that was inherited from the original engine. If disable this, the rest of old visual bugs will appear again.
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. Enables fixes for the bunch of visual bugs that was inherited from the original engine. If disable this, the rest of old visual bugs will appear again.
 
 (_Since TheXTech version 1.3.6.5_)
 
 ## fix-switched-block-clipping
-Boolean, default `true`. Enables the fix of the problem where blocks could become intangible to NPCs after a coin switch was used.
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. Enables the fix of the problem where blocks could become intangible to NPCs after a coin switch was used.
 
 (_Since TheXTech version 1.3.6.5_)
 
@@ -276,6 +295,70 @@ Boolean, default `true`. Enables the fix of the problem where player can get sof
 
 (_Since TheXTech version 1.3.6.6_)
 
+## fix-npc-camera-logic
+Boolean, default `true`. Fixes a vanilla bug preventing NPCs from supporting more than two cameras.
+
+(_Since TheXTech version 1.3.7_)
+
+## fix-multiplayer-targeting
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. Fixes several vanilla bugs causing NPCs to target the incorrect player in multiplayer.
+
+(_Since TheXTech version 1.3.7_)
+
+## world-map-lvlname-marquee
+Boolean, default `false`. World map option. Scroll the level name on small screens, instead of splitting it into multiple lines.
+
+(_Since TheXTech version 1.3.7_)
+
+## allow-multires
+Boolean, default `true`. Allows the gameplay field to be <800x600. When this is set but `dynamic-camera-logic` is not set, the 800x600 camera will be used for most NPC logic and the screen cannot grow beyond 800x600.
+
+(_Since TheXTech version 1.3.7_)
+
+## dynamic-camera-logic
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. Allows the gameplay field to be any size. Allows NPCs to activate when they enter the visible camera coordinates.
+
+(_Since TheXTech version 1.3.7_)
+
+## fix-attlayer-reset
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. Fixes a vanilla bug where the speed of the attached layer of a killed NPC would not be reset correctly.
+
+(_Since TheXTech version 1.3.7_)
+
+## fix-medal-kill
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. Fixes a vanilla bug where a medal would not be counted if it was killed (instead of being collected normally).
+
+(_Since TheXTech version 1.3.7_)
+
+## fix-event-swap-bug
+Boolean, default `true`. Fixes a vanilla bug where a queued event could be deleted when multiple other events are triggered in the same frame.
+
+(_Since TheXTech version 1.3.7_)
+
+## extra-screen-shake
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. Shakes the screen on certain events that did not cause screen shake in SMBX 1.3. Replaces several `thextech.ini` flags.
+
+(_Since TheXTech version 1.3.7_)
+
+## enable-playtime-tracking
+Boolean, default `true`. Enable tracking of the playtime on the current level. Does not affect Speedruns.
+
+(_Since TheXTech version 1.3.7_)
+
+## enable-fails-tracking
+Boolean, default `true`. Enable tracking of the player's fails on the current level. Useful for scripted levels (such as intros) that force the player to fail.
+
+(_Since TheXTech version 1.3.7_)
+
+## small-screen-cam
+Boolean, default `true` in Modern Mode and `false` in Classic Mode. For screens less wide than 800px: allow horizontal lookahead for the camera. For screens less tall than 600px: allow the player to pan the camera up or down using their up/down buttons, and lock the camera by tapping the button again while the camera icon is green.
+
+(_Since TheXTech version 1.3.7_)
+
+## disable-spin-jump
+Boolean, default `false`. Prevents the player from spin jumping under any circumstances by mapping the Alt Jump key to a normal jump. Does not prevent the player from dismounting various items that use the Alt Jump key to dismount. This supersedes hacks used in certain Autocode content (eg, Superb Demo Sisters), and may be added to such content to prevent confusion or bugs.
+
+(_Since TheXTech version 1.3.7_)
 
 # `[speedrun]` section
 _This section is available since TheXTech 1.3.5.2_
@@ -394,7 +477,7 @@ Since 1.3.7
 
 - **enable-activity** - (`true/false`) Enables player activity on the intro scene. If disabled, no players will walk on the scene, the camera will stay fixed on the same position, visible NPCs will work.
 - **max-players-count** - (integer) Specify the number of playable characters that will walk on the intro scene. The default is 6. If set to 0, it's equal to `enable-activity = false`
-- **characters** - (comma-separated integer list) Specify which playable characters are seen. Default `1,2,3,4,5`. To keep Mario and Peach only, specify `1,3`.
+- **characters** - (comma-separated integer list) Specify which playable characters are seen. Default `1,2,3,4,5`. To keep Characters 1 and 3 only (eg, Demo and Kood in AoD), specify `1,3`.
 
 ## Outro Only
 
@@ -409,7 +492,7 @@ Since 1.3.7
 This is the list of compat.ini fields that got been renamed during updates:
 
 ## 1.3.6
-There are new names introduced, but compatibility aliases were kept, and will be removed in 1.3.7. Usage of old names will lead to a set of warning messages in the log of the game.
+There are new names introduced, but compatibility aliases were kept, and were removed in 1.3.7. Usage of old names will lead to a set of warning messages in the log of the game.
 
 ### To get rid for copyright-referenced names
 
