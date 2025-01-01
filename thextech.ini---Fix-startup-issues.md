@@ -20,7 +20,7 @@ Add this setting to get a more detailed log file in the case of a startup crash.
 audio-enable = 0
 ```
 
-Add this setting to disable the MixerX audio system.
+Add this setting to completely disable the whole MixerX audio system.
 
 ## Legacy SDL2 renderer
 
@@ -29,7 +29,7 @@ Add this setting to disable the MixerX audio system.
 render = "sdl"
 ```
 
-Add this setting to disable the OpenGL renderer and use the simple hardware renderer included with SDL2. (Windows / Mac / Linux / Switch only)
+Add this setting to disable the OpenGL renderer and use the simple hardware renderer included with SDL2. (Windows / Mac / Linux / xBSD / Android / Haiku / Switch only)
 
 ## Software renderer
 
