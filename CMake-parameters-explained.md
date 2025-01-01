@@ -11,6 +11,8 @@ To apply every option from the command line, you need to use the `-D...` prefix,
 
   Note: When using the Visual Studio or Xcode [generator](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html), this option has no major effect. Therefore, you should also specify the `--config <build type>` option while you run the CMake with the `--build .` argument to run the actual build.
 
+* `CMAKE_INTERPROCEDURAL_OPTIMIZATION` - Specify whether you want a build using interprocedural optimzation (IPO) / link-time optimization (LTO). If this flag is set, the build will take substantially longer but the built game will likely be smaller and faster.
+
 * `CMAKE_INSTALL_PREFIX` - Specify the path where to install the final build of the game. The default value depends on the platform. While the development process, you don't need to install the game, you can use it from the output directory directly.
 
 # Debug options
@@ -51,6 +53,11 @@ To apply every option from the command line, you need to use the `-D...` prefix,
 * `THEXTECH_BUNDLE_NAME` - **macOS only** - The name of the built bundle.
 * `THEXTECH_ICON_NAME` - **macOS only** - The icon filename packed into the bundle.
 * `THEXTECH_CUSTOM_ICON_PATH` - **macOS only** - The absolute path to the ICNS file to include as the bundle icon.
-* `THEXTECH_CUSTOM_USERDATA_DIR_NAME` - **macOS only** - The name of the custom resources at the user home directory to add custom episodes and battle levels ("TheXTech Episodes" is the default name).
-* `THEXTECH_FIXED_ASSETS_PATH` - **Only for Linux, x-BSD, Haiku, and other UNIX-like systems** - The constant absolute path to the assets. Use this option to produce something like a DEB or RPM package of the game including assets. Suggested to use something like the `/usr/share/games/<game-name>/` path.
-* `THEXTECH_USER_DIR_NAME` - **Only for Linux, x-BSD, Haiku, and other UNIX-like systems** - The name for the custom resources at the user's home directory to store settings and user-added episodes for the game. The default is `PGE_Project/thextech/`. The dot gets added to the beginning of a directory name automatically.
+* `THEXTECH_DIRECTORY_PREFIX`: prefix used for the user/system directories. For instance:
+  - `/usr/share/games/<THEXTECH_DIRECTORY_PREFIX>/` is searched for system-wide asset packs on the Unix build,
+  - `/3ds/<THEXTECH_DIRECTORY_PREFIX>/` is the user directory on 3DS, and
+  - `C:\Users\%USERNAME%\AppData\Roaming\<THEXTECH_DIRECTORY_PREFIX\` is the user directory on Windows Vista+.
+
+  This is not needed for asset pack isolation, and should only be modified if you are forking TheXTech.
+
+  **This replaces options `THEXTECH_FIXED_ASSETS_PATH`, `THEXTECH_USER_DIR_NAME`, and `THEXTECH_CUSTOM_USERDATA_DIR_NAME` from versions before v1.3.7.**
