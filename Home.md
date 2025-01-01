@@ -18,7 +18,7 @@ See our [[Project Goals]] for an explanation of the development goals for the pr
 
 ## Advanced use
 * [[Command-line arguments|Command-line-arguments]] - Run the game with various options usually unavailable from the in-game menu.
-* [[thextech.ini - more game settings is here|thextech.ini---Tune-game-settings]] - The explanation for the game settings file that appears at the `settings/` subdirectory. It allows you to set up the game deeper.
+* [[thextech.ini - fix startup issues|thextech.ini---Fix-startup-issues]] - The explanation for the game settings file that appears at the `settings/` subdirectory. It allows you to diagnose and fix startup issues.
 * [[compat.ini - tune the compatibility|compat.ini---Tune-the-compatibility]] - The explanation for the level and episode-specific configuration file that allows re-enabling certain vanilla bugs if they are required for the walkthrough.
 * [[Getting old packed games to work on TheXTech|How to TheXTechize the old game]] - The full manual on how to replace the vanilla SMBX executable with the TheXTech at the packed games (episodes with a full copy of the SMBX include modded assets and the game executable), The big example of a packed game is the [Sarasaland Adventure 2](https://rpgmaker.net/games/5438/) which does ship the full game with the replaced set of default-resources.
 * [[gameinfo.ini - Customizing the game overlook|gameinfo.ini]] - Change character names, tune the behavior of intro and outro scenes, extend credits, rename the game, make Android launcher look nicer when your assets pack got selected, etc.
