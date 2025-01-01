@@ -5,14 +5,14 @@ General game properties.
 - **title** - (string) The game title is shown at the window title and at the credits.
 - **disable-two-player** - (`false/true`) Block the ability to use multiplayer mode. Please use this for packed games developed for single-player only.
 - **disable-battle-mode** - (`false/true`) Block the ability to use battle mode. Also disables battle levels creation in the latest dev build. Use this for packed games that don't ship any battle levels.
-- **id** - (string) Game Asset Pack ID (1.3.7+)
+- **id** - (string) Game Asset Pack ID (1.3.7+). **This field is required for installations with multiple asset packs.**
 - **version** - (string) Version under same ID of Game Asset Pack (1.3.7+)
 
 # `[fails-counter]`
 __(since TheXTech 1.3.6)__
 The counter of playable character deaths and display the counter at the left-top of the screen. There are title ("FAILS" by default), the number of deaths on a current level, and number of deaths at the episode on a current game save.
 - **enabled** - (`false/true`) Enable the deaths to counter globally for all episodes (including these are don't enable it). Default **true** since 1.3.6.1.
-- **title** - (string) Set the title shown at the death counter ("FAILS" shown by default; Varies by language JSON file since 1.3.6.1).
+- **title** - (string) Set the title shown at the death counter ("FAILS" shown by default; Varies by language JSON file since 1.3.6.1). This will be overridden by `assets_xx.json` for each translated language.
 
 # `[luna-script]`
 __(since TheXTech 1.3.6)__
@@ -36,24 +36,22 @@ name5 = "Sheath"
 The file `assets_xx.json` of the name overwrites the above parameters due to multilingual system.
 
 # `[android]`
-Android launcher specific settings.
+Android launcher specific settings. Also used for the in-game asset pack selection screen since TheXTech v1.3.7.
 - **logo** - (string) The relative path to the logo image is shown at the launcher. (Example: `graphics/ui/MenuGFX2.png`)
 - **background** - (string) The relative path to the background image shown at the launcher. (Example: `graphics/background2/background2-2.png`)
 - **background-frames** - (integer) The number of animation frames on the background picture. Frames are going sequentially by vertical direction from up to down. The count of frames will split the full image into 4 pieces vertically. Every piece will be shown after the delay. Default 1 (i.e. no animation specified).
 - **background-delay** - (integer) The millisecond delay between background animation frames. Default 125.
 
-# Will be deprecated and removed in 1.3.7.x at below two sections
+# `[intro]`
+Intro scene behaviour customization. **_Deprecated_** since TheXTech v1.3.7. Will be removed for packed (`.xta`) asset packs. See [[here|compat.ini---Tune-the-compatibility#activity-setup-section]].
 
-See [[here|compat.ini---Tune-the-compatibility#activity-setup-section]].
-
-## `[intro]`
-Intro scene behaviour customization.
 - **enable-activity** - (`true/false`) Enables player activity on the intro scene. If disabled, no players will walk on the scene, the camera will stay fixed on the same position, visible NPCs will work.
 - **max-players-count** - (integer) Specify the number of playable characters that will walk on the intro scene. The default is 6. If set to 0, it's equal to `enable-activity = false`
 - **characters** - (comma-separated integer list) Specify which playable characters are seen. Default `1,2,3,4,5`. To keep Mario and Peach only, specify `1,3`.
 
-## `[outro]`
-Outro (credits) scene behaviour customization.
+# `[outro]`
+Outro (credits) scene behaviour customization. **_Deprecated_** since TheXTech v1.3.7. Will be removed for packed (`.xta`) asset packs. See [[here|compat.ini---Tune-the-compatibility#activity-setup-section]].
+
 - **enable-activity** - (`true/false`) Enables player activity on the outro scene. If disabled, no players will walk on the scene, the camera will stay fixed in the same position (where you will place your player start points), and visible NPCs will work.
 - **max-players-count** - (integer) Specify the number of playable characters that will walk on the outro scene. Default is 5. If set to 0, it's equal to `enable-activity = false`
 - **characters** - (comma-separated integer list) Specify which playable characters are seen. Default `1,2,3,4,5`. Example, to keep Mario and Peach only, specify `1,3`.
@@ -62,8 +60,6 @@ Outro (credits) scene behaviour customization.
 - **auto-jump** - (`true/false`) Enable the automatic jump when players pass by a cliff. It may glitch sometimes while enabled.
 - **walk-direction** - (`left/idle/right`) Specify the walk direction for all characters.
 - **initial-directions** - (comma-separated integer list) Specify which direction playable characters will have while set to idle: -1 left, 1 right, 0 random.
-
-End of will be deprecated Section
 
 # `[credits]`
 Tune the credits list.
