@@ -11,7 +11,7 @@ However, `thextech.ini` can be edited by hand to diagnose cases where the game c
 log-level = "debug"
 ```
 
-Add this setting to get a more detailed log file in the case of a startup crash.
+Add this setting to get a more detailed log file in the case of a startup crash. You can find logs in the "*logs*" subdirectory.
 
 ## Disable audio
 
