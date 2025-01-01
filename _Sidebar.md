@@ -28,7 +28,7 @@
 
 ## Advanced use
 * [Command-line arguments](Command-line-arguments)
-* [thextech.ini: Tune game settings](thextech.ini---Tune-game-settings)
+* [thextech.ini: Fix startup issues](thextech.ini---Fix-startup-issues)
 * [compat.ini: Tune the compatibility](compat.ini---Tune-the-compatibility)
 * [Run old packed games](How-to-TheXTechize-the-old-game)
 * [gameinfo.ini: Customize the game](gameinfo.ini)
