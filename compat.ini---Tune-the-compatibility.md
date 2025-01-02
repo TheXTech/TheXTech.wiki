@@ -336,7 +336,7 @@ Boolean, default `true`. Fixes a vanilla bug where a queued event could be delet
 (_Since TheXTech version 1.3.7_)
 
 ## extra-screen-shake
-Boolean, default `true` in Modern Mode and `false` in Classic Mode. Shakes the screen on certain events that did not cause screen shake in SMBX 1.3. Replaces several `thextech.ini` flags.
+Boolean, default `true` in Modern and Classic Modes and `false` in Vanilla Mode. Shakes the screen on certain events that did not cause screen shake in SMBX 1.3. Replaces several `thextech.ini` flags.
 
 (_Since TheXTech version 1.3.7_)
 
