@@ -194,18 +194,6 @@ Boolean, default `true`. Pause and enter the drop/add menu when a controller is 
 -->
 
 
-## allow-drop-add
-Boolean, default `true`. Allow players to be dropped/added from a pause menu item during gameplay. Since v1.3.7, also controls whether the player setup screen gets shown when a controller is disconnected.
-
-(_TheXTech version 1.3.6.x only. Still internally supported in v1.3.7 but no longer settable via `compat.ini`._)
-
-
-## multiplayer-pause-controls
-Boolean, default `true`. Allows players other than P1 to pause the game and control the pause menu. Since v1.3.7, also controls some fixes for the camera logic during multiplayer.
-
-(_TheXTech version 1.3.6.x only. Still internally supported in v1.3.7 but no longer settable via `compat.ini`._)
-
-
 ## fix-fairy-stuck-in-pipe
 Boolean, default `true`. Enable the fix of the bug when Char 5 could stuck in a pipe when entering it while a fairy form, leading to the deadlock of gameplay.
 
@@ -516,7 +504,19 @@ There are new names introduced, but compatibility aliases were kept, and were re
 
 Boolean, default `true`. This option makes the key-hole exit waiter work with the same frame-rate controller as all other scenes and modules. The normal workflow runs approximately 65 FPS. When the option is disabled, the key-hole exit waiter will work with 100 FPS that causes all blocks and BGO animations to speed up their animation.
 
-(_TheXTech versions between 1.3.4 to 1.3.6 ONLY_)
+(_TheXTech version between 1.3.4 to 1.3.6_)
+
+
+### allow-drop-add
+Boolean, default `true`. Allow players to be dropped/added from a pause menu item during gameplay. Since v1.3.7, also controls whether the player setup screen gets shown when a controller is disconnected.
+
+(_TheXTech version 1.3.6.x only. Still internally supported in v1.3.7 but no longer settable via `compat.ini`._)
+
+
+### multiplayer-pause-controls
+Boolean, default `true`. Allows players other than P1 to pause the game and control the pause menu. Since v1.3.7, also controls some fixes for the camera logic during multiplayer.
+
+(_TheXTech version 1.3.6.x only. Still internally supported in v1.3.7 but no longer settable via `compat.ini`._)
 
 # Deprecated Fields
 ## [compatibility]
