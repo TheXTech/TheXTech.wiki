@@ -190,20 +190,20 @@ Boolean, default `true`. Fixes the possible deadlock caused by recursive activat
 ## pause-on-disconnect
 Boolean, default `true`. Pause and enter the drop/add menu when a controller is disconnected.
 
-(_TheXTech version 1.3.6 to TheXTech version 1.3.6.6_)
+(_TheXTech version 1.3.6.x_)
 -->
 
 
 ## allow-drop-add
 Boolean, default `true`. Allow players to be dropped/added from a pause menu item during gameplay. Since v1.3.7, also controls whether the player setup screen gets shown when a controller is disconnected.
 
-(_Since TheXTech version 1.3.6 to TheXTech version 1.3.6.6. Still internally supported in v1.3.7 but no longer settable via `compat.ini`._)
+(_TheXTech version 1.3.6.x only. Still internally supported in v1.3.7 but no longer settable via `compat.ini`._)
 
 
 ## multiplayer-pause-controls
 Boolean, default `true`. Allows players other than P1 to pause the game and control the pause menu. Since v1.3.7, also controls some fixes for the camera logic during multiplayer.
 
-(_Since TheXTech version 1.3.6 to TheXTech version 1.3.6.6. Still internally supported in v1.3.7 but no longer settable via `compat.ini`._)
+(_TheXTech version 1.3.6.x only. Still internally supported in v1.3.7 but no longer settable via `compat.ini`._)
 
 
 ## fix-fairy-stuck-in-pipe
