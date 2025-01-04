@@ -65,11 +65,17 @@ Outro (credits) scene behaviour customization. **_Deprecated_** since TheXTech v
 Tune the credits list.
 - **font** - (integer) The built-in font type number used to print the text. Default 5 since 1.3.6.4, and 4 before 1.3.6.3.
 - **homepage** - (string) The last line is shown at the credits. Usually the home page is shown. Can be replaced with a phrase such as "Thanks for playing our game!", etc.
-- **game-credit-X** - (string) Additional credits lines. The "X" is the counter of additional lines. You should start it with 1, and for every new line, increase the value. Lines will continue until the next number will not be specified in the section.
+- **game-credits-file** - (string) A text file that contains additional lines of credits. Added since 1.3.7.
+- **game-credit-X** - (string) Additional credits lines. The "X" is the counter of additional lines. You should start it with 1, and for every new line, increase the value. Lines will continue until the next number will not be specified in the section. **Deprecated since 1.3.7. Kept for backward compatibility.**
 
 Example:
 ```ini
 [credits]
+font = 5
+homepage = "Thank you for playing this game!"
+; New format of credits since 1.3.7
+game-credits-file = "game-credits.txt"
+; Old format of credits for TheXTech older than 1.3.7
 game-credit-1 = "Cool author one"
 game-credit-2 = "A friend"
 game-credit-3 = "The sister"
