@@ -34,7 +34,7 @@ TheXTech is based on the [SMBX64](https://wohlsoft.ru/pgewiki/SMBX64) standard, 
 4. Breaks legacy SMBX64 logic
 5. Affects past works
 
-Some discussions will be categorized as falling under the "TheXTech Game Asset Pack" topic (instead of affecting the engine itself) as well. See [[Asset Pack tutorial|Create-an-Asset-Pack]] for more details.
+Some discussions will be categorized as falling under the "TheXTech Game Asset Pack" topic (instead of affecting the engine itself), as well as forked engine. See [[Asset Pack tutorial|Create-an-Asset-Pack]] for more details.
 
 ## A note on "bugfixes"
 
