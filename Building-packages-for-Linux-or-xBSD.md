@@ -1,0 +1,88 @@
+# :warning: THIS ARTICLE IS IN INCOMLETE, UPDATES COMMING SOON! :warning: 
+
+This is the manual that explains how to properly design packages of TheXTech and games for it targeted for Linux distributions or xBSD operating systems and special notes. Since the version 1.3.7, packages are no longer required to include their own copy of the engine, and now, you should release the engine runtime package that will depend on architecture and system libraries, and content (game assets packs) packages that will don't rely on architecture and they will depend on the engine package itself.
+
+# Engine runtime package
+The engine itself should be built with the mostly all its dependencies being vendored (built in a place as submodules) and statically linked as they were developed and maintained by the same team as engine is developed.
+## Static libraries
+The list of sub-modules that should be built in the scope of the build of engine itself.
+- The MixerX (a fork of the SDL_mixer v2).
+- libFreeImageLite.
+- Development version of the libADLMIDI.
+- Development version libOPNMIDI.
+- Development version of the libEDMIDI.
+- PGE File Library.
+- Modified version of FluidLite.
+- Modified Timidity-SDL.
+- Modified libModPlug.
+- Development version of Game Musics Emu (libGME).
+- etc.
+
+## System dependecies
+**There are only next libraries should be used from the system as shared-linked:**
+- libSDL2 in the condition that system-available SDL2 is newer than 2.0.7 (if system has an older version, you should build the vendored one, using `-DUSE_SYSTEM_SDL2=OFF` CMake flag as SDL2 2.0.7 is the minimum supported version by TheXTech and MixerX).
+- libz (Zlib) - basically dependency of the libPNG, and of the GME needed to play VGZ files.
+- libpng - the PNG decoder library.
+- libjpeg - the JPEG decoder library.
+- libfreetype - the TTF font loading and rendering library.
+- libogg - the parser/writer of the OGG media container, dependency of libopus and libFLAC.
+- libopus - the decoder of the OPUS codec
+- libopusfile - the file loader for the OPUS codec.
+- libFLAC - (when MixerX is configured to be built with the libFLAC instead of the header-only drflac).
+- libvorbis - (when MixerX is configured to be built)
+- libWavPack - the codec of the WabPack format.
+- ffmpeg (libavformat, libavcodec, libavutil, libswresample, etc.) - for the support of WMA and M4A, **disabled by default**, but can be enabled via CMake build flags.
+
+Suggested name for the package is the `thextech-bin`, it should be used as a name of dependency of content packages for TheXTech.
+
+The example of the CI task to build DEB packages of the engine for various versions of Ubuntu can be found here: https://github.com/TheXTech/TheXTech/blob/main/.github/workflows/ubuntu-deb-ci.yml
+
+## Package structure
+**The engine package supposed to have the next content:** (You might want to provide alternate set if needed for the target distribution)
+- The executable itself: `/usr/bin/thextech-bin` (usually appears at the CMake build directory at the sub-directory `output/bin` and can be renamed into `thextech-bin` or just built with this name defined by the `-DTHEXTECH_INSTALLER_PACKAGE_NAME="thextech-bin"` CMake argument).
+- Engine general Desktop entry (if it gets ran without content, the game selection screen should appear if supported content is installed, or the error message will be shown): `/usr/share/applications/thextech.desktop`. The example of content:
+```ini
+[Desktop Entry]
+Name=TheXTech
+GenericName=TheXTech
+Comment=TheXTech Runtime Engine
+Encoding=UTF-8
+Version=1.0
+Type=Application
+Terminal=false
+Icon=thextech
+Exec=thextech @F
+X-Purism-FormFactor=Workstation;Mobile;
+Categories=Game;
+StartupWMClass=thextech
+Actions=SpeedRunMode1;SpeedRunMode2;SpeedRunMode3;CompatModeX2;CompatMode13;
+
+[Desktop Action SpeedRunMode1]
+Name=Speedrun Mode 1 (Native)
+Exec=thextech --speed-run-mode 1 @F
+
+[Desktop Action SpeedRunMode2]
+Name=Speedrun Mode 2 (SMBX2)
+Exec=thextech --speed-run-mode 2 @F
+
+[Desktop Action SpeedRunMode3]
+Name=Speedrun Mode 3 (Strict SMBX 1.3)
+Exec=thextech --speed-run-mode 3 @F
+
+[Desktop Action CompatModeX2]
+Name=Run in SMBX2 compatibiltiy mode
+Exec=thextech --compat-level smbx2 @F
+
+[Desktop Action CompatMode13]
+Name=Run in SMBX 1.3 strict compatibiltiy mode
+Exec=thextech --compat-level smbx13 @F
+```
+- License file `/usr/share/doc/thextech/License.TheXTech.txt` (can be taken from the root of the source directory as `LICENSE.txt`, basically it's the `GNU GPLv3`).
+- Engine readme `/usr/share/doc/thextech/ReadMe.txt` (Just take the `README.md` file as a base from the root of the source directory).
+- Engine's changelog `/usr/share/doc/thextech/changelog.txt` (Copy the `changelog.txt` from the root of the root of the source directory).
+- Icons of various sizes `/usr/share/icons/hicolor/XXXxXXX/apps/thextech.png` (where `XXXxXXX` is the size of icon, like `32x32`, `64x64`, `128x128`, etc.) (Just take PNG files from the `resources/icon` directory of the root of the source directory).
+
+# Content packages
+Content packages are basically [game assets pacakges](Game-assets-packages) wrapped to the distribution package for the desired system. They should not depend on the processor architecture, and they should depend on the `thextech-bin` package of the main engine runtime to work. They usually should include their own icons (taken from the `graphics/ui/icon` directory of the source game assets pack) and the Desktop file that launches it via engine.
+
+The collection of templates and example scripts that builds pacakges for some formats can be found here: https://github.com/TheXTech/thextech-packages/
