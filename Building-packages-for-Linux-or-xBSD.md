@@ -85,4 +85,88 @@ Exec=thextech --compat-level smbx13 @F
 # Content packages
 Content packages are basically [game assets pacakges](Game-assets-packages) wrapped to the distribution package for the desired system. They should not depend on the processor architecture, and they should depend on the `thextech-bin` package of the main engine runtime to work. They usually should include their own icons (taken from the `graphics/ui/icon` directory of the source game assets pack) and the Desktop file that launches it via engine.
 
+**Important Note:** Make sure the license is properly added (use license file attached to the content directory if presented). The rest of existing game content packages are non-free for various reasons: as example of the Super Mario Bros. X, it's a fan game built with the content matched to the property of the Nintendo and to prevent possible problems, it's strictly required to avoid commercial use of such content; And the license for the "Adventure of Demo" is non-free too, because the rest of content licensed differently by their authors who are members of the [Talkhaus community](https://talkhaus.raocow.com/) who actually never declared any kind of license, just building games without care about proper licensing or legal aspects. And therefore, content packages might be placed at **non-free** section of packages repositories that has it. However, there are exact plans to build an alternative package that will be fully legal for the FLOSS distribution without any legal risks at countries with the strict copyright law compilance.
+
 The collection of templates and example scripts that builds pacakges for some formats can be found here: https://github.com/TheXTech/thextech-packages/
+
+## Structure of the content package
+- The whole content of the game package `/usr/share/games/TheXTech/<game-id>/*` (just a whole content of the assets archive with exception of `.git`, `.gitea`, `.github`, `.gitignore` and `.gitattributes` if the source of content directory is git repository).
+- Desktop file that should run the game `/usr/share/applications/thextech-<game-id>.desktop`. The generic template [can be found here](https://github.com/TheXTech/thextech-packages/blob/main/shared/thextech.desktop.in).
+
+Example content (Normal variant):
+```ini
+[Desktop Entry]
+Name=A Super X Thing: Prelude To The Stupid
+GenericName=ASXT
+Comment=A Super Mario Bros. X Thing: Prelude To The Stupid. The version for TheXTech.
+Encoding=UTF-8
+Version=1.0
+Type=Application
+Terminal=false
+Icon=asxt-ptts
+Exec=thextech -c /usr/share/games/TheXTech/asxt-ptts @F
+X-Purism-FormFactor=Workstation;Mobile;
+Categories=Game;
+StartupWMClass=TheXTech
+Actions=SpeedRunMode1;SpeedRunMode2;SpeedRunMode3;CompatModeX2;CompatMode13;
+
+[Desktop Action SpeedRunMode1]
+Name=Speedrun Mode 1 (Native)
+Exec=thextech -c /usr/share/games/TheXTech/asxt-ptts --speed-run-mode 1 @F
+
+[Desktop Action SpeedRunMode2]
+Name=Speedrun Mode 2 (SMBX2)
+Exec=thextech -c /usr/share/games/TheXTech/asxt-ptts --speed-run-mode 2 @F
+
+[Desktop Action SpeedRunMode3]
+Name=Speedrun Mode 3 (Strict SMBX 1.3)
+Exec=thextech -c /usr/share/games/TheXTech/asxt-ptts --speed-run-mode 3 @F
+
+[Desktop Action CompatModeX2]
+Name=Run in SMBX2 compatibiltiy mode
+Exec=thextech -c /usr/share/games/TheXTech/asxt-ptts --compat-level smbx2 @F
+
+[Desktop Action CompatMode13]
+Name=Run in SMBX 1.3 strict compatibiltiy mode
+Exec=thextech -c /usr/share/games/TheXTech/asxt-ptts --compat-level smbx13 @F
+```
+
+And tHe second example that includes old user directory compatibility wrapper (for SMBX and Adventures of Demo formerly released as monolithic packages that needs an update of the user directories at the user's HOME. The wrapper shell script should be included into such pacakges):
+```ini
+[Desktop Entry]
+Name=Adventures of Demo
+GenericName=AOD
+Comment=This is a small game based on the TheXTech engine with the A2XT content pack made by the Talkhaus community (visit their forum here https://talkhaus.raocow.com). It's a remix of old SMBX episodes such as "The Invasion 1", brought to the A2XT universe!
+Encoding=UTF-8
+Version=1.0
+Type=Application
+Terminal=false
+Icon=aod
+Exec=thextech-aod @F
+X-Purism-FormFactor=Workstation;Mobile;
+Categories=Game;
+StartupWMClass=TheXTech
+Actions=SpeedRunMode1;SpeedRunMode2;SpeedRunMode3;CompatModeX2;CompatMode13;
+
+[Desktop Action SpeedRunMode1]
+Name=Speedrun Mode 1 (Native)
+Exec=thextech-aod --speed-run-mode 1 @F
+
+[Desktop Action SpeedRunMode2]
+Name=Speedrun Mode 2 (SMBX2)
+Exec=thextech-aod --speed-run-mode 2 @F
+
+[Desktop Action SpeedRunMode3]
+Name=Speedrun Mode 3 (Strict SMBX 1.3)
+Exec=thextech-aod --speed-run-mode 3 @F
+
+[Desktop Action CompatModeX2]
+Name=Run in SMBX2 compatibiltiy mode
+Exec=thextech-aod --compat-level smbx2 @F
+
+[Desktop Action CompatMode13]
+Name=Run in SMBX 1.3 strict compatibiltiy mode
+Exec=thextech-aod --compat-level smbx13 @F
+```
+- User directory compatibility wrapper shell script (only for "Super Mario Bros. X" and "Adventure of Demo" games) `/usr/bin/thextech-<game-id>`, it should be used instead of the main engine executable in order to properly adjust user directory for the updated environment. Old directories will be turned into symbolic links in order to allow old versions of engine keep working. [The template for the compatibility script can be found here](https://github.com/TheXTech/thextech-packages/blob/main/shared/runtime-template.sh.in).
+- Icons of the game `/usr/share/icons/hicolor/XXXxXXX/apps/<game-id>.png` (Can be taken from the assets pack's `graphics/ui/icon` directory).
