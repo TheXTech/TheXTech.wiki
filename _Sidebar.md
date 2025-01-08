@@ -39,6 +39,7 @@
   * [Types of Bugs](Types-of-bugs)
 * [Build the game](Building-the-game)
   * [Linux or xBSD](Building-on-Linux-or-xBSD)
+    * [Guide for packages](Building-packages-for-Linux-or-xBSD)
   * [Windows](Building-on-Windows)
   * [macOS](Building-on-macOS)
   * [Haiku](Building-on-Haiku)
