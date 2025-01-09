@@ -137,7 +137,7 @@ Name=Run in SMBX 1.3 strict compatibiltiy mode
 Exec=thextech -c /usr/share/games/TheXTech/asxt-ptts --compat-level smbx13 @F
 ```
 
-And tHe second example that includes old user directory compatibility wrapper (for SMBX and Adventures of Demo formerly released as monolithic packages that needs an update of the user directories at the user's HOME. The wrapper shell script should be included into such pacakges):
+And the second example that includes old user directory compatibility wrapper (for SMBX and Adventures of Demo formerly released as monolithic packages that needs an update of the user directories at the user's HOME. The wrapper shell script should be included into such pacakges):
 ```ini
 [Desktop Entry]
 Name=Adventures of Demo
