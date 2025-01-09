@@ -1,4 +1,4 @@
-# :warning: THIS ARTICLE IS IN INCOMLETE, UPDATES COMMING SOON! :warning: 
+# :warning: THIS ARTICLE IS IN INCOMLETE, UPDATES COMMING SOON! :warning:
 
 This is the manual that explains how to properly design packages of TheXTech and games for it targeted for Linux distributions or xBSD operating systems and special notes. Since the version 1.3.7, packages are no longer required to include their own copy of the engine, and now, you should release the engine runtime package that will depend on architecture and system libraries, and content (game assets packs) packages that will don't rely on architecture and they will depend on the engine package itself.
 
@@ -41,7 +41,7 @@ The example of the CI task to build DEB packages of the engine for various versi
 **The engine package supposed to have the next content:** (You might want to provide alternate set if needed for the target distribution)
 - The executable itself: `/usr/bin/thextech-bin` (usually appears at the CMake build directory at the sub-directory `output/bin` and can be renamed into `thextech-bin` or just built with this name defined by the `-DTHEXTECH_INSTALLER_PACKAGE_NAME="thextech-bin"` CMake argument).
 - Engine general Desktop entry (if it gets ran without content, the game selection screen should appear if supported content is installed, or the error message will be shown): `/usr/share/applications/thextech.desktop`. The example of content:
-```ini
+```desktop
 [Desktop Entry]
 Name=TheXTech
 GenericName=TheXTech
@@ -190,7 +190,7 @@ And the second example that includes old user directory compatibility wrapper (f
 [Desktop Entry]
 Name=Adventures of Demo
 GenericName=AOD
-Comment=This is a small game based on the TheXTech engine with the A2XT content pack made by the Talkhaus community (visit their forum here https://talkhaus.raocow.com). It's a remix of old SMBX episodes such as "The Invasion 1", brought to the A2XT universe!
+Comment=This is a small game based on the TheXTech engine with the A2XT content pack made by the Talkhaus community (visit their forum here https://talkhaus.raocow.com). It`s a remix of old SMBX episodes such as "The Invasion 1", brought to the A2XT universe!
 Encoding=UTF-8
 Version=1.0
 Type=Application
