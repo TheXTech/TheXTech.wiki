@@ -102,7 +102,7 @@ If game assets pack contains no explicit version number, the date of the taken s
 - Icons of the game `/usr/share/icons/hicolor/XXXxXXX/apps/<game-id>.png` (Can be taken from the assets pack's `graphics/ui/icon` directory).
 
 ## Templates explained
-At the referend [thextech-packages](https://github.com/TheXTech/thextech-packages) repository there are several useful templates that can help to make robust game package.
+At the referend [thextech-packages](https://github.com/TheXTech/thextech-packages) repository there are several useful templates that can help to make robust game package. You may want to contribute build scripts for one of new package formats (currently DEB build is available officially that can be re-used for a quick pacakge production, and consoles homebrew specific packages formats).
 
 ### Explained variables
 At every officially distributed game assets packages you might find the `.gitea/stroy_config.sh` file that contains list of template variables that gets applied to all used templates during the pacakge build. These variables you can find at templates in the next format: `%VARNAME%`.
