@@ -85,11 +85,15 @@ Exec=thextech --compat-level smbx13 @F
 # Content packages
 Content packages are basically [game assets pacakges](Game-assets-packages) wrapped to the distribution package for the desired system. They should not depend on the processor architecture, and they should depend on the `thextech-bin` package of the main engine runtime to work. They usually should include their own icons (taken from the `graphics/ui/icon` directory of the source game assets pack) and the Desktop file that launches it via engine.
 
-**Important Note:** Due to the nature of community-sourced content, several game assets packs use non-free assets. You can distribute these game assets packs at your own risk. If you choose to do so, __you should mark them as non-free__. Alternatively, you may opt not to distribute any asset packs and allow users themselves to obtain them. The engine will search for asset packs in the user directory (`~/.local/share/TheXTech/assets/`) as well as in system directories (`/usr/share/games/TheXTech/`).
-
-The collection of templates and example scripts that builds pacakges for some formats can be found here: https://github.com/TheXTech/thextech-packages/
+The collection of templates and example scripts which are used to build official pacakges for some formats can be found here: https://github.com/TheXTech/thextech-packages/
 
 Suggested name for game packs: `thextech-game-<game-id>`.
+
+## Important legal note
+Due to the nature of community-sourced content, several game assets packs use non-free assets. You can distribute these game assets packs at your own risk. If you choose to do so, __you should mark them as non-free__. Alternatively, you may opt not to distribute any asset packs and allow users themselves to obtain them. The engine will search for asset packs in the user directory (`~/.local/share/TheXTech/assets/`) as well as in system directories (`/usr/share/games/TheXTech/`). In the future there are planned game assets packs to be made with the libre license that can be distributed without any legal risks.
+
+## Versioning
+If game assets pack contains no explicit version number, the date of the taken snapshot should be used as a version number. If game assets pack doesn't explicitly declare the minimum version of the engine, set the latest version on a moment of releasing new version of pacakge to be the minimum required version of the `thextech-bin`. Usually, packages designed to work on newer engines too as well as on older, however, some games may use new features of the engine, and therefore, they might to be incompatible.
 
 ## Structure of the content package
 - The whole content of the game package `/usr/share/games/TheXTech/<game-id>/*` (just a whole content of the assets archive with exception of `.git`, `.gitea`, `.github`, `.gitignore` and `.gitattributes` if the source of content directory is git repository).
