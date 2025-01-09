@@ -97,10 +97,58 @@ If game assets pack contains no explicit version number, the date of the taken s
 
 ## Structure of the content package
 - The whole content of the game package `/usr/share/games/TheXTech/<game-id>/*` (just a whole content of the assets archive with exception of `.git`, `.gitea`, `.github`, `.gitignore` and `.gitattributes` if the source of content directory is git repository).
-- Desktop file that should run the game `/usr/share/applications/thextech-<game-id>.desktop`. The generic template [can be found here](https://github.com/TheXTech/thextech-packages/blob/main/shared/thextech.desktop.in).
+- Desktop file that should run the game `/usr/share/applications/thextech-<game-id>.desktop`. The generic template [can be found here](https://github.com/TheXTech/thextech-packages/blob/main/shared/thextech.desktop.in). See example desktop files below.
+- User directory compatibility wrapper shell script (only for "Super Mario Bros. X" and "Adventure of Demo" games) `/usr/bin/thextech-<game-id>`, it should be used instead of the main engine executable in order to properly adjust user directory for the updated environment. Old directories will be turned into symbolic links in order to allow old versions of engine keep working. [The template for the compatibility script can be found here](https://github.com/TheXTech/thextech-packages/blob/main/shared/runtime-template.sh.in). Additionally, when such script is included, package should depend on the `zenity` package which allows making of message boxes by bash scripts.
+- Icons of the game `/usr/share/icons/hicolor/XXXxXXX/apps/<game-id>.png` (Can be taken from the assets pack's `graphics/ui/icon` directory).
 
-Example content (Normal variant):
-```ini
+## Templates explained
+At the referend [thextech-packages](https://github.com/TheXTech/thextech-packages) repository there are several useful templates that can help to make robust game package.
+
+### Explained variables
+At every officially distributed game assets packages you might find the `.gitea/stroy_config.sh` file that contains list of template variables that gets applied to all used templates during the pacakge build. These variables you can find at templates in the next format: `%VARNAME%`.
+
+- **PACKAGENAME** - The unique name of the pacakge that will be shown in the list of installed pacakges and can be used to install updates, reinstall, or remove. Example: `thextech-game-supergame`.
+- **GAMENAME** - The short name of the game package, often matches the value of `GAMEID`. Example: `supergame` (from "The Super Game").
+- **VER** - The package version, suggested to use the date and time of the taken snapshot at the moment of the engine stable release. Example: `$(date +"%Y%m%d%H%M%S")` (The bash code to assign the current date and time as a version).
+- **GAMETITLE** - The human-friendly titme of the game that will be used as a name of shortcut in menus. Example: "The Super Game".
+- **MAINTAINERNAME** - Put your name and email as a person who created this pacakge and maintains it. Example: `"Hans Müller <hansmuller@example.de>"`.
+- **GAMEGENERICNAME** - The Generic name of the Desktop File (will be filled at the `GenericName=` field). Example: `"SUPERGAME"`.
+- **GAMEHOMEPAGE** - Put the homepage of the game.
+- **GAMECOMMENT** - Briefd description of the game. Example: `"The super game made by me with a hard effort! Enjoy it!"`.
+- **GAMEID** - The unique identifier of the game package. Example: `supergame` (from "The Super Game").
+- **THEXTECHEXEC** - The name of executable replacement that will be used to launch the game (usually it should never been used until the `HAS_RUNTIME_TEMPLATE` is set to `true`). Primarily used at the Super Mario Bros. X and Adventures of Demo game packages.
+- **PACKAGEREPLACES** - The name of old package that this package should replace. Primarily used at the Super Mario Bros. X and Adventures of Demo game packages as they replace packages of the old format.
+- **DESKTOPFILENAME** - The filename of the desktop file (without `.desktop` extension of course).
+- **HAS_RUNTIME_TEMPLATE** - Boolean, primarily used as a condition in the official build scripts to produce the pacakge that incluses compatibility wrapper or release modern-only that doesn't include any scripts.
+
+To apply these variables, usually need to use the `sed` command in your bash script and list variables that will be applied to the template:
+```bash
+sed "\
+    s|\%VAR1\%|$VAR1|gi; \
+    s|\%VAR2\%|$VAR2|gi; \
+    s|\%VARXXX\%|$VARXXX|gi; \
+    s|\%VARN\%|$VARN|gi; \
+    s|\%PACKAGEREPLACES\%|${PACKAGEREPLACES}|gi; \
+    " \
+    name-of-template.in > name-of-result-file
+```
+Example (quoted from the [official DEB build script](https://github.com/TheXTech/thextech-packages/blob/main/templates/deb/stroy.sh)):
+```bash
+DESKTOP_TEMPLATE=thextech.desktop.in
+sed "\
+s|\%GAMENAME\%|$GAMENAME|gi; \
+s|\%GAMETITLE\%|$GAMETITLE|gi; \
+s|\%GAMEGENERICNAME\%|$GAMEGENERICNAME|gi; \
+s|\%GAMECOMMENT\%|$GAMECOMMENT|gi; \
+s|\%GAMEID\%|$GAMEID|gi; \
+s|\%THEXTECHEXEC\%|$GAMEEXEC_TEMPLATE|gi; \
+" \
+${DESKTOP_TEMPLATE} > "${PACKAGENAME}/usr/share/applications/${DESKTOPFILENAME}.desktop"
+```
+
+### Example desktop files
+The normal (modern) example of fully filled desktop file that doesn't use wrapper scripts and runs the game via engine directly:
+```desktop
 [Desktop Entry]
 Name=A Super X Thing: Prelude To The Stupid
 GenericName=ASXT
@@ -138,7 +186,7 @@ Exec=thextech -c /usr/share/games/TheXTech/asxt-ptts --compat-level smbx13 @F
 ```
 
 And the second example that includes old user directory compatibility wrapper (for SMBX and Adventures of Demo formerly released as monolithic packages that needs an update of the user directories at the user's HOME. The wrapper shell script should be included into such pacakges):
-```ini
+```desktop
 [Desktop Entry]
 Name=Adventures of Demo
 GenericName=AOD
@@ -174,5 +222,3 @@ Exec=thextech-aod --compat-level smbx2 @F
 Name=Run in SMBX 1.3 strict compatibiltiy mode
 Exec=thextech-aod --compat-level smbx13 @F
 ```
-- User directory compatibility wrapper shell script (only for "Super Mario Bros. X" and "Adventure of Demo" games) `/usr/bin/thextech-<game-id>`, it should be used instead of the main engine executable in order to properly adjust user directory for the updated environment. Old directories will be turned into symbolic links in order to allow old versions of engine keep working. [The template for the compatibility script can be found here](https://github.com/TheXTech/thextech-packages/blob/main/shared/runtime-template.sh.in). Additionally, when such script is included, package should depend on the `zenity` package which allows making of message boxes by bash scripts.
-- Icons of the game `/usr/share/icons/hicolor/XXXxXXX/apps/<game-id>.png` (Can be taken from the assets pack's `graphics/ui/icon` directory).
