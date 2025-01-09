@@ -89,7 +89,7 @@ The collection of templates and example scripts which are used to build official
 
 Suggested name for game packs: `thextech-game-<game-id>`.
 
-## Important legal note
+## Important licensing note
 :warning: Due to the nature of community-sourced content, several game assets packs use non-free assets. You can distribute these game assets packs at your own risk. If you choose to do so, __you should mark them as non-free__. Alternatively, you may opt not to distribute any asset packs and allow users themselves to obtain them. The engine will search for asset packs in the user directory (`~/.local/share/TheXTech/assets/`) as well as in system directories (`/usr/share/games/TheXTech/`). In the future there are planned game assets packs to be made with the libre license that can be distributed without any legal risks.
 
 ## Versioning
