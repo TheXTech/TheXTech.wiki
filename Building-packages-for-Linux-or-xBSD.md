@@ -5,13 +5,13 @@ This is the manual that explains how to properly design packages of TheXTech and
 # Engine runtime package
 The engine itself should be built with the mostly all its dependencies being vendored (built in a place as submodules) and statically linked as they were developed and maintained by the same team as engine is developed.
 ## Static libraries
-The list of sub-modules that should be built in the scope of the build of engine itself.
-- The MixerX (a fork of the SDL_mixer v2).
-- libFreeImageLite.
+The list of sub-modules that should be built in the scope of the build of engine itself (all the defaults were specified at the CMake build of engine itself and can be adjusted for various needs).
+- The MixerX (a fork of the SDL_mixer v2) should be built in GPL mode with the rest of its codecs enabled (ffmpeg and WavPack are optional, suggested to use the stb-vorbis for OGG Vorbis, mpg123 for MP3 (dr_mp3 is mostly for portable pacakges), and libFLAC for FLAC (dr_flac is mostly for portable packages)).
+- libFreeImageLite (the modified fork of the FreeImage).
 - Development version of the libADLMIDI.
-- Development version libOPNMIDI.
+- Development version of the libOPNMIDI.
 - Development version of the libEDMIDI.
-- PGE File Library.
+- PGE File Library (developed by TheXTech/Moondust/WohlSoft Team together).
 - Modified version of FluidLite.
 - Modified Timidity-SDL.
 - Modified libModPlug.
