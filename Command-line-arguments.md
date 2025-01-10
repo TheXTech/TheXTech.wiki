@@ -1,16 +1,17 @@
 The executable of the TheXTech engine has support for command-line arguments to get a bit more control over the game:
 
 ```bash
-   thextech  [-abefghikmpsx] [--bg-input] [--export-lang] [--lang-no-blank]
-             [--lang-update] [--no-frameskip] [--show-controls]
-             [--speed-run-semitransparent] [--verbose] [--version]
-             [--vsync] [-1 <c1;s2;m0;t0>] [-2 <c1;s2;m0;t0>] [-c <directory
-             path>] [-l <file path>] [-n <number 1 or 2>] [-r <render
-             type>] [-u <directory path>] [-w <start warp index>]
-             [--compat-level <modern, smbx2, smbx3>] [--game-dirname
-             <directory name>] [--lang <en, ru, zh-cn, etc.>]
-             [--lang-output <path to directory>] [--save-slot <number from
-             1 to 3>] [--show-battery-status <0, 1, 2, 3, or 4>]
+   thextech  [-abefghikmpsx] [--bg-input] [--capabilities] [--export-lang]
+             [--lang-no-blank] [--lang-update] [--no-frameskip]
+             [--show-controls] [--speed-run-semitransparent] [--verbose]
+             [--version] [--vsync] [-1 <c1;s2;m0;t0;r10;h2>] [-2
+             <c1;s2;m0;t0;r10;h2>] [-c <string or directory path>] [-l
+             <file path>] [-n <number 1 or 2>] [-r <render type>] [-u
+             <directory path>] [-w <start warp index>] [--compat-level
+             <modern, smbx2, smbx3>] [--game-dirname <directory name>]
+             [--lang <en, ru, zh-cn, etc.>] [--lang-output <path to
+             directory>] [--save-slot <number from 1 to 3>]
+             [--show-battery-status <0, 1, 2, 3, or 4>]
              [--speed-run-blink-mode <opaque, always, never>]
              [--speed-run-mode <0, 1, 2, or 3>] [levelpath ...]
 ```
@@ -85,11 +86,13 @@ It's a special feature that was added to The X-Tech 1.3.4. It enables the playth
 * `-n <number 1 or 2>,  --num-players <number 1 or 2>` - Count of players.
 * `-b,  --battle` - Test level in battle mode.
 * `-1 <setup>, --player1 "<setup>"` - Setup of playable character for player 1 with a given setup string in following format:
-  * `"c1;s2;m0;t0"` - a semicolon separated arguments. **Note: The whole string must be quoted**.
+  * `"c1;s2;m0;t0;r10;h2"` - a semicolon separated arguments. **Note: The whole string must be quoted**.
     * cX (X = 1 to 5) - character
     * sX (X = 1 to 7) - state
     * mX (X = 0 to 3) - mount
     * tX (X = 0 to 10) - mount type
+    * rX (x = 0 to 292) - the reserved NPC-ID of the bonus for characters 1 and 2.
+    * hX (x = 1 or 3) - the health level for characters 3, 4, and 5 (Note: for the state 1 the health will always 1, for other sates the health will be 2 or 3).
 * `-2 <setup>, --player2 "<setup>"` - Setup of playable character for player 2 with a given setup string (same as for `-1`/`--player1`).
 
 ## Episode testing
