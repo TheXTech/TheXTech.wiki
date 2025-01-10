@@ -8,7 +8,7 @@ The executable of the TheXTech engine has support for command-line arguments to 
              <c1;s2;m0;t0;r10;h2>] [-c <string or directory path>] [-l
              <file path>] [-n <number 1 or 2>] [-r <render type>] [-u
              <directory path>] [-w <start warp index>] [--compat-level
-             <modern, smbx2, smbx3>] [--game-dirname <directory name>]
+             <modern, classic, vanilla>] [--game-dirname <directory name>]
              [--lang <en, ru, zh-cn, etc.>] [--lang-output <path to
              directory>] [--save-slot <number from 1 to 3>]
              [--show-battery-status <0, 1, 2, 3, or 4>]
@@ -54,8 +54,8 @@ The executable of the TheXTech engine has support for command-line arguments to 
 ## Gameplay
 * `--compat-level` - Enforce the specific gameplay compatibility level
   * `modern` - TheXTech native, all features and fixes enabled (Default)
-  * `smbx2` - Disables all features and bugfixes except fixed at SMBX2
-  * `smbx13` - Enforces the full compatibility with the SMBX 1.3 behaviour
+  * `classic` - Disables all features and bugfixes except of crticial updates. This value has an `smbx2` that was been here before TheXTech 1.3.7.
+  * `vanilla` - Enforces the full compatibility with the SMBX 1.3 behaviour. This value has an `smbx13` that was been here before TheXTech 1.3.7.
 
 **Note:** If speed-run mode is set, the compatibility level will be overridden by the speed-run mode.
 
@@ -65,7 +65,7 @@ It's a special feature that was added to The X-Tech 1.3.4. It enables the playth
 * `--speed-run-mode <mode>` - Enable the Speed-Running mode:
   * Mode `0` - Disable the Speed-Running, default behaviour.
   * Mode `1` - Enable the X-Tech native mode, the timer will be shown, no special limits will be enabled. Can be used for The X-Tech exclusive episodes (those episodes that were designed for The X-Tech engine originally and are intended to work on The X-Tech).
-  * Mode `2` - Shows the timer and simulates the physics of SMBX2, [see here for the details](https://www.speedrun.com/smbx/thread/ui9sx/3#e68r6).
+  * Mode `2` - Shows the timer and runs the game in Classic mode with all bugfixes and updated disabled except of critical, [see here for the details](https://www.speedrun.com/smbx/thread/ui9sx/3#e68r6).
   * Mode `3` - Simulates vanilla SMBX 1.3 physics, the timer will be shown and **all gameplay bugfixes will be disabled** to reproduce the original game's behavior.
 * `--speed-run-semitransparent` - Make the stopwatch be shown in a semi-transparent form.
 * `--speed-run-blink-mode <opaque, always, never>` - Choose the speed-run timer blinking effect for a level/episode completion.
