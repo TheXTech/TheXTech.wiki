@@ -44,9 +44,9 @@ The executable of the TheXTech engine has support for command-line arguments to 
   * `4` - Always show
 * `--show-controls` - Display the current controller state while the game process
 * `--lang <en, ru, zh-cn, etc.>` - Run the game with the selected language by code.
-* `-c <directory path>, --assets-root <directory path>` Specify the different assets root directory to play (**Note:** The user directory will stay the same as without this option, the assets root gets never written)
+* `-c <directory path>, --asset-pack <directory path>` Specify the different asset pack to play, by directory or by ID. If by ID, the engine will look for an asset pack with the specified ID in the `assets/` subdirectory of the system and user directories. (**Note:** The user directory will stay the same as without this option, the assets root gets never written.)
 * `-u <directory path>,  --user-directory <directory path>` Specify the different writable user directory to store settings, gamesaves, logs, screenshots, etc.
-* `--game-dirname <directory name>` - Specify the game directory name for default locations.
+* `--game-dirname <directory name>` - Specify the game directory name for default locations. This replaces `TheXTech` in the system assets and userdata paths.
 
 ^1: Maybe unavailable on some platforms.
 
@@ -93,7 +93,7 @@ It's a special feature that was added to The X-Tech 1.3.4. It enables the playth
 * `-2 <setup>, --player2 "<setup>"` - Setup of playable character for player 2 with a given setup string (same as for `-1`/`--player1`).
 
 ## Episode testing
-* `--save-slot <number from 1 to 3>` - Save slot to use for the world play. If selected save slot is 0, the game will never been saved.
+* `--save-slot <number from 1 to 3>` - Save slot to use for the world play. If selected save slot is 0, the game will never be saved.
 * `<path to file>` - Path to world file to run the world test.
 
 ## Special
