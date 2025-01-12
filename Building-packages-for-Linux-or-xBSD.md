@@ -106,14 +106,14 @@ At the referred [thextech-packages](https://github.com/TheXTech/thextech-package
 At every officially distributed game assets packages you might find the `.gitea/stroy_config.sh` file that contains list of template variables that gets applied to all used templates during the package build. These variables you can find at templates in the next format: `%VARNAME%`.
 
 - **PACKAGENAME** - The unique name of the package that will be shown in the list of installed packages and can be used to install updates, reinstall, or remove. Example: `thextech-game-supergame`.
-- **GAMENAME** - The short name of the game package, often matches the value of `GAMEID`. Example: `supergame` (from "The Super Game").
+- **GAMENAME** - The short name of the game package, often matches the value of `GAMEID`. Example: `supergame` (from "The Super Game"). Determines icon installation location.
 - **VER** - The package version, suggested to use the date and time of the taken snapshot at the moment of the engine stable release. Example: `$(date +"%Y%m%d%H%M%S")` (The bash code to assign the current date and time as a version).
 - **GAMETITLE** - The human-friendly titme of the game that will be used as a name of shortcut in menus. Example: "The Super Game".
 - **MAINTAINERNAME** - Put your name and email as a person who created this package and maintains it. Example: `"Hans Müller <hansmuller@example.de>"`.
 - **GAMEGENERICNAME** - The Generic name of the Desktop File (will be filled at the `GenericName=` field). Example: `"SUPERGAME"`.
 - **GAMEHOMEPAGE** - Put the homepage of the game.
 - **GAMECOMMENT** - Brief description of the game. Example: `"The super game made by me with a hard effort! Enjoy it!"`.
-- **GAMEID** - The unique identifier of the game package. Example: `supergame` (from "The Super Game").
+- **GAMEID** - The unique identifier of the game package. Example: `supergame` (from "The Super Game"). Should match `pack-id` in `gameinfo.ini`.
 - **THEXTECHEXEC** - The name of executable replacement that will be used to launch the game (usually it should never been used until the `HAS_RUNTIME_TEMPLATE` is set to `true`). Primarily used at the Super Mario Bros. X and Adventures of Demo game packages.
 - **PACKAGEREPLACES** - The name of old package that this package should replace. Primarily used at the Super Mario Bros. X and Adventures of Demo game packages as they replace packages of the old format.
 - **DESKTOPFILENAME** - The filename of the desktop file (without `.desktop` extension of course).
