@@ -20,13 +20,12 @@ This project uses submodules and GitHub is unable to create source code packages
 ### Development version
 If you want to build the latest in-development version, then, instead of downloading the archive, you can clone the repository itself by running this in a terminal (please open the terminal at the directory where you want to put the clonned repository, so, you will know where it is):
 ```bash
-git clone https://github.com/TheXTech/TheXTech.git
+git clone --recurse-submodules https://github.com/TheXTech/TheXTech.git
 ```
-Then, Make sure all submodules have been pulled, otherwise, **it won't build**:
+If your version of `git` doesn't support `--recurse-submodules`, make sure all submodules have been pulled. Otherwise, **it won't build**:
 ```bash
 cd TheXTech
-git submodule init
-git submodule update
+git submodule update --init --recursive
 ```
 
 ## Prepare assets folder which will be packed
@@ -94,7 +93,7 @@ The build of this on Linux or macOS is suggested. Windows didn't test but should
    - thextech.js - a built game.
    - thextech.wasm - WebAssembly data.
 
-5. Don't try to open the HTML file directly in a browser: the browser may blocking of local file system requests and prevent a game run. Instead, run some tiny web server with a document root in the `output/bin` folder, for example, via python:
+5. Don't try to open the HTML file directly in a browser: the browser may block local file system requests and prevent a game run. Instead, run some tiny web server with a document root in the `output/bin` folder, for example, via python:
    ```bash
    python3 -m http.server
    ```
