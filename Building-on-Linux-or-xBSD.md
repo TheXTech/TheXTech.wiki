@@ -44,8 +44,7 @@ git clone --recurse-submodules https://github.com/TheXTech/TheXTech.git
 ```
 If your version of git doesn't support `--recurse-submodules`, you cloned without it, or a new submodule has been added to the repository since you cloned: manually initialize and update all submodules. **Otherwise, it won't build.**
 ```bash
-git submodule init
-git submodule update
+git submodule update --init --recursive
 ```
 
 
