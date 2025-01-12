@@ -92,17 +92,29 @@ At the TheXTech's source code directory, run next commands in the terminal:
    ninja
    ```
 
-## Running and debugging a build
-The built game will not work until you will prepare the game root. The game root by default for Nintendo Wii U is located at `sd:/wiiu/thextech/`. Please create this directory and place your preferred game assets inside that directory before attempting to launch the Nintendo Wii U version of the game. For debugging purposes you may simply copy a standard TheXTech asset pack to this directory, but see below for advice to significantly speed up the game.
-
 ### Running game on hardware
-Once the game is built and assets directory is ready, you can install the executable itself:
-- Create the directory `sd:/apps/wiiu/thextech/`
-- Find in the build directory files `icon.png`, `meta.xml`, and `thextech.rpx`. Copy them into new-made `sd:/wiiu/apps/thextech-wiiu/` directory.
+Once the game is built, you can install the executable itself:
+- Create the directory `sd:/wiiu/apps/TheXTech/` (or a folder under `apps/wiiu/ of your choosing)
+- Find in the build directory files `icon.png`, `meta.xml`, and `thextech.rpx`. Copy them into new-made `sd:/wiiu/apps/TheXTech/` directory.
 - Once you done that, you can open the Homebrew Launcher, and find the TheXTech game in the list.
 
-### Creating a WUHB pacckage
-To get an ability to run multiple different games, and also, improve the file system performance, you can make a WUHB package using an assets package and the game executable. The `wuhbtool` from the set of DevkitPro toolset should help you in this process.
+### Running game on CEMU emulator
+You also can run the game on the CEMU emulator (You need latest development version!): you can simply open the `thextech.rpx` through the emulator directly. Highly recommended to run the emulator with the `--force-interpreter` command-line argument because of bugs in the CEMU's recompiler are didn't resolved yet.
+
+## Running and debugging a build
+The built game will not work until you prepare the game root. You must prepare the game root before you will be able to run a game. The game root by default for Wii U is located at `sd:/wiiu/TheXTech/`. Please create this directory and place your preferred game assets inside that directory before attempting to launch the Wii U version of the game.
+
+1. Download archives with compatible assets:
+   * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-smbx13-assets-full.7z)
+   * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-adventure-of-demo-assets-full.7z)
+2. Launch the game once to prepare the system directories. It should ask you to install asset packs. After you have launched the game, `sd:/wiiu/TheXTech/assets/` should exist.
+4. Unpack the content of your downloaded archive into a `sd:/wiiu/TheXTech/assets/<pack>` directory, where `<pack>` is any name of your choosing. (The engine does not care about this name.) Ensure that `sd:/wiiu/TheXTech/assets/<pack>/gameinfo.ini` exists. The game will look for it.
+5. (Optional) Launch the game again to initialize your asset pack's `worlds` and `battle` folders. This makes it easier to place your own episodes and battle levels.
+6. Find the `sd:/wiiu/TheXTech/worlds/<pack-id>/` directory for each asset pack you have installed. (`<pack-id>` is determined by `gameinfo.ini` and may be different from `<pack>`. It is `smbx` for the SMBX 1.3 assets pack and `aod` for the Adventures of Demo assets pack.) Put any compatible episodes you have in the `worlds/<pack-id>/` folder (all episodes made for an original SMBX 1.3 and earlier will work here). Optionally you can put a bunch of level files which will be used for battle arena purposes into the `sd:/wiiu/TheXTech/battle/<pack-id>/` directory.
+7. TheXTech for Wii U should now be ready to run from your Homebrew Menu! Run the game and have a blast!
+
+### Creating a WUHB package
+To improve the file system performance, you can make a WUHB package using an assets package and the game executable. The `wuhbtool` from the set of DevkitPro toolset should help you in this process.
 ```
 wuhbtool <rpx-file> <output> [options]
 
@@ -126,7 +138,7 @@ Global Options:
 ```
 All that you need:
 - Download an assets package that you want.
-- Unpack an assets pacakge into any convenient directory, but, keep it clean and don't put any other files into it: only content of archive.
+- Unpack an assets package into any convenient directory, but, keep it clean and don't put any other files into it: only content of archive. Make sure that `gameinfo.ini` exists. You may want to check the value of `pack-id` in `gameinfo.ini`.
 - Open the terminal, and run the next command to generate the WUHB package:
 ```
 wuhbtool \
@@ -151,13 +163,9 @@ wuhbtool \
 ```
 After running the command, you will get the WUHB file that you can use to put on your SD card and run it (or even install).
 
-When running game as WUHB package, all logs, screenhots, etc. will be saved on your SD card or USB stick at the `sd:/wiiu/thextech-user/<title-id>/` directory. Where `<title-id>` is a hexidecimal identifier of the genreated WUHB file, and it will gets changed when you rename the WUHB file into any other name. At the `sd:/wiiu/thextech-user/<title-id>/worlds/` you can put any custom episodes you want without the necessary to repack the WUHB file.
-
-
-### Running game on CEMU emulator
-You also can run the game on the CEMU emulator (You need latest development version!): you can simply open the `thextech.rpx` through the emulator directly. Highly recommended to run the emulator with the `--force-interpreter` command-line argument because of bugs in the CEMU's recompiler are didn't resolved yet.
+When running game as WUHB package, all logs, screenhots, etc. will be saved on your SD card or USB stick at the `sd:/wiiu/TheXTech/` directory. Some of these will be located in subdirectories based on `<pack-id>` (eg, `sd:/wiiu/TheXTech/screenshots/<pack-id>/`). At the `sd:/wiiu/TheXTech/worlds/<pack-id>/` directory, you can put any custom episodes you want without needing to repack the WUHB file.
 
 ## Troubleshooting
 * Please ensure you have the latest devkitPro installed
 * Please ensure that the `DEVKITPRO` and `DEVKITPPC` environment variables are set OR exported in your `.bashrc` (or similar)
-* Please ensure that your assets are installed at `sd:/wiiu/thextech/`
+* Please ensure that your assets are installed at `sd:/wiiu/TheXTech/`
