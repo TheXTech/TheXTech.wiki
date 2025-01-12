@@ -113,9 +113,9 @@ mkdir -p ~/.local/share/TheXTech/
    * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-smbx13-assets-full.7z)
    * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-adventure-of-demo-assets-full.7z)
 3. Unpack the content of the archive into a `~/.local/share/TheXTech/assets/<pack>/` directory (you can choose `<pack>` here)
-4. Verify that `~/.local/share/TheXTech/assets/<pack-id>/gameinfo.ini` exists. The game will look for it.
+4. Verify that `~/.local/share/TheXTech/assets/<pack>/gameinfo.ini` exists. The game will look for it.
 5. Once your game root directory is ready, feel free to run the `output/bin/thextech` binary (or the "Run"/"Debug" button at your IDE) to start a game.
-6. After first launch, there should exist a `~/.local/share/TheXTech/worlds/` directory with a subdirectory for every asset pack. (The subdirectory is determined by `gameinfo.ini` and may be different from your original `<pack-id>`.) You may put any compatible episodes you have in this directory. (All episodes made for an original SMBX 1.3 and earlier will work in `~/.local/share/TheXTech/worlds/smbx/`.) Optionally you can put any battle levels in the "battle" folder for your asset pack, for battle arena purposes.
+6. After first launch, there should exist a `~/.local/share/TheXTech/worlds/` directory with a subdirectory for every asset pack. (The subdirectory is determined by `gameinfo.ini` and may be different from your original `<pack>`.) You may put any compatible episodes you have in this directory. (All episodes made for an original SMBX 1.3 and earlier will work in `~/.local/share/TheXTech/worlds/smbx/`.) Optionally you can put any battle levels in the "battle" folder for your asset pack, for battle arena purposes.
 
 
 ## Packages creation
