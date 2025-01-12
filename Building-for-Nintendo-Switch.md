@@ -37,15 +37,13 @@ This project uses submodules and GitHub is unable to create source code packages
 ### Development version
 If you want to build the latest in-development version, then, instead of downloading the archive, you can clone the repository itself by running this in a terminal (please open the terminal at the directory where you want to put the clonned repository, so, you will know where it is):
 ```bash
-git clone https://github.com/TheXTech/TheXTech.git
+git clone --recurse-submodules https://github.com/TheXTech/TheXTech.git
 ```
-Then, Make sure all submodules have been pulled, otherwise, **it won't build**:
+If your version of `git` doesn't support `--recurse-submodules`, make sure all submodules have been pulled. Otherwise, **it won't build**:
 ```bash
 cd TheXTech
-git submodule init
-git submodule update
+git submodule update --init --recursive
 ```
-
 
 # Building
 At the TheXTech's source code directory, run next commands in the terminal:
@@ -94,14 +92,17 @@ At the TheXTech's source code directory, run next commands in the terminal:
    ```
 
 ## Running and debugging a build
-The built game will not work until you will prepare the game root. Please prepare the game root until you will be able to run a game. The game root by default for Nintendo Switch is located at `sdmc:/TheXTech/`. Please create this directory and place your preferred game assets inside that directory before attempting to launch the Nintendo Switch version of the game.
+The built game will not work until you prepare the game root. You must prepare the game root before you will be able to run a game. The game root by default for Nintendo Switch is located at `sdmc:/TheXTech/`. Please create this directory and place your preferred game assets inside that directory before attempting to launch the Nintendo Switch version of the game.
 
-1. Download one of two archives with compatible assets:
+1. Download archives with compatible assets:
    * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-smbx13-assets-full.7z)
    * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-adventure-of-demo-assets-full.7z)
-2. Unpack the content of the archive into your `sdmc:/TheXTech/` directory
-3. Make in the `sdmc:/TheXTech/` directory the "worlds" folder and put any compatible episodes you have (all episodes made for an original SMBX 1.3 and earlier will work here). Optionally you can make the "battle" folder and put a bunch of level files which will be used for battle arena purposes.
-4. Once your game root directory is ready, you can move the built `thextech.nro` file to the `sdmc:/switch/` directory and run it through the homebrew launcher. You also can use the [Suyu emulator](https://suyu.dev/) (You need latest version of OS, such as later Win10, Win11, etc., in order to work! Old OS, such as earlier build of Win10, are not supported!) to verify the work of the game.
+2. To initialize the game folders, move the built `thextech.nro` file to the `sdmc:/switch/` directory and run it through the Homebrew Launcher. You also can use the [Suyu emulator](https://suyu.dev/) (You need latest version of OS, such as later Win10, Win11, etc., in order to work! Old OS, such as earlier build of Win10, are not supported!) to verify the work of the game.
+3. Launch the game once to prepare the system directories. It should ask you to install asset packs. After you have launched the game, `sdmc:/TheXTech/assets/` should exist.
+4. Unpack the content of your downloaded archive into a `sdmc:/TheXTech/assets/<pack>` directory, where `<pack>` is any name of your choosing. (The engine does not care about this name.)
+5. (Optional) Launch the game again to initialize your asset pack's `worlds` and `battle` folders. This makes it easier to place your own episodes and battle levels.
+6. Find the `sdmc:/TheXTech/worlds/<pack-id>/` directory for each asset pack you have installed. (`<pack-id>` is determined by `gameinfo.ini` and may be different from `<pack>`. It is `smbx` for the SMBX 1.3 assets pack and `aod` for the Adventures of Demo assets pack.) Put any compatible episodes you have in the `worlds/<pack-id>/` folder (all episodes made for an original SMBX 1.3 and earlier will work here). Optionally you can put a bunch of level files which will be used for battle arena purposes into the `sdmc:/TheXTech/battle/<pack-id>/` directory.
+7. TheXTech should now be fully installed. Run the game and have a blast!
 
 **Troubleshooting:**
 * Please ensure you have the latest DevkitPro installed
