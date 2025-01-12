@@ -21,15 +21,14 @@ And then, unpack the archive and open the terminal at the just-now unpacked dire
 This project uses submodules and GitHub is unable to create source code packages that includes submodules too.
 
 ### Development version
-If you want to build the latest in-development version, then, instead of downloading the archive, you can clone the repository itself by running this in a terminal (please open the terminal at the directory where you want to put the clonned repository, so, you will know where it is):
+If you want to build the latest in-development version, then, instead of downloading the archive, you can clone the repository itself by running this in a terminal (please open the terminal at the directory where you want to put the cloned repository, so, you will know where it is):
 ```bash
-git clone https://github.com/TheXTech/TheXTech.git
+git clone --recurse-submodules https://github.com/TheXTech/TheXTech.git
 ```
-Then, Make sure all submodules have been pulled, otherwise, **it won't build**:
+If your version of `git` doesn't support `--recurse-submodules`, make sure all submodules have been pulled. Otherwise, **it won't build**:
 ```bash
 cd TheXTech
-git submodule init
-git submodule update
+git submodule update --init --recursive
 ```
 
 ## Building the code
