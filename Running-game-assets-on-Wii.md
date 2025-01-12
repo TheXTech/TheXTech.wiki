@@ -3,8 +3,8 @@ You can run a game using a hacked Wii hardware, or an emulator (such as Dolphin)
 
 # Running on hardware
 - Download both Wii runtime (a [stable](https://wohlsoft.ru/projects/TheXTech/#links) or [in-development](Fresh-devel-builds#nintendo-wii) version) and the **[game assets packages](Game-assets-packages)**.
-- At root of your SD card, create the **thextech** directory.
-- Unpack the content of **Assets** archive into the **thextech** directory.
+- At root of your SD card, create the **TheXTech** directory.
+- Unpack the content of **Assets** archive into the **TheXTech** directory.
 - Unpack the **Wii runtime** archive into the apps directory at your SD card root, so, the structure should look:
 ```
 /apps/
