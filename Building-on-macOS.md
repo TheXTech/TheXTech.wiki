@@ -19,15 +19,14 @@ And then, unpack the archive and open the terminal at the just-now unpacked dire
 This project uses submodules and GitHub is unable to create source code packages that includes submodules too.
 
 ### Development version
-If you want to build the latest in-development version, then, instead of downloading the archive, you can clone the repository itself by running this in a terminal (please open the terminal at the directory where you want to put the clonned repository, so, you will know where it is):
+If you want to build the latest in-development version, then, instead of downloading the archive, you can clone the repository itself by running this in a terminal (please open the terminal at the directory where you want to put the cloned repository, so, you will know where it is):
 ```bash
-git clone https://github.com/TheXTech/TheXTech.git
+git clone --recurse-submodules https://github.com/TheXTech/TheXTech.git
 ```
-Then, Make sure all submodules have been pulled, otherwise, **it won't build**:
+If your version of `git` doesn't support `--recurse-submodules`, make sure all submodules have been pulled. Otherwise, **it won't build**:
 ```bash
 cd TheXTech
-git submodule init
-git submodule update
+git submodule update --init --recursive
 ```
 
 ## Building
@@ -82,8 +81,8 @@ The built game will not work until you will prepare the game root. Please prepar
 3. Download and extract one of two archives with compatible assets:
    * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-smbx13-assets-full.7z)
    * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-adventure-of-demo-assets-full.7z)
-4. Copy your game assets directory to `~/TheXTech Games/TheXTech/assets/<pack-id>` (you can choose `<pack-id>`).
-5. Verify that `~/TheXTech Games/TheXTech/assets/<pack-id>/gameinfo.ini` exists. The game will look for it.
+4. Copy your game assets directory to `~/TheXTech Games/TheXTech/assets/<pack>` (you can choose `<pack>`).
+5. Verify that `~/TheXTech Games/TheXTech/assets/<pack>/gameinfo.ini` exists. The game will look for it.
 6. Run the game! If you have multiple asset packs installed, you will be prompted to pick one on game start.
 7. Find the "worlds" directory for your asset pack at `~/TheXTech Games/TheXTech/worlds/<pack-id>/`. (`<pack-id>` might be different from the name of your assets folder. It is determined by `gameinfo.ini`.) Put any compatible episodes you have here (all episodes made for an original SMBX 1.3 and earlier will work here, also episodes designed for TheXTech exclusively).
 7. Optionally, install your own battle levels into `~/TheXTech Games/TheXTech/battle/<pack-id>/`. These will be used for battle arena purposes.
