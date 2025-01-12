@@ -28,15 +28,14 @@ And then, unpack the archive and open the terminal at the just-now unpacked dire
 This project uses submodules and GitHub is unable to create source code packages that includes submodules too.
 
 ### Development version
-If you want to build the latest in-development version, then, instead of downloading the archive, you can clone the repository itself by running this in a terminal (please open the terminal at the directory where you want to put the clonned repository, so, you will know where it is):
+If you want to build the latest in-development version, then, instead of downloading the archive, you can clone the repository itself by running this in a terminal (please open the terminal at the directory where you want to put the cloned repository, so, you will know where it is):
 ```bash
-git clone https://github.com/TheXTech/TheXTech.git
+git clone --recurse-submodules https://github.com/TheXTech/TheXTech.git
 ```
-Then, Make sure all submodules have been pulled, otherwise, **it won't build**:
+If your version of `git` doesn't support `--recurse-submodules`, make sure all submodules have been pulled. Otherwise, **it won't build**:
 ```bash
 cd TheXTech
-git submodule init
-git submodule update
+git submodule update --init --recursive
 ```
 
 ## Building
@@ -97,17 +96,19 @@ The built game will not work until you will prepare the game root. The game root
 
 The 3DS (especially the Old 3DS) has a slow CPU. This is generally not a problem for gameplay because TheXTech's internal engine is highly optimized, but can cause problems when decompressing PNG textures and playing SPC sound files during gameplay. A conversion script is provided at `utils/convertkit/gfx-convert-3ds.py`, which converts an asset pack archive or a folder containing episodes to 3DS-optimized formats. This conversion script is written in Python 3 and requires the ImageMagick `convert` and `ffmpeg` utilities to be present in your PATH.
 
+A newer conversion tool for asset packs and episodes will be published shortly after TheXTech 1.3.7.
+
 ### romfs packaging
 
-`libctru` has a very slow filesystem library because all filesystem requests to the SD card need to be routed through the original 3DS firmware. This can be avoided by packaging all read-only assets into `romfs` archives, using the `mkromfs3ds` command included with devkitARM. The game's base assets should be installed at `sdmc:/3DS/thextech/assets.romfs`, and up to 52 other romfs packages containing episodes may also be copied to `sdmc:/3DS/thextech/`.
+`libctru` has a very slow filesystem library because all filesystem requests to the SD card need to be routed through the original 3DS firmware. This can be avoided by packaging all read-only assets into `romfs` archives, using the `mkromfs3ds` command included with devkitARM. The game's base assets should be installed at `sdmc:/3DS/thextech/assets.romfs` (prior to v1.3.7) or as any `romfs` file within `sdmc:/3ds/TheXTech/`, and up to 52 other romfs packages containing episodes may also be copied to `sdmc:/3ds/TheXTech/`.
 
 ### Pre-converted asset packs
 
 1. Download one of two archives with compatible assets:
    * [SMBX 1.3 assets](https://builds.wohlsoft.ru/3ds/assets-smbx13-3ds.zip)
    * [Adventures of Demo assets](https://builds.wohlsoft.ru/3ds/assets-aod-3ds.zip)
-2. Rename the `romfs` archive to `sdmc:/3DS/thextech/assets.romfs`
-3. Once your game root directory is ready, you can move the built `thextech.3ds` file to the `sdmc:/3ds/` directory (or any path of your preference) and run it through the Homebrew Launcher. <s>You also can use the Citra emulator to verify the work of the game.</s> Now taken down.
+2. Copy the `romfs` archive to `sdmc:/3ds/TheXTech/`
+3. Once your game root directory is ready, you can move the built `thextech.3ds` file to the `sdmc:/3ds/` directory (or any path of your preference) and run it through the Homebrew Launcher. You also can use an emulator to verify the work of the game.
 
 **Troubleshooting:**
 * Please ensure you have the latest devkitPro installed
