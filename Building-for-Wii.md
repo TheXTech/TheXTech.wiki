@@ -45,15 +45,14 @@ And then, unpack the archive and open the terminal at the just-now unpacked dire
 This project uses submodules and GitHub is unable to create source code packages that includes submodules too.
 
 ### Development version
-If you want to build the latest in-development version, then, instead of downloading the archive, you can clone the repository itself by running this in a terminal (please open the terminal at the directory where you want to put the clonned repository, so, you will know where it is):
+If you want to build the latest in-development version, then, instead of downloading the archive, you can clone the repository itself by running this in a terminal (please open the terminal at the directory where you want to put the cloned repository, so, you will know where it is):
 ```bash
-git clone https://github.com/TheXTech/TheXTech.git
+git clone --recurse-submodules https://github.com/TheXTech/TheXTech.git
 ```
-Then, Make sure all submodules have been pulled, otherwise, **it won't build**:
+If your version of `git` doesn't support `--recurse-submodules`, make sure all submodules have been pulled. Otherwise, **it won't build**:
 ```bash
 cd TheXTech
-git submodule init
-git submodule update
+git submodule update --init --recursive
 ```
 
 ## Building
@@ -128,23 +127,26 @@ And replace with:
   <policy domain="resource" name="height" value="33KP"/>
 ```
 
-#### Pre-converted asset packs
-1. Download one of two archives with compatible assets:
-   * [SMBX 1.3 assets](https://builds.wohlsoft.ru/wii/assets-smbx13-wii.zip)
-   * [Adventures of Demo assets](https://builds.wohlsoft.ru/wii/assets-aod-wii.zip)
-2. Extract the assets archive to `sdmc:/thextech/`. The assets archive may contain a subdirectory; after extraction, directories such as `sdmc:/thextech/graphics` and `sdmc:/thextech/music` should be present.
+A newer conversion tool called XTConvert will be released shortly after TheXTech 1.3.7 and should make this process easier.
 
 ### Running game on hardware
 Once the game is built and assets directory is ready, you can install the executable itself:
-- Create the directory `sdmc:/apps/thextech-wii/`
-- Find in the build directory files `icon.png`, `meta.xml`, and `thextech.dol`. Copy them into new-made `sdmc:/apps/thextech-wii/` directory.
-- Rename `thextech.dol` into `boot.dol`.
+- Copy `package/` from the build directory to `sdmc:/apps/thextech-wii/` (or a directory of your choice in the `sdmc:/apps/` folder). Confirm that `sdmc:/apps/thextech-wii/meta.xml` exists.
 - Once you done that, you can load the Homebrew Channel, and find the TheXTech game in the list.
 
 ### Running game on Dolphin emulator
 You also can run the game on the Dolphin emulator: you can simply open the `thextech.dol` through the emulator directly.
 
+#### Pre-converted asset packs
+1. Download one of two archives with compatible assets:
+   * [SMBX 1.3 assets](https://builds.wohlsoft.ru/wii/assets-smbx13-wii.zip)
+   * [Adventures of Demo assets](https://builds.wohlsoft.ru/wii/assets-aod-wii.zip)
+2. Launch the game once to initialize system folders. It should ask you to install an asset package and exit.
+2. Extract the assets archive to `sdmc:/TheXTech/assets/<pack>/` (you may choose `<pack>`). Confirm that `sdmc:/TheXTech/assets/<pack>/gameinfo.ini` is present -- the game will look for it!
+3. Launch the game again to initialize the asset package. The game should boot to the menu normally. This will initialize the user worlds folder.
+4. (Optional) install any converted worlds to `sdmc:/TheXTech/worlds/<pack-id>/`. (`<pack-id>` is determined by `gameinfo.ini` and might be different from `<pack>`.)
+
 ## Troubleshooting
 * Please ensure you have the latest devkitPro installed
 * Please ensure that the `DEVKITPRO` and `DEVKITPPC` environment variables are set OR exported in your `.bashrc` (or similar)
-* Please ensure that your assets are installed at `sdmc:/thextech/`
+* Please ensure that your assets are installed at `sdmc:/TheXTech/assets/`
