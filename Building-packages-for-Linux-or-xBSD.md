@@ -1,12 +1,10 @@
-# :warning: THIS ARTICLE IS IN INCOMLETE, UPDATES COMMING SOON! :warning:
-
-This is the manual that explains how to properly design packages of TheXTech and games for it targeted for Linux distributions or xBSD operating systems and special notes. Since the version 1.3.7, packages are no longer required to include their own copy of the engine, and now, you should release the engine runtime package that will depend on architecture and system libraries, and content (game assets packs) packages that will don't rely on architecture and they will depend on the engine package itself.
+This is the manual that explains how to properly design packages of TheXTech and games for it targeted for Linux distributions or xBSD operating systems and special notes. Since the version 1.3.7, game packages are no longer required to include their own copy of the engine, and now, you should release the engine runtime package that will depend on architecture and system libraries, and content (game assets packs) packages that will don't rely on architecture and they will depend on the engine package itself.
 
 # Engine runtime package
 The engine itself should be built with the mostly all its dependencies being vendored (built in a place as submodules) and statically linked as they were developed and maintained by the same team as engine is developed.
 ## Static libraries
 The list of sub-modules that should be built in the scope of the build of engine itself (all the defaults were specified at the CMake build of engine itself and can be adjusted for various needs).
-- The MixerX (a fork of the SDL_mixer v2) should be built in GPL mode with the rest of its codecs enabled (ffmpeg and WavPack are optional, suggested to use the stb-vorbis for OGG Vorbis, mpg123 for MP3 (dr_mp3 is mostly for portable pacakges), and libFLAC for FLAC (dr_flac is mostly for portable packages)).
+- The MixerX (a fork of the SDL_mixer v2) should be built in GPL mode with the rest of its codecs enabled (ffmpeg and WavPack are optional, suggested to use the stb-vorbis for OGG Vorbis, mpg123 for MP3 (dr_mp3 is mostly for portable packages), and libFLAC for FLAC (dr_flac is mostly for portable packages)).
 - libFreeImageLite (the modified fork of the FreeImage).
 - Development version of the libADLMIDI.
 - Development version of the libOPNMIDI.
@@ -83,9 +81,9 @@ Exec=thextech --compat-level smbx13 @F
 - Icons of various sizes `/usr/share/icons/hicolor/XXXxXXX/apps/thextech.png` (where `XXXxXXX` is the size of icon, like `32x32`, `64x64`, `128x128`, etc.) (Just take PNG files from the `resources/icon` directory of the root of the source directory).
 
 # Content packages
-Content packages are basically [game assets pacakges](Game-assets-packages) wrapped to the distribution package for the desired system. They should not depend on the processor architecture, and they should depend on the `thextech-bin` package of the main engine runtime to work. They usually should include their own icons (taken from the `graphics/ui/icon` directory of the source game assets pack) and the Desktop file that launches it via engine.
+Content packages are basically [game assets packages](Game-assets-packages) wrapped to the distribution package for the desired system. They should not depend on the processor architecture, and they should depend on the `thextech-bin` package of the main engine runtime to work. They usually should include their own icons (taken from the `graphics/ui/icon` directory of the source game assets pack) and the Desktop file that launches it via engine.
 
-The collection of templates and example scripts which are used to build official pacakges for some formats can be found here: https://github.com/TheXTech/thextech-packages/
+The collection of templates and example scripts which are used to build official packages for some formats can be found here: https://github.com/TheXTech/thextech-packages/
 
 Suggested name for game packs: `thextech-game-<game-id>`.
 
@@ -93,7 +91,7 @@ Suggested name for game packs: `thextech-game-<game-id>`.
 :warning: Due to the nature of community-sourced content, several game assets packs use non-free assets. You can distribute these game assets packs at your own risk. If you choose to do so, __you should mark them as non-free__. Alternatively, you may opt not to distribute any asset packs and allow users themselves to obtain them. The engine will search for asset packs in the user directory (`~/.local/share/TheXTech/assets/`) as well as in system directories (`/usr/share/games/TheXTech/`). In the future there are planned game assets packs to be made with the libre license that can be distributed without any legal risks.
 
 ## Versioning
-If game assets pack contains no explicit version number, the date of the taken snapshot should be used as a version number. If game assets pack doesn't explicitly declare the minimum version of the engine, set the latest version on a moment of releasing new version of pacakge to be the minimum required version of the `thextech-bin`. Usually, packages designed to work on newer engines too as well as on older, however, some games may use new features of the engine, and therefore, they might to be incompatible.
+If game assets pack contains no explicit version number, the date of the taken snapshot should be used as a version number. If game assets pack doesn't explicitly declare the minimum version of the engine, set the latest version on a moment of releasing new version of package to be the minimum required version of the `thextech-bin`. Usually, packages designed to work on newer engines too as well as on older, however, some games may use new features of the engine, and therefore, they might to be incompatible.
 
 ## Structure of the content package
 - The whole content of the game package `/usr/share/games/TheXTech/<game-id>/*` (just a whole content of the assets archive with exception of `.git`, `.gitea`, `.github`, `.gitignore` and `.gitattributes` if the source of content directory is git repository).
@@ -102,24 +100,24 @@ If game assets pack contains no explicit version number, the date of the taken s
 - Icons of the game `/usr/share/icons/hicolor/XXXxXXX/apps/<game-id>.png` (Can be taken from the assets pack's `graphics/ui/icon` directory).
 
 ## Templates explained
-At the referend [thextech-packages](https://github.com/TheXTech/thextech-packages) repository there are several useful templates that can help to make robust game package. You may want to contribute build scripts for one of new package formats (currently DEB build is available officially that can be re-used for a quick pacakge production, and consoles homebrew specific packages formats).
+At the referred [thextech-packages](https://github.com/TheXTech/thextech-packages) repository there are several useful templates that can help to make robust game package. You may want to contribute build scripts for one of new package formats (currently DEB build is available officially that can be re-used for a quick package production, and consoles homebrew specific packages formats).
 
 ### Explained variables
-At every officially distributed game assets packages you might find the `.gitea/stroy_config.sh` file that contains list of template variables that gets applied to all used templates during the pacakge build. These variables you can find at templates in the next format: `%VARNAME%`.
+At every officially distributed game assets packages you might find the `.gitea/stroy_config.sh` file that contains list of template variables that gets applied to all used templates during the package build. These variables you can find at templates in the next format: `%VARNAME%`.
 
-- **PACKAGENAME** - The unique name of the pacakge that will be shown in the list of installed pacakges and can be used to install updates, reinstall, or remove. Example: `thextech-game-supergame`.
+- **PACKAGENAME** - The unique name of the package that will be shown in the list of installed packages and can be used to install updates, reinstall, or remove. Example: `thextech-game-supergame`.
 - **GAMENAME** - The short name of the game package, often matches the value of `GAMEID`. Example: `supergame` (from "The Super Game").
 - **VER** - The package version, suggested to use the date and time of the taken snapshot at the moment of the engine stable release. Example: `$(date +"%Y%m%d%H%M%S")` (The bash code to assign the current date and time as a version).
 - **GAMETITLE** - The human-friendly titme of the game that will be used as a name of shortcut in menus. Example: "The Super Game".
-- **MAINTAINERNAME** - Put your name and email as a person who created this pacakge and maintains it. Example: `"Hans Müller <hansmuller@example.de>"`.
+- **MAINTAINERNAME** - Put your name and email as a person who created this package and maintains it. Example: `"Hans Müller <hansmuller@example.de>"`.
 - **GAMEGENERICNAME** - The Generic name of the Desktop File (will be filled at the `GenericName=` field). Example: `"SUPERGAME"`.
 - **GAMEHOMEPAGE** - Put the homepage of the game.
-- **GAMECOMMENT** - Briefd description of the game. Example: `"The super game made by me with a hard effort! Enjoy it!"`.
+- **GAMECOMMENT** - Brief description of the game. Example: `"The super game made by me with a hard effort! Enjoy it!"`.
 - **GAMEID** - The unique identifier of the game package. Example: `supergame` (from "The Super Game").
 - **THEXTECHEXEC** - The name of executable replacement that will be used to launch the game (usually it should never been used until the `HAS_RUNTIME_TEMPLATE` is set to `true`). Primarily used at the Super Mario Bros. X and Adventures of Demo game packages.
 - **PACKAGEREPLACES** - The name of old package that this package should replace. Primarily used at the Super Mario Bros. X and Adventures of Demo game packages as they replace packages of the old format.
 - **DESKTOPFILENAME** - The filename of the desktop file (without `.desktop` extension of course).
-- **HAS_RUNTIME_TEMPLATE** - Boolean, primarily used as a condition in the official build scripts to produce the pacakge that incluses compatibility wrapper or release modern-only that doesn't include any scripts.
+- **HAS_RUNTIME_TEMPLATE** - Boolean, primarily used as a condition in the official build scripts to produce the package that incluses compatibility wrapper or release modern-only that doesn't include any scripts.
 
 To apply these variables, usually need to use the `sed` command in your bash script and list variables that will be applied to the template:
 ```bash
@@ -185,7 +183,7 @@ Name=Run in SMBX 1.3 strict compatibiltiy mode
 Exec=thextech -c /usr/share/games/TheXTech/asxt-ptts --compat-level smbx13 @F
 ```
 
-And the second example that includes old user directory compatibility wrapper (for SMBX and Adventures of Demo formerly released as monolithic packages that needs an update of the user directories at the user's HOME. The wrapper shell script should be included into such pacakges):
+And the second example that includes old user directory compatibility wrapper (for SMBX and Adventures of Demo formerly released as monolithic packages that needs an update of the user directories at the user's HOME. The wrapper shell script should be included into such packages):
 ```desktop
 [Desktop Entry]
 Name=Adventures of Demo
