@@ -124,11 +124,10 @@ You can produce the game build that will be suitable for installable packages if
 * Suggested to use the system-wide installed SDL2 `-DUSE_SYSTEM_SDL2=ON`. Use the vendored SDL2 version once a system-wide version is too old (the minimal SDL2 version supported is 2.0.8)
 * Disable the shared mode of MixerX using the `-DPGE_SHARED_SDLMIXER=OFF` flag.
 * Make usage of system-wide libPNG and libJPEG: `-DUSE_FREEIMAGE_SYSTEM_LIBS=ON`.
-* Customize the executable name using `-DTHEXTECH_EXECUTABLE_NAME="gamename"` to avoid the possible name collision when installing multiple games built on the same engine.
-* If you have significantly modified TheXTech's code, change the directory prefix using `-DTHEXTECH_DIRECTORY_PREFIX="prefix"` (the default prefix is `TheXTech`).
+* If you have significantly modified TheXTech's code, change the directory prefix using `-DTHEXTECH_DIRECTORY_PREFIX="prefix"` (the default prefix is `TheXTech`), and customize the executable name using `-DTHEXTECH_EXECUTABLE_NAME="gamename"` to avoid the possible name collision.
 * The game will look for system-wide asset packages in `/usr/share/games/<prefix>/<pack-id>/` (by default `/usr/share/games/TheXTech/<pack-id>/`). You can install assets to this location using a no-arch companion package.
 * The game will place user data in `~/.local/share/<prefix>/` (actually, `$XDG_DATA_HOME/<prefix>/`). This includes settings, game saves, taken screenshots and GIF recordings, logs, and user-provided episodes and battle levels.
-* The following CMake flags were used in versions of TheXTech older than v1.3.7 and are deprecated: `THEXTECH_FIXED_ASSETS_PATH`, `THEXTECH_USER_DIR_NAME`.
+* The following CMake flags were used in versions of TheXTech older than v1.3.7 and are no longer used: `THEXTECH_FIXED_ASSETS_PATH`, `THEXTECH_USER_DIR_NAME`.
 
 **Troubleshooting:**
 * On ArchLinux, please avoid using the `-Wformat` and `-Wformat-security` arguments as they break the libFfeeImage build.
