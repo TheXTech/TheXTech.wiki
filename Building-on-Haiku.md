@@ -24,15 +24,14 @@ And then, unpack the archive and open the terminal at the just-now unpacked dire
 This project uses submodules and GitHub is unable to create source code packages that includes submodules too.
 
 ### Development version
-If you want to build the latest in-development version, then, instead of downloading the archive, you can clone the repository itself by running this in a terminal (please open the terminal at the directory where you want to put the clonned repository, so, you will know where it is):
+If you want to build the latest in-development version, then, instead of downloading the archive, you can clone the repository itself by running this in a terminal (please open the terminal at the directory where you want to put the cloned repository, so, you will know where it is):
 ```bash
-git clone https://github.com/TheXTech/TheXTech.git
+git clone --recurse-submodules https://github.com/TheXTech/TheXTech.git
 ```
-Then, Make sure all submodules have been pulled, otherwise, **it won't build**:
+If your version of `git` doesn't support `--recurse-submodules`, make sure all submodules have been pulled. Otherwise, **it won't build**:
 ```bash
 cd TheXTech
-git submodule init
-git submodule update
+git submodule update --init --recursive
 ```
 
 
@@ -77,10 +76,11 @@ The built game will not work until you will prepare the game root. Please prepar
    ```
 (**Note:** When using build version older than 1.3.7, the `~/PGE_Project/thextech` path should be used instead.)
 
-2. Download one of two archives with compatible assets:
+2. Download an archive with compatible assets:
    * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-smbx13-assets-full.7z)
    * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-adventure-of-demo-assets-full.7z)
    * Or any other TheXTech-compatible game pack that you may find [here](Game-assets-packages) or downloaded from somewhere also.
-3. Unpack the content of the archive into your `~/config/settings/TheXTech/assets/<pack-id>/` directory (Where `<pack-id>` is a game pack directory name, choose any that should mean the game assets pack that you chosen to unpack here),
-4. Make in the `~/config/settings/TheXTech/assets/<pack-id>/` directory the "worlds" folder and put any compatible episodes you have (all episodes made for an original SMBX 1.3 and earlier will work here). Optionally you can make the "battle" folder and put a bunch of level fils which will be used for battle arena purposes.
-5. Once your game root directory is ready, feel free to run the `output/bin/thextech` binary to start a game.
+3. Unpack the content of the archive into your `~/config/settings/TheXTech/assets/<pack>` directory (Where `<pack>` is a game pack directory name, choose any that should mean the game assets pack that you chosen to unpack here),
+4. Run the game. This will prepare `worlds` and `battle` subdirectories for your asset pack.
+5. Find the `~/config/settings/TheXTech/worlds/<pack-id>/` directory. (`<pack-id>` is determined by `gameinfo.ini` and might be different from `<pack>`.) Place any compatible episodes you have into this worlds directory (all episodes made for an original SMBX 1.3 and earlier will work here). Optionally you can place any level files which will be used for battle arena purposes into the `~/config/settings/TheXTech/battle/<pack-id>/` directory.
+6. Once your game root directory is ready, feel free to run the `output/bin/thextech` binary to start a game.
