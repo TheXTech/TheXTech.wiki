@@ -33,15 +33,14 @@ And then, unpack the archive and open the terminal at the just-now unpacked dire
 ^1: This project uses submodules and GitHub is unable to create source code packages that includes submodules too.
 
 ### Development version
-If you want to build the latest in-development version, then, instead of downloading the archive, you can clone the repository itself by running this in a terminal (please open the terminal at the directory where you want to put the clonned repository, so, you will know where it is):
+If you want to build the latest in-development version, then, instead of downloading the archive, you can clone the repository itself by running this in a terminal (please open the terminal at the directory where you want to put the cloned repository, so, you will know where it is):
 ```bat
-git clone https://github.com/TheXTech/TheXTech.git
+git clone --recurse-submodules https://github.com/TheXTech/TheXTech.git
 ```
-Then, Make sure all submodules have been pulled, otherwise, **it won't build**:
+If your version of `git` does not support the `--recurse-submodules` flag, make sure all submodules have been pulled manually. Otherwise, **it won't build**:
 ```bat
 cd TheXTech
-git submodule init
-git submodule update
+git submodule update --init --recursive
 ```
 Keep a note that these commands usually print nothing.
 
@@ -216,7 +215,7 @@ The built game will not work until you will prepare the game root. Please prepar
    * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-smbx13-assets-full.7z)
    * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-adventure-of-demo-assets-full.7z)
 
-3. Unpack the content of an archive into your `%AppData%\TheXTech\assets\<pack-id>` directory (you can choose `<pack-id>`)
+3. Unpack the content of an archive into your `%AppData%\TheXTech\assets\<pack>` directory (you can choose `<pack>`)
 
 4. Confirm that `%AppData%\TheXTech\assets\<pack-id>\gameinfo.ini` exists. The game will look for it.
 
