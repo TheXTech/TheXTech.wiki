@@ -111,7 +111,7 @@ At the TheXTech's source code directory, run next commands in the terminal:
    ```
 
 ## Running and debugging a build
-The built game will not work until you will prepare the game root. You must prepare the game root before you will be able to run a game. The game root by default for PS Vita is located at `ux0:data/TheXTech/`. Please create this directory and place your preferred game assets inside that directory before attempting to launch the PS Vita version of the game.
+The built game will not work until you prepare the game root. You must prepare the game root before you will be able to run a game. The game root by default for PS Vita is located at `ux0:data/TheXTech/`. Please create this directory and place your preferred game assets inside that directory before attempting to launch the PS Vita version of the game.
 
 1. Download archives with compatible assets:
    * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-smbx13-assets-full.7z)
