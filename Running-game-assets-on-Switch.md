@@ -3,21 +3,21 @@ You can run a game using a hacked Switch hardware, or an emulator (such as Suyu,
 
 # Running on hardware
 - Download both NRO (a [stable](https://wohlsoft.ru/projects/TheXTech/#links) or [in-development](Fresh-devel-builds#nintendo-switch) version) and the **[game assets packages](Game-assets-packages)**.
-- At root of your SD card, create the **/TheXTech** directory.
-- Unpack the content of **Assets** archive into the **TheXTech** directory.
+- At root of your SD card, create the **/TheXTech** directory and the `/TheXTech/assets/` subdirectory.
+- Unpack the content of **Assets** archive into any subdirectory of `/TheXTech/assets/` (eg, `/TheXTech/assets/aod/`).
+- Confirm that `gameinfo.ini` exists inside of your assets directory (eg, `/TheXTech/assets/aod/gameinfo.ini` should exist.
 - Put the **NRO** file into the **switch** directory at your SD card root.
 - Try to run the game via the **Homebrew Launcher**.
 
-**Note:** If you want to play another game, you should place a different game assets package into the same directory: currently Switch port of TheXTech doesn't support ability to run different games like Android port has. That's will be possible from the version 1.3.7.
 
 # Running on emulators
 - Download both NRO (a [stable](https://wohlsoft.ru/projects/TheXTech/#links) or [in-development](Fresh-devel-builds#nintendo-switch) version) and the **[game assets packages](Game-assets-packages)**.
-- At the directory linked as an SD card, create the **TheXTech** directory.
-- Unpack the content of **Assets** archive into the **TheXTech** directory.
+- At the directory linked as an SD card, create the **/TheXTech** directory and the `/TheXTech/assets/` subdirectory.
+- Unpack the content of **Assets** archive into any subdirectory of `/TheXTech/assets/` (eg, `/TheXTech/assets/aod/`).
+- Confirm that `gameinfo.ini` exists inside of your assets directory (eg, `/TheXTech/assets/aod/gameinfo.ini` should exist.
 - Put the **NRO** into any convenient directory.
 - Try to open the **NRO** file via the emulator.
 
-**Note:** If you want to play another game, you should place a different game assets package into the same directory: currently Switch port of TheXTech doesn't support ability to run different games like Android port has. You will also need to use the latest OS (Latest build of Win10 for example) in order to run.
 
 # Extra directories
 During use of the game, there are next directories at **/thextech** directory will be created:
@@ -27,3 +27,4 @@ During use of the game, there are next directories at **/thextech** directory wi
   - **settings/controls.ini** - Setup of game controls: all key bindings and game controller buttons setup were saved here.
   - **settings/gamesaves** - The storage of game saves: all saved games appears here. However, if you moved an old episode with game save files presented (such as `save1.sav`, `save2.sav`, `save3.sav`), they will be imported by the game, however, updated gamesaves will appear at the new storage at the **settings/gamesave** directory, keeping the episode directory clear.
 - **gameplay-records** - Recorded gameplays demos: when you enable the recording of gameplay in the settings, every attempt to play a level will create a new replay file that you can open by the game and see the full playthrough. In some cases, these replays can help to reproduce various bugs that happen very rare.
+- **worlds** - You can install your own episodes here. Separated by asset pack. (For instance, install Superb Demo Sisters for the A2XT asset pack at `/TheXTech/worlds/a2xt/Superb Demo Sisters/`.)
