@@ -6,12 +6,14 @@ Unlike other platforms like Linux and Windows, there are two ways to run the gam
 
 
 # Before to start
-- You will need to have a proper code editor (For example, the [VS Code](https://code.visualstudio.com/), or Xcode). The standard "Text Editor" is UNUSABLE as it DAMAGES code files: it automatically replaces several characters to typographical analogues which just **breaks source code files**. That means, the "Text Editor" is just a document editor, <u>not a code editor at all</u>!
 - **Download the plain executable package for macOS:** (the [stable](https://wohlsoft.ru/projects/TheXTech/#links) or the [in-development](https://github.com/TheXTech/TheXTech/wiki/Fresh-devel-builds#macos) version).
 - **Download one of the [archives of the game assets package itself](Game-assets-packages)**.
 - Unpack both archives by double-clicking each of them.
+- **For the case if you want to make custom app bundle packages:** You will need to have a proper code editor (For example, the [VS Code](https://code.visualstudio.com/), or Xcode). The standard "Text Editor" is UNUSABLE as it DAMAGES code files: it automatically replaces several characters to typographical analogues which just **breaks source code files**. That means, the "Text Editor" is just a document editor, <u>not a code editor at all</u>!
 
 # Using the generic runtime (v1.3.7+)
+Since the version 1.3.7, you are able to run the game using the same generic executable rather than pack every single game into its own application bundle.
+
 - Run `TheXTech.app` to initialize TheXTech's user data. The engine should ask you to install assets, and exit.
 - A folder should be present at `~/TheXTech/assets/` in your Home directory. If you can't find it, look in `~/TheXTech Games/TheXTech/assets/`.
 - Copy your game assets directory to `~/TheXTech/assets/<pack>` (you can choose `<pack>`).
@@ -19,7 +21,9 @@ Unlike other platforms like Linux and Windows, there are two ways to run the gam
 - Run the game! If you have multiple asset packs installed, you will be prompted to pick one on game start.
 - Now, a folder should be present at `~/TheXTech/worlds/<pack-id>/` for the asset pack you installed. (`<pack-id>` depends on `gameinfo.ini` and may be different from the `<pack>` folder you chose.) You can install any episodes you like to this folder.
 
-# Creating a game application (pre-v1.3.7)
+# Creating a game application (pre-v1.3.7 or portable pacakges)
+If you still want to make a convenient portable pacakge (App Bundle) rather than use the generic runtime, you can pack any selected game assets pack into the monolithic game bundle that will have an unique icon and the name of the game will be shown in the task bar and the task manager. When using an engine of versions older than 1.3.7, you will be required you to to make app bundles even you wasn't expected to do that.
+
 - Open the context menu over `TheXTech.app` bundle, and select `Show Content` menu item.
 - Browse inside the bundle to the `Content/Resources/assets` directory.
 - Move all content of the recently unpacked **game assets package** into the opened `Content/Resources/assets` directory.
