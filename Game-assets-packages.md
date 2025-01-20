@@ -22,8 +22,8 @@ The greatest fan-made tribute to Super Mario of all time! Originally developed b
 
 [Download Super Mario Bros. X assets for TheXTech](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-smbx13-assets-full.7z)
 ### Special editions:
-- [Download Super Mario Bros. X assets for TheXTech on 3DS](https://builds.wohlsoft.ru/3ds/assets-smbx13-3ds.zip) (Optimized for 3DS only)
-- [Download Super Mario Bros. X assets for TheXTech on Wii](https://builds.wohlsoft.ru/wii/assets-smbx13-wii.zip) (Optimized for Wii only)
+- [Download Super Mario Bros. X assets for TheXTech on 3DS](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-smbx13-assets-full-3ds.zip) (Optimized for 3DS only)
+- [Download Super Mario Bros. X assets for TheXTech on Wii](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-smbx13-assets-full-wii.zip) (Optimized for Wii only)
 
 ## Adventures of Demo
 It's a small game based on the TheXTech engine with the A2XT content pack made by the Talkhaus community (visit their forum here http://talkhaus.raocow.com). It's a remix of old SMBX episodes such as "The Invasion 1", brought to the A2XT universe!
@@ -33,8 +33,8 @@ It's a small game based on the TheXTech engine with the A2XT content pack made b
 [Read more details...](https://wohlsoft.ru/forum/viewtopic.php?f=94&t=4088)
 
 ### Special editions:
-- [Download Adventures of Demo assets for TheXTech on 3DS](https://builds.wohlsoft.ru/3ds/assets-aod-3ds.zip) (Optimized for 3DS only)
-- [Download Adventures of Demo assets for TheXTech on Wii](https://builds.wohlsoft.ru/wii/assets-aod-wii.zip) (Optimized for Wii only)
+- [Download Adventures of Demo assets for TheXTech on 3DS](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-adventure-of-demo-assets-full-3ds.zip) (Optimized for 3DS only)
+- [Download Adventures of Demo assets for TheXTech on Wii](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-adventure-of-demo-assets-full-wii.zip) (Optimized for Wii only)
 
 
 # Additional assets
