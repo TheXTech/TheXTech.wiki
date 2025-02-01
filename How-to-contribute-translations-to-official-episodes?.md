@@ -30,3 +30,4 @@ Hans Müller
 - Don't afraid to apply localisation aspects, if some terms in the original feels weird or non-understandible for your local folks, feel free to alternate that into the understandible and friendly form.
 - Ask your friends to proof read if you aren't absolutely sure are you fully correct.
 - When making phrasing in your language, please don't just stupidly translate words or phrases, do adjusting of your phrase to meam the same, but feel fully valid and harmonic with your local language.
+- Ensure for the overall consistency: don't turn the same thing into multiple different of them at different levels when context supposes it's one only single thing.
