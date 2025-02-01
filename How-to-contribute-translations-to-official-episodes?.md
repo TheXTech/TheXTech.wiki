@@ -8,7 +8,7 @@ Do you want to contribute translations to mainstream game assets pack? Do you wa
 - Once you finish the work, please contact to any maintainer (Wohlstand or ds-sloth) using existing ways (by email, by Discord (@wohlstand), by Matrix, by Telegram, send private message via [WohlSoft Forum](https://wohlsoft.ru/forum/), etc.) and send your files from the `i18n/` directory of the episode that you translated (we need only `translation_<your-lang-code>.json` file and translated image resources if presented). If you translated multiple episodes, attach multiple files, one per episode, and clarify which file is for which episode of.
 
 ## Here are some hints:
-- At the episode Credits (the "C" field of world map), append yourself as a translator. For example:
+- **Ensure you credited yourself as translator:** At the episode Credits (the "C" field of world map), append yourself as a translator. For example:
 ```
 Redigit
 
@@ -16,7 +16,7 @@ Translation into <X> by:
 Hans Müller
 ```
 (you can use real name as well as a nickname if you don't want to disclose yourself to others).
-- While making translations, **don't forget to test your level to ensure all phrases are correct** and they has sense. Never translate in blind, result will be messy (The fact: Several Russian amteur translators groups in 1990s are notable for making weird and messy translations that caused a lot of memes to appear. Don't repeat them, make a good translation). You can quickly open the level by pressing Right mousebutton on the level file item in the left list, and select the "Open file..." item. If you associated all level files with Moondust Editor, it will open directly at the Moondust Editor. Make sure you use TheXTech SDK config pack and selected the engine to test.
+- **Always play/test level/episode that you translating:** While making translations, don't forget to test your level to ensure all phrases are correct and they has sense. Never translate in blind, result will be messy (The fact: Several Russian amteur translators groups in 1990s are notable for making weird and messy translations that caused a lot of memes to appear. Don't repeat them, make a good translation). You can quickly open the level by pressing Right mousebutton on the level file item in the left list, and select the "Open file..." item. If you associated all level files with Moondust Editor, it will open directly at the Moondust Editor. Make sure you use TheXTech SDK config pack and selected the engine to test.
 - Use the "Translation is complete" mark to mark the translation is finished. You will see the green check instead of yellow or grey question mark that means is string translation completed or not.
 
 ## Tips for term translation:
