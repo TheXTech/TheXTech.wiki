@@ -49,3 +49,5 @@ This is a table that lists all features and bugfixes are available/enabled by de
 | Player Fast Move on World Map | :white_check_mark: <br>(1.3.7+)  | :x:  | :x:  |  |
 
 etc...
+
+Since 1.3.7: Default Playstyle is Classic for LVL/WLD, and Modern for LVLX/WLDX.
