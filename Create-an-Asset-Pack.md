@@ -67,7 +67,7 @@ force-portable = true
 - Horse Vehicle (yoshi) - 8 colours
 - Map (player)
 
-Supports player caliboration files since 1.3.3. You cannot customize the animation or change grab position (Top/Side), so please think carefully with custom characters. Any character that require custom animations cannot be used.
+Supports player caliboration files since 1.3.3. You cannot customize the animation or change grab position (Top/Side), so please think carefully with custom characters. This means, any character that require custom animations cannot be used.
 
 For more details, see [[here|Customise-a-playable-character]].
 
