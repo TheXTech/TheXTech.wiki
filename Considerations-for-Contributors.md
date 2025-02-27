@@ -33,7 +33,7 @@ TheXTech is based on the [SMBX64](https://wohlsoft.ru/pgewiki/SMBX64) standard, 
   - We monitor code size, static and dynamic memory usage, and CPU performance
 4. Breaks legacy SMBX64 logic
 5. Affects past works
-6. Anything that exclusive to Nostalgic Paradise
+6. Anything that belongs to **Nostalgic Paradise**
 
 Some discussions will be categorized as falling under the "TheXTech Game Asset Pack" topic (instead of affecting the engine itself), as well as forked engine. See [[Asset Pack tutorial|Create-an-Asset-Pack]] for more details.
 
