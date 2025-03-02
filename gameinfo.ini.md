@@ -42,47 +42,12 @@ Android launcher specific settings. Also used for the in-game asset pack selecti
 - **background-frames** - (integer) The number of animation frames on the background picture. Frames are going sequentially by vertical direction from up to down. The count of frames will split the full image into 4 pieces vertically. Every piece will be shown after the delay. Default 1 (i.e. no animation specified).
 - **background-delay** - (integer) The millisecond delay between background animation frames. Default 125.
 
-# `[intro]`
-Intro scene behaviour customization. **_Deprecated_** since TheXTech v1.3.7. Will be removed for packed (`.xta`) asset packs. See [[here|compat.ini---Tune-the-compatibility#activity-setup-section]].
-
-- **enable-activity** - (`true/false`) Enables player activity on the intro scene. If disabled, no players will walk on the scene, the camera will stay fixed on the same position, visible NPCs will work.
-- **max-players-count** - (integer) Specify the number of playable characters that will walk on the intro scene. The default is 6. If set to 0, it's equal to `enable-activity = false`
-- **characters** - (comma-separated integer list) Specify which playable characters are seen. Default `1,2,3,4,5`. To keep Mario and Peach only, specify `1,3`.
-
-# `[outro]`
-Outro (credits) scene behaviour customization. **_Deprecated_** since TheXTech v1.3.7. Will be removed for packed (`.xta`) asset packs. See [[here|compat.ini---Tune-the-compatibility#activity-setup-section]].
-
-- **enable-activity** - (`true/false`) Enables player activity on the outro scene. If disabled, no players will walk on the scene, the camera will stay fixed in the same position (where you will place your player start points), and visible NPCs will work.
-- **max-players-count** - (integer) Specify the number of playable characters that will walk on the outro scene. Default is 5. If set to 0, it's equal to `enable-activity = false`
-- **characters** - (comma-separated integer list) Specify which playable characters are seen. Default `1,2,3,4,5`. Example, to keep Mario and Peach only, specify `1,3`.
-- **states** - (comma-separated integer list) Specify which states playable characters will have.
-- **mounts** - (comma-separated integer list) Specify which mounts playable characters will use.
-- **auto-jump** - (`true/false`) Enable the automatic jump when players pass by a cliff. It may glitch sometimes while enabled.
-- **walk-direction** - (`left/idle/right`) Specify the walk direction for all characters.
-- **initial-directions** - (comma-separated integer list) Specify which direction playable characters will have while set to idle: -1 left, 1 right, 0 random.
-
 # `[credits]`
 Tune the credits list.
 - **font** - (integer) The built-in font type number used to print the text. Default 5 since 1.3.6.4, and 4 before 1.3.6.3.
 - **homepage** - (string) The last line is shown at the credits. Usually the home page is shown. Can be replaced with a phrase such as "Thanks for playing our game!", etc.
 - **game-credits-file** - (string) A text file that contains additional lines of credits. Added since 1.3.7.
 
-## Deprecated since 1.3.7
-
-- **game-credit-X** - (string) Additional credits lines. The "X" is the counter of additional lines. You should start it with 1, and for every new line, increase the value. Lines will continue until the next number will not be specified in the section. **These fields has no effect if game-credits-file field specified and the linked file contains valid credits lines. Deprecated since 1.3.7. Kept for backward compatibility.**
-
-Example:
-```ini
-[credits]
-font = 5
-homepage = "Thank you for playing this game!"
-; New format of credits since 1.3.7
-game-credits-file = "game-credits.txt"
-; Old format of credits for TheXTech older than 1.3.7
-game-credit-1 = "Cool author one"
-game-credit-2 = "A friend"
-game-credit-3 = "The sister"
-game-credit-4 = "The reader of this article"
 ```
 
 # `[cheats-global-aliases]`
@@ -153,3 +118,45 @@ needashell = whereismystone
 ```
 
 See [list of available cheats](Cheat-codes) that can be renamed.
+
+# Deprecated since 1.3.7
+
+## Will be removed for packed (`.xta`) asset packs
+
+### `[intro]`
+Intro scene behaviour customization. See [[here|compat.ini---Tune-the-compatibility#activity-setup-section]].
+
+- **enable-activity** - (`true/false`) Enables player activity on the intro scene. If disabled, no players will walk on the scene, the camera will stay fixed on the same position, visible NPCs will work.
+- **max-players-count** - (integer) Specify the number of playable characters that will walk on the intro scene. The default is 6. If set to 0, it's equal to `enable-activity = false`
+- **characters** - (comma-separated integer list) Specify which playable characters are seen. Default `1,2,3,4,5`. To keep Mario and Peach only, specify `1,3`.
+
+### `[outro]`
+Outro (credits) scene behaviour customization. See [[here|compat.ini---Tune-the-compatibility#activity-setup-section]].
+
+- **enable-activity** - (`true/false`) Enables player activity on the outro scene. If disabled, no players will walk on the scene, the camera will stay fixed in the same position (where you will place your player start points), and visible NPCs will work.
+- **max-players-count** - (integer) Specify the number of playable characters that will walk on the outro scene. Default is 5. If set to 0, it's equal to `enable-activity = false`
+- **characters** - (comma-separated integer list) Specify which playable characters are seen. Default `1,2,3,4,5`. Example, to keep Mario and Peach only, specify `1,3`.
+- **states** - (comma-separated integer list) Specify which states playable characters will have.
+- **mounts** - (comma-separated integer list) Specify which mounts playable characters will use.
+- **auto-jump** - (`true/false`) Enable the automatic jump when players pass by a cliff. It may glitch sometimes while enabled.
+- **walk-direction** - (`left/idle/right`) Specify the walk direction for all characters.
+- **initial-directions** - (comma-separated integer list) Specify which direction playable characters will have while set to idle: -1 left, 1 right, 0 random.
+
+## Backward Compatibility
+
+### `[credits]`
+
+- **game-credit-X** - (string) Additional credits lines. The "X" is the counter of additional lines. You should start it with 1, and for every new line, increase the value. Lines will continue until the next number will not be specified in the section. **These field has no effect if the "game-credits-file" field specified and the linked file contains valid credits lines. **
+
+Example:
+```ini
+[credits]
+font = 5
+homepage = "Thank you for playing this game!"
+; New format of credits since 1.3.7
+game-credits-file = "game-credits.txt"
+; Old format of credits for TheXTech older than 1.3.7
+game-credit-1 = "Cool author one"
+game-credit-2 = "A friend"
+game-credit-3 = "The sister"
+game-credit-4 = "The reader of this article"
