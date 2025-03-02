@@ -146,7 +146,8 @@ Outro (credits) scene behaviour customization. See [[here|compat.ini---Tune-the-
 
 ### `[credits]`
 
-- **game-credit-X** - (string) Additional credits lines. The "X" is the counter of additional lines. You should start it with 1, and for every new line, increase the value. Lines will continue until the next number will not be specified in the section. **These field has no effect if the "game-credits-file" field specified and the linked file contains valid credits lines. **
+- **game-credit-X** - (string) Additional credits lines. The "X" is the counter of additional lines. You should start it with 1, and for every new line, increase the value. Lines will continue until the next number will not be specified in the section.
+   - **Note: These fields have no effect if the "game-credits-file" field specified and the linked file contains valid credits lines.**
 
 Example:
 ```ini
