@@ -48,8 +48,6 @@ Tune the credits list.
 - **homepage** - (string) The last line is shown at the credits. Usually the home page is shown. Can be replaced with a phrase such as "Thanks for playing our game!", etc.
 - **game-credits-file** - (string) A text file that contains additional lines of credits. Added since 1.3.7.
 
-```
-
 # `[cheats-global-aliases]`
 __(since TheXTech 1.3.6)__
 Adds additional aliases to existing cheats globally (for both levels and worlds). Every key in this section should contain the original name of the cheat code and the value as the alias name. Both original and alias cheat codes will work.
