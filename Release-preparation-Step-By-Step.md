@@ -24,7 +24,7 @@ Make sure that automated builders do not fail and they can produce valid assembl
 ## Change version number at "version.cmake"
 Get rid of the "-dev" suffix and set the proper version number of the release and wait until CI builds every package.
 
-P.S. Also, manually triggerthe [F-Droid CI](https://github.com/TheXTech/TheXTech/actions/workflows/android-fdroid-ci.yml) task.
+P.S. Also, manually trigger the [F-Droid CI](https://github.com/TheXTech/TheXTech/actions/workflows/android-fdroid-ci.yml) task.
 
 ## Ensure the content of "changelog.txt" is valid
 Verify that "changelog.txt" contains valid version number in the list, and fix if needed.
