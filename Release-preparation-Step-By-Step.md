@@ -2,7 +2,7 @@ This is a small step-by-step note to remind you on how to proceed with the stabl
 
 # Before start
 ## 1. Fix known bugs if possible
-Ensure all [native bugs](https://github.com/TheXTech/TheXTech/issues?q=is%3Aopen+is%3Aissue+label%3A%22native+bug%22+) (not counting vanilla) were fixed and related issues were closed. Otherwise, if it's impossible to fix them in the nearest time, document them as "known issues" at the release notes.
+Ensure all [native bugs](https://github.com/TheXTech/TheXTech/issues?q=is%3Aopen+is%3Aissue+label%3A%22native+bug%22+) (not counting vanilla) were fixed and related issues were closed. Otherwise, if it's impossible to fix them in the nearest time, document them as "[known issues](Draft-‐-Known-Issues)" at the release notes. Also, make sure the "Known releases" paragraph is clear and contains only actual problems on the moment of preparation to the release.
 
 ## 2. Keep mainstream assets packs up to date
 Make sure all important resources were provided to mainstream assets packages and into the TheXTech conversion kit for packet cames.
