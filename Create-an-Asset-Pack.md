@@ -7,14 +7,14 @@ Asset Packs are Graphics, Musics, Sound Effects, or anything-related object file
 
 # Notes
 
-- This page might need to be rewritten after Lua script system support.
-- This guide will be made for vanilla TheXTech engine. Since it will be a **low-level creation engine**, if you want advanced gameplay features (e.g. Major Gameplay Changes), See "Advanced Way" section at below. For more issues about Lua, see [Here](https://github.com/TheXTech/TheXTech/issues/472). For the development milestone, see [here](https://github.com/TheXTech/TheXTech/milestones).
-- TheXTech engine is currently intended for **playing past works** (e.g. Episodes and Levels that created with legacy SMBX 1.3). Despite this, you can still create sandbox game asset packs, but they can only be simple cosmetic changes of SMBX64 Legacy objects (e.g. Graphics, Music, SFX, etc.) at the present. You may want to try SMBX2 or SMBX-38A instead.
+- This page might need to be rewritten after Lua script system support. For more issues about Lua, see [Here](https://github.com/TheXTech/TheXTech/issues/472). For the development milestone, see [here](https://github.com/TheXTech/TheXTech/milestones).
+- If you want advanced gameplay features, or comprehensive base game asset features (e.g. Blocks, BGO's), please wait for [Moondust Engine](https://github.com/WohlSoft/Moondust-Project) instead.
+- TheXTech engine is currently intended for **playing past works** (e.g. Episodes and Levels that created with legacy SMBX 1.3). Despite this, you can still create sandbox game asset packs, but they can only be simple cosmetic changes of SMBX64 Legacy objects (e.g. Graphics, Music, SFX, etc.) at the present.
 - GLSL is in progress, so it's not advised to use it.
 
 # Read Before Creating
 
-- TheXTech is a SMBX64-hybrid engine, see their [respective documentation](https://wohlsoft.ru/pgewiki/SMBX64) for more info. It's also a project that used by researching of Moondust Project.
+- TheXTech is based on SMBX64 standard, see their [respective documentation](https://wohlsoft.ru/pgewiki/SMBX64) for more info. It's also a project that used by researching of Moondust Project.
 - For non-SMBX64 (unique) asset packs, you can mark some of the objects as "Unused".
 - Due to the feature limitation of current version of TheXTech, it's impossible to create a unique full-featured game asset pack. Since Moondust Engine is in WIP stage, you are required to use other engines instead for non-SMBX64 custom objects, but they're level/episode specific.
 - You can use dummy slots as well, but it's better to use them after Lua script system support in the future.
@@ -125,26 +125,3 @@ Worlds, commonly called "Episodes", which need to put in this folder. Can be 1-4
 Battle Levels should be put in this folder. These levels are exclusive to 2-4 Player Battle Game.
 
 If disabling battle game, this folder is nonsense.
-
-# Advanced Way
-**Note: This section is a draft before Lua Script System Support.**
-
-Since the Lua Script System isn't to be a "Total control" form unlike X2, and Moondust is in Alpha Stage, The only way is fork from original repository if you want unique gameplay features.
-
-**Note: You will have to learn C/C++ Program Language step-by-step, in order to do this!**
-
-## Fork
-
-Create a fork from this repo.
-
-## Research
-
-Find the source code in the "src" folder, and add/change codes with your want. Maybe you want to create a guard of "compat" flag for retain SMBX64 Classic Playstyle!
-
-## Building
-
-If building error, please check the variable is declared by header files (or all related files).
-
-## Testing
-
-You're probably want to test for stability and online functionality.
