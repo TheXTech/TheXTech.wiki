@@ -11,7 +11,7 @@ General game properties.
 # `[fails-counter]`
 __(since TheXTech 1.3.6)__
 The counter of playable character deaths and display the counter at the left-top of the screen. There are title ("FAILS" by default), the number of deaths on a current level, and number of deaths at the episode on a current game save.
-- **enabled** - (`false/true`) Enable the deaths to counter globally for all episodes (including these are don't enable it). Default **true** since 1.3.6.1.
+- **enabled** - (`false/true`) Enable the deaths to counter globally for all episodes (including these are don't enable it). Default **true** in 1.3.6.x except for 1.3.6, and **false** for other versions.
 - **title** - (string) Set the title shown at the death counter ("FAILS" shown by default; Varies by language JSON file since 1.3.6.1). This will be overridden by `assets_xx.json` for each translated language.
 
 # `[luna-script]`
