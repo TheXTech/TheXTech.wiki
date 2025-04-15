@@ -2,7 +2,7 @@
 
 This is a table that lists all features and bugfixes are available/enabled by default (if not alternated by the [compat.ini](compat.ini---Tune-the-compatibility) file) in every compatibility mode.
 
-| Feature | Modern mode | Classic mode | Vanilla mode | Comment |
+| Feature | Modern mode (LVLX) | Classic mode (LVL) | Vanilla mode | Comment |
 |:-------------:|:-------------------:|:---------:|:--------------:|:---------------|
 | Fix: Restored block's unexpected move | :white_check_mark:  | :x:  | :x:  | Because of this bug, the block with a bonus inside that gets restored after being hit (via show "Destroyed blocks" event trigger), the restored block gets an unexpected one pixel offset. |
 | Fix: Player slope speed  | :white_check_mark:  | :x:  | :x:  |  |
