@@ -20,6 +20,7 @@ A broad overview of the goals for the project in the next few versions:
 
 * SMBX-38A NPC's
 * SMBX-38A Power-ups
+* Custom Backgrounds
 
 ## ???
 
