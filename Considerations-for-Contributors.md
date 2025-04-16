@@ -18,6 +18,11 @@ A broad overview of the goals for the project in the next few versions:
 
 ## 1.(3.)8
 
+* SMBX-38A NPC's
+* SMBX-38A Power-ups
+
+## ???
+
 * [Initial Lua scripting](https://github.com/TheXTech/TheXTech/issues/472)
 * GLSL ES shader API
 
