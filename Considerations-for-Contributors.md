@@ -31,7 +31,7 @@ Please see the [Issues](https://github.com/TheXTech/TheXTech/issues) and [milest
 
 ## An important note on the scope of TheXTech
 
-TheXTech is based on the [SMBX64](https://wohlsoft.ru/pgewiki/SMBX64) standard, and it also aims for limited compatibility with the other SMBX branches, as well as Low-end device support. Therefore, issues, PRs, or discussions, whose purpose is to make the base TheXTech engine with one of the following situations, will be rejected as **out-of-scope**, even with Lua Script System support:
+TheXTech is based on the [SMBX64](https://wohlsoft.ru/pgewiki/SMBX64) standard, and it also aims for limited compatibility with the other SMBX branches, as well as Low-end device support. Therefore, whose purpose is to make the base TheXTech engine with one of the following situations, will be rejected as **out-of-scope**, even with Lua Script System support:
 
 1. Imitate any non-SMBX games
 2. Featuring major gameplay changes
@@ -39,10 +39,8 @@ TheXTech is based on the [SMBX64](https://wohlsoft.ru/pgewiki/SMBX64) standard, 
   - We monitor code size, static and dynamic memory usage, and CPU performance
 4. Breaks legacy SMBX64 logic
 5. Affects past works
-6. Anything that belongs to **Nostalgic Paradise**, or mentioning about it
+6. Spamming new content ideas
 7. Causing the engine slowdown
-
-Some discussions will be categorized as falling under the "TheXTech Game Asset Pack" topic (instead of affecting the engine itself), as well as Moondust Engine. See [[Asset Pack tutorial|Create-an-Asset-Pack]] for more details.
 
 ## A note on "bugfixes"
 
