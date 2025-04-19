@@ -18,9 +18,7 @@ A broad overview of the goals for the project in the next few versions:
 
 ## 1.(3.)8
 
-* SMBX-38A NPC's
-* SMBX-38A Power-ups
-* Custom Backgrounds
+* See [here](https://github.com/TheXTech/TheXTech/issues/952).
 
 ## ???
 
