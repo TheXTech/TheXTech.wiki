@@ -24,6 +24,8 @@ A broad overview of the goals for the project in the next few versions:
 
 * [Initial Lua scripting](https://github.com/TheXTech/TheXTech/issues/472)
 * GLSL ES shader API
+* TAS System
+* Rewinding
 
 Please see the [Issues](https://github.com/TheXTech/TheXTech/issues) and [milestones](https://github.com/TheXTech/TheXTech/milestones) that developers have endorsed for a fine-grained list of the development tasks and targets we are currently considering.
 
