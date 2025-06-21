@@ -7,6 +7,7 @@ General game properties.
 - **disable-battle-mode** - (`false/true`) Block the ability to use battle mode. Also disables battle levels creation in the latest dev build. Use this for packed games that don't ship any battle levels.
 - **id** - (string) Game Asset Pack ID (1.3.7+). **This field is required for installations with multiple asset packs.**
 - **version** - (string) Version under same ID of Game Asset Pack (1.3.7+)
+- **feature-level-supported** - Target TheXTech version (1.3.7.x+)
 
 # `[fails-counter]`
 __(since TheXTech 1.3.6)__
