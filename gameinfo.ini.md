@@ -49,6 +49,14 @@ Tune the credits list.
 - **homepage** - (string) The last line is shown at the credits. Usually the home page is shown. Can be replaced with a phrase such as "Thanks for playing our game!", etc.
 - **game-credits-file** - (string) A text file that contains additional lines of credits. Added since 1.3.7.
 
+Example:
+```ini
+[credits]
+font = 5
+homepage = "Thank you for playing this game!"
+game-credits-file = "game-credits.txt"
+```
+
 # `[cheats-global-aliases]`
 __(since TheXTech 1.3.6)__
 Adds additional aliases to existing cheats globally (for both levels and worlds). Every key in this section should contain the original name of the cheat code and the value as the alias name. Both original and alias cheat codes will work.
@@ -148,15 +156,13 @@ Outro (credits) scene behaviour customization. See [[here|compat.ini---Tune-the-
 - **game-credit-X** - (string) Additional credits lines. The "X" is the counter of additional lines. You should start it with 1, and for every new line, increase the value. Lines will continue until the next number will not be specified in the section.
    - **Note: These fields have no effect if the "game-credits-file" field specified and the linked file contains valid credits lines.**
 
-Example:
+Example for prior-1.3.7:
 ```ini
 [credits]
 font = 5
 homepage = "Thank you for playing this game!"
-; New format of credits since 1.3.7
-game-credits-file = "game-credits.txt"
-; Old format of credits for TheXTech older than 1.3.7
 game-credit-1 = "Cool author one"
 game-credit-2 = "A friend"
 game-credit-3 = "The sister"
 game-credit-4 = "The reader of this article"
+```
