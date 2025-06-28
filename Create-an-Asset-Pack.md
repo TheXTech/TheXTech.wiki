@@ -36,7 +36,7 @@ Asset Packs are Graphics, Musics, Sound Effects, or anything-related object file
 force-portable = true
 ```
 - [music.ini](https://wohlsoft.ru/pgewiki/Music.ini_(Config_pack)) - Asset-global Music List. Can be added without limits.
-- [sounds.ini](https://wohlsoft.ru/pgewiki/Sounds.ini_(Config_pack)) - Asset-global Sound Effect List. Unlike **music.ini**, this one affects load time and RAM; So adding more Asset-global sounds into this file is not advised, and that's why they should be handled via **Lua script system** in the future.
+- [sounds.ini](https://wohlsoft.ru/pgewiki/Sounds.ini_(Config_pack)) - Asset-global Sound Effect List. Unlike **music.ini**, this affects load time and RAM.
 
 ^1: Supports compat.ini for intro/outro activity setup since 1.3.7.
 
@@ -109,7 +109,7 @@ More game musics can be added into the asset, without limits.
 [Configuration](https://wohlsoft.ru/pgewiki/Music.ini_(Config_pack))
 
 ## sound
-Asset-global Sound Effects, can be either pre-loaded or not.<br>There're 104 (102 on Main SMBX Asset) sound effects to be pre-loaded in TheXTech engine. New sound effects maybe able to put in after **Lua script system support**.
+Asset-global Sound Effects.<br>There're 104 (102 on Main SMBX Asset) sound effects to be pre-loaded in TheXTech engine.
 
 [Configuration](https://wohlsoft.ru/pgewiki/Sounds.ini_(Config_pack))
 
