@@ -100,6 +100,7 @@ This is a full list of available cheat codes in the TheXTech engine. All cheat c
 | `lifegoals` | Triggers a goal tape exit (Code 8). | 1.3.6.1 |
 | `mysteryball` | Triggers a mystery ball exit. | 1.3.6.1 |
 | `itsvegas` | Triggers a card rouletter exit (Code 1). | 1.3.6.1 |
+| `borntoclimb` | Enable wall-jump. | 1.3.8-dev |
 
 ## World-map-only cheat codes
 | Cheat    | Description | Min. version |
