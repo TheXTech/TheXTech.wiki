@@ -42,7 +42,7 @@ TheXTech is based on the [SMBX64](https://wohlsoft.ru/pgewiki/SMBX64) standard, 
 6. Spamming new content ideas
 7. Causing the engine slowdown
 8. Affecting TAS (Tool-assisted Speedrun) Mechanic, Netplay, or rewinding
-9. Anything that only relevant to **Nostalgic Paradise**
+9. Mentioning unofficial game features, such as **Nostalgic Paradise**
 
 ## A note on "bugfixes"
 
