@@ -1,7 +1,7 @@
 In December 2022, experimental support for Nintendo 3DS was added to TheXTech.
 
 # Dependencies
-Building the Nintendo 3DS version of the game requires the homebrew [devkitPro](https://devkitpro.org/wiki/Getting_Started). devkitPro is supported on Linux, macOS and Windows. 3DS builds have primarily been tested on Linux-based operating systems. Please follow your platform's appropriate steps to install the devkitPro, and ensure that the environment variables `DEVKITPRO` and `DEVKITARM` is set as per the official instructions.
+Building the Nintendo 3DS version of the game requires the homebrew [devkitPro](https://devkitpro.org/wiki/Getting_Started). devkitPro is supported on Linux, macOS and Windows. 3DS builds have primarily been tested on Linux-based operating systems. On Windows, right now the **build will fail in any way** because of the [build-system side bugs exclusively on the Windows](https://devkitpro.org/viewtopic.php?t=9675) (a conflicting between MSyS, GNU Make, Ninja, and Windows itself that results an invalid build scripts). So, you may want to run a VM with any Linux distro installed, or use the WSL environment (however, it has other problems that might occur on your end, pay attention on this). Please follow your platform's appropriate steps to install the devkitPro, and ensure that the environment variables `DEVKITPRO` and `DEVKITARM` is set as per the official instructions.
 
 Once devkitPro is installed, you'll be using the CMake parameter `-DCMAKE_TOOLCHAIN_FILE` to tell CMake what parameters, compilers, and arguments it should use to cross-compile for Nintendo 3DS.
 
