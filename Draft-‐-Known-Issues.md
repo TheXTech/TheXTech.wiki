@@ -1,0 +1,23 @@
+This is a draft for the "Known issues" paragraph of releases. It gets changed during the development workflow, and snapshot of this page gets posted with every stable release.
+
+# Known issues
+
+* Audio may be choppy on Old 3DS.
+* Texture load stutter is present on Wii.
+* The screen may slightly judder during section resizes on 3DS and Wii.
+* On 3DS, background texture may start to flashing. (https://github.com/TheXTech/TheXTech/issues/816)
+* On 3DS the crash happens on attempt to quit by the home menu. (https://github.com/TheXTech/TheXTech/issues/738)
+* On Windows 10 when running OpenGL with some ~2006 Intel iGPU on laptop, game would crash (possibly fixed).
+* On Windows 10 with the Intel Iris Xe graphics, textures gets drawn corrupted. (github.com/TheXTech/TheXTech/issues/859)
+* On Windows XP SP0 that uses **S3 Savage 4** video card is impossible to dynamically switch video modes: the game just crashes (blame video drivers by theme selves as they were always very bad, accordign to [random talk of people from the 2000s](https://www.kv.by/forum/forum1000000590.htm) (in Russian) ).
+* On Linux/Wayland, Window icon can't be changed while running game. (https://github.com/TheXTech/TheXTech/issues/939)
+* On Linux/Wayland, Mouse cursor doesn't gets unlocked from window on toggling windowed mode after fullscreen. (github.com/TheXTech/TheXTech/issues/937)
+* Editor doesn't supports large fonts (I.e. Chinese, Korean, etc). (https://github.com/TheXTech/TheXTech/issues/884)
+* At Web version (Emscripten-built) the framerate may go incorrectly. (https://github.com/TheXTech/TheXTech/issues/851)
+* On some hardware, randomly and rare, alpha-channel might me messed up when using OpenGL render backend. (https://github.com/TheXTech/TheXTech/issues/743)
+
+## Notes
+There are some items are resolved at the development branch, but still presented at the stable branch. So, don't forget to remove items are fixed at the development branch (`main`) when taking a new stable branch from over current development one.
+
+## Fixed at devel
+- The screen may slightly judder during section resizes on 3DS and Wii.

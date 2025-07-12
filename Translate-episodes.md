@@ -9,6 +9,7 @@
 - [Translation of pictures](#translation-of-pictures)
 - [Specification of translation JSON files](#specification-of-translation-json-files)
 - [Examples](#examples)
+- [P.S. How to contribute translations to mainstream games?](How-to-contribute-translations-to-official-episodes%3F)
 
 # Introduction
 Since the TheXTech version 1.3.6.1 it's possible to translate episodes and even single levels into other languages! As well, as game itself can be translated into multiple languages!

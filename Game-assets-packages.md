@@ -20,21 +20,23 @@ There are packages used in the build process and used for official TheXTech rele
 ## Super Mario Bros. X
 The greatest fan-made tribute to Super Mario of all time! Originally developed by Andrew Spinks in 2009'th year and supported up to 2011. This is the directive assets package that contains all stuff from the last SMBX 1.3 release with some minor additions. All episodes originally made for the SMBX 1.3 should be fully compatible with this set.
 
-[Download Super Mario Bros. X assets for TheXTech](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-smbx13-assets-full.7z)
+[Download Super Mario Bros. X assets for TheXTech](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-smbx13-assets-full.7z)
 ### Special editions:
-- [Download Super Mario Bros. X assets for TheXTech on 3DS](https://builds.wohlsoft.ru/3ds/assets-smbx13-3ds.zip) (Optimized for 3DS only)
-- [Download Super Mario Bros. X assets for TheXTech on Wii](https://builds.wohlsoft.ru/wii/assets-smbx13-wii.zip) (Optimized for Wii only)
+- [Download Super Mario Bros. X assets for TheXTech on 3DS](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-smbx13-assets-full-3ds.zip) (Optimized for 3DS only)
+- [Download Super Mario Bros. X assets for TheXTech on Wii](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-smbx13-assets-full-wii.zip) (Optimized for Wii only)
+- [Download Super Mario Bros. X assets for TheXTech on DSi](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-smbx13.dsi.xta) (Optimized for DSi only)
 
 ## Adventures of Demo
-It's a small game based on the TheXTech engine with the A2XT content pack made by the Talkhaus community (visit their forum here http://talkhaus.raocow.com). It's a remix of old SMBX episodes such as "The Invasion 1", brought to the A2XT universe!
+It's a small game based on the TheXTech engine with the A2XT content pack made by the Talkhaus community (visit their forum here https://talkhaus.raocow.com). It's a remix of old SMBX episodes such as "The Invasion 1", brought to the A2XT universe!
 
-[Download Adventures of Demo assets for TheXTech](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-adventure-of-demo-assets-full.7z)
+[Download Adventures of Demo assets for TheXTech](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-adventure-of-demo-assets-full.7z)
 
 [Read more details...](https://wohlsoft.ru/forum/viewtopic.php?f=94&t=4088)
 
 ### Special editions:
-- [Download Adventures of Demo assets for TheXTech on 3DS](https://builds.wohlsoft.ru/3ds/assets-aod-3ds.zip) (Optimized for 3DS only)
-- [Download Adventures of Demo assets for TheXTech on Wii](https://builds.wohlsoft.ru/wii/assets-aod-wii.zip) (Optimized for Wii only)
+- [Download Adventures of Demo assets for TheXTech on 3DS](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-adventure-of-demo-assets-full-3ds.zip) (Optimized for 3DS only)
+- [Download Adventures of Demo assets for TheXTech on Wii](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-adventure-of-demo-assets-full-wii.zip) (Optimized for Wii only)
+- [Download Adventures of Demo assets for TheXTech on DSi](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-aod.dsi.xta) (Optimized for DSi only)
 
 
 # Additional assets
@@ -63,7 +65,7 @@ It developed with a collaborative effort by Wohlstand, vitzie629, and P-Tux7 (ak
 ## Nostalgic Paradise
 This is a game asset pack that features entirely SMAS SMB1 Theme. It was created by Yingchun Soul.
 
-[Download Nostalgic Paradise asset for TheXTech](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/nostalgic-paradise-stable.7z) (33M)<br>
+[Download Nostalgic Paradise asset for TheXTech](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/nostalgic-paradise-stable.7z) (31M)<br>
 
 **Note: To play or create games with this game asset, Latest stable version of TheXTech is required.**
 
@@ -81,7 +83,7 @@ _This is an unofficial repack made by Wohlstand without any coordination with th
 Demo (the armless cyclopic alien) and her sister Iris visit "The Castle of No Significance" and have various adventures in its rooms and corridors.
 
 ### Download
-[Download ASMBXT: PTTS assets for TheXTech](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-asxt-ptts-assets-full.7z) (This Is the heavy package, almost 500 MegaBytes)
+[Download ASMBXT: PTTS assets for TheXTech](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-asxt-ptts-assets-full.7z) (This Is the heavy package, almost 500 MegaBytes)
 
 **Note:** In order to play this game, you are required to use TheXTech version 1.3.6 or higher.
 
@@ -107,6 +109,6 @@ After Demo (the armless cyclopic alien) and Iris (her sister) completed their ad
 ## Lowser's Conquest BETA
 The big adventure game made by Sednaiur. This is the special adaptation of his work for TheXTech especially, it has a smaller size than the original package.
 
-[Download Lowser's Conquest BETA assets for TheXTech](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-lowser-s-conquest-beta-assets-full.7z) (~211 MB)
+[Download Lowser's Conquest BETA assets for TheXTech](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-lowser-s-conquest-beta-assets-full.7z) (~211 MB)
 
-[Visit the official discussion topic for the project](https://www.supermariobrosx.org/forums/viewtopic.php?f=90&t=16513)
+[Visit the official discussion topic for the project](https://www.smbxgame.com/forums/viewtopic.php?f=90&t=16513)

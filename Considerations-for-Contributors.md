@@ -18,14 +18,20 @@ A broad overview of the goals for the project in the next few versions:
 
 ## 1.(3.)8
 
-* [Initial Lua scripting](https://github.com/TheXTech/TheXTech/issues/472)
+* See [here](https://github.com/TheXTech/TheXTech/issues/952).
+
+## ???
+
+* [Luau scripting system](https://github.com/TheXTech/TheXTech/issues/472) for Events and NPC's
 * GLSL ES shader API
+* TAS System
+* Rewinding
 
 Please see the [Issues](https://github.com/TheXTech/TheXTech/issues) and [milestones](https://github.com/TheXTech/TheXTech/milestones) that developers have endorsed for a fine-grained list of the development tasks and targets we are currently considering.
 
 ## An important note on the scope of TheXTech
 
-TheXTech is based on the [SMBX64](https://wohlsoft.ru/pgewiki/SMBX64) standard, and it also aims for limited compatibility with the other SMBX branches. Therefore, issues or PRs whose purpose is to make the base TheXTech engine with one of the following situations, will be rejected as **out-of-scope**, even with Lua Script System support:
+TheXTech is based on the [SMBX64](https://wohlsoft.ru/pgewiki/SMBX64) standard, and it also aims for limited compatibility with the other SMBX branches, as well as Low-end device support, NetPlay support, and TAS/Rewind system support. Therefore, whose purpose is to make the base TheXTech engine with one of the following situations, will be rejected as **out-of-scope**, even with Lua Script System support:
 
 1. Imitate any non-SMBX games
 2. Featuring major gameplay changes
@@ -33,8 +39,10 @@ TheXTech is based on the [SMBX64](https://wohlsoft.ru/pgewiki/SMBX64) standard, 
   - We monitor code size, static and dynamic memory usage, and CPU performance
 4. Breaks legacy SMBX64 logic
 5. Affects past works
-
-Some discussions will be categorized as falling under the "TheXTech Game Asset Pack" topic (instead of affecting the engine itself), as well as forked engine. See [[Asset Pack tutorial|Create-an-Asset-Pack]] for more details.
+6. Spamming new content ideas
+7. Causing the engine slowdown
+8. Affecting TAS (Tool-assisted Speedrun) Mechanic, Netplay, or rewinding
+9. Mentioning unofficial engine features, such as **Nostalgic Paradise**
 
 ## A note on "bugfixes"
 
