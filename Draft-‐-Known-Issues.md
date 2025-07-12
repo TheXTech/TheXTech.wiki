@@ -5,7 +5,7 @@ This is a draft for the "Known issues" paragraph of releases. It gets changed du
 * Audio may be choppy on Old 3DS.
 * Texture load stutter is present on Wii.
 * The screen may slightly judder during section resizes on 3DS and Wii.
-* On 3DS, background texture may start to flashing. (https://github.com/TheXTech/TheXTech/issues/816)
+* On 3DS, background texture may start to flashing. (https://github.com/TheXTech/TheXTech/issues/816) (Possibly solved, the primary reason of this is an out of memory).
 * On 3DS the crash happens on attempt to quit by the home menu. (https://github.com/TheXTech/TheXTech/issues/738)
 * On Windows 10 when running OpenGL with some ~2006 Intel iGPU on laptop, game would crash (possibly fixed).
 * On Windows 10 with the Intel Iris Xe graphics, textures gets drawn corrupted. (github.com/TheXTech/TheXTech/issues/859)
