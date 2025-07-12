@@ -33,7 +33,7 @@ This manual will help you to convert the packed game into TheXTech-compatible fo
       * **For macOS:** It will be an app bundle named `TheXTech.app`. You should follow [THIS manual](Running-game-assets-on-macOS) to make the game work. Treat your recently-converted game as an assets pack, mentioned in the manual.
    * P.S. You can use the Andriod version of TheXTech to run the game (You can put all the content of your game into the phone's storage, but any without executables), and then, select the directory of the game via the launcher screen of the game.
 6. Try to launch the "thextech" application, the game should work now.
-7. Optionally, edit the "[gameinfo.ini](gameinfo.ini)" file and change the game title and character names for consistency, overlook, and other options.
+7. Edit the "[gameinfo.ini](gameinfo.ini)" file and change the **game title**, **game ID**, and character names for consistency, overlook, and other options. **Important note:** The `id` field at the `[game]` section is now required to be set to allow the game pack being recognised from the `assets` directory at consoles and system-wide desktop installations.
 8. If you met certain unexpected behaviour during a playthrough, it's possible a violation of the bug compatibility. You can re-enable any past bugs using a special [compat.ini](compat.ini---Tune-the-compatibility) file, created at the episode or at the level data directory.
 
 ## Notes
