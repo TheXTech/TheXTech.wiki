@@ -323,6 +323,11 @@ Boolean, default `true`. Fixes a vanilla bug where a queued event could be delet
 
 (_Since TheXTech version 1.3.7_)
 
+## fix-player-grab-clip
+Boolean, default `true`. Fixed the problem that player gets clipped downwards to the floor when affecting by powerup changes while digging.
+
+(_Since TheXTech version 1.3.7.1_)
+
 ## extra-screen-shake
 Boolean, default `true` in Modern and Classic Modes and `false` in Vanilla Mode. Shakes the screen on certain events that did not cause screen shake in SMBX 1.3. Replaces several `thextech.ini` flags.
 

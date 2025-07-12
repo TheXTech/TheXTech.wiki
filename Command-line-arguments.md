@@ -26,6 +26,7 @@ The executable of the TheXTech engine has support for command-line arguments to 
 * `-x,  --max-fps` - Run FPS as fast as possible (when vertical synchronization is active, this option has no effect).
 * `-s,  --no-sound` - Disable sound and play the game in silence.
 * `-f,  --frameskip` - Enable frame skipping mode.
+* `--no-frameskip` - Disable frame skipping mode, oppose to the `-f,  --frameskip` setting.
 * `--bg-input` - Allow background input for joysticks
 * `-p,  --never-pause` - Keep game always active even window have no focus (useful for debugging and testing).
 * `-r <render type>,  --render <render type>` Render mode:
@@ -84,6 +85,7 @@ It's a special feature that was added to The X-Tech 1.3.4. It enables the playth
 * `-g,  --god-mode` - Enable god mode in level testing.
 * `-k,  --magic-hand` - Enable magic hand functionality while level test running (allows you to pick-up, place, and remove elements from a scene while playing a level test).
 * `-n <number 1 or 2>,  --num-players <number 1 or 2>` - Count of players.
+* `-w <start warp index>,  --start-warp <start warp index>` - Warp index to start level test at.
 * `-b,  --battle` - Test level in battle mode.
 * `-1 <setup>, --player1 "<setup>"` - Setup of playable character for player 1 with a given setup string in following format:
   * `"c1;s2;m0;t0;r10;h2"` - a semicolon separated arguments. **Note: The whole string must be quoted**.
@@ -103,8 +105,8 @@ It's a special feature that was added to The X-Tech 1.3.4. It enables the playth
 * `-i,  --interprocessing` - Run level testing in the interprocess mode. After using this option, the game starts in a level test mode and will start waiting for raw level file data to run it. A Moondust Engine compatible [[IPC protocol]] is used to communicate.
 
 ## Language tools
-* `--export-lang` - Action to exports the default language template and prints it into `stdout`.
-* `--lang-update` - Action to updated all language of assets package: missing lines will be added.
+* `--export-lang` - Action to export the default language template and prints it into `stdout`.
+* `--lang-update` - Action to perform an update of all language of assets package: missing lines will be added.
 * `--lang-output <path to directory>` - Set the path to the languages directory that needs to be updated (Works in combination with `--lang-update` only).
 * `--lang-no-blank` - Don't put blank lines into translation files (Works in combination with `--lang-update` only).
 

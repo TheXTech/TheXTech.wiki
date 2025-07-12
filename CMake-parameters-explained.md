@@ -15,9 +15,17 @@ To apply every option from the command line, you need to use the `-D...` prefix,
 
 * `CMAKE_INSTALL_PREFIX` - Specify the path where to install the final build of the game. The default value depends on the platform. While the development process, you don't need to install the game, you can use it from the output directory directly.
 
+# Platform specific options
+* `PORTMASTER` (`ON/OFF`, `OFF` by default) - While building on Linux and UNIX-like operating systems, set this flag if your build targets to the PortMaster platform: specific integration will be enabled and the fullscreen-only mode will be enabled.
+* `THEXTECH_CUSTOM_AUDIO_LIBRARY` (`ON/OFF`, `OFF` by default) - 3DS-only option that allows to enable the custom audio engine instead of the MixerX for some testing purposes.
+* `THEXTECH_NO_BUILD_DATE` (`ON/OFF`, `OFF` by default) - Disables the embedding the date and time of the build to maintain the reproducibility.
+
 # Debug options
 * `ENABLE_ADDRESS_SANITIZER` - Enable the address sanitiser of the GCC compiler to detect possible memory leaks or memory access violations on runtime. Disabled by default.
 * `ENABLE_LOGGING` - Enable the writing of log files during the game working. You may disable it if you don't want to write any log files. Enabled by default.
+* `THEXTECH_CLI_BUILD` (`ON/OFF`, `OFF` by default) - Build the game as a terminal application for unit tests and recordings validness verification.
+* `THEXTECH_NO_SDL_BUILD` (`ON/OFF`, `OFF` by default) - Build the game with disabled SDL2 usage, allowed at some platforms or when building with the CLI enabled.
+* `THEXTECH_ENABLE_WIP_FEATURES` (`ON/OFF`, `OFF` by default) - Enable some very experimental and unfinished features presented in the code of the game.
 
 # Libraries options
 * `USE_SYSTEM_LIBS` - Do find the rest of the dependent libraries from the system prefix. (To get this work, you need to install SDL2 by your package manager or build it separately; and also, you will need to separately build and install the [libFreeImageLite](https://github.com/WohlSoft/libFreeImage) and [SDL MixerX](https://github.com/WohlSoft/SDL-Mixer-X) libraries).
@@ -40,6 +48,16 @@ To apply every option from the command line, you need to use the `-D...` prefix,
 * `THEXTECH_ENABLE_AUDIO_FX` - Enable the real-time audio effects system. Enabled by default.
 * `THEXTECH_ENABLE_LUNA_AUTOCODE` - Enable the LunaScript sub-system, the LunaDLL Autocode implementation. Enabled by default.
 * `THEXTECH_ENABLE_DISCORD_RPC` - Enable the Discord RPC support. Enabled by default. **Available only on Windows x86 and x86_64, on macOS x86_64 and ARM64, and on Linux x86_64.**
+* `THEXTECH_FORCE_FULLSCREEN`  (`ON/OFF`, `OFF` by default, `ON` enforced on some platforms) - Allow the game to work with full-screen mode only (no windowed mode will be allowed).
+* `THEXTECH_ENABLE_EDITOR` (`ON/OFF`, `ON` by default) - Enable the build with the Editor enabled.
+* `THEXTECH_ENABLE_TTF_SUPPORT` (`ON/OFF`, `ON` by default, `OFF` on DSi) - Enable the support for vector fonts powered by FreeType library.
+
+# Graphics options
+* `THEXTECH_USE_ANGLE_TRANSLATOR` (`ON/OFF`, `OFF` by default, `ON` on some platforms) - Use the Angle Translator library for OpenGL shaders.
+* `THEXTECH_BUILD_GL_DESKTOP_MODERN`  (`ON/OFF`, `ON` by default everywhere, `OFF` on some platforms) - Enable the support for the modern Desktop OpenGL 3.x and newer render backend.
+* `THEXTECH_BUILD_GL_DESKTOP_LEGACY`  (`ON/OFF`, `ON` by default everywhere, `OFF` on some platforms) - Enable the support for the legacy Desktop OpenGL 1.x/2.x render backend.
+* `THEXTECH_BUILD_GL_ES_MODERN`  (`ON/OFF`, `ON` by default everywhere, `OFF` on some platforms) - Enable the support for the modern OpenGL ES 2.x+ render backend.
+* `THEXTECH_BUILD_GL_ES_LEGACY`  (`ON/OFF`, `ON` by default everywhere, `OFF` on some platforms) - Enable the support for the legacy OpenGL ES 1.x+ render backend.
 
 # Engine meta options
 * <s>`THEXTECH_GAME_NAME_TITLE` - Custom game title that is shown in the title bar of the window.</s> REMOVED: Define `title=` in the `[game]` section of the **gameinfo.ini** file instead!
