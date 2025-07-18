@@ -8,7 +8,7 @@ This is a draft for the "Known issues" paragraph of releases. It gets changed du
 * On 3DS, background texture may start to flashing. (https://github.com/TheXTech/TheXTech/issues/816) (Possibly solved, the primary reason of this is an out of memory).
 * On 3DS the crash happens on attempt to quit by the home menu. (https://github.com/TheXTech/TheXTech/issues/738)
 * On Windows 10 when running OpenGL with some ~2006 Intel iGPU on laptop, game would crash (possibly fixed).
-* On Windows 10 with the Intel Iris Xe graphics, textures gets drawn corrupted. (github.com/TheXTech/TheXTech/issues/859)
+* ~~On Windows 10 with the Intel Iris Xe graphics, textures gets drawn corrupted. (github.com/TheXTech/TheXTech/issues/859)~~ **Fixed**
 * On Windows XP SP0 that uses **S3 Savage 4** video card is impossible to dynamically switch video modes: the game just crashes (blame video drivers by theme selves as they were always very bad, accordign to [random talk of people from the 2000s](https://www.kv.by/forum/forum1000000590.htm) (in Russian) ).
 * On Linux/Wayland, Window icon can't be changed while running game. (https://github.com/TheXTech/TheXTech/issues/939)
 * On Linux/Wayland, Mouse cursor doesn't gets unlocked from window on toggling windowed mode after fullscreen. (github.com/TheXTech/TheXTech/issues/937)
