@@ -14,14 +14,15 @@
 # Introduction
 Since the TheXTech version 1.3.6.1 it's possible to translate episodes and even single levels into other languages! As well, as game itself can be translated into multiple languages!
 
-While the engine itself can be translated via [WebLate platform](https://hosted.weblate.org/projects/thextech/), to make translation for levels and episodes, you are required to do all the work locally: the (currently in-development) program called [Moondust Translator](https://github.com/WohlSoft/Moondust-Project/tree/wip-translator) should help you to do the work easier.
+While the engine itself can be translated via [WebLate platform](https://hosted.weblate.org/projects/thextech/), to make translation for levels and episodes, you are required to do all the work locally: the (currently in-development) program called [Moondust Translator](https://github.com/WohlSoft/Moondust-Project/tree/master/Translator) should help you to do the work easier.
 
 **Important Note:** As the **Moondust Translator** component is under active development, there are only experimental builds available that you can use for the work:
-- [Moondust Translator Alpha For Windows x64](https://builds.wohlsoft.ru/win32/bin-w64/_packed/pge-translator-wip-translator-win64.zip)
-- [Moondust Translator Alpha For Windows 32-bit](https://builds.wohlsoft.ru/win32/bin-w32/_packed/pge-translator-wip-translator-win32.zip)
+- [Moondust Translator Alpha For Windows x64](https://builds.wohlsoft.ru/win32/bin-w64/_packed/pge-translator-master-win64.zip)
+- [Moondust Translator Alpha For Windows 32-bit](https://builds.wohlsoft.ru/win32/bin-w32/_packed/pge-translator-master-win32.zip)
 Otherwise, you can create translation files by yourself just by using a text editor and the specification below as a hint.
-- [Moondust Devkit with Translator for macOS Intel x64](https://builds.wohlsoft.ru/macosx/pge-project-wip-translator-macosx.dmg)
-- [Moondust Devkit with Translator for Linux x64, built on Ubuntu 18.04](https://builds.wohlsoft.ru/ubuntu-18-04/pge_project-linux-wip-translator-64.tar.bz2)
+- [Moondust Devkit with Translator for macOS Intel x64](https://builds.wohlsoft.ru/macosx/pge-project-master-macosx-x86_64.dmg)
+- [Moondust Devkit with Translator for macOS Apple Silicon ARM64](https://builds.wohlsoft.ru/macosx/pge-project-master-macosx-arm64.dmg)
+- [Moondust Devkit with Translator for Linux x64, built on Ubuntu 18.04](https://builds.wohlsoft.ru/ubuntu-18-04/pge_project-linux-master-64.tar.bz2)
 
 Please report any bugs in the official Discord chat or make an issue on the Moondust Project repository.
 
