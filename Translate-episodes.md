@@ -98,6 +98,58 @@ Where `<condition>` it's possible to use:
 
 Remember, you always can verify the work of the message box preprocessor through the preview widget of the **Moondust Translator** program.
 
+## Full list of supported operators and functions:
+### Operators
+- `#if` - Begin of conditional block.
+- `#elif` - Alternative conditional branch. It should go the next after `#if` or another `#elif`.
+- `#else` - Alternative branch of condition without conditions. It should follow the `#if` or `#elif` block.
+- `#endif` - Closure of the conditional block. It should appear at end of the condition.
+### Operators without forced line break
+_(Since 1.3.7.2)_ If you want to insect condition that replaces one word in the middle of sentence, but you don't want to add new lines or copy whole paragraph, these operators would help you:
+- `#iw_if` - Same as `#if`, but it will append the space instead of new-line character.
+- `#in_if` - Same as `#if`, but it will add nothing (the word will attach to the previous).
+- `#iw_endif` will do the same at the end of conditional block as `#iw_if` at begin. It's possible to use it with regular `#if` or `#in_if`.
+- `#in_endif` will do the same at the end of conditional block as `#in_if` at begin. It's possible to use it with regular `#if` or `#iw_if`.
+- The `#else` block should be normally used, the behaviour will be same as `#iw_if` or `#in_if` at begin of conditional block.
+
+## Functions
+- `player(n)` or `player(1,2,...,n)` - Condition will match if any number between parens will match to the current playable character ID. Example `player(2)` will match if character ID is 2, and `player(1,3,5)` will match if character ID is 1, 3, or 5.
+- `state(n)` or `player(1,2,...,n)` - _(Since 1.3.7.2)_ Condition will match if any number between parens will match to the current power-up state ID. Example `player(2)` will match if power-up state ID is 2, and `player(1,3,5)` will match if power-up state ID is 1, 3, or 5.
+
+### Examples:
+The part of sentence replacement:
+```c
+Some phrase with
+#iw_if player(1)
+first
+#else
+another
+#iw_endif
+player.
+```
+Output:
+```
+Some phrase with first player
+```
+
+The part of word replacement:
+```c
+This is mega
+#in_if player(1)
+demo
+#else
+trash
+#in_endif
+!
+```
+Output 1:
+```
+This is megademo!
+```
+Output 2:
+```
+This is megatrash!
+```
 
 # Translation of pictures
 You also can provide alternative resources for your language, such as pictures, for example, if they contains a text that you also want to translate.
