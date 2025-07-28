@@ -114,7 +114,7 @@ _(Since 1.3.7.2)_ If you want to insect condition that replaces one word in the 
 
 ## Functions
 - `player(n)` or `player(1,2,...,n)` - Condition will match if any number between parens will match to the current playable character ID. Example `player(2)` will match if character ID is 2, and `player(1,3,5)` will match if character ID is 1, 3, or 5.
-- `state(n)` or `player(1,2,...,n)` - _(Since 1.3.7.2)_ Condition will match if any number between parens will match to the current power-up state ID. Example `player(2)` will match if power-up state ID is 2, and `player(1,3,5)` will match if power-up state ID is 1, 3, or 5.
+- `state(n)` or `state(1,2,...,n)` - _(Since 1.3.7.2)_ Condition will match if any number between parens will match to the current power-up state ID. Example `player(2)` will match if power-up state ID is 2, and `player(1,3,5)` will match if power-up state ID is 1, 3, or 5.
 
 ### Examples:
 The part of sentence replacement:
