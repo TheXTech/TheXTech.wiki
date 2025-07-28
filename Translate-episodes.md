@@ -106,11 +106,11 @@ Remember, you always can verify the work of the message box preprocessor through
 - `#endif` - Closure of the conditional block. It should appear at end of the condition.
 ### Operators without forced line break
 _(Since 1.3.7.2)_ If you want to insect condition that replaces one word in the middle of sentence, but you don't want to add new lines or copy whole paragraph, these operators would help you:
-- `#iw_if` - Same as `#if`, but it will append the space instead of new-line character.
-- `#in_if` - Same as `#if`, but it will add nothing (the word will attach to the previous).
-- `#iw_endif` will do the same at the end of conditional block as `#iw_if` at begin. It's possible to use it with regular `#if` or `#in_if`.
-- `#in_endif` will do the same at the end of conditional block as `#in_if` at begin. It's possible to use it with regular `#if` or `#iw_if`.
-- The `#else` block should be normally used, the behaviour will be same as `#iw_if` or `#in_if` at begin of conditional block.
+- `#if_iw` - Same as `#if`, but it will append the space instead of new-line character.
+- `#if_in` - Same as `#if`, but it will add nothing (the word will attach to the previous).
+- `#endif_iw` will do the same at the end of conditional block as `#if_iw` at begin. It's possible to use it with regular `#if` or `#if_in`.
+- `#endif_in` will do the same at the end of conditional block as `#if_in` at begin. It's possible to use it with regular `#if` or `#if_iw`.
+- The `#else` block should be normally used, the behaviour will be same as `#if_iw` or `#if_in` at begin of conditional block.
 
 ## Functions
 - `player(n)` or `player(1,2,...,n)` - Condition will match if any number between parens will match to the current playable character ID. Example `player(2)` will match if character ID is 2, and `player(1,3,5)` will match if character ID is 1, 3, or 5.
@@ -120,11 +120,11 @@ _(Since 1.3.7.2)_ If you want to insect condition that replaces one word in the 
 The part of sentence replacement:
 ```c
 Some phrase with
-#iw_if player(1)
+#if_iw player(1)
 first
 #else
 another
-#iw_endif
+#endif_iw
 player.
 ```
 Output:
@@ -135,11 +135,11 @@ Some phrase with first player
 The part of word replacement:
 ```c
 This is mega
-#in_if player(1)
+#if_in player(1)
 demo
 #else
 trash
-#in_endif
+#endif_in
 !
 ```
 Output 1:
