@@ -136,16 +136,11 @@ Unpack at any directory and use with the same way as on Windows
 * [Adventures of Demo for Generic Linux (Built on Ubuntu 16.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-adventures-of-demo-ubuntu-16-04-i386-main.tar.gz)
 
 ### DEB-packages
-The game will be installed at system, default assets will appear at `/usr/share/games/thextech/aod`, and user directory for game saves, custom worlds, logs, screenshots will appear at `~/.thextech-aod` directory.
+Unlike previous releases, now game is an any-architecture DEB package that depends on the plain TheXTech's DEB installation.
 
-#### x86_64
-* [Adventures of Demo for Debian-like Linux (Built on Ubuntu 16.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-adventures-of-demo-ubuntu-16-04-amd64-main.deb)
-* [Adventures of Demo for Debian-like Linux (Built on Ubuntu 18.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-adventures-of-demo-ubuntu-18-04-amd64-main.deb)
-* [Adventures of Demo for Debian-like Linux (Built on Ubuntu 20.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-adventures-of-demo-ubuntu-20-04-amd64-main.deb)
+#### Any-Architecture
+* [Adventures of Demo Game for Debian-like Linux](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-game-aod.deb)
 
-
-#### i386
-* [Adventures of Demo for Debian-liek Linux (Built on Ubuntu 16.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-adventures-of-demo-ubuntu-16-04-i386-main.deb)
 
 ### AUR packages
 There is an AUR package, maintained by YidaozhanYa. The game will be installed at system, default assets will appear at `/usr/share/games/thextech-aod`, and user directory for game saves, custom worlds, logs, screenshots will appear at `~/.thextech-aod` directory.
@@ -202,15 +197,10 @@ Unpack at any directory and use with the same way as on Windows
 * [SMBX for Generic Linux (Built on Ubuntu 16.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-super-mario-bros-x-ubuntu-16-04-i386-main.tar.gz)
 
 ### DEB-packages
-The game will be installed at system, default assets will appear at `/usr/share/games/thextech/smbx`, and user directory for game saves, custom worlds, logs, screenshots will appear at `~/.thextech-smbx` directory.
+Unlike previous releases, now game is an any-architecture DEB package that depends on the plain TheXTech's DEB installation.
 
-#### x86_64
-* [SMBX for Debian-like Linux (Built on Ubuntu 16.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-super-mario-bros-x-ubuntu-16-04-amd64-main.deb)
-* [SMBX for Debian-like Linux (Built on Ubuntu 18.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-super-mario-bros-x-ubuntu-18-04-amd64-main.deb)
-* [SMBX for Debian-like Linux (Built on Ubuntu 20.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-super-mario-bros-x-ubuntu-20-04-amd64-main.deb)
-
-#### Linux i386
-* [SMBX for Debian-like Linux (Built on Ubuntu 16.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-super-mario-bros-x-ubuntu-16-04-i386-main.deb)
+#### Any-Architecture
+* [SMBX Game for Debian-like Linux](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-game-smbx-1.3.deb)
 
 ### AUR packages
 There is an AUR package, maintained by YidaozhanYa. The game will be installed at system, default assets will appear at `/usr/share/games/thextech-smbx`, and user directory for game saves, custom worlds, logs, screenshots will appear at `~/.thextech-smbx` directory.
