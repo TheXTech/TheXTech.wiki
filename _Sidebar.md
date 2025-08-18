@@ -26,6 +26,7 @@
      * [Wii](Running-game-assets-on-Wii)
      * [Wii U](Running-game-assets-on-Wii-U)
      * [Switch](Running-game-assets-on-Switch)
+     * [PS Vita](Running-game-assets-on-PS-Vita)
      * [Haiku](Running-game-assets-on-Haiku)
      * [Web-Browsers](Running-game-assets-in-Web-Browser)
   * :loud_sound: [Sound FX (Echo/Reverb)](Using-the-Sound-FX-in-your-levels)
