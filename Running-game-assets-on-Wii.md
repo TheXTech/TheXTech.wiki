@@ -1,5 +1,5 @@
 # Running game on Wii
-You can run a game using a hacked Wii hardware, or an emulator (such as Dolphin) to play the Wii version of the game.
+You can run a game using a [hacked Wii hardware](https://wii.hacks.guide/), or an emulator (such as Dolphin) to play the Wii version of the game.
 
 # Running on hardware
 - Download both Wii runtime (a [stable](https://wohlsoft.ru/projects/TheXTech/#links) or [in-development](Fresh-devel-builds#nintendo-wii) version) and the **[game assets packages](Game-assets-packages)**.
