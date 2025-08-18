@@ -22,6 +22,8 @@ There are just builds of the engine itself, it has NO game assets at all (i.e. i
 
 ## Linux
 ### x86_64
+* [Plain runtime for Generic Linux (Built on Ubuntu 24.04) amd64](https://builds.wohlsoft.ru/ubuntu-24-04/thextech-bin-ubuntu-24-04-amd64-main.tar.gz)
+* [Plain runtime for Generic Linux (Built on Ubuntu 22.04) amd64](https://builds.wohlsoft.ru/ubuntu-22-04/thextech-bin-ubuntu-22-04-amd64-main.tar.gz)
 * [Plain runtime for Generic Linux (Built on Ubuntu 20.04) amd64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-amd64-main.tar.gz)
 * [Plain runtime for Generic Linux (Built on Ubuntu 18.04) amd64](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-bin-ubuntu-18-04-amd64-main.tar.gz)
 * [Plain runtime for Generic Linux (Built on Ubuntu 16.04) amd64](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-amd64-main.tar.gz)
@@ -91,6 +93,8 @@ Unpack at any directory and use with the same way as on Windows
 * [Adventures of Demo for Generic Linux (Built on Ubuntu 16.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-adventures-of-demo-ubuntu-16-04-amd64-main.tar.gz)
 * [Adventures of Demo for Generic Linux (Built on Ubuntu 18.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-adventures-of-demo-ubuntu-18-04-amd64-main.tar.gz)
 * [Adventures of Demo for Generic Linux (Built on Ubuntu 20.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-adventures-of-demo-ubuntu-20-04-amd64-main.tar.gz)
+* [Adventures of Demo for Generic Linux (Built on Ubuntu 22.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-22-04/thextech-adventures-of-demo-ubuntu-22-04-amd64-main.tar.gz)
+* [Adventures of Demo for Generic Linux (Built on Ubuntu 24.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-24-04/thextech-adventures-of-demo-ubuntu-24-04-amd64-main.tar.gz)
 
 #### i386
 * [Adventures of Demo for Generic Linux (Built on Ubuntu 16.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-adventures-of-demo-ubuntu-16-04-i386-main.tar.gz)
@@ -102,6 +106,7 @@ The game will be installed at system, default assets will appear at `/usr/share/
 * [Adventures of Demo for Debian-like Linux (Built on Ubuntu 16.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-adventures-of-demo-ubuntu-16-04-amd64-main.deb)
 * [Adventures of Demo for Debian-like Linux (Built on Ubuntu 18.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-adventures-of-demo-ubuntu-18-04-amd64-main.deb)
 * [Adventures of Demo for Debian-like Linux (Built on Ubuntu 20.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-adventures-of-demo-ubuntu-20-04-amd64-main.deb)
+
 
 #### i386
 * [Adventures of Demo for Debian-liek Linux (Built on Ubuntu 16.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-adventures-of-demo-ubuntu-16-04-i386-main.deb)
