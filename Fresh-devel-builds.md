@@ -21,22 +21,50 @@ There are just builds of the engine itself, it has NO game assets at all (i.e. i
 * [Plain runtime for Windows ARM64](https://builds.wohlsoft.ru/win-arm/thextech-bin-arm64-main.7z), Requires the [compatible VC runtime](https://builds.wohlsoft.ru/win-arm/VC_redist.arm64.exe) to be installed.
 
 ## Linux
-### x86_64
+There are assemblies built on the Ubuntu system of various versions. They work on other Linux distributions in the condition of libc and OpenGL libraries aren't newer than Ubuntu version used in the build process.
+
+### Portable tar.gz
+Unpack at any directory and use with the same way as on Windows
+
+#### x86_64
 * [Plain runtime for Generic Linux (Built on Ubuntu 24.04) amd64](https://builds.wohlsoft.ru/ubuntu-24-04/thextech-bin-ubuntu-24-04-amd64-main.tar.gz)
 * [Plain runtime for Generic Linux (Built on Ubuntu 22.04) amd64](https://builds.wohlsoft.ru/ubuntu-22-04/thextech-bin-ubuntu-22-04-amd64-main.tar.gz)
 * [Plain runtime for Generic Linux (Built on Ubuntu 20.04) amd64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-amd64-main.tar.gz)
 * [Plain runtime for Generic Linux (Built on Ubuntu 18.04) amd64](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-bin-ubuntu-18-04-amd64-main.tar.gz)
 * [Plain runtime for Generic Linux (Built on Ubuntu 16.04) amd64](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-amd64-main.tar.gz)
 
-### i386
+#### i386
 * [Plain runtime for Generic Linux (Built on Ubuntu 16.04) i386](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-i386-main.tar.gz)
 
-### aarch64
+#### aarch64
 * [Plain runtime for Generic Linux (Built on Ubuntu 22.04) aarch64](https://builds.wohlsoft.ru/ubuntu-22-04/thextech-bin-ubuntu-22-04-aarch64-main.tar.gz)
 * [Plain runtime for Generic Linux (Built on Ubuntu 20.04) aarch64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-aarch64-main.tar.gz)
 
-### armhf (32-bit ARMv7)
+#### armhf (32-bit ARMv7)
 * [Plain runtime for Generic Linux (Built on Ubuntu 16.04) armhf](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-armhf-main.tar.gz)
+* [Plain runtime for Generic Linux (Built on Ubuntu 20.04) armhf](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-armhf-main.tar.gz)
+
+### DEB-packages
+The game will be installed at system, and it will use default user directories to find game assets packs at `~/.local/share/TheXTech/assets/` or install DEB-packed games for TheXTech.
+
+#### x86_64
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 24.04) amd64](https://builds.wohlsoft.ru/ubuntu-24-04/thextech-bin-ubuntu-24-04-amd64-main.deb)
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 22.04) amd64](https://builds.wohlsoft.ru/ubuntu-22-04/thextech-bin-ubuntu-22-04-amd64-main.deb)
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 20.04) amd64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-amd64-main.deb)
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 18.04) amd64](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-bin-ubuntu-18-04-amd64-main.deb)
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 16.04) amd64](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-amd64-main.deb)
+
+#### i386
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 16.04) i386](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-i386-main.deb)
+
+#### aarch64
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 22.04) aarch64](https://builds.wohlsoft.ru/ubuntu-22-04/thextech-bin-ubuntu-22-04-aach64-main.deb)
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 20.04) aarch64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-aarch64-main.deb)
+
+#### armhf (32-bit ARMv7)
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 20.04) armhf](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-armhf-main.deb)
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 16.04) armhf](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-armhf-main.deb)
+
 
 ## macOS
 This is the simply a template app intended you will make the package of the game by yourself by adding assets into the `Content/Resources/assets` subdirectory at the bundle, and tweaking the `Content/Info.plist` to specify the custom bundle name and the path to a custom icon (ICNS format).
