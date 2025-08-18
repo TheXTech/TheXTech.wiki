@@ -60,7 +60,7 @@ The game will be installed at system, and it will use default user directories t
 
 #### aarch64
 * [Plain runtime for Debian-based Linux (Built on Ubuntu 20.04) aarch64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-aarch64-main.deb)
-* [Plain runtime for Debian-based Linux (Built on Ubuntu 22.04) aarch64](https://builds.wohlsoft.ru/ubuntu-22-04/thextech-bin-ubuntu-22-04-aach64-main.deb)
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 22.04) aarch64](https://builds.wohlsoft.ru/ubuntu-22-04/thextech-bin-ubuntu-22-04-aarch64-main.deb)
 
 #### armhf (32-bit ARMv7)
 * [Plain runtime for Debian-based Linux (Built on Ubuntu 20.04) armhf](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-armhf-main.deb)
