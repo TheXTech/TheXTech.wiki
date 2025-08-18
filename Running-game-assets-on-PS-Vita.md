@@ -1,5 +1,3 @@
-**This article is WIP**
-
 # Running game on PS Vita
 You can run a game using a [hacked PS Vita hardware](https://vita.hacks.guide/), or an emulator to play the PS Vita version of the game.
 
@@ -10,6 +8,9 @@ You can run a game using a [hacked PS Vita hardware](https://vita.hacks.guide/),
 - Confirm that `gameinfo.ini` exists inside of your assets directory (eg, `ux0:data/TheXTech/assets/aod/gameinfo.ini` should exist.
 - Put the **VPK** file into any directory at your PS Vita and install it via **Vita Shell**.
 - The icon of TheXTech should appear at the main menu, try to run it.
+
+# Running on emulator
+*-Not written yet-*
 
 # Extra directories
 During use of the game, there are next directories at **ux0:data/TheXTech** directory will be created:
