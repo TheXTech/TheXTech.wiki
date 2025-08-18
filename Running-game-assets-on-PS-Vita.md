@@ -3,7 +3,7 @@ You can run a game using a [hacked PS Vita hardware](https://vita.hacks.guide/),
 
 # Running on hardware
 - Download both VPK (a [stable](https://wohlsoft.ru/projects/TheXTech/#links) or [in-development](Fresh-devel-builds#ps-vita) version) and the **[game assets packages](Game-assets-packages)**.
-- At the `ux0:data/` at your Vita, create the **TheXTech** directory and the `TheXTech/assets/` subdirectory. (Full path should be `ux0:data/TheXTech/assets/`)
+- At the `ux0:data/` at your Vita, create the **TheXTech** directory and the `TheXTech/assets/` subdirectory. (Full path should be `ux0:data/TheXTech/assets/`).
 - Unpack the content of **Assets** archive into any subdirectory of `ux0:data/TheXTech/assets/` (eg, `ux0:data/TheXTech/assets/aod/`).
 - Confirm that `gameinfo.ini` exists inside of your assets directory (eg, `ux0:data/TheXTech/assets/aod/gameinfo.ini` should exist.
 - Put the **VPK** file into any directory at your PS Vita and install it via **Vita Shell**.
