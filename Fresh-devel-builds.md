@@ -41,8 +41,9 @@ Unpack at any directory and use with the same way as on Windows
 * [Plain runtime for Generic Linux (Built on Ubuntu 20.04) aarch64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-aarch64-main.tar.gz)
 
 #### armhf (32-bit ARMv7)
-* [Plain runtime for Generic Linux (Built on Ubuntu 16.04) armhf](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-armhf-main.tar.gz)
 * [Plain runtime for Generic Linux (Built on Ubuntu 20.04) armhf](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-armhf-main.tar.gz)
+* [Plain runtime for Generic Linux (Built on Ubuntu 16.04) armhf](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-armhf-main.tar.gz)
+
 
 ### DEB-packages
 The game will be installed at system, and it will use default user directories to find game assets packs at `~/.local/share/TheXTech/assets/` or install DEB-packed games for TheXTech.
@@ -58,8 +59,8 @@ The game will be installed at system, and it will use default user directories t
 * [Plain runtime for Debian-based Linux (Built on Ubuntu 16.04) i386](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-i386-main.deb)
 
 #### aarch64
-* [Plain runtime for Debian-based Linux (Built on Ubuntu 22.04) aarch64](https://builds.wohlsoft.ru/ubuntu-22-04/thextech-bin-ubuntu-22-04-aach64-main.deb)
 * [Plain runtime for Debian-based Linux (Built on Ubuntu 20.04) aarch64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-aarch64-main.deb)
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 22.04) aarch64](https://builds.wohlsoft.ru/ubuntu-22-04/thextech-bin-ubuntu-22-04-aach64-main.deb)
 
 #### armhf (32-bit ARMv7)
 * [Plain runtime for Debian-based Linux (Built on Ubuntu 20.04) armhf](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-armhf-main.deb)
