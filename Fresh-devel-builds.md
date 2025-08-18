@@ -56,7 +56,7 @@ The game will not work until you prepare the game root on your SD card. Please r
 ## Nintendo 3DS
 * [The engine package for Nintendo 3DS](https://builds.wohlsoft.ru/3ds/thextech-3ds-main.zip)
 
-The game will not work until you prepare the game root on your SD card. You should create the `3ds/thextech` directory at root of your SD card, and place content of one of assets archives into it. Please read the "README.md" file (which you can find inside the downloaded archive) on how to prepare the game root and run the game. This game also can be played on the <s>[Citra emulator](https://citra-emu.org).</s> Now taken down.
+The game will not work until you prepare the game root on your SD card. You should create the `3ds/thextech` directory at root of your SD card, and place content of one of assets archives into it. Please read the "README.md" file (which you can find inside the downloaded archive) on how to prepare the game root and run the game. This game also can be played on the [Azahar emulator](https://azahar-emu.org/).
 
 ## Nintendo Wii U
 * [The engine package for Nintendo Wii U](https://builds.wohlsoft.ru/wiiu/thextech-wiiu-main.zip)
