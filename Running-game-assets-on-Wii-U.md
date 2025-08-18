@@ -1,5 +1,5 @@
 # Running game on Wii U
-You can run a game using a hacked Wii U hardware, or an emulator (such as CEMU) to play the Wii U version of the game.
+You can run a game using a [hacked Wii U hardware](https://wiiu.hacks.guide/), or an emulator (such as CEMU) to play the Wii U version of the game.
 
 # Running on hardware
 - Download both Wii U runtime (a [stable](https://wohlsoft.ru/projects/TheXTech/#links) or [in-development](Fresh-devel-builds#nintendo-wii-u) version) and the **[game assets packages](Game-assets-packages)**.
