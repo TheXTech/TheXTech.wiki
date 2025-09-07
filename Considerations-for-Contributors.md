@@ -44,6 +44,8 @@ TheXTech is based on the [SMBX64](https://wohlsoft.ru/pgewiki/SMBX64) standard, 
 7. Causing the engine slowdown
 8. Affecting TAS (Tool-assisted Speedrun) Mechanic, Netplay, or rewinding
 9. Mentioning unofficial engine features
+10. Create lots of forks
+  - For anything platform games to be made from scratch, You should use **Moondust Engine** instead, but currently is in progress.
 
 ## A note on "bugfixes"
 
