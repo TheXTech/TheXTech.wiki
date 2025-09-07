@@ -34,7 +34,7 @@ Please see the [Issues](https://github.com/TheXTech/TheXTech/issues) and [milest
 TheXTech is based on the [SMBX64](https://wohlsoft.ru/pgewiki/SMBX64) standard, and it also aims for limited compatibility with the other SMBX branches, as well as Low-end device support, NetPlay support, and TAS/Rewind system support. Therefore, any topics (including but not limited to issues, PR's, and discussions) whose purpose is to make the base TheXTech engine with one of the following situations, will be rejected as **out-of-scope**, even with Lua Script System support:
 
 1. Imitate any non-SMBX games
-  - For NsPr, there's a different standard that planned for. Anything not belong to NsPr Standard also out-of-scope.
+  - For NsPr, there's a different standard that planned for. Anything not belong to that Standard also out-of-scope for NsPr.
 2. Featuring major gameplay changes
 3. Affecting low-end device support
   - We monitor code size, static and dynamic memory usage, and CPU performance
@@ -43,6 +43,7 @@ TheXTech is based on the [SMBX64](https://wohlsoft.ru/pgewiki/SMBX64) standard, 
 6. Spamming new content ideas
 7. Causing the engine slowdown
 8. Affecting TAS (Tool-assisted Speedrun) Mechanic, Netplay, or rewinding
+9. Mentioning unofficial engine features
 
 ## A note on "bugfixes"
 
