@@ -62,7 +62,7 @@ That means, levels and worlds by theme selves will don't contain actual strings,
 #### Cons
 - **IMPORTANT: Until the Moondust Editor will get the necessary support, you can't edit original strings from the Editor itself. You will required to use 3rd party text editors (e.g. SciTE) to edit these strings at the translation file manually.**
 - You are required to provide the English translation file explicitly as episode files won't contain source strings: only translation-id keys.
-- If you going to translate a past episode/level by Tr-Id method, you should convert all strings into `translation_en.json` and replace strings at level/world/script files with Tr-Id keys.
+- If you going to translate an old episode or level via Tr-Id method, you will be required to move all strings into `translation_en.json` and replace strings at level/world/script files with Tr-Id keys.
 
 ## Extra: Macros
 In addition to the translation system, TheXTech also introduces the preprocessor of message boxes: this is a special feature that allows to show different content of the same message box according to various factors. Since the TheXTech version 1.3.6.1, there is only one `player()` condition supported yet. It's possible to use macros in the original messages inside of level files as well as in translations. The main purpose of the preprocessor feature is allowing to use the correct phrasing depending on different playable characters as that language requires (for example, to respect proper grammar gender or use proper prefixes/suffixes according to the status/profession of a character, or something also).
