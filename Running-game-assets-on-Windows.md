@@ -1,5 +1,5 @@
 # Running game on Windows
-To run any game on Windows, you need to mix content of two archives in the same directory: the plain engine package for Windows, and the game assets package. In result, you will get a fully portable copy of the game that you can put on your USB stick and take between different computers. Or you can use the multi-game mode by unpacking game packs into special dedicated `assets` directory and you will select every game on engine's startup.
+To run any game on Windows, you need to mix content of two archives in the same directory: the plain engine package for Windows, and the game assets package. In result, you will get a fully portable copy of the game that you can put on your USB stick and take between different computers. Or you can use the multi-game mode using the shared engine runtime by unpacking game packs into special dedicated `assets` directory and you will select every game on engine's startup.
 
 # Before to start
 - **You will need to have a [7-zip archivator](https://www.7-zip.org/)** being installed to unpack 7z archives.
