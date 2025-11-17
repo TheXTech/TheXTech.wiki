@@ -48,6 +48,8 @@ TheXTech is based on the [SMBX64](https://wohlsoft.ru/pgewiki/SMBX64) standard, 
 
 Related comments will also be marked as "off-topic".
 
+Therefore, one of the project, Nostalgic Paradise, may be out-scoped from this engine. Please don't make feedback here, instead use another repo: https://github.com/Nostalgic-Paradise-Dev-Team/NsPr-Discussion
+
 ## A note on "bugfixes"
 
 TheXTech is a faithful reproduction of the SMBX 1.3 engine, so a number of things that may appear to be bugs to a user or contributor may actually be TheXTech reproducing SMBX 1.3 logic intended. Please see [Types of Bugs](https://github.com/TheXTech/TheXTech/wiki/Types-of-bugs) for a categorization of types of bugs.
