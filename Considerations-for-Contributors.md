@@ -48,7 +48,7 @@ TheXTech is based on the [SMBX64](https://wohlsoft.ru/pgewiki/SMBX64) standard, 
 
 Related comments will also be marked as "off-topic".
 
-Therefore, one of the project, Nostalgic Paradise, may be out-scoped from this engine. Please don't make feedback here, instead use another repo: https://github.com/Nostalgic-Paradise-Dev-Team/NsPr-Discussion
+Therefore, one of the project, Nostalgic Paradise, would be out-scoped from this engine. Please don't make feedback here, use another repo instead: https://github.com/Nostalgic-Paradise-Dev-Team/NsPr-Discussion
 
 ## A note on "bugfixes"
 
