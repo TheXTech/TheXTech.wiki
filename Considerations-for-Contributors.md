@@ -22,7 +22,7 @@ A broad overview of the goals for the project in the next few versions:
 
 ## ???
 
-* [Luau scripting system](https://github.com/TheXTech/TheXTech/issues/472) for Events and NPC's
+* [Luau scripting system](https://github.com/TheXTech/TheXTech/issues/472) for **Classic Events** and **NPC's**
 * GLSL ES shader API
 * TAS System
 * Rewinding
