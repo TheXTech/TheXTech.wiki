@@ -46,7 +46,7 @@ TheXTech is based on the [SMBX64](https://wohlsoft.ru/pgewiki/SMBX64) standard, 
 10. Create lots of forks
   - For anything platform games to be made from scratch, You should use **Moondust Engine** instead, but currently is in progress.
 
-Related comments will also be marked as "off-topic".
+Related comments will also be marked as "off-topic". Related conversations of partial issues and PR's will be locked as "off-topic".
 
 Therefore, one of the project, Nostalgic Paradise, would be out-scoped from this engine. Please don't make feedback here, use another repo instead: https://github.com/Nostalgic-Paradise-Dev-Team/NsPr-Discussion
 
