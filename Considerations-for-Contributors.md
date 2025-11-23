@@ -1,3 +1,5 @@
+MOVED TO: https://github.com/TheXTech/TheXTech/blob/main/CONTRIBUTING.md
+
 We're glad you're interested in the project! Well-implemented PRs that improve TheXTech's compatibility with SMBX64 or add/improve our ports are always welcome. We are also very interested in PRs that add quality-of-life features to base SMBX64 content.
 
 # Project Roadmap
