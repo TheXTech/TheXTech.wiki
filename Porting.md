@@ -1,3 +1,5 @@
+MOVED TO: https://github.com/TheXTech/TheXTech/blob/main/PORTING.md
+
 TheXTech is a cross-platform engine and is built to be easy to port to new systems. It has very limited dependencies and can be built for most POSIX-like targets.
 
 # System Requirements
