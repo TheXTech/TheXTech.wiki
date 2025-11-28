@@ -1,6 +1,6 @@
 # [This article is WIP]
 
-Since the TheXTech version 1.3.3, it's possible to alternate some of playable character characteristics such as hitbox size, offsets of every frame on the sprite, and position of the carrying item. **You can't customize the animations or change position of grab (Top/Side) in TheXTech!** So, any custom animation that you will make via Calibrator tool, can only be used by Calibrator itself to play previews for your own tests instead. Please think carefully for custom characters.
+Since the TheXTech version 1.3.3, it's possible to alternate some of playable character characteristics such as hitbox size, offsets of every frame on the sprite, and position of the carrying item. **You can't customize the animations or change position of grab (Top/Side) in TheXTech!** So, any custom animation that you will make via Calibrator tool, can only be used by Calibrator itself to play previews for your own tests instead. On the other hand, please think carefully for custom characters. Anything characters that REQUIRE custom animations, CANNOT be imported with this engine.
 
 You will need to use the Character Calibrator tool from the set of [Moondust Devkit](https://wohlsoft.ru/projects/Moondust/).
 
