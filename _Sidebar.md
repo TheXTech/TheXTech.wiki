@@ -47,7 +47,7 @@
 
 ## Hacking
 * [About repository](About-repository)
-* [Considerations for Contributors](https://github.com/TheXTech/TheXTech?tab=contributing-ov-file#contributing-ov-file)
+* [Considerations for Contributors](https://github.com/TheXTech/TheXTech/blob/main/CONTRIBUTING.md)
   * [Types of Bugs](Types-of-bugs)
 * [Build the game](Building-the-game)
   * [Linux or xBSD](Building-on-Linux-or-xBSD)
