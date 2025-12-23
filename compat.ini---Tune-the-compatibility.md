@@ -419,7 +419,6 @@ fix-keyhole-framerate = true
 fix-char5-vehicle-climb = true
 fix-vehicle-char-switch = true
 fix-vanilla-checkpoints = true
-fix-autoscroll-speed = false
 fix-squid-stomp-effect = true
 fix-special-coin-switch = true
 fix-bat-start-while-inactive = true
