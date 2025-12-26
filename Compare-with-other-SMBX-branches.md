@@ -88,7 +88,7 @@ The first implementation of the SMBX engine. It was made with Visual Basic 6. Th
 
 ## Disadvantages of TheXTech compare to SMBX 1.3
 - WMA music format is not supported anymore. This is a proprietary format that hasn't have proper decoders that can be re-used to support this format (there is FFMPEG has the support).
-- No longer ships a built-in editor: it has been removed in favor of Moondust Devkit native support.
+- Before the 1.3.6 it has no longer ships a built-in editor: it has been removed in favor of Moondust Devkit native support. However, since the 1.3.6, TheXTech has bundled Editor that targeted to be used on mobile devices and consoles. However, the Moondust Devkit is still preferred for the production development.
 - On computers with a slow drive, may cause minor lags (especially at the main menu) because of the lazy-decompression algorithm implemented to reduce the memory usage and decompress only textures that was been actually requested for the rendering a first time.
 
 ## Super Mario Bros. X2

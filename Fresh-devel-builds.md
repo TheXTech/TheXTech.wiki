@@ -21,13 +21,55 @@ There are just builds of the engine itself, it has NO game assets at all (i.e. i
 * [Plain runtime for Windows ARM64](https://builds.wohlsoft.ru/win-arm/thextech-bin-arm64-main.7z), Requires the [compatible VC runtime](https://builds.wohlsoft.ru/win-arm/VC_redist.arm64.exe) to be installed.
 
 ## Linux
-### x86_64
+There are assemblies built on the Ubuntu system of various versions. They work on other Linux distributions in the condition of libc and OpenGL libraries aren't newer than Ubuntu version used in the build process.
+
+### Portable tar.gz
+Unpack at any directory and use with the same way as on Windows
+
+#### x86_64
+* [Plain runtime for Generic Linux (Built on Ubuntu 24.04) amd64](https://builds.wohlsoft.ru/ubuntu-24-04/thextech-bin-ubuntu-24-04-amd64-main.tar.gz)
+* [Plain runtime for Generic Linux (Built on Ubuntu 22.04) amd64](https://builds.wohlsoft.ru/ubuntu-22-04/thextech-bin-ubuntu-22-04-amd64-main.tar.gz)
 * [Plain runtime for Generic Linux (Built on Ubuntu 20.04) amd64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-amd64-main.tar.gz)
 * [Plain runtime for Generic Linux (Built on Ubuntu 18.04) amd64](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-bin-ubuntu-18-04-amd64-main.tar.gz)
 * [Plain runtime for Generic Linux (Built on Ubuntu 16.04) amd64](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-amd64-main.tar.gz)
+* [Plain runtime for Generic Linux (Built on Ubuntu 14.04) amd64](https://builds.wohlsoft.ru/ubuntu-14-04/thextech-bin-ubuntu-14-04-amd64-main.tar.gz)
 
-### i386
+#### i386
 * [Plain runtime for Generic Linux (Built on Ubuntu 16.04) i386](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-i386-main.tar.gz)
+* [Plain runtime for Generic Linux (Built on Ubuntu 14.04) i386](https://builds.wohlsoft.ru/ubuntu-14-04/thextech-bin-ubuntu-14-04-i386-main.tar.gz)
+
+#### aarch64
+* [Plain runtime for Generic Linux (Built on Ubuntu 22.04) aarch64](https://builds.wohlsoft.ru/ubuntu-22-04/thextech-bin-ubuntu-22-04-aarch64-main.tar.gz)
+* [Plain runtime for Generic Linux (Built on Ubuntu 20.04) aarch64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-aarch64-main.tar.gz)
+
+#### armhf (32-bit ARMv7)
+* [Plain runtime for Generic Linux (Built on Ubuntu 20.04) armhf](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-armhf-main.tar.gz)
+* [Plain runtime for Generic Linux (Built on Ubuntu 16.04) armhf](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-armhf-main.tar.gz)
+
+
+### DEB-packages
+The game will be installed at system, and it will use default user directories to find game assets packs at `~/.local/share/TheXTech/assets/` or install DEB-packed games for TheXTech.
+
+#### x86_64
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 24.04) amd64](https://builds.wohlsoft.ru/ubuntu-24-04/thextech-bin-ubuntu-24-04-amd64-main.deb)
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 22.04) amd64](https://builds.wohlsoft.ru/ubuntu-22-04/thextech-bin-ubuntu-22-04-amd64-main.deb)
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 20.04) amd64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-amd64-main.deb)
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 18.04) amd64](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-bin-ubuntu-18-04-amd64-main.deb)
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 16.04) amd64](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-amd64-main.deb)
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 14.04) amd64](https://builds.wohlsoft.ru/ubuntu-14-04/thextech-bin-ubuntu-14-04-amd64-main.deb)
+
+#### i386
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 16.04) i386](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-i386-main.deb)
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 14.04) i386](https://builds.wohlsoft.ru/ubuntu-14-04/thextech-bin-ubuntu-14-04-i386-main.deb)
+
+#### aarch64
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 20.04) aarch64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-aarch64-main.deb)
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 22.04) aarch64](https://builds.wohlsoft.ru/ubuntu-22-04/thextech-bin-ubuntu-22-04-aarch64-main.deb)
+
+#### armhf (32-bit ARMv7)
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 20.04) armhf](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-armhf-main.deb)
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 16.04) armhf](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-armhf-main.deb)
+
 
 ## macOS
 This is the simply a template app intended you will make the package of the game by yourself by adding assets into the `Content/Resources/assets` subdirectory at the bundle, and tweaking the `Content/Info.plist` to specify the custom bundle name and the path to a custom icon (ICNS format).
@@ -56,7 +98,7 @@ The game will not work until you prepare the game root on your SD card. Please r
 ## Nintendo 3DS
 * [The engine package for Nintendo 3DS](https://builds.wohlsoft.ru/3ds/thextech-3ds-main.zip)
 
-The game will not work until you prepare the game root on your SD card. You should create the `3ds/thextech` directory at root of your SD card, and place content of one of assets archives into it. Please read the "README.md" file (which you can find inside the downloaded archive) on how to prepare the game root and run the game. This game also can be played on the <s>[Citra emulator](https://citra-emu.org).</s> Now taken down.
+The game will not work until you prepare the game root on your SD card. You should create the `3ds/thextech` directory at root of your SD card, and place content of one of assets archives into it. Please read the "README.md" file (which you can find inside the downloaded archive) on how to prepare the game root and run the game. This game also can be played on the [Azahar emulator](https://azahar-emu.org/).
 
 ## Nintendo Wii U
 * [The engine package for Nintendo Wii U](https://builds.wohlsoft.ru/wiiu/thextech-wiiu-main.zip)
@@ -88,23 +130,23 @@ There are assemblies built on the Ubuntu system of various versions. They work o
 Unpack at any directory and use with the same way as on Windows
 
 #### x86_64
+* [Adventures of Demo for Generic Linux (Built on Ubuntu 14.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-14-04/thextech-adventures-of-demo-ubuntu-14-04-amd64-main.tar.gz)
 * [Adventures of Demo for Generic Linux (Built on Ubuntu 16.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-adventures-of-demo-ubuntu-16-04-amd64-main.tar.gz)
 * [Adventures of Demo for Generic Linux (Built on Ubuntu 18.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-adventures-of-demo-ubuntu-18-04-amd64-main.tar.gz)
 * [Adventures of Demo for Generic Linux (Built on Ubuntu 20.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-adventures-of-demo-ubuntu-20-04-amd64-main.tar.gz)
+* [Adventures of Demo for Generic Linux (Built on Ubuntu 22.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-22-04/thextech-adventures-of-demo-ubuntu-22-04-amd64-main.tar.gz)
+* [Adventures of Demo for Generic Linux (Built on Ubuntu 24.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-24-04/thextech-adventures-of-demo-ubuntu-24-04-amd64-main.tar.gz)
 
 #### i386
+* [Adventures of Demo for Generic Linux (Built on Ubuntu 14.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-14-04/thextech-adventures-of-demo-ubuntu-14-04-i386-main.tar.gz)
 * [Adventures of Demo for Generic Linux (Built on Ubuntu 16.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-adventures-of-demo-ubuntu-16-04-i386-main.tar.gz)
 
 ### DEB-packages
-The game will be installed at system, default assets will appear at `/usr/share/games/thextech/aod`, and user directory for game saves, custom worlds, logs, screenshots will appear at `~/.thextech-aod` directory.
+Unlike previous releases, now game is an any-architecture DEB package that depends on the plain TheXTech's DEB installation.
 
-#### x86_64
-* [Adventures of Demo for Debian-like Linux (Built on Ubuntu 16.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-adventures-of-demo-ubuntu-16-04-amd64-main.deb)
-* [Adventures of Demo for Debian-like Linux (Built on Ubuntu 18.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-adventures-of-demo-ubuntu-18-04-amd64-main.deb)
-* [Adventures of Demo for Debian-like Linux (Built on Ubuntu 20.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-adventures-of-demo-ubuntu-20-04-amd64-main.deb)
+#### Any-Architecture
+* [Adventures of Demo Game for Debian-like Linux](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-game-aod.deb)
 
-#### i386
-* [Adventures of Demo for Debian-liek Linux (Built on Ubuntu 16.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-adventures-of-demo-ubuntu-16-04-i386-main.deb)
 
 ### AUR packages
 There is an AUR package, maintained by YidaozhanYa. The game will be installed at system, default assets will appear at `/usr/share/games/thextech-aod`, and user directory for game saves, custom worlds, logs, screenshots will appear at `~/.thextech-aod` directory.
@@ -153,23 +195,20 @@ There are assemblies built on the Ubuntu system of various versions. They work o
 Unpack at any directory and use with the same way as on Windows
 
 #### x86_64
+* [SMBX for Generic Linux (Built on Ubuntu 14.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-14-04/thextech-super-mario-bros-x-ubuntu-14-04-amd64-main.tar.gz)
 * [SMBX for Generic Linux (Built on Ubuntu 16.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-super-mario-bros-x-ubuntu-16-04-amd64-main.tar.gz)
 * [SMBX for Generic Linux (Built on Ubuntu 18.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-super-mario-bros-x-ubuntu-18-04-amd64-main.tar.gz)
 * [SMBX for Generic Linux (Built on Ubuntu 20.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-super-mario-bros-x-ubuntu-20-04-amd64-main.tar.gz)
 
 #### Linux i386
+* [SMBX for Generic Linux (Built on Ubuntu 14.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-14-04/thextech-super-mario-bros-x-ubuntu-14-04-i386-main.tar.gz)
 * [SMBX for Generic Linux (Built on Ubuntu 16.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-super-mario-bros-x-ubuntu-16-04-i386-main.tar.gz)
 
 ### DEB-packages
-The game will be installed at system, default assets will appear at `/usr/share/games/thextech/smbx`, and user directory for game saves, custom worlds, logs, screenshots will appear at `~/.thextech-smbx` directory.
+Unlike previous releases, now game is an any-architecture DEB package that depends on the plain TheXTech's DEB installation.
 
-#### x86_64
-* [SMBX for Debian-like Linux (Built on Ubuntu 16.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-super-mario-bros-x-ubuntu-16-04-amd64-main.deb)
-* [SMBX for Debian-like Linux (Built on Ubuntu 18.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-super-mario-bros-x-ubuntu-18-04-amd64-main.deb)
-* [SMBX for Debian-like Linux (Built on Ubuntu 20.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-super-mario-bros-x-ubuntu-20-04-amd64-main.deb)
-
-#### Linux i386
-* [SMBX for Debian-like Linux (Built on Ubuntu 16.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-super-mario-bros-x-ubuntu-16-04-i386-main.deb)
+#### Any-Architecture
+* [SMBX Game for Debian-like Linux](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-game-smbx-1.3.deb)
 
 ### AUR packages
 There is an AUR package, maintained by YidaozhanYa. The game will be installed at system, default assets will appear at `/usr/share/games/thextech-smbx`, and user directory for game saves, custom worlds, logs, screenshots will appear at `~/.thextech-smbx` directory.

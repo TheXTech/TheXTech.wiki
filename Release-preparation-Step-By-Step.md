@@ -35,6 +35,8 @@ Use the special script `download-all-dev.sh` to download all packages required t
 ## Upload packages
 Upload these packages to the WohlSoft server and the GitHub release draft. Remove old versions from WohlSoft (move them into [archive.wohlnet.ru](https://archive.wohlsoft.ru/TheXTech-old-releases/)).
 
+Run the `./publish_emscripten.sh` script to update all public stable Web instances.
+
 ## Update forum posts to point to new versions and changelog
 Update all links at the forum to make sure they are linked to the latest release. Include an updated changelog.
 

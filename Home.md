@@ -27,8 +27,8 @@ See our [[Project Goals]] for an explanation of the development goals for the pr
 * [[Build the game from source|Building-the-game]] - An explanation on how to compile the game from the source code.
 * [[About repository]] - Explanation of repository' organizing, mainstream branches, and their roles and about the general development workflow.
 * [[Project goals]] - Explanation of the development goals for the project and future development directions.
-* [[Considerations for Contributors]] - Information that may be useful if you would like to contribute code to TheXTech.
-* [[Porting]] - Information that will be useful if you would like to port TheXTech to another platform.
+* [Considerations for Contributors](https://github.com/TheXTech/TheXTech/blob/main/CONTRIBUTING.md) - Information that may be useful if you would like to contribute code to TheXTech.
+* [Porting](https://github.com/TheXTech/TheXTech/blob/main/PORTING.md) - Information that will be useful if you would like to port TheXTech to another platform.
 * [[CMake parameters explained|CMake-parameters-explained]] - Tune the build as you needed.
 * [[IPC-protocol]] - How to integrate your custom level Editor with TheXTech to run level tests and communicate with the running game.
 

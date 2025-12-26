@@ -26,6 +26,7 @@
      * [Wii](Running-game-assets-on-Wii)
      * [Wii U](Running-game-assets-on-Wii-U)
      * [Switch](Running-game-assets-on-Switch)
+     * [PS Vita](Running-game-assets-on-PS-Vita)
      * [Haiku](Running-game-assets-on-Haiku)
      * [Web-Browsers](Running-game-assets-in-Web-Browser)
   * :loud_sound: [Sound FX (Echo/Reverb)](Using-the-Sound-FX-in-your-levels)
@@ -46,7 +47,7 @@
 
 ## Hacking
 * [About repository](About-repository)
-* [Considerations for Contributors](Considerations-for-Contributors)
+* [Considerations for Contributors](https://github.com/TheXTech/TheXTech/blob/main/CONTRIBUTING.md)
   * [Types of Bugs](Types-of-bugs)
 * [Build the game](Building-the-game)
   * [Linux or xBSD](Building-on-Linux-or-xBSD)
@@ -61,6 +62,6 @@
   * [3DS](Building-for-3DS)
   * [Wii](Building-for-Wii)
   * [Wii U](Building-for-Wii-U)
-* [Porting](Porting)
+* [Porting](https://github.com/TheXTech/TheXTech/blob/main/PORTING.md)
 * [CMake parameters](CMake-parameters-explained)
 * [IPC protocol](IPC-protocol)

@@ -69,7 +69,12 @@ This is a game asset pack that features entirely SMAS SMB1 Theme. It was created
 
 **Note: To play or create games with this game asset, Latest stable version of TheXTech is required.**
 
-[Official Thread](https://wohlsoft.ru/forum/viewtopic.php?f=109&t=4490)
+**Note 2: Unlike other game asset packs, this is powered for makers, instead of players.**
+
+Official Threads:
+
+- [Wohlsoft Forum](https://wohlsoft.ru/forum/viewtopic.php?f=109&t=4490)
+- [SMBX World](https://smbx.world/d/87/)
 
 # Packed Games
 These are packed games that based on SMBX 1.3, instead of standalone game asset packs.

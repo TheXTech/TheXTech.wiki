@@ -1,5 +1,5 @@
 # Running game on Switch
-You can run a game using a hacked Switch hardware, or an emulator (such as Suyu, etc.) to play the Switch version of the game.
+You can run a game using a [hacked Switch hardware](https://switch.hacks.guide/), or an emulator (such as Suyu, etc.) to play the Switch version of the game.
 
 # Running on hardware
 - Download both NRO (a [stable](https://wohlsoft.ru/projects/TheXTech/#links) or [in-development](Fresh-devel-builds#nintendo-switch) version) and the **[game assets packages](Game-assets-packages)**.

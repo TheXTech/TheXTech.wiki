@@ -14,14 +14,15 @@
 # Introduction
 Since the TheXTech version 1.3.6.1 it's possible to translate episodes and even single levels into other languages! As well, as game itself can be translated into multiple languages!
 
-While the engine itself can be translated via [WebLate platform](https://hosted.weblate.org/projects/thextech/), to make translation for levels and episodes, you are required to do all the work locally: the (currently in-development) program called [Moondust Translator](https://github.com/WohlSoft/Moondust-Project/tree/wip-translator) should help you to do the work easier.
+While the engine itself can be translated via [WebLate platform](https://hosted.weblate.org/projects/thextech/), to make translation for levels and episodes, you are required to do all the work locally: the (currently in-development) program called [Moondust Translator](https://github.com/WohlSoft/Moondust-Project/tree/master/Translator) should help you to do the work easier.
 
 **Important Note:** As the **Moondust Translator** component is under active development, there are only experimental builds available that you can use for the work:
-- [Moondust Translator Alpha For Windows x64](https://builds.wohlsoft.ru/win32/bin-w64/_packed/pge-translator-wip-translator-win64.zip)
-- [Moondust Translator Alpha For Windows 32-bit](https://builds.wohlsoft.ru/win32/bin-w32/_packed/pge-translator-wip-translator-win32.zip)
+- [Moondust Translator Alpha For Windows x64](https://builds.wohlsoft.ru/win32/bin-w64/_packed/pge-translator-master-win64.zip)
+- [Moondust Translator Alpha For Windows 32-bit](https://builds.wohlsoft.ru/win32/bin-w32/_packed/pge-translator-master-win32.zip)
 Otherwise, you can create translation files by yourself just by using a text editor and the specification below as a hint.
-- [Moondust Devkit with Translator for macOS Intel x64](https://builds.wohlsoft.ru/macosx/pge-project-wip-translator-macosx.dmg)
-- [Moondust Devkit with Translator for Linux x64, built on Ubuntu 18.04](https://builds.wohlsoft.ru/ubuntu-18-04/pge_project-linux-wip-translator-64.tar.bz2)
+- [Moondust Devkit with Translator for macOS Intel x64](https://builds.wohlsoft.ru/macosx/pge-project-master-macosx-x86_64.dmg)
+- [Moondust Devkit with Translator for macOS Apple Silicon ARM64](https://builds.wohlsoft.ru/macosx/pge-project-master-macosx-arm64.dmg)
+- [Moondust Devkit with Translator for Linux x64, built on Ubuntu 18.04](https://builds.wohlsoft.ru/ubuntu-18-04/pge_project-linux-master-64.tar.bz2)
 
 Please report any bugs in the official Discord chat or make an issue on the Moondust Project repository.
 
@@ -33,7 +34,9 @@ If something doesn't work properly on your platform, you may want to build the M
 The translation system is non-destructive: you don't even required to edit level, world and LunaScript files (such as `lunadll.txt` and `lunaworld.txt`) in order to translate them: you need to create the `i18n` sub-directory at your episode (or at your level's data directory), and create new JSON file named `translation_XXXX.json` (where `XXXX` - should be a language code, for example: `fr` or with a country code `zh-cn`) that will contain the list of translation strings. Once the **Moondust Translator** program will be released, the whole work will go much easier.
 
 ## There are two types of translation formats supported:
-### By item array index (Suggested for translating past episodes/levels)
+### By item array index
+_Suggested for translating old episodes or levels._
+
 Every string will be mapped to the array index of the object in the level or world files that needs to be translated. This way allows you to make the fully non-destructive translations for existing episodes: you totally aren't required to edit source files at all to translate an episode.
 
 #### Procs
@@ -47,7 +50,9 @@ Every string will be mapped to the array index of the object in the level or wor
 #### How to use it
 This method works automatically if translation entries do contain the `"i"` integer key and don't contain any `"tr-id"` keys. If you use the Moondust Translator program, it will automatically build all necessary templates and helper meta-data once you open the project for scanning.
 
-### The Tr-ID (Creation Mode)
+### The Tr-ID
+_Suggested for new and actively developed/maintained episode or level projects._
+
 That means, levels and worlds by theme selves will don't contain actual strings, instead, they will contain a special key strings that will be used to dynamically map the translation string. This method allows you to share the same string between multiple objects in the level or world, and guarantees that you will never break or confuse mappings of translated strings by editing of levels/worlds/scripts. To use this mode, you should use the `"tr-id"` string key and don't define any `"i"` keys. You also required to provide the `translation_en.json` file that will contain English strings as a fallback for missing languages.
 
 #### Procs
@@ -57,7 +62,7 @@ That means, levels and worlds by theme selves will don't contain actual strings,
 #### Cons
 - **IMPORTANT: Until the Moondust Editor will get the necessary support, you can't edit original strings from the Editor itself. You will required to use 3rd party text editors (e.g. SciTE) to edit these strings at the translation file manually.**
 - You are required to provide the English translation file explicitly as episode files won't contain source strings: only translation-id keys.
-- If you going to translate a past episode/level by Tr-Id method, you should convert all strings into `translation_en.json` and replace strings at level/world/script files with Tr-Id keys.
+- If you going to translate an old episode or level via Tr-Id method, you will be required to move all strings into `translation_en.json` and replace strings at level/world/script files with Tr-Id keys.
 
 ## Extra: Macros
 In addition to the translation system, TheXTech also introduces the preprocessor of message boxes: this is a special feature that allows to show different content of the same message box according to various factors. Since the TheXTech version 1.3.6.1, there is only one `player()` condition supported yet. It's possible to use macros in the original messages inside of level files as well as in translations. The main purpose of the preprocessor feature is allowing to use the correct phrasing depending on different playable characters as that language requires (for example, to respect proper grammar gender or use proper prefixes/suffixes according to the status/profession of a character, or something also).
@@ -97,6 +102,58 @@ Where `<condition>` it's possible to use:
 
 Remember, you always can verify the work of the message box preprocessor through the preview widget of the **Moondust Translator** program.
 
+## Full list of supported operators and functions:
+### Operators
+- `#if` - Begin of conditional block.
+- `#elif` - Alternative conditional branch. It should go the next after `#if` or another `#elif`.
+- `#else` - Alternative branch of condition without conditions. It should follow the `#if` or `#elif` block.
+- `#endif` - Closure of the conditional block. It should appear at end of the condition.
+### Operators without forced line break
+_(Since 1.3.7.2)_ If you want to insect condition that replaces one word in the middle of sentence, but you don't want to add new lines or copy whole paragraph, these operators would help you:
+- `#if_iw` - Same as `#if`, but it will append the space instead of new-line character.
+- `#if_in` - Same as `#if`, but it will add nothing (the word will attach to the previous).
+- `#endif_iw` will do the same at the end of conditional block as `#if_iw` at begin. It's possible to use it with regular `#if` or `#if_in`.
+- `#endif_in` will do the same at the end of conditional block as `#if_in` at begin. It's possible to use it with regular `#if` or `#if_iw`.
+- The `#else` block should be normally used, the behaviour will be same as `#if_iw` or `#if_in` at begin of conditional block.
+
+## Functions
+- `player(n)` or `player(1,2,...,n)` - Condition will match if any number between parens will match to the current playable character ID. Example `player(2)` will match if character ID is 2, and `player(1,3,5)` will match if character ID is 1, 3, or 5.
+- `state(n)` or `state(1,2,...,n)` - _(Since 1.3.7.2)_ Condition will match if any number between parens will match to the current power-up state ID. Example `state(2)` will match if power-up state ID is 2, and `state(1,3,5)` will match if power-up state ID is 1, 3, or 5.
+
+### Examples:
+The part of sentence replacement:
+```c
+Some phrase with
+#if_iw player(1)
+first
+#else
+another
+#endif_iw
+player.
+```
+Output:
+```
+Some phrase with first player
+```
+
+The part of word replacement:
+```c
+This is mega
+#if_in player(1)
+demo
+#else
+trash
+#endif_in
+!
+```
+Output 1:
+```
+This is megademo!
+```
+Output 2:
+```
+This is megatrash!
+```
 
 # Translation of pictures
 You also can provide alternative resources for your language, such as pictures, for example, if they contains a text that you also want to translate.

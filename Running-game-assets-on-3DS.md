@@ -1,5 +1,5 @@
 # Running game on 3DS
-You can run a game using a hacked 3DS hardware, or an emulator (such as Citra) to play the 3DS version of the game.
+You can run a game using a [hacked 3DS hardware](https://3ds.hacks.guide/), or an emulator (such as Azahar) to play the 3DS version of the game.
 
 # Running on hardware
 - Download both 3DSX (a [stable](https://wohlsoft.ru/projects/TheXTech/#links) or [in-development](Fresh-devel-builds#nintendo-3ds) version) and the **[game assets packages](Game-assets-packages)**.
