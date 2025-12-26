@@ -32,9 +32,11 @@ Unpack at any directory and use with the same way as on Windows
 * [Plain runtime for Generic Linux (Built on Ubuntu 20.04) amd64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-amd64-main.tar.gz)
 * [Plain runtime for Generic Linux (Built on Ubuntu 18.04) amd64](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-bin-ubuntu-18-04-amd64-main.tar.gz)
 * [Plain runtime for Generic Linux (Built on Ubuntu 16.04) amd64](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-amd64-main.tar.gz)
+* [Plain runtime for Generic Linux (Built on Ubuntu 14.04) amd64](https://builds.wohlsoft.ru/ubuntu-14-04/thextech-bin-ubuntu-14-04-amd64-main.tar.gz)
 
 #### i386
 * [Plain runtime for Generic Linux (Built on Ubuntu 16.04) i386](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-i386-main.tar.gz)
+* [Plain runtime for Generic Linux (Built on Ubuntu 14.04) i386](https://builds.wohlsoft.ru/ubuntu-14-04/thextech-bin-ubuntu-14-04-i386-main.tar.gz)
 
 #### aarch64
 * [Plain runtime for Generic Linux (Built on Ubuntu 22.04) aarch64](https://builds.wohlsoft.ru/ubuntu-22-04/thextech-bin-ubuntu-22-04-aarch64-main.tar.gz)
@@ -54,9 +56,11 @@ The game will be installed at system, and it will use default user directories t
 * [Plain runtime for Debian-based Linux (Built on Ubuntu 20.04) amd64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-amd64-main.deb)
 * [Plain runtime for Debian-based Linux (Built on Ubuntu 18.04) amd64](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-bin-ubuntu-18-04-amd64-main.deb)
 * [Plain runtime for Debian-based Linux (Built on Ubuntu 16.04) amd64](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-amd64-main.deb)
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 14.04) amd64](https://builds.wohlsoft.ru/ubuntu-14-04/thextech-bin-ubuntu-14-04-amd64-main.deb)
 
 #### i386
 * [Plain runtime for Debian-based Linux (Built on Ubuntu 16.04) i386](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-bin-ubuntu-16-04-i386-main.deb)
+* [Plain runtime for Debian-based Linux (Built on Ubuntu 14.04) i386](https://builds.wohlsoft.ru/ubuntu-14-04/thextech-bin-ubuntu-14-04-i386-main.deb)
 
 #### aarch64
 * [Plain runtime for Debian-based Linux (Built on Ubuntu 20.04) aarch64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-bin-ubuntu-20-04-aarch64-main.deb)
@@ -126,6 +130,7 @@ There are assemblies built on the Ubuntu system of various versions. They work o
 Unpack at any directory and use with the same way as on Windows
 
 #### x86_64
+* [Adventures of Demo for Generic Linux (Built on Ubuntu 14.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-14-04/thextech-adventures-of-demo-ubuntu-14-04-amd64-main.tar.gz)
 * [Adventures of Demo for Generic Linux (Built on Ubuntu 16.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-adventures-of-demo-ubuntu-16-04-amd64-main.tar.gz)
 * [Adventures of Demo for Generic Linux (Built on Ubuntu 18.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-adventures-of-demo-ubuntu-18-04-amd64-main.tar.gz)
 * [Adventures of Demo for Generic Linux (Built on Ubuntu 20.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-adventures-of-demo-ubuntu-20-04-amd64-main.tar.gz)
@@ -133,6 +138,7 @@ Unpack at any directory and use with the same way as on Windows
 * [Adventures of Demo for Generic Linux (Built on Ubuntu 24.04) 64-bit x86_64](https://builds.wohlsoft.ru/ubuntu-24-04/thextech-adventures-of-demo-ubuntu-24-04-amd64-main.tar.gz)
 
 #### i386
+* [Adventures of Demo for Generic Linux (Built on Ubuntu 14.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-14-04/thextech-adventures-of-demo-ubuntu-14-04-i386-main.tar.gz)
 * [Adventures of Demo for Generic Linux (Built on Ubuntu 16.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-adventures-of-demo-ubuntu-16-04-i386-main.tar.gz)
 
 ### DEB-packages
@@ -189,11 +195,13 @@ There are assemblies built on the Ubuntu system of various versions. They work o
 Unpack at any directory and use with the same way as on Windows
 
 #### x86_64
+* [SMBX for Generic Linux (Built on Ubuntu 14.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-14-04/thextech-super-mario-bros-x-ubuntu-14-04-amd64-main.tar.gz)
 * [SMBX for Generic Linux (Built on Ubuntu 16.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-super-mario-bros-x-ubuntu-16-04-amd64-main.tar.gz)
 * [SMBX for Generic Linux (Built on Ubuntu 18.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-18-04/thextech-super-mario-bros-x-ubuntu-18-04-amd64-main.tar.gz)
 * [SMBX for Generic Linux (Built on Ubuntu 20.04) 64-bit x86](https://builds.wohlsoft.ru/ubuntu-20-04/thextech-super-mario-bros-x-ubuntu-20-04-amd64-main.tar.gz)
 
 #### Linux i386
+* [SMBX for Generic Linux (Built on Ubuntu 14.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-14-04/thextech-super-mario-bros-x-ubuntu-14-04-i386-main.tar.gz)
 * [SMBX for Generic Linux (Built on Ubuntu 16.04) 32-bit x86](https://builds.wohlsoft.ru/ubuntu-16-04/thextech-super-mario-bros-x-ubuntu-16-04-i386-main.tar.gz)
 
 ### DEB-packages
