@@ -16,6 +16,8 @@ Follow [this manual](Running-game-assets) to learn how to run any of these game 
   - [Super Talking-Time Bros.](#super-talking-time-bros)
   - [Sarasaland Adventure v1.2](#sarasaland-adventure-v12)
   - [Sarasaland Adventure 2: The Alien Insurgency](#sarasaland-adventure-2-the-alien-insurgency)
+- [Other projects](#other-projects)
+  - [The Last King of Hyrule RePack](#the-last-king-of-hyrule-repack)
 
 # Mainstream assets
 There are primary game packages used in the build process and used for official TheXTech releases.
@@ -207,3 +209,24 @@ Once upon, some time ago after Mario and Peach defeated Bowser and got rid of hi
 ### Download
 - [Download Sarasaland Adventure 2 game pack for TheXTech (All platforms, 7z)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-sarasaland-adventure-2-assets.7z) - The base package for all platforms but low-end.
 - [Download Sarasaland Adventure 2 game pack for TheXTech (DEB)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-game-sarasaland-adventure-2.deb) - Package for Debian/Ubuntu based distributions, it includes menu shortcut and integrations, any architecture, the "thextech-bin" package is a required dependency, you can find it in the "Plain Runtime" download section of TheXTech home page.
+
+
+# Other projects
+There are projects aren't hosted nor maintained by the WohlSoft team or any active member of the WohlSoft Community, but still can be enjoyable.
+
+## The Last King of Hyrule RePack
+The fan game based on The Legend of Zelda universe, originally made by kentona, Solitayre, LockeZ and halibabica, and published on the RPGMakerNet site. The Last King of Hyrule is RMN's collaborative Zelda game made in SMBX! This game was a collaborative effort to make a game in the SMBX game engine where Link is the main playable character. The SMBX engine is designed to make Mario games, and this game contains similarities to Mario-style platforming in some ways, playing like a cross between Zelda 2 and Mario 3. 
+
+This is the TheXTech Repack of the game made by DarkWeBareBears69.
+
+### Story
+The dark wizard Ganondorf, seeking to conquer Hyrule, vowed to put an end to the Hylian bloodline. Wielding the Triforce of Power, he took it upon himself to end the royal family once and for all. Princess Zelda is already dead, and the king is slain before Link's own eyes. This will be the Last King of Hyrule.
+
+The pieces of the Triforce of Courage have been scattered to prevent Ganondorf from seizing them. Link, drawn by their essence of courage, must reforge it from its shards in order to face Ganondorf.
+
+The kingdom is already lost. The royal bloodline has been ended. Waves of evil wash over Hyrule as Ganondorf's armies try to find the pieces of the Triforce before Link. Ganondorf, fortified in the Dark World beyond anyone's reach, has achieved absolute power. The situation is utterly hopeless.
+
+Yet as he obtains the strength of the Triforce of Courage, Link presses on into this hopless situation regardless. 
+
+### Downloads
+- [Official repository](https://github.com/DarkWeBareBears69/The-Last-King-Of-Hyrule-TheXTech-Repack)
