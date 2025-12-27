@@ -15,6 +15,7 @@ Follow [this manual](Running-game-assets) to learn how to run any of these game 
   - [Lowser's Conquest BETA](#lowsers-conquest-beta)
   - [Super Talking-Time Bros.](#super-talking-time-bros)
   - [Sarasaland Adventure v1.2](#sarasaland-adventure-v12)
+  - [Sarasaland Adventure 2: The Alien Insurgency](#sarasaland-adventure-2-the-alien-insurgency)
 
 # Mainstream assets
 There are primary game packages used in the build process and used for official TheXTech releases.
