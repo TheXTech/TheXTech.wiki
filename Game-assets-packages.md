@@ -129,7 +129,7 @@ The big adventure game made by Sednaiur. This is the special adaptation of his w
 [Visit the official discussion topic for the project](https://www.smbxgame.com/forums/viewtopic.php?f=90&t=16513)
 
 ## Super Talking-Time Bros.
-A FREE fan game made by the Talking Time forumites at gamespite.net. It's based on the fan webcomic "Super Squad" at supersquad.gamespite.net. Originally it was built with using of the SMBX 1.3, but now it's ported and optimized for TheXTech and can be played on any supported platform. All levels (and the overworld) were designed entirely by Talking Time forum users.
+A FREE fan game made by the Talking Time forumites at gamespite.net. It's based on the fan webcomic "Super Squad" at supersquad.gamespite.net (no longer available). Originally it was built with using of the SMBX 1.3, but now it's ported and optimized for TheXTech and can be played on any supported platform. All levels (and the overworld) were designed entirely by Talking Time forum users. Complete credits you can find in the included "readme.txt" file.
 
 ### There are three episodes included:
 - Super Talking Time Bros
