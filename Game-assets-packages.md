@@ -36,7 +36,12 @@ The greatest fan-made tribute to Super Mario of all time! Originally developed b
 - [Download Super Mario Bros. X game pack for TheXTech on DSi](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-smbx13.dsi.xta) (Optimized for DSi only, built directly from the base package)
 
 ## Adventures of Demo
+![logo](images/games/aod-logo.png)
 It's a small game based on the TheXTech engine with the A2XT content pack made by the Talkhaus community (visit their forum here https://talkhaus.raocow.com). It's a remix of old SMBX episodes such as "The Invasion 1", brought to the A2XT universe!
+
+![logo](images/games/aod-screen.png)
+
+![icon](images/games/aod-icon.png)
 
 - [Download Adventures of Demo game pack for TheXTech (All platforms, 7z)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-adventure-of-demo-assets-full.7z) - The base package for all platforms but low-end.
 - [Download Adventures of Demo game pack for TheXTech (DEB)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-game-aod.deb) - Package for Debian/Ubuntu based distributions, it includes menu shortcut and integrations, any architecture, the "thextech-bin" package is a required dependency, you can find it in the "Plain Runtime" download section of TheXTech home page.
