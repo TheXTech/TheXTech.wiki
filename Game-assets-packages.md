@@ -21,11 +21,9 @@ There are primary game packages used in the build process and used for official 
 ## Super Mario Bros. X
 ![logo](images/games/smbx-logo.png)
 
-The greatest fan-made tribute to Super Mario of all time! Originally developed by Andrew Spinks in 2009'th year and supported up to 2011. This is the directive assets package that contains all stuff from the last SMBX 1.3 release with some minor additions. All episodes originally made for the SMBX 1.3 should be fully compatible with this set.
+![icon](images/games/smbx-icon.png) The greatest fan-made tribute to Super Mario of all time! Originally developed by Andrew Spinks in 2009'th year and supported up to 2011. This is the directive assets package that contains all stuff from the last SMBX 1.3 release with some minor additions. All episodes originally made for the SMBX 1.3 should be fully compatible with this set.
 
 ![logo](images/games/smbx-screen.png)
-
-![icon](images/games/smbx-icon.png)
 
 - [Download Super Mario Bros. X game pack for TheXTech (All platforms, 7z)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-smbx13-assets-full.7z) - The base package for all platforms but low-end.
 - [Download Super Mario Bros. X game pack for TheXTech (DEB)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-game-smbx-1.3.deb) - Package for Debian/Ubuntu based distributions, it includes menu shortcut and integrations, any architecture, the "thextech-bin" package is a required dependency, you can find it in the "Plain Runtime" download section of TheXTech home page.
@@ -37,11 +35,10 @@ The greatest fan-made tribute to Super Mario of all time! Originally developed b
 
 ## Adventures of Demo
 ![logo](images/games/aod-logo.png)
-It's a small game based on the TheXTech engine with the A2XT content pack made by the Talkhaus community (visit their forum here https://talkhaus.raocow.com). It's a remix of old SMBX episodes such as "The Invasion 1", brought to the A2XT universe!
+
+![icon](images/games/aod-icon.png) It's a small game based on the TheXTech engine with the A2XT content pack made by the Talkhaus community (visit their forum here https://talkhaus.raocow.com). It's a remix of old SMBX episodes such as "The Invasion 1", brought to the A2XT universe!
 
 ![logo](images/games/aod-screen.png)
-
-![icon](images/games/aod-icon.png)
 
 - [Download Adventures of Demo game pack for TheXTech (All platforms, 7z)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-adventure-of-demo-assets-full.7z) - The base package for all platforms but low-end.
 - [Download Adventures of Demo game pack for TheXTech (DEB)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-game-aod.deb) - Package for Debian/Ubuntu based distributions, it includes menu shortcut and integrations, any architecture, the "thextech-bin" package is a required dependency, you can find it in the "Plain Runtime" download section of TheXTech home page.
