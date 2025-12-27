@@ -166,9 +166,9 @@ gathered all their friends together to start searching for the stolen super-leek
 ![icon](images/games/sttb-icon.png) A FREE fan game made by the Talking Time forumites at gamespite.net. It's based on the fan webcomic "Super Squad" at supersquad.gamespite.net (no longer available). Originally it was built with using of the SMBX 1.3, but now it's ported and optimized for TheXTech and can be played on any supported platform. All levels (and the overworld) were designed entirely by [Talking Time forum](https://talking-time.net/) users. Complete credits you can find in the included "readme.txt" file.
 
 ### There are three episodes included:
-- Super Talking Time Bros
-- Super Talking Time Bros 2
-- Super Talking Time Bros 2.5 - The Last Levels
+- Episode 1: Super Talking Time Bros
+- Episode 2: Super Talking Time Bros 2
+- Episode 2.5: Super Talking Time Bros - The Last Levels
 
 ![screen](images/games/sttb-screen.png)
 
