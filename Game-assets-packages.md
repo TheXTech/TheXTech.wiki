@@ -20,6 +20,8 @@ Follow [this manual](Running-game-assets) to learn how to run any of these game 
   - [The Last King of Hyrule RePack](#the-last-king-of-hyrule-repack)
 
 # Mainstream assets
+![icon](images/games/smbx-icon.png) ![icon](images/games/aod-icon.png)
+
 There are primary game packages used in the build process and used for official TheXTech releases.
 
 ## Super Mario Bros. X
@@ -56,6 +58,8 @@ There are primary game packages used in the build process and used for official 
 
 
 # Additional assets
+![icon](images/games/nostalgie-icon.png) ![icon](images/games/nostalgic-paradise-icon.png)
+
 There are additional game assets packages developed separately.
 
 ## Super Mario Bros. X Nostalgie
@@ -107,6 +111,8 @@ Official Topics:
 
 
 # Packed Games
+![icon](images/games/asxt-icon.png) ![icon](images/games/a2xt-icon.png) ![icon](images/games/lowsers-conquest-icon.png) ![icon](images/games/sttb-icon.png) ![icon](images/games/sa12-icon.png) ![icon](images/games/sa2-icon.png)
+
 These are packed games that based on SMBX 1.3, instead of standalone game asset packs.
 
 ## A Super Mario Bros. X Thing: Prelude To The Stupid
