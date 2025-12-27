@@ -103,7 +103,9 @@ Official Topics:
 
 
 # Packed Games
-These are packed games that based on SMBX 1.3, instead of standalone game asset packs.
+![logo](images/games/asxt-logo.png)
+
+![icon](images/games/asxt-icon.png) These are packed games that based on SMBX 1.3, instead of standalone game asset packs.
 
 ## A Super Mario Bros. X Thing: Prelude To The Stupid
 The big game was released by the Talkhaus community in the 2013'th year. It's fully functional game with a note that TheXTech version 1.3.6 and higher is required to play this game. During playthrough of the game, you may obtain various "passwords", see the note below to get details.
@@ -112,6 +114,8 @@ _This is an unofficial repack made by Wohlstand without any coordination with th
 
 ### Story
 Demo (the armless cyclopic alien) and her sister Iris visit "The Castle of No Significance" and have various adventures in its rooms and corridors.
+
+![screen](images/games/asxt-screen.png)
 
 ### Download
 - [Download ASMBXT: PTTS game pack for TheXTech (All platforms, 7z)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-asxt-ptts-assets-full.7z) (This Is the heavy package, almost 500 MegaBytes) - The base package for all platforms but low-end.
@@ -125,12 +129,17 @@ Demo (the armless cyclopic alien) and her sister Iris visit "The Castle of No Si
 https://wohlsoft.ru/projects/PTTS-PS/
 
 ## A Second Mario Bros. X Thing, Episode 1: Analog Funk
-This is a direct sequel to "A Super Mario Bros. X Thing: Prelude To The Stupid" which was released by the Talkhaus community in the 2014'th year. This game introduces the LunaDLL module with an "Autocode" scripting language and embedded extras. TheXTech since 1.3.6 got its own built-in implementation of LunaDLL Autocode features, and therefore, this game requires TheXTech 1.3.6 and newer in order to play it. 
+![logo](images/games/a2xt-logo.png)
+
+![icon](images/games/a2xt-icon.png) This is a direct sequel to "A Super Mario Bros. X Thing: Prelude To The Stupid" which was released by the Talkhaus community in the 2014'th year. This game introduces the LunaDLL module with an "Autocode" scripting language and embedded extras. TheXTech since 1.3.6 got its own built-in implementation of LunaDLL Autocode features, and therefore, this game requires TheXTech 1.3.6 and newer in order to play it. 
 
 _This is an unofficial repack made by Wohlstand without any coordination with the Talkhaus community in order to make this game work on the TheXTech engine._
 
 ### Story
-After Demo (the armless cyclopic alien) and Iris (her sister) completed their adventures at "The Castle of No Significance", they returned to their space station. They suddenly learn terrible news: while they were gone, someone stole from their station super-leeks, which is the power source of the station. As a result, they were forced to use a reserve supply of leeks to restore power to the station. After that, they gathered all their friends together to start searching for the stolen super-leeks on different planets and worlds.
+After Demo (the armless cyclopic alien) and Iris (her sister) completed their adventures at "The Castle of No Significance", they returned to their space station. They suddenly learn terrible news: while they were gone, someone stole from their station super-leeks, which is the power source of the station. As a result, they were forced to use a reserve supply of leeks to restore power to the station. After that, they 
+gathered all their friends together to start searching for the stolen super-leeks on different planets and worlds.
+
+![screen](images/games/a2xt-screen.png)
 
 ### Download
 - [Download A2MBXT: Analog Funk game pack for TheXTech (All platforms, 7z)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-a2xt-analog-funk-assets.7z) (This Is the heavy package, 556 MegaBytes) - The base package for all platforms but low-end.
