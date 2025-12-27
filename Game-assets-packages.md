@@ -192,3 +192,17 @@ The time is going, the princess Daisy's homeland, the Kingdom of Sarasaland whic
 ### Download
 - [Download Sarasaland Adventure v1.2 game pack for TheXTech (All platforms, 7z)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-sarasaland-adventure-v1-2.7z) - The base package for all platforms but low-end.
 - [Download Sarasaland Adventure v1.2 game pack for TheXTech (DEB)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-game-sarasaland-adventure-v1.2.deb) - Package for Debian/Ubuntu based distributions, it includes menu shortcut and integrations, any architecture, the "thextech-bin" package is a required dependency, you can find it in the "Plain Runtime" download section of TheXTech home page.
+
+## Sarasaland Adventure 2: The Alien Insurgency
+![logo](images/games/sa2-logo.png)
+
+![icon](images/games/sa2-icon.png) The another fan game developed by Otabo and released in the year 2014 and maintained up to 2015. Originally published at the RPG-Maker-NET site as a packed game based on the SMBX 1.3. This is a port of original version made by Wohlstand which includes a serie of various bugfixes and introducing the Russian translation support. Music content has been replaced with a higher quality analogues.
+
+### Story
+Once upon, some time ago after Mario and Peach defeated Bowser and got rid of his evil from the Sarasaland kingdom, an earthquake occurs somewhere on the territory of Birabuto, after which a mysterious ancient temple emerges. Daisy came there to find out what happened. It turns out that this is an impending invasion by alien forces through portals in the temple, and since there is little time left, Daisy decides to personally deal with them in order to save Sarasaland from one another catastrophe.
+
+![screen](images/games/sa2-screen.png)
+
+### Download
+- [Download Sarasaland Adventure 2 game pack for TheXTech (All platforms, 7z)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-sarasaland-adventure-2-assets.7z) - The base package for all platforms but low-end.
+- [Download Sarasaland Adventure 2 game pack for TheXTech (DEB)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-game-sarasaland-adventure-2.deb) - Package for Debian/Ubuntu based distributions, it includes menu shortcut and integrations, any architecture, the "thextech-bin" package is a required dependency, you can find it in the "Plain Runtime" download section of TheXTech home page.
