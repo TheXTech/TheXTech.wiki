@@ -13,6 +13,7 @@ Follow [this manual](Running-game-assets) to learn how to run any of these game 
   - [ASMBXT: Prelude To The Stupid](#a-super-mario-bros-x-thing-prelude-to-the-stupid)
   - [A2XT, Episode 1: Analogue Funk](#a-second-mario-bros-x-thing-episode-1-analog-funk)
   - [Lowser's Conquest BETA](#lowsers-conquest-beta)
+  - [Super Talking-Time Bros.](#super-talking-time-bros)
 
 # Mainstream assets
 There are primary game packages used in the build process and used for official TheXTech releases.
@@ -126,3 +127,15 @@ The big adventure game made by Sednaiur. This is the special adaptation of his w
 - [Download Lowser's Conquest BETA game pack for TheXTech (DEB)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-game-lowsers-conquest.deb) - Package for Debian/Ubuntu based distributions, it includes menu shortcut and integrations, any architecture, the "thextech-bin" package is a required dependency, you can find it in the "Plain Runtime" download section of TheXTech home page.
 
 [Visit the official discussion topic for the project](https://www.smbxgame.com/forums/viewtopic.php?f=90&t=16513)
+
+## Super Talking-Time Bros.
+A FREE fan game made by the Talking Time forumites at gamespite.net. It's based on the fan webcomic "Super Squad" at supersquad.gamespite.net. Originally it was built with using of the SMBX 1.3, but now it's ported and optimized for TheXTech and can be played on any supported platform. All levels (and the overworld) were designed entirely by Talking Time forum users.
+
+### There are three episodes included:
+- Super Talking Time Bros
+- Super Talking Time Bros 2
+- Super Talking Time Bros 2.5 - The Last Levels
+
+### Download
+- [Download Super Talking-Time Bros. game pack for TheXTech (All platforms, 7z)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-super-talking-time-bros-1n2-v1.5-assets.7z) - The base package for all platforms but low-end.
+- [Download Super Talking-Time Bros. game pack for TheXTech (DEB)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-game-super-talking-time-bros-1n2-v1.5.deb) - Package for Debian/Ubuntu based distributions, it includes menu shortcut and integrations, any architecture, the "thextech-bin" package is a required dependency, you can find it in the "Plain Runtime" download section of TheXTech home page.
