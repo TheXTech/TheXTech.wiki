@@ -19,7 +19,12 @@ Follow [this manual](Running-game-assets) to learn how to run any of these game 
 There are primary game packages used in the build process and used for official TheXTech releases.
 
 ## Super Mario Bros. X
+![icon](images/games/smbx-icon.png)
+![logo](images/games/smbx-logo.png)
+
 The greatest fan-made tribute to Super Mario of all time! Originally developed by Andrew Spinks in 2009'th year and supported up to 2011. This is the directive assets package that contains all stuff from the last SMBX 1.3 release with some minor additions. All episodes originally made for the SMBX 1.3 should be fully compatible with this set.
+
+![logo](images/games/smbx-screen.png)
 
 - [Download Super Mario Bros. X game pack for TheXTech (All platforms, 7z)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-smbx13-assets-full.7z) - The base package for all platforms but low-end.
 - [Download Super Mario Bros. X game pack for TheXTech (DEB)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-game-smbx-1.3.deb) - Package for Debian/Ubuntu based distributions, it includes menu shortcut and integrations, any architecture, the "thextech-bin" package is a required dependency, you can find it in the "Plain Runtime" download section of TheXTech home page.
