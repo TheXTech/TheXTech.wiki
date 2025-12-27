@@ -133,7 +133,7 @@ Demo (the armless cyclopic alien) and her sister Iris visit "The Castle of No Si
 
 **Note:** In order to play this game, you are required to use TheXTech version 1.3.6 or higher.
 
-**Caution 1:** Some levels require you to cheat: the "Superb Demo 128" will request you to type the "superbdemo128" cheat (right now you should use the "supermario128" instead), and then the "raomode" (Use "1player" instead) to remove all 128 Demos and then "redigitiscool" to return back the game save ability.
+~~**Caution 1:** Some levels require you to cheat: the "Superb Demo 128" will request you to type the "superbdemo128" cheat (right now you should use the "supermario128" instead), and then the "raomode" (Use "1player" instead) to remove all 128 Demos and then "redigitiscool" to return back the game save ability.~~ Now it's automatised, so it works even without the necessary to type the cheat.
 
 **Passwords system:** Around levels you will find some secret places that will give you a special keyword called passwords. The password system intended for you to type the password at a special place to get reward content. Please visit this page to obtain reward for given passwords:
 https://wohlsoft.ru/projects/PTTS-PS/
