@@ -14,6 +14,7 @@ Follow [this manual](Running-game-assets) to learn how to run any of these game 
   - [A2XT, Episode 1: Analogue Funk](#a-second-mario-bros-x-thing-episode-1-analog-funk)
   - [Lowser's Conquest BETA](#lowsers-conquest-beta)
   - [Super Talking-Time Bros.](#super-talking-time-bros)
+  - [Sarasaland Adventure v1.2](#sarasaland-adventure-v12)
 
 # Mainstream assets
 There are primary game packages used in the build process and used for official TheXTech releases.
@@ -175,3 +176,19 @@ gathered all their friends together to start searching for the stolen super-leek
 ### Download
 - [Download Super Talking-Time Bros. game pack for TheXTech (All platforms, 7z)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-super-talking-time-bros-1n2-v1.5-assets.7z) - The base package for all platforms but low-end.
 - [Download Super Talking-Time Bros. game pack for TheXTech (DEB)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-game-super-talking-time-bros-1n2-v1.5.deb) - Package for Debian/Ubuntu based distributions, it includes menu shortcut and integrations, any architecture, the "thextech-bin" package is a required dependency, you can find it in the "Plain Runtime" download section of TheXTech home page.
+
+## Sarasaland Adventure v1.2
+![logo](images/games/sa12-logo.png)
+
+![icon](images/games/sa12-icon.png) The large adventure fan game developed by Otabo in the 2013 year. Originally published at the RPG-Maker-NET site as a packed game based on the SMBX 1.3. This is an unofficial release made by Wohlstand, a heavily modified from the original (mostly music replacements, adding of missing checkpoints, fixing bugs, etc) directly based on the version 1.2 originally released in the year 2013. Historically, this game was one of first games that Wohlstand actually played after first time finding original SMBX and everything that's related to it. And the whole game became a large proveground for his development experiments while developing the Moondust Project, and now TheXTech. This game is still used as a proveground for development, however, it still can be enjoyed even in its current state.
+
+During a time, Otabo released more versions of his Sarasaland Adventure, 2.0, 3.0, 4.0, and they were based on different engines (SMBX 1.3, and SMBX X2 Beta2 mod over SMBX 1.3). On the moment when this paragraph written, Otabo works on the updated version 5.0 that will be built for TheXTech directly.
+
+### Story
+The time is going, the princess Daisy's homeland, the Kingdom of Sarasaland which was rescued by Mario from the Tatanga's alien invasion a while ago, is growing and lives in a peace ... until recent times! The unknown evil emerged and turned Sarasaland into the chaos. Daisy invites Mario, the plumber of the Mushroom Kingdom, to visit her lands, investigate them and find the source of the evil, the mysterious machine running by Bowser in his hidden parallel world. To Daisy's wondering, Peach decided to go for the mission together with Mario. They will have to search the entire kingdom to find Bowser's hidden lair and destroy his infernal machine to restore the former peace and order in the Sarasaland.
+
+![screen](images/games/sa12-screen.png)
+
+### Download
+- [Download Sarasaland Adventure v1.2 game pack for TheXTech (All platforms, 7z)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-sarasaland-adventure-v1-2.7z) - The base package for all platforms but low-end.
+- [Download Sarasaland Adventure v1.2 game pack for TheXTech (DEB)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-game-sarasaland-adventure-v1.2.deb) - Package for Debian/Ubuntu based distributions, it includes menu shortcut and integrations, any architecture, the "thextech-bin" package is a required dependency, you can find it in the "Plain Runtime" download section of TheXTech home page.
