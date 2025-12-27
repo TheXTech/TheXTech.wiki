@@ -55,12 +55,13 @@ There are primary game packages used in the build process and used for official 
 There are additional game assets packages developed separately.
 
 ## Super Mario Bros. X Nostalgie
-This is the recreation of the original assets that came from early SMBX versions (from 1.0.0 to 1.1.x). 
+![logo](images/games/nostalgie-logo.png)
+
+![icon](images/games/nostalgie-icon.png) This is the recreation of the original assets that came from early SMBX versions (from 1.0.0 to 1.1.x). 
 
 It developed with a collaborative effort by Wohlstand, vitzie629, and P-Tux7 (aka FanofSMBX).
 
-- [Download SMBX Nostalgie game pack for TheXTech (All platforms, 7z)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-smbx-nostaligic-assets-full.7z) (30.6 MB) - The base package for all platforms but low-end.
-- [Download SMBX Nostalgie game pack for TheXTech (DEB)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-game-smbx-nostalgic.deb) - Package for Debian/Ubuntu based distributions, it includes menu shortcut and integrations, any architecture, the "thextech-bin" package is a required dependency, you can find it in the "Plain Runtime" download section of TheXTech home page.
+![screen](images/games/nostalgie-screen.png)
 
 ### Differences to SMBX 1.3 assets
 - Three mushroom sizable blocks from Super Mario World were painted with an SMA2 palette (they were brighter than blocks used in SMBX 1.3).
@@ -74,6 +75,11 @@ It developed with a collaborative effort by Wohlstand, vitzie629, and P-Tux7 (ak
 - **The Invasion** - the original episode made by Redigit and included with the first release of Super Mario Bros. X made in the 2009 year.
 - **The Princess Cliche** - another episode made by Redigit which was packaged together with the SMBX 1.1.
 - **The Great Castle Adventure** - the third major episode made by Zephyr was packaged together with the SMBX 1.1.
+
+### Downloads
+- [Download SMBX Nostalgie game pack for TheXTech (All platforms, 7z)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-smbx-nostaligic-assets-full.7z) (30.6 MB) - The base package for all platforms but low-end.
+- [Download SMBX Nostalgie game pack for TheXTech (DEB)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-game-smbx-nostalgic.deb) - Package for Debian/Ubuntu based distributions, it includes menu shortcut and integrations, any architecture, the "thextech-bin" package is a required dependency, you can find it in the "Plain Runtime" download section of TheXTech home page.
+
 
 ## Nostalgic Paradise
 This is a game asset pack that features entirely SMAS SMB1 Theme. It was created by Yingchun Soul.
