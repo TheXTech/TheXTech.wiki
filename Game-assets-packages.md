@@ -82,20 +82,25 @@ It developed with a collaborative effort by Wohlstand, vitzie629, and P-Tux7 (ak
 
 
 ## Nostalgic Paradise
-This is a game asset pack that features entirely SMAS SMB1 Theme. It was created by Yingchun Soul.
+![logo](images/games/nostalgic-paradise-logo.png)
 
-- [Download Nostalgic Paradise game pack for TheXTech (All platforms, 7z)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/nostalgic-paradise-stable.7z) (31M) - The base package for all platforms but low-end.
-- [Download Nostalgic Paradise game pack for TheXTech (DEB)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-game-aod.deb) - Package for Debian/Ubuntu based distributions, it includes menu shortcut and integrations, any architecture, the "thextech-bin" package is a required dependency, you can find it in the "Plain Runtime" download section of TheXTech home page.
-<br>
-
-**Note: To play or create games with this game asset, Latest stable version of TheXTech is required.**
-
-**Note 2: Unlike other game asset packs, this is powered for makers, instead of players.**
+![icon](images/games/nostalgic-paradise-icon.png) This is a game asset pack that features entirely SMAS SMB1 Theme. It was created by Yingchun Soul.
 
 Official Topics:
 
 - [Wohlsoft Forum](https://wohlsoft.ru/forum/viewtopic.php?f=109&t=4490)
 - [SMBX World](https://smbx.world/d/87/)
+
+![screen](images/games/nostalgic-paradise-screen.png)
+
+### Downloads
+- [Download Nostalgic Paradise game pack for TheXTech (All platforms, 7z)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/nostalgic-paradise-stable.7z) (31M) - The base package for all platforms but low-end.
+- [Download Nostalgic Paradise game pack for TheXTech (DEB)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/thextech-game-aod.deb) - Package for Debian/Ubuntu based distributions, it includes menu shortcut and integrations, any architecture, the "thextech-bin" package is a required dependency, you can find it in the "Plain Runtime" download section of TheXTech home page.
+
+**Note: To play or create games with this game asset, Latest stable version of TheXTech is required.**
+
+**Note 2: Unlike other game asset packs, this is powered for makers, instead of players.**
+
 
 # Packed Games
 These are packed games that based on SMBX 1.3, instead of standalone game asset packs.
