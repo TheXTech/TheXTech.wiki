@@ -15,6 +15,7 @@ This is a draft for the "Known issues" paragraph of releases. It gets changed du
 * Editor doesn't supports large fonts (I.e. Chinese, Korean, etc). (https://github.com/TheXTech/TheXTech/issues/884)
 * At Web version (Emscripten-built) the framerate may go incorrectly. (https://github.com/TheXTech/TheXTech/issues/851)
 * On some hardware, randomly and rare, alpha-channel might me messed up when using OpenGL render backend. (https://github.com/TheXTech/TheXTech/issues/743)
+* On Wii, the crash may happen if remove the classic controller profile and try to hit any button on it.
 
 
 ## Notes
