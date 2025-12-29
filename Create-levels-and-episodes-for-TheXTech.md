@@ -3,7 +3,7 @@ This engine has full compatibility with almost all old episodes developed for SM
     You should give a note that your episode requires SMBX on the TheXTech engine 
     for the work of your episode when you do publish it.
 
-**Note:** TheXTech is powered for **SMBX64 players**, instead of **makers**. You can still use this engine for your creations.
+**Note:** TheXTech engine is powered for **SMBX 1.3 players**, instead of **Level/Episode Makers (Creators)**. You can still use this engine for your creations.
 
 ## Content
 * [New features of TheXTech engine](#new-features-of-thextech-engine)
