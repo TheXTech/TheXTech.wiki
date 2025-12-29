@@ -92,7 +92,7 @@ It developed with a collaborative effort by Wohlstand, vitzie629, and P-Tux7 (ak
 ## Nostalgic Paradise
 ![logo](images/games/nostalgic-paradise-logo.png)
 
-![icon](images/games/nostalgic-paradise-icon.png) This is a game asset pack that features entirely SMAS SMB1 Theme. It was created by Yingchun Soul.
+![icon](images/games/nostalgic-paradise-icon.png) This is a sandbox game asset pack that features entirely SMAS SMB1 Theme. It was created by Yingchun Soul.
 
 Official Topics:
 
@@ -107,7 +107,7 @@ Official Topics:
 
 **Note: To play or create games with this game asset, Latest stable version of TheXTech is required.**
 
-**Note 2: Unlike other game asset packs, this is powered for makers, instead of players.**
+**Note 2: Unlike other game asset packs, this is powered for level/scenario makers, instead of players.**
 
 
 # Packed Games
