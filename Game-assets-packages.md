@@ -105,9 +105,9 @@ Official Topics:
 - [Download Nostalgic Paradise game pack for TheXTech (All platforms, 7z)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/nostalgic-paradise-stable.7z) (31M) - The base package for all platforms but low-end.
 - [Download Nostalgic Paradise game pack for TheXTech (DEB)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/nostalgic-paradise-stable.deb) - Package for Debian/Ubuntu based distributions, it includes menu shortcut and integrations, any architecture, the "thextech-bin" package is a required dependency, you can find it in the "Plain Runtime" download section of TheXTech home page.
 
-**Note: To play or create games with this game asset, Latest stable version of TheXTech is required.**
+**Note: To play or create levels or scenarios with this game asset, Latest stable version of TheXTech is required.**
 
-**Note 2: Unlike other game asset packs, this is powered for level/scenario makers, instead of players.**
+**Note 2: Unlike other game asset packs, this is powered for level/scenario makers, instead of players. On the other hand, it's the only game asset pack that supports new contents.**
 
 
 # Packed Games
