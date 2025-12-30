@@ -27,7 +27,7 @@ There are primary game packages used in the build process and used for official 
 ## Super Mario Bros. X
 ![logo](images/games/smbx-logo.png)
 
-![icon](images/games/smbx-icon.png) The greatest fan-made tribute to Super Mario of all time! Originally developed by Andrew Spinks in 2009'th year and supported up to 2011. This is the directive assets package that contains all stuff from the last SMBX 1.3 release with some minor additions. All episodes originally made for the SMBX 1.3 should be fully compatible with this set.
+![icon](images/games/smbx-icon.png) The greatest fan-made tribute to Super Mario of all time! Originally developed by Andrew Spinks in 2009'th year and supported up to 2011. This is the direvative game assets package that contains all stuff from the last SMBX 1.3 release with some minor additions. All episodes originally made for the SMBX 1.3 should be fully compatible with this set.
 
 ![logo](images/games/smbx-screen.png)
 
