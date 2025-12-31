@@ -94,6 +94,8 @@ It developed with a collaborative effort by Wohlstand, vitzie629, and P-Tux7 (ak
 
 ![icon](images/games/nostalgic-paradise-icon.png) This is a sandbox game asset pack that features entirely SMAS SMB1 Theme. It was created by Yingchun Soul.
 
+*Version number increases by time going.*
+
 Official Topics:
 
 - [Wohlsoft Forum](https://wohlsoft.ru/forum/viewtopic.php?f=109&t=4490)
