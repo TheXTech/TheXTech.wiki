@@ -3,8 +3,6 @@ This engine has full compatibility with almost all old episodes developed for SM
     You should give a note that your episode requires SMBX on the TheXTech engine 
     for the work of your episode when you do publish it.
 
-**Note:** TheXTech engine is powered for **SMBX 1.3 players**, instead of **Level/Episode Makers (Creators)**, except **Nostalgic Paradise** game asset pack. Even we're not support new contents that made with TheXTech engine, you can still use it for your creations.
-
 ## Content
 * [New features of TheXTech engine](#new-features-of-thextech-engine)
 * [Using a modern development kit (RECOMMENDED)](#using-a-modern-development-kit)
