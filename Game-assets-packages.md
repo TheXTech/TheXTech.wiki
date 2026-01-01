@@ -109,9 +109,6 @@ Official Topics:
 
 **Note: To play or create levels or scenarios with this game asset, Latest stable version of TheXTech is required.**
 
-**Note 2: Unlike other game asset packs, this is powered for level/scenario makers, instead of players. On the other hand, it's the only game asset pack that supports new contents.**
-
-
 # Packed Games
 ![icon](images/games/asxt-icon.png) ![icon](images/games/a2xt-icon.png) ![icon](images/games/lowsers-conquest-icon.png) ![icon](images/games/sttb-icon.png) ![icon](images/games/sa12-icon.png) ![icon](images/games/sa2-icon.png)
 
