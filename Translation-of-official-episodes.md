@@ -1,4 +1,4 @@
-# How to contribute translations for episodes at mainstream game assets packs
+# How to contribute translations for episodes at mainstream game assets packs?
 Do you want to contribute translations to mainstream game assets pack? Do you want to translate "The Invasion 2" and "The Princess Cliche" at the official SMBX game assets pack for TheXTech and other games? Yes, you can. Here is a guide how to do that properly:
 - Download the latest game pack using our [Gitea repositories](https://gitea.wohlsoft.ru/Games-for-TheXTech/) with GIT client, or [download an archive from the list here](https://github.com/TheXTech/TheXTech/wiki/Game-assets-packages):
   - They are super-fresh devel versions of our game assets packs and they are used directly in build of future releases. You can download them using a GIT client and install them using the general manual on [assets installation](https://github.com/TheXTech/TheXTech/wiki/Running-game-assets) for your platform.   
