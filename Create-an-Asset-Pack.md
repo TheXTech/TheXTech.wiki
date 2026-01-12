@@ -9,7 +9,6 @@ Asset Packs are Graphics, Musics, Sound Effects, or anything-related object file
 
 - This page might need to be rewritten after Lua script system support. For more issues about Lua, see [Here](https://github.com/TheXTech/TheXTech/issues/472). For the development milestone, see [here](https://github.com/TheXTech/TheXTech/milestones).
 - If you want advanced gameplay features, or comprehensive base game asset features (e.g. Blocks, BGO's), please wait for [Moondust Engine](https://github.com/WohlSoft/Moondust-Project) instead.
-- TheXTech engine is currently intended for **playing past works** (e.g. Episodes and Levels that created with legacy SMBX 1.3). Despite this, you can still create sandbox game asset packs, but they can only be simple cosmetic changes of SMBX64 Legacy objects (e.g. Graphics, Music, SFX, etc.) at the present.
 - GLSL is in progress, so it's not advised to use it.
 
 # Read Before Creating
