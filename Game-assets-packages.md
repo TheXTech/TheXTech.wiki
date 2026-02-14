@@ -104,8 +104,14 @@ Official Topics:
 ![screen](images/games/nostalgic-paradise-screen.png)
 
 ### Downloads
-- [Download Nostalgic Paradise game pack for TheXTech (All platforms, 7z)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/nostalgic-paradise-stable.7z) (31M) - The base package for all platforms but low-end.
-- [Download Nostalgic Paradise game pack for TheXTech (DEB)](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/nostalgic-paradise-stable.deb) - Package for Debian/Ubuntu based distributions, it includes menu shortcut and integrations, any architecture, the "thextech-bin" package is a required dependency, you can find it in the "Plain Runtime" download section of TheXTech home page.
+- Download Nostalgic Paradise game pack for TheXTech (All platforms, 7z) - The base package for all platforms but low-end.
+  - [Blue Edition](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/nostalgic-paradise-stable.7z) (31M)
+  - [Red Edition](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/nostalgic-paradise-red-edition.7z) (20M)
+  - [Yellow Edition](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/nostalgic-paradise-yellow-edition.7z) (32M)
+- Download Nostalgic Paradise game pack for TheXTech (DEB) - Package for Debian/Ubuntu based distributions, it includes menu shortcut and integrations, any architecture, the "thextech-bin" package is a required dependency, you can find it in the "Plain Runtime" download section of TheXTech home page.
+  - [Blue Edition](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/nostalgic-paradise-stable.deb)
+  - [Red Edition](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/nostalgic-paradise-red-edition.deb)
+  - [Yellow Edition](https://wohlsoft.ru/projects/TheXTech/_downloads/assets/nostalgic-paradise-yellow-edition.deb)
 
 **Note: To play or create levels or scenarios with this game asset, Latest stable version of TheXTech is required.**
 
