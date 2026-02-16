@@ -32,7 +32,7 @@
   * :loud_sound: [Sound FX (Echo/Reverb)](Using-the-Sound-FX-in-your-levels)
   * :framed_picture: [Style of Android Launcher](Style-of-Android-Launcher)
   * :earth_africa: [Episodes translation](Translate-episodes)
-     * [Translate official episodes](How-to-contribute-translations-to-official-episodes%3F)
+     * [Translate official episodes](Translation-of-official-episodes)
   * :clapper: [Playable characters](Customise-a-playable-character)
   * :scroll: [LunaScript Autocode](LunaScript-Autocode-scripts)
   * :1234: [LunaScript Memory Map](LunaScript-Memory-Map)
