@@ -353,6 +353,16 @@ Boolean, default `false`. Prevents the player from spin jumping under any circum
 
 (_Since TheXTech version 1.3.7_)
 
+## fix-char-pass-balls
+Boolean, default `true` at the modern mode. Fixes a problem when fire and ice balls of characters 2, 3, and 4 gets passed through all the player filter blocks but blocks of the character 1.
+
+(_Since TheXTech version 1.3.7.3_)
+
+## fix-warp-exit-checkpoints
+Boolean, default `true` at the modern mode. Resolves a problem of checkpoints are not been reset when player successfully quits a level via warp point that leads to the hub level.
+
+(_Since TheXTech version 1.3.7.3_)
+
 # `[speedrun]` section
 _This section is available since TheXTech 1.3.5.2_
 
@@ -419,7 +429,6 @@ fix-keyhole-framerate = true
 fix-char5-vehicle-climb = true
 fix-vehicle-char-switch = true
 fix-vanilla-checkpoints = true
-fix-autoscroll-speed = false
 fix-squid-stomp-effect = true
 fix-special-coin-switch = true
 fix-bat-start-while-inactive = true
