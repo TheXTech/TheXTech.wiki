@@ -20,6 +20,11 @@ sudo dnf install gcc gcc-c++ git cmake ninja-build SDL2-devel libpng-devel openj
 sudo yum install gcc gcc-c++ git cmake ninja-build SDL2-devel libpng-devel openjpeg-devel alsa-lib-devel
 ```
 
+### FreeBSD
+```
+sudo pkg install git cmake ninja png jpeg hidapi libglvnd
+```
+
 # Build
 These instructions should work regardless of your experience, but they don't include all the explanations of how systems like git submodules or the CMake configure/build process work. Please look these up if you have any confusion as you are building.
 
