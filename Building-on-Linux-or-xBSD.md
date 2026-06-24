@@ -12,7 +12,7 @@ sudo apt-get install gcc g++ git cmake ninja-build libsdl2-dev libpng-dev libjpe
 
 ### RedHat 8+ / CentOS 8+ / Fedora
 ```
-sudo dnf install gcc gcc-c++ git cmake ninja-build SDL2-devel libpng-devel openjpeg-devel alsa-lib-devel
+sudo dnf install gcc gcc-c++ git cmake ninja-build SDL2-devel libpng-devel openjpeg-devel alsa-lib-devel libXext-devel
 ```
 
 ### CentOS 7
@@ -86,6 +86,8 @@ At the TheXTech's source code directory, run next commands in the terminal:
    ```
 
    **A note for ppc64xx builds:** If build fails on your systems with PNG build errors, please add the `-DUSE_FREEIMAGE_SYSTEM_LIBS=ON` flag to use PNG and JPEG libraries from the system if the project gets unbuildable.
+
+   **A note for Fedora distros:** You will need to install the `libXext-devel` package in order to build the project.
 
 3. **Run the build itself:**
 
