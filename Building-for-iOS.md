@@ -1,4 +1,4 @@
-**THIS IS A HEAVILY DRAFT ARTICLE, STILL WORK IN PROCESS. This only valid for `wip-ios-support` branch yet.**
+**THIS IS A HEAVILY DRAFT ARTICLE, STILL WORK IN PROCESS, MANY GARBAGE FROM macOS BUILD ARTICLE IS HERE. This only valid for `wip-ios-support` branch yet.**
 
 To build the game for iOS you are required to have macOS platform. And depending on the version of Xcode and the iOS SDK, you can build for modern iOS (down to iOS 12) as well as for legacy iOS (down to iOS 9).
 
