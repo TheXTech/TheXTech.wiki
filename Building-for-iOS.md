@@ -65,12 +65,16 @@ At the TheXTech's source code directory, run next commands in the terminal:
 
    **Then, run the build itself:**
    ```bash
-   # Run regular GNU Make build with 4 parallel tasks (suggested on 4-core CPU, if you have more cores, use a different number than 4)
+   # Run Xcode build with 4 parallel tasks (suggested on 4-core CPU, if you have more cores, use a different number than 4)
    cmake --build . --config MinSizeRel -j 4
    ```
 
-   Now, you should be able to find your App Bundle binaries in `output/bin`. See the "Running and debugging a build" section for how to run them!
+   **After build is done, run this to pack the IPA:**
+   ```bash
+   cpack -C MinSizeRel  --verbose .
+   ```
 
+   After everything, you will get the `thextech-x.x.x.x.ipa` file at the build root directory. Then you can try to sign and install it to your device.
 
 ## Building with Xcode
 With the use of CMake, you can use the "Xcode" generator to get the working project for Xcode IDE. Open it and try to build a game with it!
