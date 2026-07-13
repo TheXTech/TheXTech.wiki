@@ -38,7 +38,7 @@ At the TheXTech's source code directory, run next commands in the terminal:
    cd build
    ```
 
-2. **Run a CMake configuring:**
+2. **Run a CMake configuring for debugging via Xcode:**
 
    **Debug builds:**
    ```bash
@@ -52,7 +52,7 @@ At the TheXTech's source code directory, run next commands in the terminal:
 
    And then, open the generated `TheXTech.xcodeproj` in the Xcode. Click at the project's root at the left-top side of the list, then select the "thextech" component, open the "Code signing" tab, and assign your signature to the runtime (if you build for a real hardware). Then, try to build the project itself. If you want to run it on real hardware, please connect your iOS device (iPhone / iPad), and make sure to mark your computer being trusted.
 
-3. **Build an IPA for a release**
+3. **Or, Run a CMake and build an IPA for a release**
    To build a release, we need to produce an unsigned builds, that's can be done just from the terminal without Xcode opening. This build gets being signed by users during side-load installation or installation to Jailbroken devices:
    ```bash
    # To configure build for an unsigned Release for the modern iOS using latest Xcode and iOS SDK
@@ -71,28 +71,21 @@ At the TheXTech's source code directory, run next commands in the terminal:
 
    **After build is done, run this to pack the IPA:**
    ```bash
-   cpack -C MinSizeRel  --verbose .
+   cpack -C MinSizeRel .
    ```
 
    After everything, you will get the `thextech-x.x.x.x.ipa` file at the build root directory. Then you can try to sign and install it to your device.
 
-## Building with Xcode
-With the use of CMake, you can use the "Xcode" generator to get the working project for Xcode IDE. Open it and try to build a game with it!
-
-After the build will be complete, you can run the game. Before that, you need to prepare a game root directory in your user directory.
-
-
 ## Running and debugging a build
-The built game will not work until you will prepare the game root. Please prepare the game root until you will be able to run a game. The game root by default is located in your home directory and you can have multiple builds with different configurations and modes, all will use the same game root directory at your home directory.
+Once you install the game, or ran it a first time (with a missing assets error showing), you will need to put the game data to TheXTech's directory.
 
-
-1. Run `TheXTech.app` to initialize TheXTech's user data. It will complain that it cannot find any game assets.
-2. A folder should be present at `~/TheXTech Games/TheXTech/assets/`.
+1. Connect iPhone to a computer and then open "iPhone documents" at file manager of any operating system, or "Files" at the Finder on macOS.
+2. A folder should be present at `TheXTech/assets/` at the Documents drive plugged to the computer. If you see the `TheXTech` directory (means the application is installed) but it contains nothing (no attempt to run the app), then create a directory and name it "assets".
 3. Download and extract one of two archives with compatible assets:
    * [SMBX 1.3 assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-smbx13-assets-full.7z)
    * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-adventure-of-demo-assets-full.7z)
-4. Copy your game assets directory to `~/TheXTech Games/TheXTech/assets/<pack>` (you can choose `<pack>`).
-5. Verify that `~/TheXTech Games/TheXTech/assets/<pack>/gameinfo.ini` exists. The game will look for it.
-6. Run the game! If you have multiple asset packs installed, you will be prompted to pick one on game start.
-7. Find the "worlds" directory for your asset pack at `~/TheXTech Games/TheXTech/worlds/<pack-id>/`. (`<pack-id>` might be different from the name of your assets folder. It is determined by `gameinfo.ini`.) Put any compatible episodes you have here (all episodes made for an original SMBX 1.3 and earlier will work here, also episodes designed for TheXTech exclusively).
-7. Optionally, install your own battle levels into `~/TheXTech Games/TheXTech/battle/<pack-id>/`. These will be used for battle arena purposes.
+4. Copy your game assets directory to `TheXTech/assets/<pack>` (you can choose `<pack>`).
+5. Verify that `TheXTech/assets/<pack>/gameinfo.ini` exists. The game will look for it.
+6. Run the TheXTech icon on the main screen! If you have multiple game packs installed, you will be prompted to pick one on game start.
+7. Find the "worlds" directory for your asset pack at `TheXTech/worlds/<pack-id>/`. (`<pack-id>` might be different from the name of your assets folder. It is determined by `gameinfo.ini`.) Put any compatible episodes you have here (all episodes made for an original SMBX 1.3 and earlier will work here, also episodes designed for TheXTech exclusively).
+7. Optionally, install your own battle levels into `TheXTech/battle/<pack-id>/`. These will be used for battle arena purposes.
