@@ -86,6 +86,6 @@ Once you install the game, or ran it a first time (with a missing assets error s
    * [Adventures of Demo assets](https://wohlsoft.ru/TheXTech/_downloads/assets/thextech-adventure-of-demo-assets-full.7z)
 4. Copy your game assets directory to `TheXTech/assets/<pack>` (you can choose `<pack>`).
 5. Verify that `TheXTech/assets/<pack>/gameinfo.ini` exists. The game will look for it.
-6. Run the TheXTech icon on the main screen! If you have multiple game packs installed, you will be prompted to pick one on game start.
+6. Run the TheXTech icon on the main screen! (or run it via the Xcode if you built a Debug verson). If you have multiple game packs installed, you will be prompted to pick one on game start.
 7. Find the "worlds" directory for your asset pack at `TheXTech/worlds/<pack-id>/`. (`<pack-id>` might be different from the name of your assets folder. It is determined by `gameinfo.ini`.) Put any compatible episodes you have here (all episodes made for an original SMBX 1.3 and earlier will work here, also episodes designed for TheXTech exclusively).
 7. Optionally, install your own battle levels into `TheXTech/battle/<pack-id>/`. These will be used for battle arena purposes.
