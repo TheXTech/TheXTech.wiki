@@ -1,5 +1,3 @@
-**THIS IS A HEAVILY DRAFT ARTICLE, STILL WORK IN PROCESS, MANY GARBAGE FROM macOS BUILD ARTICLE IS HERE. This only valid for `wip-ios-support` branch yet.**
-
 To build the game for iOS you are required to have macOS platform. And depending on the version of Xcode and the iOS SDK, you can build for modern iOS (down to iOS 12) as well as for legacy iOS (down to iOS 9).
 
 First, you need to install the [Xcode](https://developer.apple.com/xcode/) and CMake (install it [manually](https://cmake.org/download/), or use the [HomeBrew](https://brew.sh/) or [MacPorts](https://www.macports.org/) to install it from a command line) to build a project.
@@ -28,6 +26,12 @@ If your version of `git` doesn't support `--recurse-submodules`, make sure all s
 cd TheXTech
 git submodule update --init --recursive
 ```
+
+## Prepare the code signing in the Xcode
+When you want to install and debug the game to the hardware using the Xcode way to non-jailbroken devices, you are required to configure the code signing (using the basic free provisioning profile that is effective for 7 days), otherwise the build targeted to the device will fail. If you building the game for the simulator or for the sideloading using third-party tools, you can skip this step and build the unsigned package.
+
+First off, you need to open Xcode's settings and the Accounts tab where you should add your Apple ID account. Once you done that, please make sure the "Development Team" is created. And once you done that, you need to open the executable's entry in the project, navigate the "Code signing" tab, and assign the "Automatic code-signing management", and select your Apple ID account, the "team" (or create it in a place), and make sure the application ID is valid. If not, change it into something custom. Once you done this correctly, the build should work.
+
 
 ## Building
 At the TheXTech's source code directory, run next commands in the terminal:
