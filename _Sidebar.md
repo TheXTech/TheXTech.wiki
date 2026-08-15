@@ -57,7 +57,7 @@
   * [Haiku](Building-on-Haiku)
   * [Emscripten (for Web)](Building-on-Emscripten)
   * [Android](Building-for-Android)
-  * [iOS/tvOS](Building-for-iOS)
+  * [iOS](Building-for-iOS)
   * [PS Vita](Building-for-PS-Vita)
   * [Nintendo Switch](Building-for-Nintendo-Switch)
   * [3DS](Building-for-3DS)
