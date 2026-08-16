@@ -13,6 +13,7 @@ To build it, you need to have the next things:
 * [[Building on Emscripten]] (to run the game in a browser)
 * [[Building for Android]]
 * [[Building for iOS]]
+* [[Building for tvOS]]
 * [[Building for PS Vita]] (using homebrew SDK)
 * [[Building for Nintendo Switch]] (using DevkitPro SDK)
 * [[Building for 3DS]] (using DevkitPro SDK)
