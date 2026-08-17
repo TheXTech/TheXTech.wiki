@@ -5,6 +5,8 @@ This article will help you to install the game from the plain assets package, [d
 - [Running games on Linux/xBSD](Running-game-assets-on-Linux-or-xBSD)
 - [Running games on macOS](Running-game-assets-on-macOS)
 - [Running games on Android](Running-game-assets-on-Android)
+- [Running games on iOS](Running-game-assets-on-iOS)
+- [Running games on tvOS](Running-game-assets-on-tvOS)
 - [Running games on 3DS](Running-game-assets-on-3DS)
 - [Running games on Wii](Running-game-assets-on-Wii)
 - [Running games on Wii U](Running-game-assets-on-Wii-U)
