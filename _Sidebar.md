@@ -22,6 +22,8 @@
      * [Linux and xBSD](Running-game-assets-on-Linux-or-xBSD)
      * [macOS](Running-game-assets-on-macOS)
      * [Android](Running-game-assets-on-Android)
+     * [iOS](Running-game-assets-on-iOS)
+     * [tvOS](Running-game-assets-on-tvOS)
      * [3DS](Running-game-assets-on-3DS)
      * [Wii](Running-game-assets-on-Wii)
      * [Wii U](Running-game-assets-on-Wii-U)
