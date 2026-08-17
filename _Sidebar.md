@@ -58,6 +58,7 @@
   * [Emscripten (for Web)](Building-on-Emscripten)
   * [Android](Building-for-Android)
   * [iOS](Building-for-iOS)
+  * [tvOS](Building-for-tvOS)
   * [PS Vita](Building-for-PS-Vita)
   * [Nintendo Switch](Building-for-Nintendo-Switch)
   * [3DS](Building-for-3DS)
