@@ -12,7 +12,7 @@ Unlike the rest of other platforms, installing on these is not trivial, and ther
 There are three different IPA variants available for the iOS/iPadOS, and they has the difference on CPU architecture and on the supported iOS version:
 - **IPA for iOS 12+ arm64** is targeted to modern devices, it will work on iPhine 5S and newer devices, iPad 5+, iPad Air, iPad Pro, and iPad Touch 6 and 7 since they have the ARM64 architecture.
 - **IPA for iOS 9+ armv7** is targeted to old devices with the 32-bit CPU architecture such as iPhone 4S, iPhone 5 (but not iPhone 5S), iPad 2 and 3, and iPad Mini 1.
-- **IPA for iOS 9+ armv7s** is targeted to edge devices which were been released during the transition from the 32-bit arm to the arm64. There are known devices which support this architecture are iPhone 5, iPhone 5c, and all three variants of the iPad 4.
+- **IPA for iOS 9+ armv7s** is targeted to transitional devices which were been released during the transition from the 32-bit arm to the arm64. There are known devices which support this architecture are iPhone 5, iPhone 5c, and all three variants of the iPad 4.
 
 The IPA for tvOS is only one since Apple TV only supports ARM64 architecture and the oldest Apple TV devices with the third-party applications support supports the latest tvOS version.
 
