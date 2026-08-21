@@ -21,3 +21,4 @@ As it was explained above, you will need to inject the content into the IPA befo
 
 # Notes
 - To have the best experience you can **pair a game controller** with your Apple TV device if you don't want to play the "extra hardcore mode" using just the Siri Remote with few buttons available for the assignment.
+- If you want, you can produce multiple different bundles for different games and content, however, you will need to assign them the different application ID and edit the Info.plist inside the bundle to give it a different launcher name to not confuse between "clones".
