@@ -175,6 +175,9 @@ There are unsigned packages for macOS, you are required to unlock them at the Ga
 
 **Note:** On Apple Silicon (M1) devices, you will need to run the `xattr -rd com.apple.quarantine "Adventures of Demo.app"` from your terminal at the applications directory to get the game work.
 
+## Haiku
+To get this game to work on Haiku, you should [download the plain runtime engine](#haiku) above and the game assets archive you should unpack on your device in order to get the game to work.
+
 ## WebAssembly - Emscripten
 This is the special version of the game that can work in your browser! Install it on your webserver to enjoy the game. If you want to add custom episodes or customize assets, you should build the game from sources (the manual on how to make that is here: [[Building-on-Emscripten]]).
 * [Self-hosted WebAssembly package for Adventures of Demo](https://builds.wohlsoft.ru/webassembly/thextech-adventures-of-demo-webassembly-main.tar.gz)
@@ -186,6 +189,11 @@ This is the archive that contains the game resources for "Adventures of Demo" wh
 ## Android
 To get this game to work on Android, you should [download the plain runtime engine](#android) above and the game assets archive you should unpack on your device in order to get the game to work.
 
+## iOS
+To get this game to work on iOS, you should [download the plain runtime engine](#ios) above and the game assets archive you should unpack on your device in order to get the game to work.
+
+## tvOS
+To get this game to work on tvOS, you should [download the plain runtime engine](#ios) above and the game assets archive you should unpack on your device in order to get the game to work.
 
 ***
 
@@ -237,6 +245,8 @@ There are unsigned packages for macOS, you are required to unlock them at the Ga
 
 **Note:** On Apple Silicon (M1) devices, you will need to run the `xattr -rd com.apple.quarantine "Super Mario Bros. X.app"` from your terminal at the applications directory to get the game work.
 
+## Haiku
+To get this game to work on Haiku, you should [download the plain runtime engine](#haiku) above and the game assets archive you should unpack on your device in order to get the game to work.
 
 ## WebAssembly - Emscripten
 This is the special version of the game that can work in your browser! Install it on your webserver to enjoy the game. If you want to add custom episodes or customize assets, you should build the game from sources (the manual on how to make that is here: [[Building-on-Emscripten]]).
@@ -248,3 +258,9 @@ This is the archive that contains the game resources for "Super Mario Bros. X" w
 
 ## Android
 To get this game to work on Android, you should [download the plain runtime engine](#android) above and the game assets archive you should unpack on your device in order to get the game to work.
+
+## iOS
+To get this game to work on iOS, you should [download the plain runtime engine](#ios) above and the game assets archive you should unpack on your device in order to get the game to work.
+
+## tvOS
+To get this game to work on tvOS, you should [download the plain runtime engine](#ios) above and the game assets archive you should unpack on your device in order to get the game to work.
