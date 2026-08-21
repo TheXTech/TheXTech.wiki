@@ -19,6 +19,8 @@ The IPA for tvOS is only one since Apple TV only supports ARM64 architecture and
 You can download stable versions [from the project page](https://wohlsoft.ru/projects/TheXTech/#links) or get one of in-development versions [from this page](https://github.com/TheXTech/TheXTech/wiki/Fresh-devel-builds).
 
 ## Installing
+**IMPOIRTANT** _If you install the game to the Apple TV, you should first inject the content into IPA file before signing and installing the package, otherwise it's no other convenient way to supply the content is available for the tvOS. If you did that before while following another manual, then you can continue._
+
 ### Method 1: iOS App Signer
 - Download and launch iOS App Signer, and add the downloaded `.ipa` file.
 - Use an existing Apple Development certificate or sign up for a free or paid developer account.
