@@ -75,10 +75,23 @@ The game will be installed at system, and it will use default user directories t
 This is the simply a template app intended you will make the package of the game by yourself by adding assets into the `Content/Resources/assets` subdirectory at the bundle, and tweaking the `Content/Info.plist` to specify the custom bundle name and the path to a custom icon (ICNS format).
 * [The engine runtime for both Intel and Apple Silicon (M1)](https://builds.wohlsoft.ru/macosx/thextech-macos-uni-main.zip)
 
+## Haiku
+This is the installation package that installs the engine runtime globally. For now, the build is for R1 Beta 5.
+- [The HPKG package for Haiku R1 Beta 5, x86_64](https://builds.wohlsoft.ru/haiku/thextech-haiku-r1beta5-x86_64-main.hpkg)
+
 ## Android
 * [The engine runtime for Android](https://builds.wohlsoft.ru/android/thextech-android-main.apk) (Minimum supported Android version is 4.1)
 
 To start using this version you are required to download an assets archive to your phone and unpack it into the sub-directory. You can find the assets downloads below: "[Adventures of Demo](#assets-archive)" or "[Super Mario Bros. X](#assets-archive-1)". You may switch between different directories of the game assets from the settings at the launcher screen that allows you to play different games made for TheXTech by the same application.
+
+## iOS
+There are different IPA pacakge with the different architecture and minimal iOS version support:
+- [IPA for iOS 12+ arm64](https://builds.wohlsoft.ru/ios/thextech-ios12-arm64-main.ipa) is targeted to modern devices, it will work on iPhine 5S and newer devices, iPad 5+, iPad Air, iPad Pro, and iPad Touch 6 and 7 since they have the ARM64 architecture.
+- [IPA for iOS 9+ armv7](https://builds.wohlsoft.ru/ios/thextech-ios9-armv7-main.ipa) is targeted to old devices with the 32-bit CPU architecture such as iPhone 4S, iPhone 5 (but not iPhone 5S), iPad 2 and 3, and iPad Mini 1.
+- [IPA for iOS 9+ armv7s](https://builds.wohlsoft.ru/ios/thextech-ios9-armv7s-main.ipa) is targeted to transitional devices which were been released during the transition from the 32-bit arm to the arm64. There are known devices which support this architecture are iPhone 5, iPhone 5c, and all three variants of the iPad 4.
+
+## tvOS
+- [IPA for tvOS 12+, arm64](https://builds.wohlsoft.ru/tvos/thextech-tvos-arm64-main.ipa), before signing and installation, you should inject the content into the IPA package as it's no other convenient and safe way to supply the content without a remove risk.
 
 ## PS Vita
 * [The engine package for PS Vita](https://builds.wohlsoft.ru/vita/thextech-vita-main.zip)
