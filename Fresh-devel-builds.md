@@ -193,7 +193,7 @@ To get this game to work on Android, you should [download the plain runtime engi
 To get this game to work on iOS, you should [download the plain runtime engine](#ios) above and the game assets archive you should unpack on your device in order to get the game to work.
 
 ## tvOS
-To get this game to work on tvOS, you should [download the plain runtime engine](#ios) above and the game assets archive you should unpack on your device in order to get the game to work.
+To get this game to work on tvOS, you should [download the plain runtime engine](#tvos) above and the game assets archive you should unpack on your device in order to get the game to work.
 
 ***
 
@@ -263,4 +263,4 @@ To get this game to work on Android, you should [download the plain runtime engi
 To get this game to work on iOS, you should [download the plain runtime engine](#ios) above and the game assets archive you should unpack on your device in order to get the game to work.
 
 ## tvOS
-To get this game to work on tvOS, you should [download the plain runtime engine](#ios) above and the game assets archive you should unpack on your device in order to get the game to work.
+To get this game to work on tvOS, you should [download the plain runtime engine](#tvos) above and the game assets archive you should unpack on your device in order to get the game to work.
