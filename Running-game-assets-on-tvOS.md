@@ -3,7 +3,7 @@ Running games on the Apple TV devices is a very special case: unlike other syste
 
 ## Before to start
 - You are required to have a computer (PC or Mac) in order to prepare the content and install the application.
-- **Download and install the compatible IPA for tvOS of the game engine itself**, you will need to download the **Plain runtime** edition (the [stable](https://wohlsoft.ru/projects/TheXTech/#links), or the [in-development](https://github.com/TheXTech/TheXTech/wiki/Fresh-devel-builds#ios) version). The installation of the game engine itself is described at the [dedicated manual](Install-runtime-to-iOS-or-tvOS) since this describes installation of the cntent.
+- **Download and install the compatible IPA for tvOS of the game engine itself**, you will need to download the **Plain runtime** edition (the [stable](https://wohlsoft.ru/projects/TheXTech/#links), or the [in-development](https://github.com/TheXTech/TheXTech/wiki/Fresh-devel-builds#ios) version). The installation of the game engine itself is described at the [dedicated manual](Install-runtime-to-iOS-or-tvOS) since this describes installation of the content.
 - **Download one of the [archives of the game assets package itself](Game-assets-packages)** on your computer.
 
 # Preparing the game
