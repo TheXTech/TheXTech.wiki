@@ -4,7 +4,7 @@ Running games on iOS has a different way than at other systems: you have to inst
 ## Before to start
 - You are required to have a computer (PC or Mac) in order to install the application itself and supply initial pack of the content.
 - Once you install the application to the device, you probably want to install the archivator program like the **[iZip](https://apps.apple.com/gb/app/izip-zip-unzip-unrar/id413971331)** (iOS 15 and newer only) if you want to download and unpack custom content (extra game packs and episodes) doing everything on the iPhone/iPad itself.
-- **Download and install the compatible IPA of the game engine itself**, you will need to download the **Plain runtime** edition (the [stable](https://wohlsoft.ru/projects/TheXTech/#links), or the [in-development](https://github.com/TheXTech/TheXTech/wiki/Fresh-devel-builds#ios) version). The installation of the game engine itself is described at the [dedicated manual](Install-runtime-to-iOS-or-tvOS) since this describes installation of the cntent.
+- **Download and install the compatible IPA for iOS of the game engine itself**, you will need to download the **Plain runtime** edition (the [stable](https://wohlsoft.ru/projects/TheXTech/#links), or the [in-development](https://github.com/TheXTech/TheXTech/wiki/Fresh-devel-builds#ios) version). The installation of the game engine itself is described at the [dedicated manual](Install-runtime-to-iOS-or-tvOS) since this describes installation of the cntent.
 - **Download one of the [archives of the game assets package itself](Game-assets-packages)** on your computer.
 
 ## Preparing the game
