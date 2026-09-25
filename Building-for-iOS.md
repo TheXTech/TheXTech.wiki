@@ -47,6 +47,10 @@ At the TheXTech's source code directory, run next commands in the terminal:
    **Debug builds:**
    ```bash
    # To configure build for a Debug for the modern iOS using latest Xcode and iOS SDK
+   cmake -G Xcode -DCMAKE_SYSTEM_NAME=iOS -DCMAKE_OSX_DEPLOYMENT_TARGET=15.0 ..
+   ```
+   ```bash
+   # To configure build for a Debug for the modern iOS using Xcode and iOS SDK prior to 27 (Since Xcode 27, the iOS 15 is minimum)
    cmake -G Xcode -DCMAKE_SYSTEM_NAME=iOS -DCMAKE_OSX_DEPLOYMENT_TARGET=12.0 ..
    ```
    ```bash
