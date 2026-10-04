@@ -2,6 +2,15 @@ There are links to all in-development and experimental versions for TheXTech eng
 
 **Important note:** any new functions that can be found in these builds may be altered at any time; we only attempt to maintain long-term compatibility with content targeting a stable release. **DO NOT DISTRIBUTE (OR RELEASE) EPISODES OR GAME ASSET PACKS REQUIRING A DEVEL BUILD!!**
 
+--------
+
+$\color{red}!IMPORTANT!$
+
+After the TheXTech 1.7.4 release (October, 2026), the next development builds **will introduce PARTIALLY INCOMPATIBLE GAME SAVE FORMAT**! This means, your speedrun counters, fails counters will be converted into new incompatible format (Written into SAVX file itself rather than separate files), and this will make counters stored in old files (timers.ini and fails.rip) being never updated, and they will be DESYNCED with the actual progress if you try to load the level using release version after trying using the development version. If you don't care about counters, you don't have any reasons to worry, just enjoy episode with both stable and release. But if you attempting to play speedrun and/or count fails, play the same episode using the same version of TheXTech (Stable 1.7.4 or older, or the Development edition) as you used to begin it. Otherwise, your counters will be SKEWED or LOST.
+
+--------
+
+
 # Variants of download:
 - [Plain runtime engine](#plain-runtime) - Engine only, without resources.
 - [Engine + "Adventures of Demo" resources](#adventures-of-demo-game) - A spin-off game from the A2XT universe by [Talkhaus](https://talkhaus.raocow.com).
