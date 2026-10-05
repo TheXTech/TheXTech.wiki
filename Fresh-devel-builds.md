@@ -2,6 +2,15 @@ There are links to all in-development and experimental versions for TheXTech eng
 
 **Important note:** any new functions that can be found in these builds may be altered at any time; we only attempt to maintain long-term compatibility with content targeting a stable release. **DO NOT DISTRIBUTE (OR RELEASE) EPISODES OR GAME ASSET PACKS REQUIRING A DEVEL BUILD!!**
 
+--------
+
+$\color{red}!IMPORTANT!$
+
+After the TheXTech 1.7.4 release (October, 2026), the next development builds **will introduce PARTIALLY INCOMPATIBLE GAME SAVE FORMAT**! This means, your speedrun counters, fails counters will be converted into new incompatible format (Written into SAVX file itself rather than separate files), and this will make counters stored in old files (timers.ini and fails.rip) being never updated, and they will be DESYNCED with the actual progress if you try to load the level using release version after trying using the development version. If you don't care about counters, you don't have any reasons to worry, just enjoy episode with both stable and release. But if you attempting to play speedrun and/or count fails, play the same episode using the same version of TheXTech (Stable 1.7.4 or older, or the Development edition) as you used to begin it. Otherwise, your counters will be SKEWED or LOST.
+
+--------
+
+
 # Variants of download:
 - [Plain runtime engine](#plain-runtime) - Engine only, without resources.
 - [Engine + "Adventures of Demo" resources](#adventures-of-demo-game) - A spin-off game from the A2XT universe by [Talkhaus](https://talkhaus.raocow.com).
@@ -75,10 +84,23 @@ The game will be installed at system, and it will use default user directories t
 This is the simply a template app intended you will make the package of the game by yourself by adding assets into the `Content/Resources/assets` subdirectory at the bundle, and tweaking the `Content/Info.plist` to specify the custom bundle name and the path to a custom icon (ICNS format).
 * [The engine runtime for both Intel and Apple Silicon (M1)](https://builds.wohlsoft.ru/macosx/thextech-macos-uni-main.zip)
 
+## Haiku
+This is the installation package that installs the engine runtime globally. For now, the build is for R1 Beta 6.
+- [The HPKG package for Haiku R1 Beta 5, x86_64](https://builds.wohlsoft.ru/haiku/thextech-haiku-r1beta6-x86_64-main.hpkg)
+
 ## Android
 * [The engine runtime for Android](https://builds.wohlsoft.ru/android/thextech-android-main.apk) (Minimum supported Android version is 4.1)
 
 To start using this version you are required to download an assets archive to your phone and unpack it into the sub-directory. You can find the assets downloads below: "[Adventures of Demo](#assets-archive)" or "[Super Mario Bros. X](#assets-archive-1)". You may switch between different directories of the game assets from the settings at the launcher screen that allows you to play different games made for TheXTech by the same application.
+
+## iOS
+There are different IPA pacakge with the different architecture and minimal iOS version support:
+- [IPA for iOS 12+ arm64](https://builds.wohlsoft.ru/ios/thextech-ios12-arm64-main.ipa) is targeted to modern devices, it will work on iPhine 5S and newer devices, iPad 5+, iPad Air, iPad Pro, and iPad Touch 6 and 7 since they have the ARM64 architecture.
+- [IPA for iOS 9+ armv7](https://builds.wohlsoft.ru/ios/thextech-ios9-armv7-main.ipa) is targeted to old devices with the 32-bit CPU architecture such as iPhone 4S, iPhone 5 (but not iPhone 5S), iPad 2 and 3, and iPad Mini 1.
+- [IPA for iOS 9+ armv7s](https://builds.wohlsoft.ru/ios/thextech-ios9-armv7s-main.ipa) is targeted to transitional devices which were been released during the transition from the 32-bit arm to the arm64. There are known devices which support this architecture are iPhone 5, iPhone 5c, and all three variants of the iPad 4.
+
+## tvOS
+- [IPA for tvOS 12+, arm64](https://builds.wohlsoft.ru/tvos/thextech-tvos-arm64-main.ipa), before signing and installation, you should inject the content into the IPA package as it's no other convenient and safe way to supply the content without a remove risk.
 
 ## PS Vita
 * [The engine package for PS Vita](https://builds.wohlsoft.ru/vita/thextech-vita-main.zip)
@@ -162,6 +184,9 @@ There are unsigned packages for macOS, you are required to unlock them at the Ga
 
 **Note:** On Apple Silicon (M1) devices, you will need to run the `xattr -rd com.apple.quarantine "Adventures of Demo.app"` from your terminal at the applications directory to get the game work.
 
+## Haiku
+To get this game to work on Haiku, you should [download the plain runtime engine](#haiku) above and the game assets archive you should unpack on your device in order to get the game to work.
+
 ## WebAssembly - Emscripten
 This is the special version of the game that can work in your browser! Install it on your webserver to enjoy the game. If you want to add custom episodes or customize assets, you should build the game from sources (the manual on how to make that is here: [[Building-on-Emscripten]]).
 * [Self-hosted WebAssembly package for Adventures of Demo](https://builds.wohlsoft.ru/webassembly/thextech-adventures-of-demo-webassembly-main.tar.gz)
@@ -173,6 +198,11 @@ This is the archive that contains the game resources for "Adventures of Demo" wh
 ## Android
 To get this game to work on Android, you should [download the plain runtime engine](#android) above and the game assets archive you should unpack on your device in order to get the game to work.
 
+## iOS
+To get this game to work on iOS, you should [download the plain runtime engine](#ios) above and the game assets archive you should unpack on your device in order to get the game to work.
+
+## tvOS
+To get this game to work on tvOS, you should [download the plain runtime engine](#tvos) above and the game assets archive you should unpack on your device in order to get the game to work.
 
 ***
 
@@ -224,6 +254,8 @@ There are unsigned packages for macOS, you are required to unlock them at the Ga
 
 **Note:** On Apple Silicon (M1) devices, you will need to run the `xattr -rd com.apple.quarantine "Super Mario Bros. X.app"` from your terminal at the applications directory to get the game work.
 
+## Haiku
+To get this game to work on Haiku, you should [download the plain runtime engine](#haiku) above and the game assets archive you should unpack on your device in order to get the game to work.
 
 ## WebAssembly - Emscripten
 This is the special version of the game that can work in your browser! Install it on your webserver to enjoy the game. If you want to add custom episodes or customize assets, you should build the game from sources (the manual on how to make that is here: [[Building-on-Emscripten]]).
@@ -235,3 +267,9 @@ This is the archive that contains the game resources for "Super Mario Bros. X" w
 
 ## Android
 To get this game to work on Android, you should [download the plain runtime engine](#android) above and the game assets archive you should unpack on your device in order to get the game to work.
+
+## iOS
+To get this game to work on iOS, you should [download the plain runtime engine](#ios) above and the game assets archive you should unpack on your device in order to get the game to work.
+
+## tvOS
+To get this game to work on tvOS, you should [download the plain runtime engine](#tvos) above and the game assets archive you should unpack on your device in order to get the game to work.
