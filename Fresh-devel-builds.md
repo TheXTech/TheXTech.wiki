@@ -85,8 +85,8 @@ This is the simply a template app intended you will make the package of the game
 * [The engine runtime for both Intel and Apple Silicon (M1)](https://builds.wohlsoft.ru/macosx/thextech-macos-uni-main.zip)
 
 ## Haiku
-This is the installation package that installs the engine runtime globally. For now, the build is for R1 Beta 5.
-- [The HPKG package for Haiku R1 Beta 5, x86_64](https://builds.wohlsoft.ru/haiku/thextech-haiku-r1beta5-x86_64-main.hpkg)
+This is the installation package that installs the engine runtime globally. For now, the build is for R1 Beta 6.
+- [The HPKG package for Haiku R1 Beta 5, x86_64](https://builds.wohlsoft.ru/haiku/thextech-haiku-r1beta6-x86_64-main.hpkg)
 
 ## Android
 * [The engine runtime for Android](https://builds.wohlsoft.ru/android/thextech-android-main.apk) (Minimum supported Android version is 4.1)
