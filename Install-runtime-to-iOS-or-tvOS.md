@@ -34,7 +34,7 @@ You can download stable versions [from the project page](https://wohlsoft.ru/pro
 ### Method 2: AltStore
 - Install and launch AltServer.
 - Hold Option (macOS) or Left Shift (Windows) when clicking the AltServer icon to reveal new "Sideload .ipa…" menu option.
-- Select the device you want to install RetroArch on (must be on the same Wi-Fi network as AltServer).
+- Select the device you want to install TheXTech on (must be on the same Wi-Fi network as AltServer).
 - Enter the email and password for your Apple ID.
 
 ### Method 3: Legacy iOS Kit on Linux
