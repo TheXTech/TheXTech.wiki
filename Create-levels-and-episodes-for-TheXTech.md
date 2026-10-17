@@ -29,7 +29,8 @@ You can save your level and world maps in modern LVLX and WLDX formats as they a
 * Checkpoints can be used multiple times: the player will resume at the last taken point, and all previously taken points will disappear with the triggering of a "dead" event per every taken checkpoint. The old behaviour can be restored back using the "compat.ini" property per episode or per level.
 #### Sections
 * Vertical section wrap
-* Support for more than 21 section (You may have up to 201 sections on the same level. Low-memory platforms like DSi will have the old 21 max sections limit due to serious hardware limits).
+* Support for more than 21 section (You may have up to 201 sections on the same level. However, low-memory platforms like DSi will have the old 21 max sections limit due to serious lack of the necessary hardware resources).
+
 #### Background objects
 * The full ability to use the Z-Layer and Z-Offset at background objects.
 #### Warps
