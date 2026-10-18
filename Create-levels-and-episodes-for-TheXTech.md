@@ -1,4 +1,4 @@
-This engine has full compatibility with almost all old episodes developed for SMBX 1.3 with some minor exceptions (if a certain level or episode does rely on the bug of the old game, you can add the ["compat.ini" file](compat.ini---Tune-the-compatibility) at your level or episode to re-enable certain bugs which are required for level or episode to work normally). Also, you may switch the speed-run mode that will fall back into the enforced compatibility mode depending on the selected mode (mode 2 keeps these bug fixes that have existed at SMBX2, and mode 3 enables all bugs of the SMBX 1.3 game). At the same time, the engine gives **a lot of extra features** and **you are not enforced** to fully target SMBX 1.3 limits (see the paragraph below), all levels and episodes saved in the new format will work on TheXTech for all supported platforms.
+This engine has full compatibility with almost all old episodes developed for SMBX 1.3 with some minor exceptions (if a certain level or episode does rely on the bug of the old game, you can add the ["compat.ini" file](compat.ini---Tune-the-compatibility) at your level or episode to re-enable certain bugs which are required for level or episode to work normally). Also, you may switch the speed-run mode that will fall back into the enforced compatibility mode depending on the selected mode (mode 2 keeps these bug fixes that have existed at SMBX2, and mode 3 enables all bugs of the SMBX 1.3 game). At the same time, the engine gives **a lot of extra features** and **you are not enforced** to fully target SMBX 1.3 limits (see the paragraph below), all levels and episodes saved in the new format will work on TheXTech for all supported platforms with some small exceptions (Some platforms with the limited amount of memory like 3DS, DSi, etc. will maintain original objects number limits of SMBX 1.3 when mainstream edition have these limits extended).
 
     You should give a note that your episode requires SMBX on the TheXTech engine 
     for the work of your episode when you do publish it.
@@ -22,16 +22,25 @@ You can save your level and world maps in modern LVLX and WLDX formats as they a
 * Customizable player hitbox calibration files (the same as for Moondust (PGE) Engine and SMBX2 being used) which you can create through the [Moondust Calibrator utility](https://wohlsoft.ru/pgewiki/Playable_character_Calibrator), included with Moondust Project toolchain.
 * Support for level-wide and episode-wide "[sounds.ini](https://wohlsoft.ru/pgewiki/Sounds.ini_(Episode))" and "[music.ini](https://wohlsoft.ru/pgewiki/Music.ini_(Config_pack))" files to override the default music and SFX.
 * LunaDLL Autocode support as a built-in platform-independent implementation named LunaScript. This system allows you to use the [Autocode scripts](https://wohlsoft.ru/pgewiki/LunaDLL_Autocode) from the LunaDLL hack for SMBX 1.3. Unlike the original LunaDLL, it works on any other operating system (like Linux, macOS, Android, etc.) and on any other processor achitecture including ARM and PowerPC.
-* Since the version 1.7.4.1, custom Background Objects (BGO) on levels are no longer limited to their original size, they can be bigger. Animated objects are affected too. However, you should have the same number of frames as the original. Running old level formats (SMBX64-LVL, and non-TheXTech targeted LVLX) disables this extension for compatibility reasons.
+* Since the version 1.7.4.1, custom Background Objects (BGO) and some Effects on levels are no longer limited to their original size, they can be bigger. Animated objects are affected too. However, you should have the same number of frames as the original. Running old level formats (SMBX64-LVL, and non-TheXTech targeted LVLX) disables this extension for compatibility reasons.
 * Since the version 1.7.4.1, custom Terrain (Tiles), scenery objects, and level enter points on world maps are no longer limited to their original size, they can be bigger. Animated objects are affected too. However, you should have the same number of frames as the original. Running old episode formats (SMBX64-WLD, and non-TheXTech targeted WLDX) disables this extension for compatibility reasons.
 
 ### Level extras
 * Checkpoints can be used multiple times: the player will resume at the last taken point, and all previously taken points will disappear with the triggering of a "dead" event per every taken checkpoint. The old behaviour can be restored back using the "compat.ini" property per episode or per level.
 #### Sections
 * Vertical section wrap
-* Support for more than 21 section
+* Support for more than 21 section (You may have up to 201 sections on the same level. However, low-memory platforms like DSi will have the old 21 max sections limit due to serious lack of the necessary hardware resources).
+
+#### Objects limits
+Exclusing low-memory platform targets (such as DSi), the next limits of objects number are been extended:
+* Maximum number of Warp Entries is 2000 instead of the 200.
+* Maximum number of Layers is 255 instead of 100.
+* Maximum number of Events is 255 instead of 100.
+
 #### Background objects
 * The full ability to use the Z-Layer and Z-Offset at background objects.
+* Since the version 1.7.4.1, textures are no longer cropped by base game BGO sizes, and animated sprites now adjusting to graphical height divided by number of frames. However, running of old or non-TheXTech levels and episodes restores back the old cropping behaviour.
+
 #### Warps
 * The warp now has an "on-enter" event trigger.
 * The custom "stars needed" message text: you can tell everything instead of the standard "you need X stars to enter" message at a specific warp entry.
