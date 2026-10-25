@@ -16,6 +16,7 @@ This is a draft for the "Known issues" paragraph of releases. It gets changed du
 * On some hardware, randomly and rare, alpha-channel might me messed up when using OpenGL render backend. (https://github.com/TheXTech/TheXTech/issues/743)
 * The LunaDLL's timer gets overlapped with the medals tracker. (https://github.com/TheXTech/TheXTech/issues/1102)
 * On iOS devices (iPhone 6S and newer that has the Taptic Engine equipped), when the tactile vibration is activated while playing using touch screen, the device might start to infinitely buzz at any random moment. To escape this problem it's need to switch from the game app to any other or to the main screen using home button or the home bar (depending on the device model) and wait when vibration will stop, and then, return to the game. (https://github.com/TheXTech/TheXTech/issues/1189)
+* On 3DS, when playing external episodes packed as ROMFS, might have some resources such as custom music didn't properly loaded.
 
 ## Notes
 There are some items are resolved at the development branch, but still presented at the stable branch. So, don't forget to remove items are fixed at the development branch (`main`) when taking a new stable branch from over current development one.
