@@ -26,9 +26,7 @@ Get rid of the "-dev" suffix and set the proper version number of the release an
 
 P.S. Also, manually trigger the [F-Droid CI](https://github.com/TheXTech/TheXTech/actions/workflows/android-fdroid-ci.yml) task.
 
-P.P.S. If releasing a hotfix without updating Android binaries to [avoid autobuild's hopeless attempt to fetch the build that doesn't exists](https://github.com/TheXTech/TheXTech/issues/1193):
-- Don't trigger F-Droid builds.
-- Keep F-Droid specific version constants unchanged (I.e. `THEXTECH_ANDROID_VERSION_NAME` and `THEXTECH_ANDROID_VERSION_CODE` CMake constants). They MUST match the current stable release which is right now on F-Droid.
+P.P.S. If releasing a hotfix without updating Android binaries to [avoid autobuild's hopeless attempt to fetch the build that doesn't exists](https://github.com/TheXTech/TheXTech/issues/1193) make sure that Github release tag contains a suffix like `-wii-hotfix`, or something also.
 
 ## Ensure the content of "changelog.txt" is valid
 Verify that "changelog.txt" contains valid version number in the list, and fix if needed.
