@@ -24,9 +24,11 @@ Make sure that automated builders do not fail and they can produce valid assembl
 ## Change version number at "version.cmake"
 Get rid of the "-dev" suffix and set the proper version number of the release and wait until CI builds every package.
 
-P.S. Also, manually trigger the [F-Droid CI](https://github.com/TheXTech/TheXTech/actions/workflows/android-fdroid-ci.yml) task.
+**Note:** If releasing a hotfix without updating Android binaries to [avoid autobuild's hopeless attempt to fetch the build that doesn't exists](https://github.com/TheXTech/TheXTech/issues/1193) make sure that Github release tag contains a suffix like `-wii-hotfix`, or something also.
 
-P.P.S. If releasing a hotfix without updating Android binaries to [avoid autobuild's hopeless attempt to fetch the build that doesn't exists](https://github.com/TheXTech/TheXTech/issues/1193) make sure that Github release tag contains a suffix like `-wii-hotfix`, or something also.
+## Manually trigger special release CI workflows
+- Trigger the [F-Droid CI](https://github.com/TheXTech/TheXTech/actions/workflows/android-fdroid-ci.yml) task.
+- Trigger the [Windows CI](https://github.com/TheXTech/TheXTech/actions/workflows/windows-ci.yml) task to perform the release code signing.
 
 ## Ensure the content of "changelog.txt" is valid
 Verify that "changelog.txt" contains valid version number in the list, and fix if needed.
