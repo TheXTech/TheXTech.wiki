@@ -26,12 +26,12 @@ Get rid of the "-dev" suffix and set the proper version number of the release an
 
 **Note:** If releasing a hotfix without updating Android binaries to [avoid autobuild's hopeless attempt to fetch the build that doesn't exists](https://github.com/TheXTech/TheXTech/issues/1193) make sure that Github release tag contains a suffix like `-wii-hotfix`, or something also.
 
+## Ensure the content of "changelog.txt" is valid
+Verify that "changelog.txt" contains valid version number in the list, and fix if needed.
+
 ## Manually trigger special release CI workflows
 - Trigger the [F-Droid CI](https://github.com/TheXTech/TheXTech/actions/workflows/android-fdroid-ci.yml) task.
 - Trigger the [Windows CI](https://github.com/TheXTech/TheXTech/actions/workflows/windows-ci.yml) task to perform the release code signing.
-
-## Ensure the content of "changelog.txt" is valid
-Verify that "changelog.txt" contains valid version number in the list, and fix if needed.
 
 ## Run the script to download all CI-built packages
 Use the special script `download-all-dev.sh` to download all packages required to make a release. Before, modify the script and set the version number equal to the destination release number.
