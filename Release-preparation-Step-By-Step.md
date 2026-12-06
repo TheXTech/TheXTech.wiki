@@ -41,6 +41,9 @@ Upload these packages to the WohlSoft server and the GitHub release draft. Remov
 
 Run the `./publish_emscripten.sh` script to update all public stable Web instances.
 
+## ONCE: Update homepage
+Since the next release will be first signed by SignPath, it's required to add the "Signed with CodeSign" banner at every Windows binary download at the [official homepage](https://wohlsoft.ru/projects/TheXTech/) as it's required. And update templates of GitHub Release posts to include the note about SignPath signing for Windows binaries.
+
 ## Update forum posts to point to new versions and changelog
 Update all links at the forum to make sure they are linked to the latest release. Include an updated changelog.
 
