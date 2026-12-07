@@ -13,5 +13,5 @@ _All Windows releases since the 1.7.4.3 might be code-signed with assistance of 
 In order to fulfil requirements of the [SignPath](https://signpath.org/) who offers the free code signing for OSS, the next policy for Windows builds is applied:
 * All code-signing is performed during manually-triggered auto-builds way via [GitHub Actions](https://github.com/TheXTech/TheXTech/actions/workflows/windows-ci.yml) CI system.
 * No pull-requests will be signed at all.
-* Automatically-triggered CI workflows will don't sign at all, or they will sign but using a special self-signed certificate for testing to ensure the code signing mechanism itself works.
+* Automatically-triggered CI workflows will never been signed as long as version.cmake declares the "-dev" version suffix that is usually used for nightly / in-development builds. Once this suffix gets removed, the special self-signed code signing certificate will be applied to ensure the signing mechanism itself is work.
 * Only Windows-CI builds are manually triggered by the project owner [Vitaliy Novichkov](https://github.com/Wohlstand) will be signed using the release certificate with his personal approve at his SignPath's project profile side. Primarily to produce binaries for official beta or stable releases, or hotfixes.
