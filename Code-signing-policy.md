@@ -8,7 +8,7 @@ Pull-request nor forks must not be signed by the same certificate, and they gets
 This article might be updated in any time to clarify inaccuracies or extend the terms including adding new platform with a code signing.
 
 # Windows
-_All Windows releases since the 1.7.4.3 might be code-signed with assistance of the [SignPath](https://signpath.org/) service._
+_All Windows releases since the 1.7.4.3 (or 1.7.4.4+) might be code-signed with assistance of the [SignPath](https://signpath.org/) service._
 
 In order to fulfil requirements of the [SignPath](https://signpath.org/) who offers the free code signing for OSS, the next policy for Windows builds is applied:
 * All code-signing is performed during manually-triggered auto-builds way via [GitHub Actions](https://github.com/TheXTech/TheXTech/actions/workflows/windows-ci.yml) CI system.
