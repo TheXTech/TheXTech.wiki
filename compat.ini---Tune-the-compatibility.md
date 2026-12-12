@@ -363,6 +363,16 @@ Boolean, default `true` at the modern mode. Resolves a problem of checkpoints ar
 
 (_Since TheXTech version 1.3.7.3_)
 
+## fix-vehicle-item-loss
+Boolean, default `true` at the modern mode. Resolves a problem when installed tools gets dropped from the flying vehicles once player enters it.
+
+(_Since TheXTech version 1.7.4)
+
+## fix-warp-gen-self-hide
+Boolean, default `true` at the modern mode. Allows warp generator of NPCs to hide the generator on activation without hiding of self.
+
+(_Since TheXTech version 1.7.4.3)
+
 # `[speedrun]` section
 _This section is available since TheXTech 1.3.5.2_
 
@@ -454,6 +464,11 @@ fix-switched-block-clipping = true
 fix-vehicle-altjump-bug = true
 fix-vehicle-altjump-lock = true
 fix-player-stuck-on-dirt = true
+fix-vehicle-item-loss = true
+fix-npc-camera-logic = true
+fix-multiplayer-targeting = true
+fix-vehicle-item-loss = true
+fix-warp-gen-self-hide = true
 
 [speedrun]
 stop-timer-by = event

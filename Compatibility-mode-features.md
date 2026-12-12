@@ -41,14 +41,17 @@ This is a table that lists all features and bugfixes are available/enabled by de
 | Ground Pound during Instant Warp | :white_check_mark:  | :x:  | :x:  |  |
 | Fix: Held Item Cancel | :white_check_mark:  | :x:  | :x:  |  |
 | Modern Section Change | :white_check_mark:  | :x:  | :x:  |  |
-| Fix: NPC Despawn on frame perfect | :white_check_mark:  | :x:  | :x:  |  |
-| Fix: Fire/ice balls pass any filter but 1 | :white_check_mark: <br>(1.3.7.3+)  | :x:  | :x:  |  |
-| Fix: Checkpoints reset by quit via warps | :white_check_mark: <br>(1.3.7.3+)  | :x:  | :x:  |  |
+| Fix: NPC Despawn on frame perfect | :white_check_mark:  | :x:  | :x:  | If NPC comes onscreen later in the same frame it timed out, should still be able to spawn. |
+| Fix: Player's balls pass filters | :white_check_mark: <br>(1.3.7.3+)  | :x: | :x:  | Fixes a character 2-4's iceballs and character 5's fire/iceballs passing wrong player filter blocks. |
+| Fix: Checkpoints reset on warp exit | :white_check_mark: <br>(1.3.7.3+)  | :x: | :x:  | Fixes the problem when checkpoints weren't been reset when player correctly exits level via warps. |
 | Ground Pound Button | Alt-Run  | Down (Pre-1.3.7)<br>Alt-Run (1.3.7+)  | Down  | Since 1.3.6.3, this option is depending by play mode, and cannot be changed by players (e.g. Settings, compat.ini, etc.). [See release notes](https://github.com/TheXTech/TheXTech/releases/tag/v1.3.6.3). |
 | Infinite Lives (1.3.7+) | :white_check_mark:  | :white_check_mark:  | :x:  |  |
-| LunaScript **(Deprecated)** | :white_check_mark:  | :white_check_mark:  | :x:  | Enables deprecated LunaScript for support of LunaDLL episode/level. |
+| LunaScript | :white_check_mark:  | :white_check_mark:  | :x:  | Enables the LunaScript sub-system for support of LunaDLL episode/level. |
 | Screen Size | Dynamic | 800x600 | 800x600| |
-| Player Fast Move on World Map | :white_check_mark: <br>(1.3.7+)  | :x:  | :x:  |  |
+| Player Fast Move on World Map | :white_check_mark: <br>(1.3.7+)  | :x:  | :x:  | Allows player to move way quicker at world maps. |
+| Fix: Player grub clip bug | :white_check_mark: <br>(1.3.7.1+)  | :white_check_mark: <br>(1.3.7.1+) | :x:  | Don't clip downwards on powerup while digging. |
+| Fix: Loss of tools on vehicles | :white_check_mark: <br>(1.7.4+)  | :white_check_mark: <br>(1.7.4+) | :x:  | Prevents risk of losing items when entering vehicle. |
+| Fix: Problem of self-hiding NPC warp generator | :white_check_mark: <br>(1.7.4.3+)  | :x: | :x:  | Allows warp generator NPCs to hide the generator on activation without hiding self. |
 
 etc...
 
