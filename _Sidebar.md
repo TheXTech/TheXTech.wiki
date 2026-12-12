@@ -51,6 +51,7 @@
 * [About repository](About-repository)
 * [Considerations for Contributors](https://github.com/TheXTech/TheXTech/blob/main/CONTRIBUTING.md)
   * [Types of Bugs](Types-of-bugs)
+  * [Code signing policy](Code-signing-policy)
 * [Build the game](Building-the-game)
   * [Linux or xBSD](Building-on-Linux-or-xBSD)
     * [Guide for packages](Building-packages-for-Linux-or-xBSD)

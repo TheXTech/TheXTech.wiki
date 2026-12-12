@@ -24,4 +24,5 @@ There are some items are resolved at the development branch, but still presented
 - The screen may slightly judder during section resizes on 3DS and Wii.
 * On old 3DS the out-of-memory crash might happen with the stable version of the game. The solution is not yet backported from the devel branch.
 * On Wii, the crash may happen if remove the classic controller profile and try to hit any button on it. (https://github.com/TheXTech/TheXTech/issues/1082)
+* On 3DS, when playing external episodes packed as ROMFS, might have some resources such as custom music didn't properly loaded. (It was a different kind of the bug!).
 
