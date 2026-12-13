@@ -29,6 +29,8 @@ Get rid of the "-dev" suffix and set the proper version number of the release an
 ## Ensure the content of "changelog.txt" is valid
 Verify that "changelog.txt" contains valid version number in the list, and fix if needed.
 
+After everything, update the changelog for Android at the `fastlane/metadata/android/` sub-directory by adding of new release posts.
+
 ## Manually trigger special release CI workflows
 - Trigger the [F-Droid CI](https://github.com/TheXTech/TheXTech/actions/workflows/android-fdroid-ci.yml) task.
 - Trigger the [Windows CI](https://github.com/TheXTech/TheXTech/actions/workflows/windows-ci.yml) task to perform the release code signing.
